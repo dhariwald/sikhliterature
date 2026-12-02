@@ -88,7 +88,7 @@ texts:
 
   - slug: shaheed-bilas
     title: Shaheed Bilas Bhai Mani Singh
-    subtitle: Author: Kavi Seva Singh, Biography of Bhai Mani Singh.
+    subtitle: "Kavi Seva Singh"
     unit: Part
     divisions:
       - {slug: parts, title: "Part", from: 1, to: 3}
