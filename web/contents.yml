@@ -12,6 +12,15 @@
 
 texts:
 
+  - slug: dasam-granth
+    title: Sri Dasam Granth Sahib and Other Bani
+    subtitle: Sri Guru Gobind Singh Ji
+    unit: Chapter
+    divisions:
+      - {slug: bachittar-natak, title: "Sri Bachittar Natak", from: 1, to: 14}
+      - {slug: akal-ustat, title: "Sri Akal Ustat", from: 1, to: 1}
+      - {slug: chandi-di-vaar, title: "Chandi di Vaar", from: 1, to: 1, unit: Vaar}
+
   - slug: suraj-prakash
     title: Suraj Prakash
     subtitle: Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843
@@ -72,20 +81,6 @@ texts:
     divisions:
       - {slug: volume-1, title: "Volume 1 (1469–1765)", from: 1, to: 3}
       
-  - slug: bachittar-natak
-    title: Sri Bachittar Natak
-    subtitle: Sri Dasam Granth, Sri Guru Gobind Singh Ji
-    unit: Chapter
-    divisions:
-      - {slug: chapters, title: "Chapters", from: 1, to: 14}
-
-  - slug: akal-ustat
-    title: Sri Akal Ustat
-    subtitle: Praise of the Timeless
-    unit: Chapter
-    divisions:
-      - {slug: chapters, title: "Chapters", from: 1, to: 1}
-
   - slug: shaheed-bilas
     title: Shaheed Bilas Bhai Mani Singh
     subtitle: "Kavi Seva Singh"

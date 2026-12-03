@@ -22,8 +22,12 @@ def _load():
         return yaml.safe_load(fh)['texts']
 
 
+def _unit(text, div):
+    return div.get('unit', text['unit'])
+
+
 def _uri(text, div, n):
-    unit = text['unit'].lower()
+    unit = _unit(text, div).lower()
     return text['slug'] + '/' + div['slug'] + '/' + unit + '-' + str(n).zfill(2) + '.md'
 
 
@@ -130,7 +134,7 @@ def on_files(files, config):
         order = []
         for div in text['divisions']:
             for n in numbers(text, div):
-                order.append((_uri(text, div, n), text['unit'] + ' ' + str(n), div['title']))
+                order.append((_uri(text, div, n), _unit(text, div) + ' ' + str(n), div['title']))
         for a, b in zip(order, order[1:]):
             name = b[1] if a[2] == b[2] else b[2] + ', ' + b[1]   # say so when it crosses a Ras / volume
             _NEXT[a[0]] = (b[0], name, _header(os.path.join(docs_dir, b[0])))
@@ -165,9 +169,6 @@ def on_files(files, config):
 
     # ---- one index per text, one per division ----------------------------
     for text in texts:
-        unit = text['unit']
-        slug = unit.lower()
-
         index = ['# ' + text['title'], '']
         if text.get('subtitle'):
             index += ['*' + text['subtitle'] + '*', '']
@@ -178,6 +179,8 @@ def on_files(files, config):
             if not live:
                 continue          # an empty Ras / volume / chapter is left out entirely
             any_live = True
+            unit = _unit(text, div)
+            slug = unit.lower()
 
             span = str(len(live)) + ' of ' + str(div['to'] - div['from'] + 1)
             guru = (' <span class="div-guru"><span class="div-sep">&mdash; </span>' + _html.escape(div['guru']) + '</span>') if div.get('guru') else ''
