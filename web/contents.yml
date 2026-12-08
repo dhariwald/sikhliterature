@@ -20,6 +20,7 @@ texts:
       - {slug: bachittar-natak, title: "Sri Bachittar Natak", from: 1, to: 14}
       - {slug: akal-ustat, title: "Sri Akal Ustat", from: 1, to: 1}
       - {slug: chandi-di-vaar, title: "Chandi di Vaar", from: 1, to: 1, unit: Vaar}
+      - {slug: charitropakhyan, title: "Sri Charitropakhyan", from: 1, to: 405, unit: Charitar}
 
   - slug: suraj-prakash
     title: Suraj Prakash
