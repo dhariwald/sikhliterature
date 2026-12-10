@@ -89,4 +89,10 @@ texts:
     divisions:
       - {slug: parts, title: "Part", from: 1, to: 3}
 
+  - slug: twarikh-guru-khalsa
+    title: Twarikh Guru Khalsa
+    subtitle: Giani Gian Singh
+    unit: Section
+    divisions:
+      - {slug: patshahi-5, title: "Patshahi 5", from: 1, to: 35, guru: "Sri Guru Arjan Dev Ji"}
   
