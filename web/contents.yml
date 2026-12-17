@@ -96,4 +96,10 @@ texts:
     unit: Section
     divisions:
       - {slug: patshahi-5, title: "Patshahi 5", from: 1, to: 35, guru: "Sri Guru Arjan Dev Ji"}
-  
+
+  - slug: life-and-work-of-guru-arjan
+    title: Life and Work of Guru Arjan
+    subtitle: History, Memory, and Biography in the Sikh Tradition, Pashaura Singh, 2006
+    unit: Chapter
+    divisions:
+      - {slug: chapters, title: "Chapters", from: 4, to: 4, guru: "Sri Guru Arjan Dev Ji"}
