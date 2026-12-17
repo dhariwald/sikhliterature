@@ -11,45 +11,38 @@
 >1. Why the Guru went to Lahore, and who came to see him there.
 >2. How Prithi Chand's petition at Lahore ended.
 
-ਸੰ: ੧੬੫੬ ਬਿਕ੍ਰਮੀ ਨੂੰ ਪ੍ਰਿਥੀਚੰਦ ਨੇ ਜੋ ਤਾਹਰਬੇਗ ਖਾਂ ਲਾਹੌਰ ਦੇ ਸੂਬੇਦਾਰ ਪਾਸ ਆਪਣੀ ਜਾਇਦਾਦ ਤੇ ਸਿੱਖੀ ਵੰਡਾਉਣ ਵਾਸਤੇ ਅਰਜ਼ੀ ਦਿੱਤੀ ਹੋਈ ਸੀ;
-
-**[p. 32]** In Sammat 1656 (1599 CE), Prithi Chand had put in a petition to Tahir Beg Khan, the subedar of Lahore, to have the property and the following of Sikhs divided;
-
-ਓਸ ਉੱਤੇ ਨਾਜ਼ਮ ਲਾਹੌਰ ਨੇ ਗ਼ੌਰ ਕਰ ਕੇ ਲਾਹੌਰ ਦੇ ਵੱਡੇ ਵੱਡੇ ਆਦਮੀਆਂ ਨੂੰ ਜੋ ਗੁਰੂ ਜੀ ਦੇ ਸੇਵਕ ਸੇ, ਉਨ੍ਹਾਂ ਨੂੰ ਆਖਿਆ
-
-the governor of Lahore considered it, and spoke to the leading men of Lahore who were the Guru's followers,
-
-ਕਿ ਤੁਸੀਂ ਗੁਰੂ ਸਾਹਿਬ ਨੂੰ ਲਾਹੌਰ ਬੁਲਾ ਕੇ ਏਹਨਾਂ ਦਾ ਝਗੜਾ ਨਿਬੇੜ ਦਿਓ ਕਿਉਂਕਿ ਗੁਰਾਂ ਪੀਰਾਂ ਦਾ ਝਗੜਾ ਸਾਡੇ ਪਾਸ ਆਉਣਾ ਠੀਕ ਨਹੀਂ।
-
-telling them to invite Guru Sahib to Lahore and settle their quarrel, since it was not right for a quarrel of Gurus and pirs to come before him.
-
-ਗੁਰੂ ਅਰਜਨ ਸਾਹਿਬ ਜੀ ਗੱਦੀ ਬੈਠ ਕੇ ਲਾਹੌਰ ਨਹੀਂ ਗਏ ਸੇ। ਏਸ ਵਾਸਤੇ ਲਾਹੌਰੀ ਸੰਗਤ ਤਾਂ ਅੱਗੇ ਹੀ ਗੁਰਾਂ ਦੇ ਦਰਸ਼ਨ ਨੂੰ ਬਹੁਤ ਚਾਹੁੰਦੀ ਸੀ। ਬੜੇ ਪ੍ਰੇਮ ਤੇ ਸ਼ਰਧਾ ਨਾਲ ਗੁਰੂ ਜੀ ਨੂੰ ਆ ਕੇ ਲਾਹੌਰ ਲੈ ਗਈ।
-
+### English
+ 
+**[p. 32]** In Sammat 1656 (1599 CE), Prithi Chand had put in a petition to Tahir Beg Khan, the subedar of Lahore, to have the property and the following of Sikhs divided; the governor of Lahore considered it, and spoke to the leading men of Lahore who were the Guru's followers, telling them to invite Guru Sahib to Lahore and settle their quarrel, since it was not right for a quarrel of Gurus and pirs to come before him.
+ 
 Since taking the seat of Guruship, Guru Arjan Sahib Ji had not been to Lahore, so the saṅgat of Lahore was already longing for the Guru's darshan.[^1] With great love and faith it came and took the Guru to Lahore.
-
-ਜਿੱਥੇ ਡੱਬੀ ਬਾਜ਼ਾਰ ਵਿੱਚ ਗੁਰੂ ਕੀ ਬਾਉਲੀ ਹੁਣ ਹੈ; ਓਸ ਸਮੇਂ ਏਥੇ ਕਰਮਚੰਦ, ਧਰਮਚੰਦ, ਬਹਿਲ ਖਤ੍ਰੀਆਂ ਦੀ ਧਰਮਸਾਲਾ ਸੀ, ਓਥੇ ਗੁਰੂ ਜੀ ਨੂੰ ਉਤਾਰਿਆ ਤੇ ਸਭ ਲੋਕ ਸੇਵਾ ਕਰਨ ਲਗੇ।
-
+ 
 Where the Guru ki Baoli[^2] now stands in the Dabbi Bazaar, there was at that time the dharamsal of Karam Chand and Dharam Chand, Behl[^3] Khatris; there they lodged the Guru, and everyone began to serve him.
-
-ਗੁਰੂ ਜੀ ਦਾ ਆਗਮਨ ਸੁਣ ਕੇ ਸਾਰੇ ਸ਼ਹਿਰ ਨੇ ਖ਼ੁਸ਼ੀ ਮਨਾਈ ਤੇ ਨਰ ਨਾਰੀ ਸਭ ਦਰਸ਼ਨ ਨੂੰ ਆਏ ਤੇ ਜਥਾ ਜੋਗ ਭੇਟਾ ਚੜ੍ਹਾਈ।
-
+ 
 Hearing of the Guru's coming, the whole city rejoiced; men and women all came for darshan and made offerings, each as they could.
-
-ਪੀਰ ਮੀਆਂ ਮੀਰ, ਸ਼ਾਹ ਹੁਸੈਨ ਆਦਿਕ ਤੁਰਕ ਫ਼ਕੀਰ; ਤੇ ਸ਼ੰਭੂ ਨਾਥ, ਰਾਮਦਾਸ, ਛੱਜੂ, ਪੀਲੋ, ਕਾਨ੍ਹਾ ਆਦਿਕ ਹਿੰਦੂ ਭਗਤ ਸੰਤ ਆਏ। ਦਰਸ਼ਨ ਪਾਏ ਅਤੇ ਉੱਤ੍ਰ ਪ੍ਰਸ਼ਨ ਕਰ ਕੇ ਆਨੰਦ ਹੋਏ। ਹਰ ਵੇਲੇ ਸਤਸੰਗ ਚਰਚਾ ਦਾ ਪਰਚਾ ਰਹਿਣ ਲਗਾ।
-
+ 
 Turk[^4] faqirs such as Pir Mian Mir and Shah Husain,[^5] and Hindu bhagats[^6] and holy men such as Shambhu Nath, Ram Das, Chhajju, Pilo and Kanha,[^7] came. They had darshan, asked questions and heard answers, and were filled with joy. At every hour there was holy company, talk and discussion.
-
-ਗੁਰੂ ਸਾਹਿਬ ਕਦੇ ਤਾਂ ਆਪਣੇ ਵੱਡਯਾਂ ਦੀ ਧਰਮਸਾਲਾ (ਜਿਥੇ ਹੁਣ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦੇ ਜਨਮ ਅਸਥਾਨ ਤੋਂ ਪੂਰਬ ਵਲ ਇੱਕ ਖੂਹ ਬਿਨਾ ਪੌੜੀਆਂ ਤੋਂ ਜਿਸ ਦਾ ਗੁਰੂ ਕੀ ਬਾਉਲੀ ਨਾਮ ਹੈ) ਜਾ ਬੈਠਦੇ
-
-Guru Sahib would sometimes go and sit in the dharamsal of his forefathers (where now, to the east of the birthplace of Guru Ram Das Ji, there is a well without steps called the Guru ki Baoli),
-
-ਅਤੇ ਕਦੇ ਕਦੇ ਆਪਣੇ ਦੀਵਾਨ ਖਾਨੇ (ਜੋ ਜਨਮ ਅਸਥਾਨ ਥੀਂ ਪੱਛਮ ਵਲ ਖ਼ੁਦਾ ਸਿੰਘ ਦੀ ਧਰਮਸਾਲਾ ਦੇ ਪਾਸ ਹੈ) ਜਾ ਬਿਰਾਜਦੇ। ਸਤਸੰਗ ਦਰਸ਼ਨ ਕਰ ਕੇ ਸਤਸੰਗੀ ਪੁਰਸ਼ ਲਾਭ ਲੈਂਦੇ।
-
-and sometimes he would sit in state in his own Divan Khana,[^8] his hall of audience (which is to the west of the birthplace, beside the dharamsal of Khuda Singh). Those who loved holy company gained much from his company and his darshan.
-
-ਜਦ ਨਾਜ਼ਮ ਦੇ ਹੁਕਮ ਅਨੁਸਾਰ ਭਾਈ ਜਗਤੇ, ਬਹਿਲਮਲ, ਦਾਸਮਲ, ਨਜ਼ਾਮਦੀਨ ਆਦਿਕ ਰਈਸਾਂ ਨੇ ਪ੍ਰਿਥੀਚੰਦ ਨੂੰ ਫ਼ੈਸਲੇ ਵਾਸਤੇ ਬੁਲਾਯਾ ਤਾਂ ਓਹ ਸੁਲਹੀ ਖਾਂ ਦੀ ਸਲਾਹ ਮੰਨ ਕੇ ਨਾ ਆਯਾ। ਏਸੇ ਲਈ ਹਾਕਮ ਨੇ ਓਸ ਦੀ ਅਰਜ਼ੀ ਖਾਰਜ ਕਰ ਛੱਡੀ।
-
+ 
+Guru Sahib would sometimes go and sit in the dharamsal of his forefathers (where now, to the east of the birthplace of Guru Ram Das Ji, there is a well without steps called the Guru ki Baoli), and sometimes he would sit in state in his own Divan Khana,[^8] his hall of audience (which is to the west of the birthplace, beside the dharamsal of Khuda Singh). Those who loved holy company gained much from his company and his darshan.
+ 
 When, by the governor's order, Bhai Jagta, Behlmal, Dasmal, Nizamuddin and other leading men summoned Prithi Chand for a settlement, he took Sulhi Khan's[^9] advice and did not come. For this reason the ruler threw out his petition.
+ 
+### Gurmukhi
+ 
+ਸੰ: ੧੬੫੬ ਬਿਕ੍ਰਮੀ ਨੂੰ ਪ੍ਰਿਥੀਚੰਦ ਨੇ ਜੋ ਤਾਹਰਬੇਗ ਖਾਂ ਲਾਹੌਰ ਦੇ ਸੂਬੇਦਾਰ ਪਾਸ ਆਪਣੀ ਜਾਇਦਾਦ ਤੇ ਸਿੱਖੀ ਵੰਡਾਉਣ ਵਾਸਤੇ ਅਰਜ਼ੀ ਦਿੱਤੀ ਹੋਈ ਸੀ; ਓਸ ਉੱਤੇ ਨਾਜ਼ਮ ਲਾਹੌਰ ਨੇ ਗ਼ੌਰ ਕਰ ਕੇ ਲਾਹੌਰ ਦੇ ਵੱਡੇ ਵੱਡੇ ਆਦਮੀਆਂ ਨੂੰ ਜੋ ਗੁਰੂ ਜੀ ਦੇ ਸੇਵਕ ਸੇ, ਉਨ੍ਹਾਂ ਨੂੰ ਆਖਿਆ ਕਿ ਤੁਸੀਂ ਗੁਰੂ ਸਾਹਿਬ ਨੂੰ ਲਾਹੌਰ ਬੁਲਾ ਕੇ ਏਹਨਾਂ ਦਾ ਝਗੜਾ ਨਿਬੇੜ ਦਿਓ ਕਿਉਂਕਿ ਗੁਰਾਂ ਪੀਰਾਂ ਦਾ ਝਗੜਾ ਸਾਡੇ ਪਾਸ ਆਉਣਾ ਠੀਕ ਨਹੀਂ।
+ 
+ਗੁਰੂ ਅਰਜਨ ਸਾਹਿਬ ਜੀ ਗੱਦੀ ਬੈਠ ਕੇ ਲਾਹੌਰ ਨਹੀਂ ਗਏ ਸੇ। ਏਸ ਵਾਸਤੇ ਲਾਹੌਰੀ ਸੰਗਤ ਤਾਂ ਅੱਗੇ ਹੀ ਗੁਰਾਂ ਦੇ ਦਰਸ਼ਨ ਨੂੰ ਬਹੁਤ ਚਾਹੁੰਦੀ ਸੀ। ਬੜੇ ਪ੍ਰੇਮ ਤੇ ਸ਼ਰਧਾ ਨਾਲ ਗੁਰੂ ਜੀ ਨੂੰ ਆ ਕੇ ਲਾਹੌਰ ਲੈ ਗਈ।
+ 
+ਜਿੱਥੇ ਡੱਬੀ ਬਾਜ਼ਾਰ ਵਿੱਚ ਗੁਰੂ ਕੀ ਬਾਉਲੀ ਹੁਣ ਹੈ; ਓਸ ਸਮੇਂ ਏਥੇ ਕਰਮਚੰਦ, ਧਰਮਚੰਦ, ਬਹਿਲ ਖਤ੍ਰੀਆਂ ਦੀ ਧਰਮਸਾਲਾ ਸੀ, ਓਥੇ ਗੁਰੂ ਜੀ ਨੂੰ ਉਤਾਰਿਆ ਤੇ ਸਭ ਲੋਕ ਸੇਵਾ ਕਰਨ ਲਗੇ।
+ 
+ਗੁਰੂ ਜੀ ਦਾ ਆਗਮਨ ਸੁਣ ਕੇ ਸਾਰੇ ਸ਼ਹਿਰ ਨੇ ਖ਼ੁਸ਼ੀ ਮਨਾਈ ਤੇ ਨਰ ਨਾਰੀ ਸਭ ਦਰਸ਼ਨ ਨੂੰ ਆਏ ਤੇ ਜਥਾ ਜੋਗ ਭੇਟਾ ਚੜ੍ਹਾਈ।
+ 
+ਪੀਰ ਮੀਆਂ ਮੀਰ, ਸ਼ਾਹ ਹੁਸੈਨ ਆਦਿਕ ਤੁਰਕ ਫ਼ਕੀਰ; ਤੇ ਸ਼ੰਭੂ ਨਾਥ, ਰਾਮਦਾਸ, ਛੱਜੂ, ਪੀਲੋ, ਕਾਨ੍ਹਾ ਆਦਿਕ ਹਿੰਦੂ ਭਗਤ ਸੰਤ ਆਏ। ਦਰਸ਼ਨ ਪਾਏ ਅਤੇ ਉੱਤ੍ਰ ਪ੍ਰਸ਼ਨ ਕਰ ਕੇ ਆਨੰਦ ਹੋਏ। ਹਰ ਵੇਲੇ ਸਤਸੰਗ ਚਰਚਾ ਦਾ ਪਰਚਾ ਰਹਿਣ ਲਗਾ।
+ 
+ਗੁਰੂ ਸਾਹਿਬ ਕਦੇ ਤਾਂ ਆਪਣੇ ਵੱਡਯਾਂ ਦੀ ਧਰਮਸਾਲਾ (ਜਿਥੇ ਹੁਣ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ ਦੇ ਜਨਮ ਅਸਥਾਨ ਤੋਂ ਪੂਰਬ ਵਲ ਇੱਕ ਖੂਹ ਬਿਨਾ ਪੌੜੀਆਂ ਤੋਂ ਜਿਸ ਦਾ ਗੁਰੂ ਕੀ ਬਾਉਲੀ ਨਾਮ ਹੈ) ਜਾ ਬੈਠਦੇ ਅਤੇ ਕਦੇ ਕਦੇ ਆਪਣੇ ਦੀਵਾਨ ਖਾਨੇ (ਜੋ ਜਨਮ ਅਸਥਾਨ ਥੀਂ ਪੱਛਮ ਵਲ ਖ਼ੁਦਾ ਸਿੰਘ ਦੀ ਧਰਮਸਾਲਾ ਦੇ ਪਾਸ ਹੈ) ਜਾ ਬਿਰਾਜਦੇ। ਸਤਸੰਗ ਦਰਸ਼ਨ ਕਰ ਕੇ ਸਤਸੰਗੀ ਪੁਰਸ਼ ਲਾਭ ਲੈਂਦੇ।
+ 
+ਜਦ ਨਾਜ਼ਮ ਦੇ ਹੁਕਮ ਅਨੁਸਾਰ ਭਾਈ ਜਗਤੇ, ਬਹਿਲਮਲ, ਦਾਸਮਲ, ਨਜ਼ਾਮਦੀਨ ਆਦਿਕ ਰਈਸਾਂ ਨੇ ਪ੍ਰਿਥੀਚੰਦ ਨੂੰ ਫ਼ੈਸਲੇ ਵਾਸਤੇ ਬੁਲਾਯਾ ਤਾਂ ਓਹ ਸੁਲਹੀ ਖਾਂ ਦੀ ਸਲਾਹ ਮੰਨ ਕੇ ਨਾ ਆਯਾ। ਏਸੇ ਲਈ ਹਾਕਮ ਨੇ ਓਸ ਦੀ ਅਰਜ਼ੀ ਖਾਰਜ ਕਰ ਛੱਡੀ।
+ 
 
 ---
 *Twarikh Guru Khalsa, Giani Gian Singh, Patshahi 5 (Guru Arjan Dev Ji). Gurmukhi text of record from the digital edition of Bhai Baljinder Singh (ik13.com). Notes marked GGS are Giani Gian Singh's own. Cite as TGK 5, Section 21, printed page 32.*
