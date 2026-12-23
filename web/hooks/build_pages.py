@@ -137,6 +137,63 @@ def _font_list(docs_dir):
     return list(fams.values())
 
 
+# The Gurmukhi for the names the English uses, for texts that have a `gm:` title.
+_UNIT_GM = {'Ansu': 'ਅੰਸੂ', 'Episode': 'ਸਾਖੀ', 'Sakhi': 'ਸਾਖੀ', 'Chapter': 'ਅਧਿਆਇ', 'Vaar': 'ਵਾਰ',
+            'Charitar': 'ਚਰਿਤ੍ਰ', 'Avatar': 'ਅਵਤਾਰ', 'Part': 'ਭਾਗ', 'Section': 'ਪ੍ਰਸੰਗ'}
+_GURU_GM = {'Sri Guru Nanak Dev Ji': 'ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ',
+            'Sri Guru Ram Das Ji': 'ਸ੍ਰੀ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ',
+            'Sri Guru Arjan Dev Ji': 'ਸ੍ਰੀ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ',
+            'Sri Guru Hargobind Sahib Ji': 'ਸ੍ਰੀ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ',
+            'Sri Guru Gobind Singh Ji': 'ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ'}
+_DIGITS = str.maketrans('0123456789', '੦੧੨੩੪੫੬੭੮੯')
+
+
+def _gm_span(gm):
+    return '<span class="idx-gm" lang="pa">' + _html.escape(gm) + '</span> ' if gm else ''
+
+
+def _titled(entry):
+    '''A text's or division's title, Gurmukhi first.'''
+    return _gm_span(entry.get('gm')) + '<span class="idx-en">' + _html.escape(entry['title']) + '</span>'
+
+
+def _unit_name(text, div, n):
+    '''ਅੰਸੂ ੨੨ Ansu 22, or just Chapter 3 in a book written in English.'''
+    unit = _unit(text, div)
+    gm = _UNIT_GM.get(unit) if text.get('gm') else None
+    return ('<span class="idx-gm" lang="pa">' + gm + ' ' + str(n).translate(_DIGITS) + '</span> ' if gm else '') + unit + ' ' + str(n)
+
+
+def _guru(text, div):
+    if not div.get('guru'):
+        return ''
+    names = div['guru']
+    if text.get('gm'):
+        gm = [_GURU_GM.get(g.strip()) for g in names.split(',')]
+        if all(gm):
+            names = ', '.join(gm) + ' (' + names + ')'
+    return ' <span class="div-guru"><span class="div-sep">&mdash; </span>' + _html.escape(names) + '</span>'
+
+
+_GM_LAST = re.compile(r'^(.*?)\s*\(([\u0a00-\u0a7f\u0964\u0965\s,]+)\)$')
+
+
+def _gm_first(head):
+    '''"The Battle (ਜੁੱਧ)" -> ਜੁੱਧ, The Battle'''
+    m = _GM_LAST.match(head)
+    return _gm_span(m.group(2)) + _html.escape(m.group(1)) if m else _html.escape(head)
+
+
+def _posted(done, total):
+    '''How much of something is on the site, as a percentage.'''
+    if not done:
+        return 'Not posted yet'
+    p = 100 * done / total
+    if p < 1:
+        return 'Less than 1% posted'
+    return str(100 if done == total else min(99, round(p))) + '% posted'
+
+
 def _total(text):
     return sum(d['to'] - d['from'] + 1 for d in text['divisions'])
 
@@ -193,20 +250,20 @@ def on_files(files, config):
         live = sum(len(numbers(text, d)) for d in text['divisions'])
         if live:
             home += ['<div class="idx-item" markdown="1">', '',
-                     '## [' + text['title'] + '](' + text['slug'] + '/index.md)', '']
+                     '## [' + _titled(text) + '](' + text['slug'] + '/index.md)', '']
         else:
-            home += ['<div class="idx-item idx-empty" markdown="1">', '', '## ' + text['title'], '']
+            home += ['<div class="idx-item idx-empty" markdown="1">', '', '## ' + _titled(text), '']
         if text.get('subtitle'):
-            home += ['*' + text['subtitle'] + '*', '']
-        home += [str(live) + ' of ' + str(_total(text)) + ' posted.', '', '</div>', '']
+            home += [text['subtitle'], '']
+        home += ['<span class="idx-done">' + _posted(live, _total(text)) + '</span>', '', '</div>', '']
     home.append('</div>')
     generate('index.md', home)
 
     # ---- one index per text, one per division ----------------------------
     for text in texts:
-        index = ['# ' + text['title'], '']
+        index = ['# ' + _titled(text), '']
         if text.get('subtitle'):
-            index += ['*' + text['subtitle'] + '*', '']
+            index += [text['subtitle'], '']
         index += ['<div class="idx idx-text" markdown="1">', '']
 
         any_live = False
@@ -218,19 +275,20 @@ def on_files(files, config):
             unit = _unit(text, div)
             slug = unit.lower()
 
-            span = str(len(live)) + ' of ' + str(div['to'] - div['from'] + 1)
-            guru = (' <span class="div-guru"><span class="div-sep">&mdash; </span>' + _html.escape(div['guru']) + '</span>') if div.get('guru') else ''
-            index += ['## ' + div['title'] + guru, '', '*' + span + ' posted.*', '']
-            division = ['# ' + text['title'] + ' &middot; ' + div['title'] + guru, '',
-                        '*' + span + ' posted.*', '',
+            span = _posted(len(live), div['to'] - div['from'] + 1)
+            guru = _guru(text, div)
+            index += ['## ' + _titled(div) + guru, '', '<span class="idx-done">' + span + '</span>', '']
+            division = ['# ' + _titled(div) + guru, '',
+                        '[' + _html.escape(text['title']) + '](../index.md)', '',
+                        '<span class="idx-done">' + span + '</span>', '',
                         '<div class="idx idx-text" markdown="1">', '']
 
             for n in live:
-                name = unit + ' ' + str(n)
+                name = _unit_name(text, div, n)
                 leaf = slug + '-' + str(n).zfill(2) + '.md'
                 tag = ' &middot; *audio*' if voiced(_uri(text, div, n)) else ''
                 head = _header(os.path.join(docs_dir, _uri(text, div, n)))
-                desc = (' <span class="idx-head">' + _html.escape(head) + '</span>') if head else ''
+                desc = (' <span class="idx-head">' + _gm_first(head) + '</span>') if head else ''
                 index.append('- [' + name + '](' + div['slug'] + '/' + leaf + ')' + desc + tag)
                 division.append('- [' + name + '](' + leaf + ')' + desc + tag)
 
@@ -300,6 +358,8 @@ def _find_audio(page, files):
 
 
 def on_page_markdown(markdown, page, config, files):
+    if getattr(page, 'sikhlit_title', None):
+        page.meta.setdefault('title', page.sikhlit_title)
     page.meta['_audio'] = _find_audio(page, files)
     if _has_subsections(markdown):
         return markdown
@@ -385,20 +445,43 @@ def on_config(config):
 def on_nav(nav, config, files):
     '''Name each section from contents.yml rather than from its folder name,
     so the sidebar reads 'Bhagat Mala', not 'Bhagat mala'.'''
-    titles = {}
+    texts = {}
     for text in _load():
-        titles[text['slug']] = text['title']
-        for div in text['divisions']:
-            titles[div['slug']] = div['title']
+        texts[text['slug']] = text
 
-    def walk(items):
+    def name_page(item, text, div):
+        '''ਅੰਸੂ ੨੨ Ansu 22 for a chapter; the sections above it say the rest.
+        The browser tab and the header keep the page's own full title.'''
+        unit = _unit(text, div)
+        m = re.search(r'/' + unit.lower() + r'-(\d+)\.md$', item.file.src_uri)
+        if m and text.get('gm') and unit in _UNIT_GM:
+            with open(item.file.abs_src_path, encoding='utf-8') as f:
+                h1 = re.search(r'^# (.+)$', f.read(), re.M)
+            if h1:
+                item.sikhlit_title = h1.group(1).strip()
+            n = str(int(m.group(1)))
+            item.title = _UNIT_GM[unit] + ' ' + n.translate(_DIGITS) + ' ' + unit + ' ' + n
+
+    def walk(items, text=None, section=None):
         for item in items:
             children = getattr(item, 'children', None)
-            if children:
-                key = str(item.title).lower().replace(' ', '-')
-                if key in titles:
-                    item.title = titles[key]
-                walk(children)
+            if not children:
+                if section and getattr(item, 'file', None):
+                    name_page(item, text, section)
+                continue
+            key = str(item.title).lower().replace(' ', '-')
+            if text is None and key in texts:
+                found = texts[key]
+                item.title = ' '.join(x for x in (found.get('gm'), found.get('short', found['title'])) if x)
+                walk(children, found)
+                continue
+            here = section
+            if text is not None:
+                for div in text['divisions']:      # "Volume 1" belongs to more than one text
+                    if div['slug'] == key:
+                        item.title = ' '.join(x for x in (div.get('gm'), div['title']) if x)
+                        here = div
+            walk(children, text, here)
 
     walk(nav.items)
     return nav

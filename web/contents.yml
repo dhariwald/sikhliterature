@@ -8,98 +8,114 @@
 #   To extend one: raise its `to`.
 #   To add a whole text: copy the shape of one below.
 #   To post a reading: create the .md file at the path its page tells you.
+#   `gm:` is the Gurmukhi title. It is shown first, above or before the English;
+#   leave it out for a book written in English. `short:` on a text is the name
+#   used in the sidebar when the full title is long.
 #   `guru:` on a division is optional; it shows under that division's title.
 
 texts:
 
   - slug: dasam-granth
-    title: Sri Dasam Granth Sahib and Other Bani
+    gm: ਸ੍ਰੀ ਦਸਮ ਗ੍ਰੰਥ ਸਾਹਿਬ
+    title: "Sri Dasam Granth Sahib"
     subtitle: Sri Guru Gobind Singh Ji
     unit: Chapter
     divisions:
-      - {slug: bachittar-natak, title: "Sri Bachittar Natak", from: 1, to: 14}
-      - {slug: akal-ustat, title: "Sri Akal Ustat", from: 1, to: 1}
-      - {slug: chandi-di-vaar, title: "Chandi di Vaar", from: 1, to: 1, unit: Vaar}
-      - {slug: charitropakhyan, title: "Sri Charitropakhyan", from: 1, to: 405, unit: Charitar}
-      - {slug: chaubis-avatar, title: "Chaubis Avatar", from: 0, to: 24, unit: Avatar}
+      - {slug: bachittar-natak, gm: ਸ੍ਰੀ ਬਚਿਤ੍ਰ ਨਾਟਕ, title: "Sri Bachittar Natak", from: 1, to: 14}
+      - {slug: akal-ustat, gm: ਸ੍ਰੀ ਅਕਾਲ ਉਸਤਤਿ, title: "Sri Akal Ustat", from: 1, to: 1}
+      - {slug: chandi-di-vaar, gm: ਚੰਡੀ ਦੀ ਵਾਰ, title: "Chandi di Vaar", from: 1, to: 1, unit: Vaar}
+      - {slug: charitropakhyan, gm: ਸ੍ਰੀ ਚਰਿਤ੍ਰੋਪਖ੍ਯਾਨ, title: "Sri Charitropakhyan", from: 1, to: 405, unit: Charitar}
+      - {slug: chaubis-avatar, gm: ਚੌਬੀਸ ਅਵਤਾਰ, title: "Chaubis Avatar", from: 0, to: 24, unit: Avatar}
 
   - slug: suraj-prakash
-    title: Suraj Prakash
-    subtitle: Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843
+    gm: ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ
+    title: "Sri Gur Pratap Suraj Granth"
+    short: Suraj Prakash
+    subtitle: Bhai Santokh Singh, 1843
     unit: Ansu
     divisions:
-      - {slug: ras-2, title: "Ras 2", from: 1, to: 57, guru: "Sri Guru Ram Das Ji, Sri Guru Arjan Dev Ji"}
-      - {slug: ras-3, title: "Ras 3", from: 1, to: 68, guru: "Sri Guru Arjan Dev Ji"}
-      - {slug: ras-4, title: "Ras 4", from: 1, to: 66, guru: "Sri Guru Arjan Dev Ji"}
-      - {slug: ras-5, title: "Ras 5", from: 1, to: 64, guru: "Sri Guru Hargobind Sahib Ji"}
-      - {slug: ras-6, title: "Ras 6", from: 1, to: 58, guru: "Sri Guru Hargobind Sahib Ji"}
-      - {slug: ras-7, title: "Ras 7", from: 1, to: 54, guru: "Sri Guru Hargobind Sahib Ji"}
-      - {slug: ras-8, title: "Ras 8", from: 1, to: 58, guru: "Sri Guru Hargobind Sahib Ji"}
-      - {slug: rut-1, title: "Rut 1", from: 1, to: 51, guru: "Sri Guru Gobind Singh Ji"}
-      - {slug: rut-2, title: "Rut 2", from: 1, to: 50, guru: "Sri Guru Gobind Singh Ji"}
-      - {slug: rut-3, title: "Rut 3", from: 1, to: 51, guru: "Sri Guru Gobind Singh Ji"}
-      - {slug: rut-4, title: "Rut 4", from: 1, to: 51, guru: "Sri Guru Gobind Singh Ji"}
-      - {slug: rut-5, title: "Rut 5", from: 1, to: 52, guru: "Sri Guru Gobind Singh Ji"}
-      - {slug: rut-6, title: "Rut 6", from: 1, to: 58, guru: "Sri Guru Gobind Singh Ji"}
-      - {slug: ayan-1, title: "Ayan 1", from: 1, to: 51, guru: "Sri Guru Gobind Singh Ji"}
-      - {slug: ayan-2, title: "Ayan 2", from: 1, to: 36, guru: "Sri Guru Gobind Singh Ji"}
+      - {slug: ras-2, gm: ਰਾਸਿ ੨, title: "Ras 2", from: 1, to: 57, guru: "Sri Guru Ram Das Ji, Sri Guru Arjan Dev Ji"}
+      - {slug: ras-3, gm: ਰਾਸਿ ੩, title: "Ras 3", from: 1, to: 68, guru: "Sri Guru Arjan Dev Ji"}
+      - {slug: ras-4, gm: ਰਾਸਿ ੪, title: "Ras 4", from: 1, to: 66, guru: "Sri Guru Arjan Dev Ji"}
+      - {slug: ras-5, gm: ਰਾਸਿ ੫, title: "Ras 5", from: 1, to: 64, guru: "Sri Guru Hargobind Sahib Ji"}
+      - {slug: ras-6, gm: ਰਾਸਿ ੬, title: "Ras 6", from: 1, to: 58, guru: "Sri Guru Hargobind Sahib Ji"}
+      - {slug: ras-7, gm: ਰਾਸਿ ੭, title: "Ras 7", from: 1, to: 54, guru: "Sri Guru Hargobind Sahib Ji"}
+      - {slug: ras-8, gm: ਰਾਸਿ ੮, title: "Ras 8", from: 1, to: 58, guru: "Sri Guru Hargobind Sahib Ji"}
+      - {slug: rut-1, gm: ਰੁਤ ੧, title: "Rut 1", from: 1, to: 51, guru: "Sri Guru Gobind Singh Ji"}
+      - {slug: rut-2, gm: ਰੁਤ ੨, title: "Rut 2", from: 1, to: 50, guru: "Sri Guru Gobind Singh Ji"}
+      - {slug: rut-3, gm: ਰੁਤ ੩, title: "Rut 3", from: 1, to: 51, guru: "Sri Guru Gobind Singh Ji"}
+      - {slug: rut-4, gm: ਰੁਤ ੪, title: "Rut 4", from: 1, to: 51, guru: "Sri Guru Gobind Singh Ji"}
+      - {slug: rut-5, gm: ਰੁਤ ੫, title: "Rut 5", from: 1, to: 52, guru: "Sri Guru Gobind Singh Ji"}
+      - {slug: rut-6, gm: ਰੁਤ ੬, title: "Rut 6", from: 1, to: 58, guru: "Sri Guru Gobind Singh Ji"}
+      - {slug: ayan-1, gm: ਅਯਨ ੧, title: "Ayan 1", from: 1, to: 51, guru: "Sri Guru Gobind Singh Ji"}
+      - {slug: ayan-2, gm: ਅਯਨ ੨, title: "Ayan 2", from: 1, to: 36, guru: "Sri Guru Gobind Singh Ji"}
 
   - slug: panth-prakash
-    title: Panth Prakash
-    subtitle: Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841
+    gm: ਸ੍ਰੀ ਗੁਰ ਪੰਥ ਪ੍ਰਕਾਸ਼
+    title: "Sri Gur Panth Prakash"
+    short: Panth Prakash
+    subtitle: Rattan Singh Bhangu, 1810–1813
     unit: Episode
     divisions:
-      - {slug: volume-1, title: "Volume 1", from: 1, to: 81}
-      - {slug: volume-2, title: "Volume 2", from: 82, to: 169}
+      - {slug: volume-1, gm: ਜਿਲਦ ੧, title: "Volume 1", from: 1, to: 81}
+      - {slug: volume-2, gm: ਜਿਲਦ ੨, title: "Volume 2", from: 82, to: 169}
 
   - slug: bhagat-mala
-    title: Bhagat Mala
-    subtitle: Sikhan di Bhagat Mala
+    gm: ਸਿੱਖਾਂ ਦੀ ਭਗਤ ਮਾਲਾ
+    title: "Sikhan di Bhagat Mala"
+    short: Bhagat Mala
+    subtitle: Attributed to Bhai Mani Singh, 18th century
     unit: Sakhi
     divisions:
-      - {slug: chapter-6, title: "Chapter 6", from: 1, to: 64}
-      - {slug: chapter-7, title: "Chapter 7", from: 1, to: 23}
-      - {slug: chapter-2, title: "Chapter 2", from: 1, to: 12, guru: "Sri Guru Nanak Dev Ji"}
+      - {slug: chapter-6, gm: ਅਧਿਆਇ ੬, title: "Chapter 6", from: 1, to: 64}
+      - {slug: chapter-7, gm: ਅਧਿਆਇ ੭, title: "Chapter 7", from: 1, to: 23}
+      - {slug: chapter-2, gm: ਅਧਿਆਇ ੨, title: "Chapter 2", from: 1, to: 12, guru: "Sri Guru Nanak Dev Ji"}
 
   - slug: banda-singh-bahadur
-    title: Life of Banda Singh Bahadur
-    subtitle: Based on Contemporary and Original Records, Dr. Ganda Singh, 1935
+    title: "Life of Banda Singh Bahadur, Based on Contemporary and Original Records"
+    short: Life of Banda Singh Bahadur
+    subtitle: Dr. Ganda Singh, 1935
     unit: Chapter
     divisions:
       - {slug: chapters, title: "Chapters", from: 1, to: 20}
 
   
   - slug: the-sikh-religion
-    title: The Sikh Religion
-    subtitle: Its Gurus, Sacred Writings and Authors, Max Arthur Macauliffe, 1909
+    title: "The Sikh Religion: Its Gurus, Sacred Writings and Authors"
+    short: The Sikh Religion
+    subtitle: Max Arthur Macauliffe, 1909
     unit: Chapter
     divisions:
       - {slug: volume-5, title: "Volume 5", from: 1, to: 33, guru: "Sri Guru Gobind Singh Ji"}
 
   - slug: short-history-of-the-sikhs
-    title: A Short History of the Sikhs
-    subtitle: Volume One (1469–1765), Teja Singh and Ganda Singh, 1950
+    title: "A Short History of the Sikhs, Volume One (1469–1765)"
+    short: A Short History of the Sikhs
+    subtitle: Teja Singh and Ganda Singh, 1950
     unit: Part
     divisions:
       - {slug: volume-1, title: "Volume 1 (1469–1765)", from: 1, to: 3}
       
   - slug: shaheed-bilas
-    title: Shaheed Bilas Bhai Mani Singh
-    subtitle: "Kavi Seva Singh"
+    gm: ਸ਼ਹੀਦ ਬਿਲਾਸ ਭਾਈ ਮਨੀ ਸਿੰਘ
+    title: "Shaheed Bilas Bhai Mani Singh"
+    subtitle: Kavi Seva Singh, c. 1846
     unit: Part
     divisions:
-      - {slug: parts, title: "Part", from: 1, to: 3}
+      - {slug: parts, gm: ਭਾਗ, title: "Part", from: 1, to: 3}
 
   - slug: twarikh-guru-khalsa
-    title: Twarikh Guru Khalsa
-    subtitle: Giani Gian Singh
+    gm: ਤਵਾਰੀਖ਼ ਗੁਰੂ ਖ਼ਾਲਸਾ
+    title: "Twarikh Guru Khalsa"
+    subtitle: Giani Gian Singh, 1891
     unit: Section
     divisions:
-      - {slug: patshahi-5, title: "Patshahi 5", from: 1, to: 35, guru: "Sri Guru Arjan Dev Ji"}
+      - {slug: patshahi-5, gm: ਪਾਤਸ਼ਾਹੀ ੫, title: "Patshahi 5", from: 1, to: 35, guru: "Sri Guru Arjan Dev Ji"}
 
   - slug: life-and-work-of-guru-arjan
-    title: Life and Work of Guru Arjan
-    subtitle: History, Memory, and Biography in the Sikh Tradition, Pashaura Singh, 2006
+    title: "Life and Work of Guru Arjan: History, Memory, and Biography in the Sikh Tradition"
+    short: Life and Work of Guru Arjan
+    subtitle: Pashaura Singh, 2006
     unit: Chapter
     divisions:
       - {slug: chapters, title: "Chapters", from: 4, to: 4, guru: "Sri Guru Arjan Dev Ji"}

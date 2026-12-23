@@ -132,3 +132,12 @@ Footnotes open as a popup where the reader is, rather than sending them to the b
 the page. That is `web/docs/assets/footnotes.js` — no external library, works offline.
 Typography and colours are in `web/docs/assets/reading.css` and the `palette` block of
 `web/mkdocs.yml`.
+
+### Titles and bookmarks
+
+In `web/contents.yml`, `gm:` is a Gurmukhi title (shown first), `short:` is the
+name used in the sidebar, and `subtitle:` is the author and year only.
+
+Bookmarks (`web/docs/assets/bookmarks.js`; the B key or the Aa panel) and the
+last place read are kept in the reader's own browser and are not shared
+between computers.

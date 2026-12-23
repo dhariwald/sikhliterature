@@ -735,6 +735,42 @@
     return on;
   }
 
+  /* --------------------------------------------------------------- places
+     For bookmarks.js: which block of the page is being read, and going to one.
+     A place is a verse, or in prose a paragraph. */
+
+  function blocks() {
+    return article() ? [].slice.call(article().children).filter(function (e) {
+      return !/^(HR|H1|DIV|BUTTON|AUDIO)$/.test(e.tagName) && !e.matches('.rdr-metre, .rdr-gm, .rdr-next') || e.matches('.rdr-verse');
+    }) : [];
+  }
+  function hasBlocks() { return !document.querySelector('.idx') && blocks().length > 2; }
+
+  window.SIKHLIT_READER = {
+    blocks: blocks,
+    here: function () {
+      var all = blocks();
+      if (para) {
+        for (var k = units[at].length - 1; k >= 0; k--) {
+          var b = units[at][k].closest('.rdr-verse') || units[at][k];
+          if (all.indexOf(b) >= 0) return b;
+        }
+        return null;
+      }
+      var line = window.innerHeight * 0.22;
+      return all.filter(function (e) { return e.getBoundingClientRect().bottom > line; })[0] || all[all.length - 1];
+    },
+    go: function (el) {
+      if (!para) {
+        window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.2);
+        return;
+      }
+      for (var u = 0; u < units.length; u++) {
+        if (units[u].some(function (x) { return x === el || el.contains(x); })) { show(u); return; }
+      }
+    }
+  };
+
   /* ---------------------------------------------------------------- panel */
 
   function el(html) {
@@ -885,6 +921,8 @@
     panel.appendChild(note);
 
     /* page */
+    var marks = window.SIKHLIT_BOOKMARKS;
+    if (marks && hasBlocks()) group('Bookmarks', [marks.panel()]);
     group('Page', [
       row('Background', '', seg('theme', [
         ['auto', 'Auto'], ['day', 'Day'], ['sepia', 'Sepia'], ['night', 'Night']
@@ -1141,6 +1179,8 @@
       setPara(true);
       paraSw.sync();
     }
+
+    if (marks && hasBlocks()) marks.start();
 
     /* Keep our tint in step if the theme's own day/night toggle is used. */
     new MutationObserver(function () {

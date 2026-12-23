@@ -859,6 +859,17 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
    Index pages: list or cards, and a zoom (index.js)
    --------------------------------------------------------------------------- */
 
+/* Gurmukhi title first, the English under it. */
+.md-typeset .idx-gm { font-family: "Noto Serif Gurmukhi", serif; }
+.md-typeset h1 .idx-gm,
+.md-typeset h2 .idx-gm { display: block; font-weight: 600; line-height: 1.5; }
+/* The author, or the granth a division belongs to, sits close under the title. */
+.md-typeset h1:has(.idx-en) { margin-bottom: .5rem; }
+.md-typeset h1:has(.idx-en) + p { margin-top: 0; }
+.md-typeset h1 .idx-en { font-size: .72em; font-weight: 500; }
+.md-typeset .idx h2 .idx-gm + .idx-en { font-size: .8em; }
+.md-typeset .idx-done { font-size: .88em; color: var(--md-default-fg-color--light); }
+
 .idx-tools {
   display: flex;
   flex-wrap: wrap;
@@ -915,6 +926,7 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
 .idx-cards .md-typeset .idx-item:not(.idx-empty):hover,
 .idx-cards .md-typeset .idx-text li:hover { border-color: var(--md-accent-fg-color); }
 .idx-cards .md-typeset .idx-text li > a { font-weight: 600; }
+.idx-cards .md-typeset .idx-text li .idx-gm { display: block; }
 .idx-cards .md-typeset .idx-text .idx-head { display: block; margin-top: .2em; }
 .idx-cards .md-typeset .idx-text .idx-head::before { content: none; }
 /* The whole card is the link. */
@@ -922,3 +934,61 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
 .idx-cards .md-typeset .idx-text li > a::after { content: ""; position: absolute; inset: 0; }
 
 @media print { .idx-tools { display: none; } }
+
+/* ---------------------------------------------------------------------------
+   Bookmarks (bookmarks.js)
+   --------------------------------------------------------------------------- */
+
+/* A small ribbon at the top right of a bookmarked verse or paragraph. */
+.md-typeset .bm-on { position: relative; }
+.md-typeset .bm-on::before {
+  content: "";
+  position: absolute;
+  top: .3em;
+  right: 0;
+  width: .7em;
+  height: 1em;
+  background: var(--md-accent-fg-color);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%);
+}
+.bm-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 5.5rem;
+  z-index: 30;
+  transform: translateX(-50%);
+  padding: .6rem 1rem;
+  border-radius: 6px;
+  background: var(--md-default-fg-color);
+  color: var(--md-default-bg-color);
+  font: .72rem/1.4 system-ui, sans-serif;
+}
+.bm-list { font-family: system-ui, sans-serif; font-size: .7rem; line-height: 1.45; }
+.bm-list > button,
+.bm-row button {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--md-default-fg-color--light);
+  font: inherit;
+  cursor: pointer;
+}
+.bm-list > button { width: 100%; padding: .45rem; margin-bottom: .5rem; }
+.bm-list button:hover { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
+.bm-row { display: flex; align-items: center; gap: .6rem; padding: .45rem 0; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.bm-row a { flex: 1 1 auto; min-width: 0; color: var(--md-accent-fg-color); }
+.bm-row a span { display: block; color: var(--md-default-fg-color--light); }
+.bm-row input {
+  flex: 0 1 8rem;
+  min-width: 3.5rem;
+  padding: .3rem .4rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.bm-row button { flex: none; width: 1.7rem; height: 1.7rem; padding: 0; }
+.bm-home { max-width: 42rem; margin: 0 0 1.6rem; }
+.bm-home h2 { margin: 1rem 0 .3rem; font: 600 .74rem/1.4 system-ui, sans-serif; color: var(--md-default-fg-color); }
+@media print { .bm-home, .bm-toast, .md-typeset .bm-on::before { display: none; } }
