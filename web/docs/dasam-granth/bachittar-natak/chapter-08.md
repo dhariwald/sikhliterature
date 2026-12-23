@@ -207,7 +207,7 @@ fled too, taking all their soldiers with them. (20)
 ਚਕ੍ਰਿਤ ਚੋਪਿਯੋ ਚੰਦ ਗਾਜੀ ਚੰਦੇਲੰ ॥\
 ਹਠੀ ਹਰੀਚੰਦੰ ਗਹੇ ਹਾਥ ਸੇਲੰ ॥\
 ਕਰਿਓ ਸੁਆਮਿ ਧਰਮੰ ਮਹਾ ਰੋਸ ਰੁੱਝਿਯੰ ॥\
-ਗਿਰਿਓ ਟੂਕ ਟੂਕ ਹ੍ਯੈ ਇਸੋ ਸੂਰ ਜੁੱਝਿਯੰ ॥੨੧॥
+ਗਿਰਿਓ ਟੂਕ ਟੂਕ ਹ੍ਵੈ ਇਸੋ ਸੂਰ ਜੁੱਝਿਯੰ ॥੨੧॥
 
 Astonished, the Chandel, Ghazi Chand,[^37] flared up eagerly;\
 stubborn Hari Chand took a lance[^38] in his hand;\
@@ -274,7 +274,7 @@ and tore through strong heroes, chargers and Arab horses;\
 any man his arrow struck could not keep his feet;\
 it pierced the body and passed clean through. (27)
 
-ਸਭੈ ਸ੍ਯਾਮਿ ਧਰਮੰ ਸੁ ਬੀਰੰ ਸੰਭਾਰੇ ॥\
+ਸਭੈ ਸ੍ਵਾਮਿ ਧਰਮੰ ਸੁ ਬੀਰੰ ਸੰਭਾਰੇ ॥\
 ਡਕੀ ਡਾਕਣੀ ਭੂਤ ਪ੍ਰੇਤੰ ਬਕਾਰੇ ॥\
 ਹਸੇ ਬੀਰ ਬੈਤਾਲ ਔ ਸੁੱਧ ਸਿੱਧੰ ॥\
 ਚਵੀ ਚਾਵਡੀਯੰ ਉਡੀ ਗ੍ਰਿੱਧ ਬ੍ਰਿੱਧੰ ॥੨੮॥
@@ -287,7 +287,7 @@ the Chamundis chattered, and huge vultures flew. (28)
 ਹਰੀਚੰਦ ਕੋਪੇ ਕਮਾਣੰ ਸੰਭਾਰੰ ॥\
 ਪ੍ਰਥਮ ਬਾਜੀਯੰ ਤਾਣ ਬਾਣੰ ਪ੍ਰਹਾਰੰ ॥\
 ਦੁਤੀਯ ਤਾਕ ਕੈ ਤੀਰ ਮੋ ਕੌ ਚਲਾਯੰ ॥\
-ਰਖਿਓ ਦਈਵ ਮੈ ਕਾਨ ਛ੍ਯੈ ਕੈ ਸਿਧਾਯੰ ॥੨੯॥
+ਰਖਿਓ ਦਈਵ ਮੈ ਕਾਨ ਛ੍ਵੈ ਕੈ ਸਿਧਾਯੰ ॥੨੯॥
 
 Hari Chand flared with fury and took up his bow;\
 he drew his first arrow and struck our horse;\

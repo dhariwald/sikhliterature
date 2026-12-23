@@ -74,7 +74,7 @@ longing for heaven. (8)
 
 ਦੋਹਰਾ ॥ *Dohra*
 
-ਨੈਕ ਨ ਰਨ ਤੇ ਮੁਰਿ ਚਲੈਂ ਕਰੈ ਨਿਡਰ ਹ੍ਯੈ ਘਾਇ ॥\
+ਨੈਕ ਨ ਰਨ ਤੇ ਮੁਰਿ ਚਲੈਂ ਕਰੈ ਨਿਡਰ ਹ੍ਵੈ ਘਾਇ ॥\
 ਗਿਰ ਗਿਰ ਪਰੈ ਪਵੰਗ ਤੇ ਬਰੇਂ ਬਰੰਗਨ ਜਾਇ ॥੯॥
 
 Not one step back from the battle did they turn; they struck without fear;\
@@ -109,7 +109,7 @@ he picked off heroes on armoured horses one by one,\
 and at the last went himself to the city of the gods. (12)
 
 ---
-ਇਤਿ ਸ੍ਰੀ ਬਚਿਤ੍ਰ ਨਾਟਕ ਗ੍ਰੰਥੇ ਜੁਝਾਰ ਸਿੰਘ ਜੁਧ ਬਰਨਨੰ ਨਾਮ ਦ੍ਯਾਦਸਮੋ ਧਿਆਇ ਸਮਾਪਤਮ ਸਤੁ ਸੁਭਮ ਸਤੁ ॥੧੨॥ ਅਫਜੂ ॥੪੩੫॥
+ਇਤਿ ਸ੍ਰੀ ਬਚਿਤ੍ਰ ਨਾਟਕ ਗ੍ਰੰਥੇ ਜੁਝਾਰ ਸਿੰਘ ਜੁਧ ਬਰਨਨੰ ਨਾਮ ਦ੍ਵਾਦਸਮੋ ਧਿਆਇ ਸਮਾਪਤਮ ਸਤੁ ਸੁਭਮ ਸਤੁ ॥੧੨॥ ਅਫਜੂ ॥੪੩੫॥
 
 *Here ends the twelfth chapter of the holy book Bachittar Natak, called the Account of the Battle of Jujhar Singh. All is true, all is blessed. Chapter 12; verses so far, 435.*
 

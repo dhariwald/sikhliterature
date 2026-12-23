@@ -67,7 +67,7 @@ he has no colour and no attachment; he is boundless, and wears no garb.[^6] (4)
 
 ਨ ਰੂਪੰ ਨ ਰੇਖੰ ਨ ਰੰਗੰ ਨ ਰਾਗੰ ॥\
 ਨ ਨਾਮੰ ਨ ਠਾਮੰ ਮਹਾ ਜੋਤਿ ਜਾਗੰ ॥\
-ਨ ਦ੍ਯੈਖੰ ਨ ਭੇਖੰ ਨਿਰੰਕਾਰ ਨਿਤ੍ਯੰ ॥\
+ਨ ਦ੍ਵੈਖੰ ਨ ਭੇਖੰ ਨਿਰੰਕਾਰ ਨਿਤ੍ਯੰ ॥\
 ਮਹਾ ਜੋਗ ਜੋਗੰ ਸੁ ਪਰਮੰ ਪਵਿਤ੍ਯੰ ॥੫॥
 
 No form, no mark, no colour, no attachment,\
@@ -86,7 +86,7 @@ indescribable, wearing no garb, beyond counting,[^7] without beginning,\
 beyond all, pure, and ever free of strife. (6)
 
 ਸੁ ਆਦੰ ਅਨਾਦੰ ਅਨੀਲੰ ਅਨੰਤੰ ॥\
-ਅਦ੍ਯੈਖੰ ਅਭੇਖੰ ਮਹੇਸੰ ਮਹੰਤੰ ॥\
+ਅਦ੍ਵੈਖੰ ਅਭੇਖੰ ਮਹੇਸੰ ਮਹੰਤੰ ॥\
 ਨ ਰੋਖੰ ਨ ਸੋਖੰ ਨ ਦ੍ਰੋਹੰ ਨ ਮੋਹੰ ॥\
 ਨ ਕਾਮੰ ਨ ਕ੍ਰੋਧੰ ਅਜੋਨੀ ਅਜੋਹੰ ॥੭॥
 
@@ -115,7 +115,7 @@ I bow to the One without flaw, I bow to the One untouched by sickness;\
 I bow to the god of gods, I bow to the king of kings,\
 who rests on no support, eternal, the overlord of all kings. (9)
 
-ਅਲੇਖੰ ਅਭੇਖੰ ਅਭੂਤੰ ਅਦ੍ਯੈਖੰ ॥\
+ਅਲੇਖੰ ਅਭੇਖੰ ਅਭੂਤੰ ਅਦ੍ਵੈਖੰ ॥\
 ਨ ਰਾਗੰ ਨ ਰੰਗੰ ਨ ਰੂਪੰ ਨ ਰੇਖੰ ॥\
 ਮਹਾ ਦੇਵ ਦੇਵੰ ਮਹਾ ਜੋਗ ਜੋਗੰ ॥\
 ਮਹਾ ਕਾਮ ਕਾਮੰ ਮਹਾ ਭੋਗ ਭੋਗੰ ॥੧੦॥
@@ -135,9 +135,9 @@ here he has taken the form of a woman, there of a man;\
 here the form of a goddess, a god, a demon;\
 here he has taken many forms, and is beyond compare. (11)
 
-ਕਹੂੰ ਫੂਲ ਹ੍ਯੈ ਕੈ ਭਲੇ ਰਾਜ ਫੂਲੇ ॥\
-ਕਹੂੰ ਭਵਰ ਹ੍ਯੈ ਕੈ ਭਲੀ ਭਾਂਤਿ ਭੂਲੇ ॥\
-ਕਹੂੰ ਪਉਨ ਹ੍ਯੈ ਕੈ ਬਹੇ ਬੇਗਿ ਐਸੇ ॥\
+ਕਹੂੰ ਫੂਲ ਹ੍ਵੈ ਕੈ ਭਲੇ ਰਾਜ ਫੂਲੇ ॥\
+ਕਹੂੰ ਭਵਰ ਹ੍ਵੈ ਕੈ ਭਲੀ ਭਾਂਤਿ ਭੂਲੇ ॥\
+ਕਹੂੰ ਪਉਨ ਹ੍ਵੈ ਕੈ ਬਹੇ ਬੇਗਿ ਐਸੇ ॥\
 ਕਹੇ ਮੋ ਨ ਆਵੈ ਕਥੋਂ ਤਾਹਿ ਕੈਸੇ ॥੧੨॥
 
 Here he has become a flower and blossomed in splendour;\
@@ -145,9 +145,9 @@ there he has become the black bee and lost himself in it;\
 there he has become the wind and blown with such speed\
 that I cannot put it into words: how could I describe him? (12)
 
-ਕਹੂੰ ਨਾਦ ਹ੍ਯੈ ਕੈ ਭਲੀ ਭਾਂਤਿ ਬਾਜੇ ॥\
-ਕਹੂੰ ਪਾਰਧੀ ਹ੍ਯੈ ਕੈ ਧਰੇ ਬਾਨ ਰਾਜੇ ॥\
-ਕਹੂੰ ਮ੍ਰਿਗ ਹ੍ਯੈ ਕੈ ਭਲੀ ਭਾਂਤਿ ਮੋਹੇ ॥\
+ਕਹੂੰ ਨਾਦ ਹ੍ਵੈ ਕੈ ਭਲੀ ਭਾਂਤਿ ਬਾਜੇ ॥\
+ਕਹੂੰ ਪਾਰਧੀ ਹ੍ਵੈ ਕੈ ਧਰੇ ਬਾਨ ਰਾਜੇ ॥\
+ਕਹੂੰ ਮ੍ਰਿਗ ਹ੍ਵੈ ਕੈ ਭਲੀ ਭਾਂਤਿ ਮੋਹੇ ॥\
 ਕਹੂੰ ਕਾਮੁਕੀ ਜਿਉ ਧਰੇ ਰੂਪ ਸੋਹੇ ॥੧੩॥
 
 Here he has become sound and rung out beautifully;\
@@ -186,8 +186,8 @@ beyond knowing, beyond piercing, pure and all-powerful,\
 the greatest in faith of all the faithful,[^12] the great master of masters. (16)
 
 ਅਦਾਗੰ ਅਦੱਗੰ ਅਲੇਖੰ ਅਭੇਖੰ ॥\
-ਅਨੰਤੰ ਅਨੀਲੰ ਅਰੂਪੰ ਅਦ੍ਯੈਖੰ ॥\
-ਮਹਾ ਤੇਜ ਤੇਜੰ ਮਹਾ ਜ੍ਯਾਲ ਜ੍ਯਾਲੰ ॥\
+ਅਨੰਤੰ ਅਨੀਲੰ ਅਰੂਪੰ ਅਦ੍ਵੈਖੰ ॥\
+ਮਹਾ ਤੇਜ ਤੇਜੰ ਮਹਾ ਜ੍ਵਾਲ ਜ੍ਵਾਲੰ ॥\
 ਮਹਾ ਮੰਤ੍ਰ ਮੰਤ੍ਰੰ ਮਹਾ ਕਾਲ ਕਾਲੰ ॥੧੭॥
 
 Without stain, never burned, indescribable, wearing no garb,\
@@ -208,7 +208,7 @@ he who has chewed up the creatures of the world in their thousands. (18)
 ਡਮਾਡੱਮ ਡਉਰੂ ਸਿਤਾ ਸੇਤ ਛਤ੍ਰੰ ॥\
 ਹਾਹਾ ਹੂਹੂ ਹਾਸੰ ਝਮਾਝੱਮ ਅਤ੍ਰੰ ॥\
 ਮਹਾ ਘੋਰ ਸਬਦੰ ਬਜੇ ਸੰਖ ਐਸੇ ॥\
-ਪ੍ਰਲੈ ਕਾਲ ਕੇ ਕਾਲ ਕੀ ਜ੍ਯਾਲ ਜੈਸੇ ॥੧੯॥
+ਪ੍ਰਲੈ ਕਾਲ ਕੇ ਕਾਲ ਕੀ ਜ੍ਵਾਲ ਜੈਸੇ ॥੧੯॥
 
 Dam-a-dam beats his little drum;[^14] his canopy is black and white;\
 his laughter rings out, ha ha, hu hu,[^15] and his weapons flash and flash;\
@@ -303,7 +303,7 @@ Kal destroyed every one; they did not destroy Kal. (28)
 
 ਜਿਤੇ ਇੰਦ੍ਰ ਸੇ ਚੰਦ੍ਰ ਸੇ ਹੋਤ ਆਏ ॥\
 ਤਿਤਿਓ ਕਾਲ ਖਾਪਾ ਨ ਤੇ ਕਾਲ ਘਾਏ ॥\
-ਜਿਤੇ ਔਲੀਆ ਅੰਬੀਆ ਗੌਸ ਹ੍ਯੈਹੈਂ ॥\
+ਜਿਤੇ ਔਲੀਆ ਅੰਬੀਆ ਗੌਸ ਹ੍ਵੈਹੈਂ ॥\
 ਸਭੈ ਕਾਲ ਕੇ ਅੰਤ ਦਾੜਾ ਤਲੈ ਹੈਂ ॥੨੯॥
 
 All who have been like Indra and like the Moon,\
@@ -377,8 +377,8 @@ beside him, millions of suns are laughed to scorn and seethe. (35)
 
 ਕਹੂੰ ਰੂਪ ਧਾਰੇ ਮਹਾਰਾਜ ਸੋਹੰ ॥\
 ਕਹੂੰ ਦੇਵ ਕੰਨਿਆਨ ਕੇ ਮਾਨ ਮੋਹੰ ॥\
-ਕਹੂੰ ਬੀਰ ਹ੍ਯੈ ਕੈ ਧਰੇ ਬਾਨ ਪਾਨੰ ॥\
-ਕਹੂੰ ਭੂਪ ਹ੍ਯੈ ਕੈ ਬਜਾਏ ਨਿਸਾਨੰ ॥੩੬॥
+ਕਹੂੰ ਬੀਰ ਹ੍ਵੈ ਕੈ ਧਰੇ ਬਾਨ ਪਾਨੰ ॥\
+ਕਹੂੰ ਭੂਪ ਹ੍ਵੈ ਕੈ ਬਜਾਏ ਨਿਸਾਨੰ ॥੩੬॥
 
 Here he has taken the form of great kings and shines;\
 there he captivates the hearts of the daughters of the gods;\
@@ -525,7 +525,7 @@ and drives back enemies beyond number. (51)
 
 ਘਮੱਕਿ ਘੁੰਘਰੰ ਸੁਰੰ ॥\
 ਨਵੰ ਨਿਨਾਦ ਨੂਪਰੰ ॥\
-ਪ੍ਰਜ੍ਯਾਲ ਬਿੱਜੁਲੰ ਜ੍ਯਲੰ ॥\
+ਪ੍ਰਜ੍ਵਾਲ ਬਿੱਜੁਲੰ ਜ੍ਵਲੰ ॥\
 ਪਵਿਤ੍ਰ ਪਰਮ ਨਿਰਮਲੰ ॥੫੨॥
 
 His ankle bells ring out their note,\
@@ -536,7 +536,7 @@ pure, supreme and spotless. (52)
 ਤੋਟਕ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥ *Totak Chhand Tva Prasadi*
 
 ਨਵ ਨੇਵਰ ਨਾਦ ਸੁਰੰ ਨ੍ਰਿਮਲੰ ॥\
-ਮੁਖ ਬਿੱਜੁਲ ਜ੍ਯਾਲ ਘਣੰ ਪ੍ਰਜੁਲੰ ॥\
+ਮੁਖ ਬਿੱਜੁਲ ਜ੍ਵਾਲ ਘਣੰ ਪ੍ਰਜੁਲੰ ॥\
 ਮਦਰਾ ਕਰ ਮੱਤ ਮਹਾ ਭਭਕੰ ॥\
 ਬਨ ਮੈ ਮਨੋ ਬਾਘ ਬਚਾ ਬਬਕੰ ॥੫੩॥
 
@@ -555,7 +555,7 @@ you alone are the cause of every power, and the one who saves;\
 you are in every place, without a break, ever new;\
 your form is gentle and full of blessing, and you shine. (54)
 
-ਦਿੜ ਦਾੜ੍ਹ ਕਰਾਲ ਦ੍ਯੈ ਸੇਤ ਉਧੰ ॥\
+ਦਿੜ ਦਾੜ੍ਹ ਕਰਾਲ ਦ੍ਵੈ ਸੇਤ ਉਧੰ ॥\
 ਜਿਹ ਭਾਜਤ ਦੁਸਟ ਬਿਲੋਕ ਜੁਧੰ ॥\
 ਮਦ ਮਤ ਕ੍ਰਿਪਾਣ ਕਰਾਲ ਧਰੰ ॥\
 ਜਯ ਸੱਦ ਸੁਰਾਸੁਰਯੰ ਉਚਰੰ ॥੫੫॥
@@ -710,7 +710,7 @@ I have seen them fall, humbled, struck down by Kal. (69)
 ਰਸਾਵਲ ਛੰਦ ॥ *Rasaval Chhand*
 
 ਜਿਤੇ ਰਾਮ ਹੂਏ ॥ ਸਭੈ ਅੰਤ ਮੂਏ ॥\
-ਜਿਤੇ ਕ੍ਰਿਸਨ ਹ੍ਯੈਹੈਂ ॥ ਸਭੈ ਅੰਤ ਜੈਹੈਂ ॥੭੦॥
+ਜਿਤੇ ਕ੍ਰਿਸਨ ਹ੍ਵੈਹੈਂ ॥ ਸਭੈ ਅੰਤ ਜੈਹੈਂ ॥੭੦॥
 
 All the Rams there have been\
 have died in the end;\
@@ -718,7 +718,7 @@ all the Krishnas there shall be\
 shall pass away in the end. (70)
 
 ਜਿਤੇ ਦੇਵ ਹੋਸੀ ॥ ਸਭੇ ਅੰਤ ਜਾਸੀ ॥\
-ਜਿਤੇ ਬੋਧ ਹ੍ਯੈਹੈਂ ॥ ਸਭੈ ਅੰਤ ਛੈਹੈਂ ॥੭੧॥
+ਜਿਤੇ ਬੋਧ ਹ੍ਵੈਹੈਂ ॥ ਸਭੈ ਅੰਤ ਛੈਹੈਂ ॥੭੧॥
 
 All the gods that shall be\
 shall go in the end;\
@@ -948,7 +948,7 @@ who in a flash swept away such as Chamar, Chichhar in the battle, and Raktichhar
 having found such a Master, what care is left to this servant of yours? (93)
 
 ਮੁੰਡਹੁ ਸੇ ਮਧੁਕੀਟਭ ਸੇ ਮੁਰ ਸੇ ਅਘ ਸੇ ਜਿਨਿ ਕੋਟਿ ਦਲੇ ਹੈਂ ॥\
-ਓਟ ਕਰੀ ਕਬਹੂੰ ਨ ਜਿਨੈ ਰਣ ਚੋਟ ਪਰੀ ਪਗ ਦ੍ਯੈ ਨ ਟਲੇ ਹੈਂ ॥\
+ਓਟ ਕਰੀ ਕਬਹੂੰ ਨ ਜਿਨੈ ਰਣ ਚੋਟ ਪਰੀ ਪਗ ਦ੍ਵੈ ਨ ਟਲੇ ਹੈਂ ॥\
 ਸਿੰਧ ਬਿਖੈ ਜੇ ਨ ਬੂਡੇ ਨਿਸਾਚਰ ਪਾਵਕ ਬਾਣ ਬਹੇ ਨ ਜਲੇ ਹੈਂ ॥\
 ਤੇ ਅਸਿ ਤੋਰ ਬਿਲੋਕ ਅਲੋਕ ਸੁ ਲਾਜ ਕੋ ਛਾਡਿ ਕੈ ਭਾਜਿ ਚਲੇ ਹੈਂ ॥੯੪॥
 

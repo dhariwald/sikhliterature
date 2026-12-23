@@ -93,7 +93,7 @@ Babar's men shall seize it from them,\
 and punish them heavily again and again,\
 and then plunder their homes as well. (10)
 
-ਜਬ ਹ੍ਯੈਹੈਂ ਬੇਮੁਖ ਬਿਨਾ ਧਨ ॥ ਤਬ ਚੜਿਹੈਂ ਸਿਖਨ ਕਹ ਮਾਂਗਨ ॥\
+ਜਬ ਹ੍ਵੈਹੈਂ ਬੇਮੁਖ ਬਿਨਾ ਧਨ ॥ ਤਬ ਚੜਿਹੈਂ ਸਿਖਨ ਕਹ ਮਾਂਗਨ ॥\
 ਜੇ ਜੇ ਸਿਖ ਤਿਨੈ ਧਨ ਦੈਹੈਂ ॥ ਲੂਟ ਮਲੇਛ ਤਿਨੂ ਕੌ ਲੈਹੈਂ ॥੧੧॥
 
 When those who turned their faces away are left without money,\
@@ -117,15 +117,15 @@ and no work of theirs will prosper;\
 no shelter at the Guru's door, no home in the city of Prabhu:\
 they are left without hope in both places. (13)
 
-ਜੇ ਜੇ ਗੁਰ ਚਰਨਨ ਰਤ ਹ੍ਯੈਹੈਂ ॥ ਤਿਨ ਕੋ ਕਸਟ ਨ ਦੇਖਨ ਪੈਹੈਂ ॥\
-ਰਿਧ ਸਿਧ ਤਿਨ ਕੇ ਗ੍ਰਿਹ ਮਾਹੀਂ ॥ ਪਾਪ ਤਾਪ ਛ੍ਯੈ ਸਕੈ ਨ ਛਾਹੀਂ ॥੧੪॥
+ਜੇ ਜੇ ਗੁਰ ਚਰਨਨ ਰਤ ਹ੍ਵੈਹੈਂ ॥ ਤਿਨ ਕੋ ਕਸਟ ਨ ਦੇਖਨ ਪੈਹੈਂ ॥\
+ਰਿਧ ਸਿਧ ਤਿਨ ਕੇ ਗ੍ਰਿਹ ਮਾਹੀਂ ॥ ਪਾਪ ਤਾਪ ਛ੍ਵੈ ਸਕੈ ਨ ਛਾਹੀਂ ॥੧੪॥
 
 All who are steeped in love of the Guru's feet\
 shall never have to look on suffering;\
 riches and powers[^9] are in their homes,\
 and sin and sorrow cannot touch their shadow. (14)
 
-ਤਿਹ ਮਲੇਛ ਛ੍ਯੈਹੈ ਨਹੀਂ ਛਾਹਾਂ ॥ ਅਸਟ ਸਿਧ ਹ੍ਯੈ ਹੈ ਘਰਿ ਮਾਹਾਂ ॥\
+ਤਿਹ ਮਲੇਛ ਛ੍ਵੈਹੈ ਨਹੀਂ ਛਾਹਾਂ ॥ ਅਸਟ ਸਿਧ ਹ੍ਵੈ ਹੈ ਘਰਿ ਮਾਹਾਂ ॥\
 ਹਾਸ ਕਰਤ ਜੋ ਉਦਮ ਉਠੈਹੈਂ ॥ ਨਵੋ ਨਿਧਿ ਤਿਨ ਕੇ ਘਰਿ ਐਹੈਂ ॥੧੫॥
 
 No barbarian shall touch their shadow;\
@@ -202,7 +202,7 @@ for the Lord gave his own hand and saved them. (23)
 ਚਾਰਣੀ ॥ ਦੋਹਰਾ ॥ *Charani, Dohra*
 
 ਜਿਸ ਨੋ ਸਾਜਨ ਰਾਖਸੀ ਦੁਸਮਨ ਕਵਨ ਬਿਚਾਰ ॥\
-ਛ੍ਯੈ ਨ ਸਕੈ ਤਿਹ ਛਾਹਿ ਕੌ ਨਿਹਫਲ ਜਾਇ ਗਵਾਰ ॥੨੪॥
+ਛ੍ਵੈ ਨ ਸਕੈ ਤਿਹ ਛਾਹਿ ਕੌ ਨਿਹਫਲ ਜਾਇ ਗਵਾਰ ॥੨੪॥
 
 Whom the Friend protects, what can an enemy do to him?\
 He cannot touch his shadow; the fool goes away with nothing. (24)

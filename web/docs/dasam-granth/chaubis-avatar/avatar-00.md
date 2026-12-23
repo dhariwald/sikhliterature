@@ -152,7 +152,7 @@ and so all have spoken of him as the Unborn. (13)
 
 ਚਉਪਈ ॥ *Chaupai*
 
-ਬ੍ਰਹਮਾਦਕ ਸਬ ਹੀ ਪਚਹਾਰੇ ॥ ਬਿਸਨ ਮਹੇਸ੍ਯੁਰ ਕਉਨ ਬਿਚਾਰੇ ॥\
+ਬ੍ਰਹਮਾਦਕ ਸਬ ਹੀ ਪਚਹਾਰੇ ॥ ਬਿਸਨ ਮਹੇਸ੍ਵੁਰ ਕਉਨ ਬਿਚਾਰੇ ॥\
 ਚੰਦ ਸੂਰ ਜਿਨ ਕਰੇ ਬਿਚਾਰਾ ॥ ਤਾ ਤੇ ਜਾਨੀਯਤ ਹੈ ਕਰਤਾਰਾ ॥੧੪॥
 
 Brahma and all the rest wore themselves out;\
@@ -193,7 +193,7 @@ and no one has found him by putting on holy dress. (17)
 ਚੌਪਈ ॥ *Chaupai*
 
 ਜਗ ਆਪਨ ਆਪਨ ਉਰਝਾਨਾ ॥ ਪਾਰਬ੍ਰਹਮ ਕਾਹੂ ਨ ਪਛਾਨਾ ॥\
-ਇਕ ਮੜੀਅਨ ਕਬਰਨ ਵੇ ਜਾਂਹੀ ॥ ਦੁਹੂੰਅਨ ਮੈ ਪਰਮੇਸ੍ਯਰ ਨਾਹੀ ॥੧੮॥
+ਇਕ ਮੜੀਅਨ ਕਬਰਨ ਵੇ ਜਾਂਹੀ ॥ ਦੁਹੂੰਅਨ ਮੈ ਪਰਮੇਸ੍ਵਰ ਨਾਹੀ ॥੧੮॥
 
 The world is tangled up, each in its own affairs,\
 and no one has recognised Parbrahm.[^19]\
@@ -293,7 +293,7 @@ and belongs neither to the forest nor to the home. (27)
 ਚੌਪਈ ॥ *Chaupai*
 
 ਕਹਾ ਲਗੈ ਕਬ ਕਥੈ ਬਿਚਾਰਾ ॥ ਰਸਨਾ ਏਕ ਨ ਪਇਯਤ ਪਾਰਾ ॥\
-ਜਿਹਬਾ ਕੋਟਿ ਕੋਟਿ ਕੋਊ ਧਰੈ ॥ ਗੁਣ ਸਮੁੰਦ੍ਰ ਤ੍ਯ ਪਾਰ ਨ ਪਰੈ ॥੨੮॥
+ਜਿਹਬਾ ਕੋਟਿ ਕੋਟਿ ਕੋਊ ਧਰੈ ॥ ਗੁਣ ਸਮੁੰਦ੍ਰ ਤ੍ਵ ਪਾਰ ਨ ਪਰੈ ॥੨੮॥
 
 How far can the poor poet go in telling of it?[^29]\
 With one tongue the far shore is never reached.\
@@ -353,7 +353,7 @@ in the end all of them were merged in him. (33)
 ਚੌਪਈ ॥ *Chaupai*
 
 ਜਿਤਿਕ ਜਗਤਿ ਕੇ ਜੀਵ ਬਖਾਨੋ ॥ ਏਕ ਜੋਤ ਸਭ ਹੀ ਮਹਿ ਜਾਨੋ ॥\
-ਕਾਲ ਰੂਪ ਭਗਵਾਨ ਭਨੈਬੋ ॥ ਤਾ ਮੈ ਲੀਨ ਜਗਤਿ ਸਭ ਹ੍ਯੁੈਬੋ ॥੩੪॥
+ਕਾਲ ਰੂਪ ਭਗਵਾਨ ਭਨੈਬੋ ॥ ਤਾ ਮੈ ਲੀਨ ਜਗਤਿ ਸਭ ਹ੍ਵੁੈਬੋ ॥੩੪॥
 
 However many creatures of the world are spoken of,\
 know that one light is in every one of them.\
@@ -420,7 +420,7 @@ but laid the evil on the heads of others. (38)
 [^12]: From here to verse 16 the poet gives the names of the Lord, each with the reason it is given: Biant (the Boundless), Chhalia (the Trickster), Dinbandhu (the Friend of the Humble), Kal, Sant, Karuna Nidhi (the Treasure of Compassion), Sankat Haran (the Remover of Trouble), Dukh Dahan (the Burner of Sorrow), Karta (the Maker), Alakh (the Unseen), Ajon (the Unborn), Kartar (the Creator), Abhekhi (the One Without Garb) and Alekh (the Indescribable).
 [^13]: ਭਵਰਾਯੰ, read with Narain Singh and Jaggi (you have led the whole world astray); Kohli reads ਭਵ ਰਾਯ, they became kings of the world.
 [^14]: ਸੰਖਯਾ read as saṅgyā, a name (Jaggi: the name Sant is heard for him). Narain Singh and Kohli: and so the saints have counted him among the avatars.
-[^15]: Maheshvar (ਮਹੇਸ੍ਯੁਰ), the great lord, Shiva. Brahma, Vishnu and Shiva are the three great gods of the Puranas.
+[^15]: Maheshvar (ਮਹੇਸ੍ਵੁਰ), the great lord, Shiva. Brahma, Vishnu and Shiva are the three great gods of the Puranas.
 [^16]: Read with Jaggi (he who made the moon and sun with forethought); Narain Singh and Kohli: the moon and sun meditate on him.
 [^17]: ਲਗਨ, ਸਗਨ, the astrologer's hours and omens. Narain Singh: in astrology the lagan is the span of the day in which one sign of the zodiac is rising; it is reckoned in casting a child's horoscope, fixing an auspicious hour and answering a question.
 [^18]: yantra, mantra, tantra (ਜੰਤ੍ਰ, ਮੰਤ੍ਰ, ਤੰਤ੍ਰ), magic diagrams, spells and rites.

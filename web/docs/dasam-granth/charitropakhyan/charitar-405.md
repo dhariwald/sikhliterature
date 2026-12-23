@@ -68,7 +68,7 @@ he twanged his bow[^6] and took his stand again in the battle.\
 With one arrow he brought down the demon's banner;\
 with the second he sent the enemy's head flying.[^7] (372)
 
-ਦੁਹੂੰ ਬਿਸਿਖ ਕਰਿ ਦ੍ਯੈ ਰਥ ਚਕ੍ਰ ॥ ਕਾਟਿ ਦਏ ਛਿਨ ਇਕ ਮੈ ਬਕ੍ਰ ॥\
+ਦੁਹੂੰ ਬਿਸਿਖ ਕਰਿ ਦ੍ਵੈ ਰਥ ਚਕ੍ਰ ॥ ਕਾਟਿ ਦਏ ਛਿਨ ਇਕ ਮੈ ਬਕ੍ਰ ॥\
 ਚਾਰਹਿ ਬਾਨ ਚਾਰ ਹੂੰ ਬਾਜਾ ॥ ਮਾਰ ਦਏ ਸਭ ਜਗ ਕੇ ਰਾਜਾ ॥੩੭੩॥
 
 With two arrows he struck the two wheels of the chariot\
@@ -248,7 +248,7 @@ you became the beggar, the chief, and somewhere the king.\
 You made the egg-born, the womb-born and the sweat-born,\
 and then you fashioned the source of the earth-born.[^23] (394)
 
-ਕਹੂੰ ਫੂਲਿ ਰਾਜਾ ਹ੍ਯੈ ਬੈਠਾ ॥ ਕਹੂੰ ਸਿਮਟਿ ਭ੍ਯਿੋ ਸੰਕਰ ਇਕੈਠਾ ॥\
+ਕਹੂੰ ਫੂਲਿ ਰਾਜਾ ਹ੍ਵੈ ਬੈਠਾ ॥ ਕਹੂੰ ਸਿਮਟਿ ਭ੍ਯਿੋ ਸੰਕਰ ਇਕੈਠਾ ॥\
 ਸਗਰੀ ਸ੍ਰਿਸਟਿ ਦਿਖਾਇ ਅਚੰਭਵ ॥ ਆਦਿ ਜੁਗਾਦਿ ਸਰੂਪ ਸੁਯੰਭਵ ॥੩੯੫॥
 
 Somewhere you sit in glory as a king;\
@@ -264,7 +264,7 @@ save the Sikhs, and destroy those who are against the Sikhs.[^25]\
 All the wicked who stir up trouble,\
 all the barbarians,[^26] strike them down in battle. (396)
 
-ਜੇ ਅਸਿਧੁਜ ਤਵ ਸਰਨੀ ਪਰੇ ॥ ਤਿਨ ਕੇ ਦੁਸਟ ਦੁਖਿਤ ਹ੍ਯੈ ਮਰੇ ॥\
+ਜੇ ਅਸਿਧੁਜ ਤਵ ਸਰਨੀ ਪਰੇ ॥ ਤਿਨ ਕੇ ਦੁਸਟ ਦੁਖਿਤ ਹ੍ਵੈ ਮਰੇ ॥\
 ਪੁਰਖ ਜਵਨ ਪਗ ਪਰੇ ਤਿਹਾਰੇ ॥ ਤਿਨ ਕੇ ਤੁਮ ਸੰਕਟ ਸਭ ਟਾਰੇ ॥੩੯੭॥
 
 Asidhuj, those who fall into your refuge\
@@ -281,7 +281,7 @@ he shall be protected at all times,\
 and enemies and misfortunes shall be turned away at once. (398)
 
 ਕ੍ਰਿਪਾ ਦ੍ਰਿਸਟਿ ਤਨ ਜਾਹਿ ਨਿਹਰਿਹੋ ॥ ਤਾ ਕੇ ਤਾਪ ਤਨਕ ਮੋ ਹਰਿਹੋ ॥\
-ਰਿੱਧਿ ਸਿੱਧਿ ਘਰ ਮੋ ਸਭ ਹੋਈ ॥ ਦੁਸ਼ਟ ਛਾਹ ਛ੍ਯੈ ਸਕੈ ਨ ਕੋਈ ॥੩੯੯॥
+ਰਿੱਧਿ ਸਿੱਧਿ ਘਰ ਮੋ ਸਭ ਹੋਈ ॥ ਦੁਸ਼ਟ ਛਾਹ ਛ੍ਵੈ ਸਕੈ ਨ ਕੋਈ ॥੩੯੯॥
 
 Whoever you look upon with grace,\
 you take away his torments in a moment;\

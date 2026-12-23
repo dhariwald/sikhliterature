@@ -28,7 +28,7 @@ where King Pandu practised yoga;\
 there I went deep into tapasya\
 and worshipped Mahakal and Kalika.[^4] (2)
 
-ਇਹ ਬਿਧਿ ਕਰਤ ਤਪਸਿਆ ਭਯੋ ॥ ਦ੍ਯੈ ਤੇ ਏਕ ਰੂਪ ਹ੍ਯੈ ਗਯੋ ॥\
+ਇਹ ਬਿਧਿ ਕਰਤ ਤਪਸਿਆ ਭਯੋ ॥ ਦ੍ਵੈ ਤੇ ਏਕ ਰੂਪ ਹ੍ਵੈ ਗਯੋ ॥\
 ਤਾਤ ਮਾਤ ਮੁਰ ਅਲਖ ਅਰਾਧਾ ॥ ਬਹੁ ਬਿਧਿ ਜੋਗ ਸਾਧਨਾ ਸਾਧਾ ॥੩॥
 
 So deep did my tapasya go\
@@ -57,7 +57,7 @@ and with these words he sent me into this world. (5)
 ਚੌਪਈ ॥ *Chaupai*
 
 ਜਬ ਪਹਿਲੇ ਹਮ ਸ੍ਰਿਸਟਿ ਬਨਾਈ ॥ ਦਈਤ ਰਚੇ ਦੁਸਟ ਦੁਖਦਾਈ ॥\
-ਤੇ ਭੁਜ ਬਲ ਬਵਰੇ ਹ੍ਯੈ ਗਏ ॥ ਪੂਜਤ ਪਰਮ ਪੁਰਖ ਰਹਿ ਗਏ ॥੬॥
+ਤੇ ਭੁਜ ਬਲ ਬਵਰੇ ਹ੍ਵੈ ਗਏ ॥ ਪੂਜਤ ਪਰਮ ਪੁਰਖ ਰਹਿ ਗਏ ॥੬॥
 
 "When first I made the world,[^8]\
 I made the demons, wicked and cruel;\
@@ -471,7 +471,7 @@ understand this in your minds, all of you:\
 the Supreme Lord is not in shows of piety. (53)
 
 ਜੇ ਜੇ ਕਰਮ ਕਰਿ ਡਿੰਭ ਦਿਖਾਹੀਂ ॥ ਤਿਨ ਪਰ ਲੋਗਨ ਮੋ ਗਤਿ ਨਾਹੀਂ ॥\
-ਜੀਵਤ ਚਲਤ ਜਗਤ ਕੇ ਕਾਜਾ ॥ ਸ੍ਯਾਂਗ ਦੇਖਿ ਕਰਿ ਪੂਜਤ ਰਾਜਾ ॥੫੪॥
+ਜੀਵਤ ਚਲਤ ਜਗਤ ਕੇ ਕਾਜਾ ॥ ਸ੍ਵਾਂਗ ਦੇਖਿ ਕਰਿ ਪੂਜਤ ਰਾਜਾ ॥੫੪॥
 
 All who make a show of piety by their rites\
 find no liberation in the world beyond;\

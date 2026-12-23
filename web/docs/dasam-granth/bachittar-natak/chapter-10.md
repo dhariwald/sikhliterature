@@ -18,7 +18,7 @@ a number of them fled from the town\
 and, starving, came back again. (1)
 
 ਤਬ ਲੌ ਖਾਨ ਦਿਲਾਵਰ ਆਏ ॥ ਪੂਤ ਆਪਨ ਹਮ ਓਰ ਪਠਾਏ ॥\
-ਦ੍ਯੈਕ ਘਰੀ ਬੀਤੀ ਨਿਸਿ ਜਬੈ ॥ ਚੜਤ ਕਰੀ ਖਾਨਨ ਮਿਲਿ ਤਬੈ ॥੨॥
+ਦ੍ਵੈਕ ਘਰੀ ਬੀਤੀ ਨਿਸਿ ਜਬੈ ॥ ਚੜਤ ਕਰੀ ਖਾਨਨ ਮਿਲਿ ਤਬੈ ॥੨॥
 
 Then Dilawar Khan[^1] came\
 and sent his son[^2] against us;\
@@ -110,7 +110,7 @@ as a bania who craves the taste of meat curry makes it of stones and eats that.[
 
 [^1]: Dilawar Khan, governor of Lahore. Steek: from Alif Khan's report he judged that the hill rajas had fought at Nadaun with the Guru's help; Bhim Chand, taking counsel in secret, cleared himself and laid all the blame on the Guru, and so proved himself ungrateful. The Guru learned of it and set about his preparations at Anandpur: the fort of Anandgarh was finished, and he turned to the others.
 [^2]: The Khanzada, the son of the Khan: Rustam Khan (Steek, Narain Singh). Steek: Dilawar Khan sent him to avenge the defeat at Nadaun, ordering him to attack the Guru at Anandpur first, for once the Guru was beaten all would be won. When he came near Anandpur the streams were running in flood, and he halted on the far side of the river.
-[^3]: ਦ੍ਯੈਕ ਘਰੀ, one or two gharis, the ghari being 24 minutes.
+[^3]: ਦ੍ਵੈਕ ਘਰੀ, one or two gharis, the ghari being 24 minutes.
 [^4]: Alam Singh, the Guru's doorkeeper (Steek, Narain Singh). Steek: the Guru at once ordered the Singhs to make ready; the great drums were struck, the muskets fired blank, and the jaikaras rang out, and the Khan's army, already numb with the cold of the dark night, was driven by dread of the Guru's Singhs to run.
 [^5]: ਤੁਫ਼ੰਗ *tufaṅg*, musket.
 [^6]: ਭੇਰ *bher*, the war horn · ਨਗਾਰੇ *nagāre*, the great war drums.
