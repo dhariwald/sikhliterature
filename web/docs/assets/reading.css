@@ -175,31 +175,43 @@ body[data-reader-align="left"] .md-typeset.md-content__inner > p { hyphens: manu
 /* ---------------------------------------------------------------------------
    5. Gurbani quotations
    The Sri Mukhvaak blocks are the most important lines on the page, so they
-   share the page's own background and carry more weight than the prose, never
-   less. No grey box.
+   carry more weight than the prose, never less. Readers can switch the tint off
+   and centre the Gurbani from the Reader panel.
    --------------------------------------------------------------------------- */
 
 .md-typeset blockquote {
-  background: none;
-  border: 0;
-  border-radius: 0;
   margin: 1.7em 0;
   color: var(--md-default-fg-color);
   font-size: 1.03em;
   line-height: calc(var(--reader-leading) + 0.1);
 }
 
-/* The theme writes its blockquote rule behind a [dir] selector, so ours has to
-   match that weight to win. */
+/* A very light tint, across the full width, marks a quotation or a question
+   block; there is no rule down the side. The theme writes its own rule behind a
+   [dir] selector, so ours has to match that weight to win. */
+:root { --reader-tint: rgba(0, 0, 0, .045); }
+[data-md-color-scheme="slate"] { --reader-tint: rgba(255, 255, 255, .09); }
+body[data-reader-tint="sepia"] { --reader-tint: rgba(90, 60, 10, .08); }
 [dir] .md-typeset blockquote {
-  border-left: 3px solid var(--md-accent-fg-color);
-  border-right: 0;
-  padding: 0.1rem 0 0.1rem 1.15rem;
-}
-[dir="rtl"] .md-typeset blockquote {
   border-left: 0;
-  border-right: 3px solid var(--md-accent-fg-color);
-  padding: 0.1rem 1.15rem 0.1rem 0;
+  border-right: 0;
+  padding: 1em 1.3em;
+  background: var(--reader-tint);
+  border-radius: 4px;
+}
+.md-typeset blockquote > :first-child { margin-top: 0; }
+.md-typeset blockquote > :last-child { margin-bottom: 0; }
+
+/* Reader panel: "Light tint behind quotes" off, "Centre Gurbani quotes" on. */
+body.reader-no-tint .md-typeset blockquote { background: none; padding-top: 0; padding-bottom: 0; }
+body.reader-center-gurbani .md-typeset blockquote.rdr-gurbani { text-align: center; text-wrap: balance; }
+
+/* Where a quotation comes from: moved to its end by build_pages.py. */
+.md-typeset blockquote > .quote-src {
+  margin-top: 1.1em;
+  font-size: .84em;
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
 }
 .md-typeset blockquote,
 .md-typeset blockquote p,
@@ -238,7 +250,6 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
   background: var(--md-default-bg-color);
   color: var(--md-default-fg-color);
   border: 1px solid var(--md-default-fg-color--lightest);
-  border-left: 3px solid var(--md-accent-fg-color);
   border-radius: 3px;
   box-shadow: 0 6px 24px rgba(0,0,0,.28);
 }
@@ -462,6 +473,45 @@ body.rdr-para .md-typeset.md-content__inner > .rdr-unit-first { margin-top: 0; }
 body.rdr-para .md-typeset.md-content__inner > p.rdr-gm { margin-bottom: 0; }
 body.rdr-para .md-typeset.md-content__inner > p.rdr-gm + p.rdr-unit-on:not(.rdr-gm) { margin-top: .6em; }
 
+/* The opening slide: titles and question block, all on one screen. reader.js
+   (fitOpening) finds the largest --open-size that fits; everything here is in
+   em so it grows and shrinks together. */
+body.rdr-opening .md-main__inner.md-grid { max-width: none; }
+body.rdr-opening .md-typeset.md-content__inner {
+  max-width: none;
+  min-height: 0;
+  height: var(--open-room, 100vh);
+  margin: 0;
+  padding: 2.5vh 4vw 1.5vh;
+  font-size: var(--open-size, 1.5rem);
+  line-height: 1.4;
+}
+body.rdr-opening .md-typeset.md-content__inner > * { flex: none; animation: none; }
+body.rdr-opening .md-typeset h1,
+body.rdr-opening .md-typeset h2,
+body.rdr-opening .md-typeset h3 { margin: 0 0 .3em; line-height: 1.25; }
+body.rdr-opening .md-typeset h1 { font-size: 1em; font-weight: 500; color: var(--md-default-fg-color--light); }
+body.rdr-opening .md-typeset h2 { font-size: 1.6em; font-weight: 600; }
+body.rdr-opening .md-typeset h3 { font-size: .9em; }
+body.rdr-opening .md-typeset blockquote {
+  margin: .7em 0 0;
+  font-size: 1em;
+  line-height: inherit;
+}
+body.rdr-opening.reader-no-tint .md-typeset blockquote { padding: 0; }
+body.rdr-opening .md-typeset blockquote p,
+body.rdr-opening .md-typeset blockquote ul,
+body.rdr-opening .md-typeset blockquote ol { margin-top: 0; margin-bottom: .55em; }
+body.rdr-opening .md-typeset blockquote > :last-child,
+body.rdr-opening .md-typeset blockquote > div > :last-child { margin-bottom: 0; }
+body.rdr-opening .md-typeset blockquote li { margin-bottom: .15em; }
+body.rdr-opening .md-typeset blockquote .rdr-bigq { font-size: 1.25em; line-height: 1.3; }
+body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  column-gap: 2.2em;
+}
+
 @keyframes rdr-fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 
 .rdr-bar {
@@ -535,7 +585,6 @@ body.rdr-para .rdr-fab .rdr-navbtn { display: none; }
   margin: 2.6em 0 1.4em;
   padding: .85em 1.1em;
   border: 1px solid var(--md-default-fg-color--lightest);
-  border-left: 3px solid var(--md-accent-fg-color);
   border-radius: 6px;
   color: var(--md-default-fg-color);
   text-align: left;

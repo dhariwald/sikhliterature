@@ -119,6 +119,8 @@
     measure: 42,     // rem
     leading: 185,    // hundredths
     align: 'left',
+    tint: true,      // light tint behind quotations and question blocks
+    center: false,   // centre Gurbani quotations
     theme: 'auto',   // auto | day | sepia | night
     nav: true,
     toc: true,
@@ -168,9 +170,12 @@
     document.body.classList.toggle('reader-no-nav', !S.nav);
     document.body.classList.toggle('reader-no-toc', !S.toc);
     document.body.classList.toggle('reader-no-gm', !S.gurmukhi);
+    document.body.classList.toggle('reader-no-tint', !S.tint);
+    document.body.classList.toggle('reader-center-gurbani', S.center);
     document.body.classList.toggle('rdr-layout-lines', S.layout === 'lines');
     document.body.classList.toggle('rdr-one-line', S.layout === 'lines' && S.perslide === 'line');
     applyTheme();
+    if (para) fitOpening();
   }
 
   /* Paint the stored settings before first paint, so nothing reflows. */
@@ -381,6 +386,18 @@
     });
   }
 
+  /* A quotation holding whole lines of Gurmukhi, other than the question block
+     under the titles, can be centred (the "Centre Gurbani quotes" switch). */
+  function markGurbani() {
+    var host = article();
+    if (!host) return;
+    host.querySelectorAll('blockquote').forEach(function (q) {
+      var before = q.previousElementSibling;
+      if (before && /^H[1-6]$/.test(before.tagName)) return;
+      if (q.querySelector('.rdr-gm, .rdr-gml')) q.classList.add('rdr-gurbani');
+    });
+  }
+
   function wrapRuns(node) {
     if (node.nodeType === 1) {
       Array.prototype.slice.call(node.childNodes).forEach(wrapRuns);
@@ -436,6 +453,65 @@
     if (buf.length) units.push(buf);
   }
 
+  /* ---------------------------------------------------------- opening slide
+     The first slide of a reading (its titles and the question block under
+     them) is left up while a class walks in, so on a computer screen it is
+     always shown whole: the words are set as large as they can be with
+     nothing left to scroll to. "The story" and "Key lines" go in a second
+     column. Phones and narrow windows keep the ordinary scrolling slide. */
+
+  var OPEN_MIN_WIDTH = 900;                 /* px; narrower than this scrolls */
+
+  function isOpening(unit) {
+    return unit[0].tagName === 'H1' && unit[unit.length - 1].tagName === 'BLOCKQUOTE';
+  }
+
+  /* Sort the question block into its two columns, once. */
+  function markOpening() {
+    var host = article(), h1 = host && host.querySelector(':scope > h1');
+    var q = h1 && h1.nextElementSibling;
+    while (q && /^H[2-6]$/.test(q.tagName)) q = q.nextElementSibling;
+    if (!q || q.tagName !== 'BLOCKQUOTE') return;
+    var side = null, main = document.createElement('div');
+    main.className = 'rdr-open-main';
+    var into = main;
+    Array.prototype.slice.call(q.children).forEach(function (c) {
+      var b = c.tagName === 'P' && c.firstElementChild;
+      var label = b && b.tagName === 'STRONG' ? b.textContent.trim().toLowerCase() : '';
+      if (label.indexOf('big question') === 0) c.classList.add('rdr-bigq');
+      if (label.indexOf('the story') === 0 && !side) {
+        side = into = document.createElement('div');
+        side.className = 'rdr-open-side';
+      } else if (label && label.indexOf('key line') !== 0) {
+        into = main;                        /* e.g. a "What happened before" box */
+      }
+      into.appendChild(c);
+    });
+    if (!side) { while (main.firstChild) q.appendChild(main.firstChild); return; }
+    q.appendChild(main);
+    q.appendChild(side);
+    q.classList.add('rdr-open-cols');
+  }
+
+  function fitOpening() {
+    var b = document.body;
+    var on = para && units.length > 0 && isOpening(units[at]) && window.innerWidth >= OPEN_MIN_WIDTH;
+    b.classList.toggle('rdr-opening', on);
+    if (!on) return;
+    var host = article(), aud = document.querySelector('.aud-bar');
+    var room = window.innerHeight - bar.offsetHeight - (aud ? aud.offsetHeight : 0);
+    host.style.setProperty('--open-room', room + 'px');
+    var last = units[at][units[at].length - 1];
+    function fits(px) {
+      host.style.setProperty('--open-size', px + 'px');
+      return last.getBoundingClientRect().bottom - host.getBoundingClientRect().top <= room * 0.98 && host.scrollWidth <= host.clientWidth + 1;
+    }
+    var lo = 8, hi = window.innerHeight * 0.05;
+    if (fits(hi)) return;
+    while (hi - lo > 0.25) { var mid = (lo + hi) / 2; if (fits(mid)) lo = mid; else hi = mid; }
+    fits(lo);
+  }
+
   /* A short metre label: italics, optionally followed by the same word in
      Gurmukhi, e.g. *Dohra* or *Chaupai* ਚੌਪਈ. */
   function isLabel(el) {
@@ -487,6 +563,7 @@
     }
     step = reveal.length ? (fromEnd ? reveal.length : 1) : 0;
     paintReveal();
+    fitOpening();
     progress.style.width = ((at + 1) / units.length * 100) + '%';
     window.scrollTo(0, 0);
     try { localStorage.setItem(POS + location.pathname, String(at)); } catch (e) {}
@@ -537,6 +614,7 @@
     } else {
       var keep = units.length ? units[at][0] : null;
       article().querySelectorAll('.rdr-unit-on').forEach(function (e) { e.classList.remove('rdr-unit-on', 'rdr-unit-first'); });
+      fitOpening();
       if (keep) keep.scrollIntoView({ block: 'center' });
     }
     return on;
@@ -595,6 +673,8 @@
     if (document.querySelector('.rdr-fab')) return;
     buildVerses();
     markGurmukhi();
+    markGurbani();
+    markOpening();
 
     /* floating buttons */
     var fab = el('<div class="rdr-fab"></div>');
@@ -673,7 +753,7 @@
     panel.appendChild(row('Alignment', '', seg('align', [['left', 'Ragged'], ['justify', 'Justified']],
       function () { return S.align; }, function (v) { S.align = v; apply(); save(); })));
 
-    panel.appendChild(el('<hr class="rdr-hr rdr-desktop">'));
+    panel.appendChild(el('<hr class="rdr-hr">'));
 
     function sw(label, get, set) {
       var l = el('<label class="rdr-switch"><span>' + label + '</span><input type="checkbox"></label>');
@@ -719,6 +799,13 @@
     layoutRow.style.marginTop = '.8rem';
     if (hasVerses) { panel.appendChild(layoutRow); panel.appendChild(perRow); }
 
+    var tintSw = sw('Light tint behind quotes', function () { return S.tint; },
+      function (v) { S.tint = v; apply(); save(); });
+    var centerSw = sw('Centre Gurbani quotes', function () { return S.center; },
+      function (v) { S.center = v; apply(); save(); });
+    if (document.querySelector('article blockquote')) panel.appendChild(tintSw);
+    if (document.querySelector('.rdr-gurbani')) panel.appendChild(centerSw);
+
     var navSw = sw('Navigation sidebar', function () { return S.nav; },
       function (v) { S.nav = v; apply(); save(); });
     var tocSw = sw('Contents sidebar', function () { return S.toc; },
@@ -750,7 +837,7 @@
       setPara(false);
       sel.value = S.font;
       gsel.value = S.gmfont; gselRow.style.display = '';
-      gmSw.sync(); wheelSw.sync(); buildSw.sync();
+      gmSw.sync(); tintSw.sync(); centerSw.sync(); wheelSw.sync(); buildSw.sync();
       perRow.style.display = 'none';
       sizeIn.sync(); widthIn.sync(); leadIn.sync();
       navSw.sync(); tocSw.sync(); paraSw.sync();
@@ -835,6 +922,17 @@
       var dy = e.changedTouches[0].clientY - ty;
       if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) { if (dx < 0) forward(); else back(); }
     }, { passive: true });
+
+    /* The opening slide is measured, so measure again when the window changes,
+       or when its words change size because a typeface has just arrived. */
+    window.addEventListener('resize', function () { if (para) fitOpening(); });
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(function () {
+        if (document.body.classList.contains('rdr-opening')) fitOpening();
+      });
+      article().querySelectorAll(':scope > h1, :scope > h2, :scope > h3, :scope > blockquote, .rdr-open-main > *, .rdr-open-side > *')
+        .forEach(function (e) { ro.observe(e); });
+    }
 
     /* Only offer slideshow mode where there is something to page through. */
     if (!paraAvailable()) {

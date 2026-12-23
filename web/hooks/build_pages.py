@@ -290,11 +290,38 @@ def _next_link(page, files):
 _NOTES = re.compile(r'(?:<hr\s*/?>\s*)?<h[1-6][^>]*\bid="notes?"|<div class="footnote">', re.I)
 
 
+_QUOTE = re.compile(r'<blockquote>.*?</blockquote>', re.S)
+_ITALIC_P = re.compile(r'<p><em>.*?</p>\s*', re.S)
+_SOURCE = re.compile(r"\bAngs?\b|\bPanna\b|Granth|^Vaaran|Nand Lal")
+_GURMUKHI_LINE = re.compile(r'(?:<p>|<br ?/?>)\s*[\u0a00-\u0a7f]')
+
+
+def _source_last(html):
+    '''In a quotation from Gurbani, put the line that names its source (Sri Guru
+    Granth Sahib, the raag and the Ang) after the shabad instead of before it.
+    The .md files keep it at the top.'''
+    def fix(m):
+        quote = m.group(0)
+        if not _GURMUKHI_LINE.search(quote):
+            return quote
+        for p in _ITALIC_P.finditer(quote):
+            if '<br' in p.group(0) or not _SOURCE.search(re.sub(r'<[^>]+>', '', p.group(0))):
+                continue
+            src = p.group(0).strip().replace('<p>', '<p class="quote-src">', 1)
+            rest = quote[:p.start()] + quote[p.end():]
+            if '\u0a2e\u0a41\u0a16\u0a35\u0a3e\u0a15' in rest:      # the shabad already opens "Sri Mukhvaak"
+                src = src.replace('<em>Sri Mukhvaak. ', '<em>', 1)
+            return rest[:-len('</blockquote>')].rstrip() + '\n' + src + '\n</blockquote>'
+        return quote
+    return _QUOTE.sub(fix, html)
+
+
 def on_page_content(html, page, config, files):
     '''Add the link to the next reading just above the notes (or at the end
     if there are none), then attach the audio reading, if there is one.
     audio.js turns the plain <audio> element into the floating player;
     without JavaScript it still works as the browser's own player.'''
+    html = _source_last(html)
     link = _next_link(page, files)
     if link:
         m = _NOTES.search(html)
