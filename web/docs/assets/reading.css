@@ -15,6 +15,8 @@
   --reader-scale: 1;
   --reader-leading: 1.85;
   --reader-align: left;
+  --reader-para: 1;        /* space between paragraphs */
+  --reader-gm-scale: 1;    /* Gurmukhi verses against the English */
   --reader-pad: 1.25rem;
 
   /* Gurmukhi always falls back per-glyph to Noto Serif Gurmukhi. */
@@ -142,6 +144,11 @@ body[data-reader-tint="sepia"] {
 .md-typeset.md-content__inner > p { hyphens: auto; }
 body[data-reader-align="left"] .md-typeset.md-content__inner > p { hyphens: manual; }
 
+/* Paragraph spacing, from the Reader panel. */
+.md-typeset p,
+.md-typeset ul,
+.md-typeset ol { margin-top: calc(1em * var(--reader-para)); margin-bottom: calc(1em * var(--reader-para)); }
+
 /* The theme pins the article against whichever sidebar is showing. Undo that:
    the column of text is centred in whatever room it has. */
 .md-sidebar--primary:not([hidden]) ~ .md-content > .md-content__inner.md-typeset,
@@ -180,7 +187,7 @@ body[data-reader-align="left"] .md-typeset.md-content__inner > p { hyphens: manu
    --------------------------------------------------------------------------- */
 
 .md-typeset blockquote {
-  margin: 1.7em 0;
+  margin: calc(1.7em * var(--reader-para)) 0;
   color: var(--md-default-fg-color);
   font-size: 1.03em;
   line-height: calc(var(--reader-leading) + 0.1);
@@ -360,6 +367,7 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
 
 .rdr-panel select {
   width: 100%;
+  box-sizing: border-box;
   padding: .45rem .5rem;
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 6px;
@@ -407,6 +415,32 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
 }
 .rdr-reset:hover { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
 .rdr-hr { height: 1px; margin: .9rem 0; background: var(--md-default-fg-color--lightest); border: 0; }
+
+.rdr-group { border-top: 1px solid var(--md-default-fg-color--lightest); }
+.rdr-group > summary {
+  padding: .6rem 0;
+  font-size: .74rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--md-default-fg-color);
+}
+.rdr-group > summary:hover { color: var(--md-accent-fg-color); }
+.rdr-group[open] { padding-bottom: .8rem; }
+.rdr-group + .rdr-reset { margin-top: .8rem; }
+
+.rdr-accents { display: flex; align-items: center; gap: .4rem; }
+.rdr-accents button,
+.rdr-accents input {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 2px solid var(--md-default-bg-color);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.rdr-accents button[aria-pressed="true"] { outline: 2px solid var(--md-default-fg-color--light); }
+.rdr-accents input { border-radius: 4px; border-color: var(--md-default-fg-color--lightest); background: none; margin-left: .3rem; }
 
 @media screen and (max-width: 59.9375em) {
   .rdr-fab .rdr-navbtn,
@@ -629,8 +663,8 @@ body.rdr-para .md-typeset a.rdr-next { margin: 0; }
 body.rdr-layout-lines .md-typeset .rdr-v-lines { display: block; }
 body.rdr-layout-lines .md-typeset .rdr-v-split { display: none; }
 
-.md-typeset .rdr-pair { margin: 0 0 .85em; }
-.md-typeset .rdr-pair:last-child { margin-bottom: 1em; }
+.md-typeset .rdr-pair { margin: 0 0 calc(.85em * var(--reader-para)); }
+.md-typeset .rdr-pair:last-child { margin-bottom: calc(1em * var(--reader-para)); }
 .md-typeset .rdr-pair > p { margin: 0; }
 .md-typeset .rdr-pair > .rdr-pg { font-weight: 600; }
 .md-typeset .rdr-pair > .rdr-pe { margin-top: .1em; }
@@ -652,6 +686,24 @@ body.rdr-para.rdr-one-line .md-typeset .rdr-pair.rdr-unit-on { display: block; m
 .md-typeset p.rdr-gm,
 .md-typeset .rdr-gml,
 .md-typeset .rdr-gmw { font-family: var(--reader-gm, "Noto Serif Gurmukhi", serif); }
+.md-typeset p.rdr-gm,
+.md-typeset .rdr-gml { font-size: calc(1em * var(--reader-gm-scale)); }
+
+/* Text set in a Gurbani Akhar font (gurmukhi.js). */
+.md-typeset .rdr-akhar { font-family: var(--reader-akhar), "Noto Serif Gurmukhi", serif; font-style: normal; letter-spacing: 0; }
+
+/* Larivaar, and larivaar assist. */
+body.reader-larivaar .rdr-sp { display: none; }
+body.reader-assist .rdr-w2 { color: var(--md-accent-fg-color); }
+
+/* Split view: short lines set two to a line (applyJoin in reader.js). */
+.md-typeset br.rdr-join { display: none; }
+
+/* English and transliteration switches. */
+body.reader-no-en .md-typeset .rdr-verse .rdr-v-split > p:not(.rdr-gm),
+body.reader-no-en .md-typeset .rdr-pe,
+body.reader-no-en .md-typeset .rdr-en,
+body.reader-no-tr .md-typeset .rdr-tr { display: none; }
 
 body.reader-no-gm .md-typeset p.rdr-gm,
 body.reader-no-gm .md-typeset .rdr-gml,
@@ -802,3 +854,71 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
 @media print {
   .aud-bar { display: none !important; }
 }
+
+/* ---------------------------------------------------------------------------
+   Index pages: list or cards, and a zoom (index.js)
+   --------------------------------------------------------------------------- */
+
+.idx-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 1.2rem;
+  margin: 0 0 1.4rem;
+  font-family: system-ui, sans-serif;
+  font-size: .7rem;
+  line-height: 1;
+  color: var(--md-default-fg-color--light);
+}
+.idx-tools > div { display: flex; align-items: center; gap: .3rem; }
+.idx-tools button {
+  min-width: 2rem;
+  height: 2rem;
+  padding: 0 .7rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.idx-tools button:hover:not(:disabled),
+.idx-tools button[aria-pressed="true"] { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
+.idx-tools button:disabled { opacity: .35; cursor: default; }
+.idx-tools output { min-width: 2.8rem; text-align: center; font-variant-numeric: tabular-nums; }
+
+.md-typeset .idx { font-size: calc(1em * var(--idx-zoom, 1)); line-height: 1.5; }
+.md-typeset .idx h2 { font-size: 1.35em; }
+.md-typeset .idx-home h2 { margin: 0; }
+.md-typeset .idx-home p { margin: .2em 0 0; color: var(--md-default-fg-color--light); }
+.md-typeset .idx-home .idx-item { padding: .9em 0; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .idx-empty { opacity: .55; }
+.md-typeset .idx .headerlink { display: none; }
+
+/* Cards need more room across than a page of verse does. */
+.idx-cards .md-typeset.md-content__inner { max-width: 68rem; }
+.idx-cards .idx-home,
+.idx-cards .idx-text ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15em), 1fr));
+  gap: 1em;
+}
+.idx-cards .md-typeset .idx-text ul { margin: 1em 0; padding: 0; list-style: none; }
+.idx-cards .md-typeset .idx-item,
+.idx-cards .md-typeset .idx-text li {
+  position: relative;
+  margin: 0;
+  padding: 1em 1.1em;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+}
+.idx-cards .md-typeset .idx-item:not(.idx-empty):hover,
+.idx-cards .md-typeset .idx-text li:hover { border-color: var(--md-accent-fg-color); }
+.idx-cards .md-typeset .idx-text li > a { font-weight: 600; }
+.idx-cards .md-typeset .idx-text .idx-head { display: block; margin-top: .2em; }
+.idx-cards .md-typeset .idx-text .idx-head::before { content: none; }
+/* The whole card is the link. */
+.idx-cards .md-typeset .idx-item h2 > a:not(.headerlink)::after,
+.idx-cards .md-typeset .idx-text li > a::after { content: ""; position: absolute; inset: 0; }
+
+@media print { .idx-tools { display: none; } }

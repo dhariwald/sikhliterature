@@ -11,6 +11,7 @@ Nothing in here needs editing to add readings; edit contents.yml instead.
 import html as _html
 import os
 import re
+import struct
 import yaml
 from mkdocs.structure.files import File
 
@@ -80,6 +81,39 @@ FONT_DIR = 'assets/fonts'
 FONT_EXTS = ('.woff2', '.woff', '.ttf', '.otf')
 
 
+def _has_gurmukhi(path):
+    '''Does this font hold Unicode Gurmukhi? Older fonts (Gurbani Akhar layout)
+    keep their letters on the English keys instead, and the page's text has to be
+    rewritten for them (gurmukhi.js). Reads the font's character map; anything
+    it can't read (.woff, .woff2) is taken to be Unicode.'''
+    with open(path, 'rb') as fh:
+        d = fh.read()
+    if d[:4] not in (b'\0\1\0\0', b'OTTO', b'true'):
+        return True
+    u16 = lambda at: struct.unpack_from('>H', d, at)[0]
+    u32 = lambda at: struct.unpack_from('>L', d, at)[0]
+    tables = {d[12 + 16 * i:16 + 16 * i]: u32(20 + 16 * i) for i in range(u16(4))}
+    cmap = tables.get(b'cmap')
+    if cmap is None:
+        return True
+    ka = 0x0A15
+    for i in range(u16(cmap + 2)):
+        sub = cmap + u32(cmap + 8 + 8 * i)
+        kind = u16(sub)
+        if kind == 4:
+            n = u16(sub + 6)                # bytes in each of the parallel lists
+            for j in range(0, n, 2):
+                if u16(sub + 14 + j) >= ka:
+                    if u16(sub + 16 + n + j) <= ka:
+                        return True
+                    break
+        elif kind == 12:
+            for j in range(u32(sub + 12)):
+                if u32(sub + 16 + 12 * j) <= ka <= u32(sub + 20 + 12 * j):
+                    return True
+    return False
+
+
 def _font_list(docs_dir):
     folder = os.path.join(docs_dir, FONT_DIR)
     fams = {}
@@ -97,7 +131,8 @@ def _font_list(docs_dir):
         fam = re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', fam)
         fam = ' '.join(w[:1].upper() + w[1:] for w in fam.split())
         entry = fams.setdefault(fam, {'id': 'local-' + re.sub(r'[^a-z0-9]+', '-', fam.lower()).strip('-'),
-                                      'name': fam, 'family': fam, 'faces': []})
+                                      'name': fam, 'family': fam, 'faces': [],
+                                      'ascii': not _has_gurmukhi(os.path.join(folder, name))})
         entry['faces'].append({'url': 'fonts/' + name, 'weight': weight, 'style': style})
     return list(fams.values())
 
@@ -152,19 +187,19 @@ def on_files(files, config):
         '})();\n')))
 
     # ---- home ------------------------------------------------------------
-    home = ['# Sikh Literature', '']
+    # index.js puts the card / list switch and the zoom above these.
+    home = ['# Sikh Literature', '', '<div class="idx idx-home" markdown="1">', '']
     for text in texts:
         live = sum(len(numbers(text, d)) for d in text['divisions'])
         if live:
-            home.append('## [' + text['title'] + '](' + text['slug'] + '/index.md)')
+            home += ['<div class="idx-item" markdown="1">', '',
+                     '## [' + text['title'] + '](' + text['slug'] + '/index.md)', '']
         else:
-            home.append('## ' + text['title'])
-        home.append('')
+            home += ['<div class="idx-item idx-empty" markdown="1">', '', '## ' + text['title'], '']
         if text.get('subtitle'):
-            home.append('*' + text['subtitle'] + '*')
-            home.append('')
-        home.append(str(live) + ' of ' + str(_total(text)) + ' posted.')
-        home.append('')
+            home += ['*' + text['subtitle'] + '*', '']
+        home += [str(live) + ' of ' + str(_total(text)) + ' posted.', '', '</div>', '']
+    home.append('</div>')
     generate('index.md', home)
 
     # ---- one index per text, one per division ----------------------------
@@ -172,6 +207,7 @@ def on_files(files, config):
         index = ['# ' + text['title'], '']
         if text.get('subtitle'):
             index += ['*' + text['subtitle'] + '*', '']
+        index += ['<div class="idx idx-text" markdown="1">', '']
 
         any_live = False
         for div in text['divisions']:
@@ -186,7 +222,8 @@ def on_files(files, config):
             guru = (' <span class="div-guru"><span class="div-sep">&mdash; </span>' + _html.escape(div['guru']) + '</span>') if div.get('guru') else ''
             index += ['## ' + div['title'] + guru, '', '*' + span + ' posted.*', '']
             division = ['# ' + text['title'] + ' &middot; ' + div['title'] + guru, '',
-                        '*' + span + ' posted.*', '']
+                        '*' + span + ' posted.*', '',
+                        '<div class="idx idx-text" markdown="1">', '']
 
             for n in live:
                 name = unit + ' ' + str(n)
@@ -198,11 +235,12 @@ def on_files(files, config):
                 division.append('- [' + name + '](' + leaf + ')' + desc + tag)
 
             index.append('')
-            division += ['', '[All of ' + text['title'] + '](../index.md)']
+            division += ['', '</div>', '', '[All of ' + text['title'] + '](../index.md)']
             generate(text['slug'] + '/' + div['slug'] + '/index.md', division)
 
         if not any_live:
             continue
+        index.append('</div>')
         generate(text['slug'] + '/index.md', index)
 
     for f in add:

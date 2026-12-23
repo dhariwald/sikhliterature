@@ -75,6 +75,11 @@ one English line; a Gurmukhi line holding two padas is halved at its middle `॥
 that makes the counts match. A verse whose line counts can't be matched simply shows as
 written in both layouts.
 
+**Join short lines** (Split view): write every line of a verse on its own line, always. Where
+a chhand's Gurmukhi lines average 6 words or fewer over the page, the site sets them two to a
+line, and the English too if its lines are short. The slider in the panel changes the 6 or
+turns it off.
+
 ## Adding a Gurmukhi font
 
 Readers pick the Gurmukhi typeface in the **Aa** panel (Latin text keeps its own
@@ -84,8 +89,10 @@ typeface). Five Google fonts are built in. To add another, unzip it and upload t
 (`RiyastiNaveen-Regular.ttf` → *Riyasti Naveen*); a file with *Bold* in its name becomes
 that font's bold. Nothing else to edit.
 
-The font must be a **Unicode** Gurmukhi font. An older ASCII-mapped font (the GurbaniAkhar
-kind) shows the site's Unicode text as Latin gibberish.
+Unicode Gurmukhi fonts and older fonts in the **Gurbani Akhar** layout (Riyasti, Puratan
+Hathlikhat) both work. The build looks inside a `.ttf` or `.otf` to see which kind it is, and
+the page's text is put into the older layout while such a font is chosen. A Gurbani Akhar font
+has to be uploaded as `.ttf` or `.otf`; `.woff` and `.woff2` are taken to be Unicode.
 
 The **Show Gurmukhi** switch in the same panel hides every Gurmukhi verse, line and word
 and leaves the English.

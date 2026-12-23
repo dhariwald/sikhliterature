@@ -52,7 +52,9 @@ extra_css:
 
 extra_javascript:
   - assets/footnotes.js
+  - assets/gurmukhi.js
   - assets/reader.js
+  - assets/index.js
   - assets/audio.js
   - assets/opening-text.js
   - assets/opening.js
