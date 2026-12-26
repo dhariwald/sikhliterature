@@ -124,12 +124,16 @@
     pspace: 100,     // space between paragraphs and verses, per cent
     gap: 100,        // space between a verse's Gurmukhi and its English, per cent
     speed: 30,       // auto-scroll, pixels a second
-    layout: 'split', // split | lines   -- how a verse is laid out
+    wrap: 0,         // slideshow: a chhand averaging more words a line than this
+                     // has its Gurmukhi lines broken (0 = never)
+    layout: 'split', // split | lines | para | flow   -- how a verse is laid out
     perslide: 'verse', // verse | line  -- slideshow, line-by-line layout only
     build: false,    // slideshow, 1 verse per slide: reveal the lines one at a time
     wheel: false,    // slideshow: the mouse wheel changes slide
     before: false,   // slideshow: show the slide before, faintly, above this one
     place: true,     // the footer: section before, this section, section after
+    track: true,     // the progress bar
+    tracksize: 3,    // its thickness, px
     ahead: true,     // name the section after (off: just "Next section")
     scale: 100,      // per cent
     measure: 42,     // rem
@@ -137,7 +141,8 @@
     align: 'left',
     tint: true,      // light tint behind quotations and question blocks
     center: false,   // centre Gurbani quotations
-    theme: 'auto',   // auto | day | sepia | night
+    theme: 'auto',   // auto | day | sepia | night | custom
+    bg: '#faf6ec',   // the page colour when theme is custom
     nav: true,
     toc: true,
     para: false
@@ -161,6 +166,17 @@
     try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
   }
 
+  /* Is a page of this colour dark enough to want light text? */
+  function isDark(hex) {
+    var c = [1, 3, 5].map(function (i) {
+      var v = parseInt(hex.substr(i, 2), 16) / 255;
+      return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+    });
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2] < 0.18;
+  }
+
+  function scheme() { return S.theme === 'night' || (S.theme === 'custom' && isDark(S.bg)) ? 'slate' : 'default'; }
+
   function applyTheme() {
     var b = document.body;
     if (S.theme === 'auto') { b.removeAttribute('data-reader-tint'); return; }
@@ -168,8 +184,11 @@
       b.setAttribute('data-md-color-scheme', 'default');
       b.setAttribute('data-reader-tint', 'sepia');
     } else {
-      b.removeAttribute('data-reader-tint');
-      b.setAttribute('data-md-color-scheme', S.theme === 'night' ? 'slate' : 'default');
+      if (S.theme === 'custom') {
+        b.style.setProperty('--reader-bg', S.bg);
+        b.setAttribute('data-reader-tint', 'custom');
+      } else b.removeAttribute('data-reader-tint');
+      b.setAttribute('data-md-color-scheme', scheme());
     }
   }
 
@@ -198,17 +217,25 @@
     document.body.classList.toggle('reader-no-tint', !S.tint);
     document.body.classList.toggle('reader-center-gurbani', S.center);
     document.body.classList.toggle('rdr-layout-lines', S.layout === 'lines');
-    document.body.classList.toggle('rdr-one-line', S.layout === 'lines' && S.perslide === 'line');
+    var laid = !!document.querySelector('.rdr-verse');
+    document.body.classList.toggle('rdr-layout-para', laid && S.layout === 'para');
+    document.body.classList.toggle('rdr-layout-flow', flowing());
+    document.body.classList.toggle('rdr-one-line', S.layout === 'para' || (S.layout === 'lines' && S.perslide === 'line'));
+    document.body.classList.toggle('rdr-no-track', !S.track);
+    root.style.setProperty('--rdr-track', S.tracksize + 'px');
     ['--md-accent-fg-color', '--md-typeset-a-color'].forEach(function (v) {
       if (S.accent) document.body.style.setProperty(v, S.accent);
       else document.body.style.removeProperty(v);
     });
     applyTheme();
     document.body.classList.toggle('rdr-no-place', !S.place);
-    if (marked) { applyAkhar(g); applyMarks(); applyJoin(); textChanged(); }
+    if (marked) { applyAkhar(g); applyMarks(); applyJoin(); applyWrap(); textChanged(); }
     if (bar) paintPlace();
     if (para) fitOpening();
   }
+
+  /* Continuous: the Gurmukhi alone, run together as in a manuscript. */
+  function flowing() { return S.layout === 'flow' && !!document.querySelector('.rdr-verse'); }
 
   /* Tells notes.js to find its words again. */
   function textChanged() { document.dispatchEvent(new Event('sikhlit:text')); }
@@ -397,6 +424,11 @@
   function makeVerse(run) {
     var v = document.createElement('div');
     v.className = 'rdr-verse';
+    /* Prose: several passages, each of one long unbroken line. */
+    var words = run.gm.reduce(function (n, l) { return n + G.countWords(txt(l)); }, 0);
+    if (run.els.length > 4 && run.gm.length === run.els.length / 2 && words / run.gm.length >= 15) {
+      v.classList.add('rdr-prose');
+    }
     /* line by line: copies */
     var lines = document.createElement('div');
     lines.className = 'rdr-v-lines';
@@ -420,7 +452,7 @@
     /* measured for applyJoin() */
     v.dataset.gl = run.gm.length;
     v.dataset.el = run.en.length;
-    v.dataset.gw = run.gm.reduce(function (n, l) { return n + G.countWords(txt(l)); }, 0);
+    v.dataset.gw = words;
     v.dataset.ew = run.en.reduce(function (n, l) { return n + txt(l).trim().split(/\s+/).length; }, 0);
     return v;
   }
@@ -557,6 +589,8 @@
     unitSection = units.map(function (u) { return sectionOf(u[0]); });
   }
 
+  function isRunning(e) { return e.matches('.rdr-verse, .rdr-gm'); }
+
   function cutUnits() {
     units = [];
     var host = article();
@@ -574,13 +608,21 @@
       if (!el.textContent.trim()) continue;
       /* The "Notes" heading: its footnotes are not slides, so neither is it. */
       if (/^h[1-6]$/.test(tag) && /^notes?$/i.test(el.textContent.replace(/\W+$/, '').trim())) continue;
+      if (flowing() && buf.some(isRunning) && sections.some(function (s) { return s.el === el; })) { units.push(buf); buf = []; }
       if (el.classList.contains('rdr-verse')) {
-        if (S.layout === 'lines' && S.perslide === 'line') {
+        if (flowing()) { buf.push(el); continue; }
+        if ((S.layout === 'lines' && S.perslide === 'line') || (S.layout === 'para' && el.classList.contains('rdr-prose'))) {
           el.querySelectorAll('.rdr-pair').forEach(function (pr) { buf.push(pr); units.push(buf); buf = []; });
         } else { buf.push(el); units.push(buf); buf = []; }
         continue;
       }
       var gm = el.classList.contains('rdr-gm');
+      if (flowing()) {
+        /* One slide to a section, of all its Gurmukhi. */
+        if (gm || isLabel(el)) { buf.push(el); continue; }
+        if (tag === 'p' && el.previousElementSibling && el.previousElementSibling.classList.contains('rdr-gm')) continue;
+        if (buf.some(isRunning)) { units.push(buf); buf = []; }
+      }
       if (gm && !S.gurmukhi) continue;       /* hidden: not a slide of its own */
       buf.push(el);
       /* Headings, metre labels and Gurmukhi verses lead into the block that
@@ -781,6 +823,7 @@
       i = unitSection[at];
       var first = unitSection.indexOf(i), all = unitSection.filter(function (x) { return x === i; }).length;
       part = (at - first + 1) / all;
+      if (running()) part *= Math.min(1, (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight);
     } else {
       var line = window.innerHeight * 0.22, doc = document.documentElement;
       if (window.scrollY > 0 && window.innerHeight + window.scrollY >= doc.scrollHeight - 2) line = window.innerHeight;
@@ -880,8 +923,8 @@
 
   function paintBar() {
     count.textContent = (at + 1) + ' / ' + units.length;
-    prevBtn.disabled = at === 0 && step <= 1;
-    var end = at === units.length - 1 && step >= reveal.length;
+    prevBtn.disabled = at === 0 && step <= 1 && !(running() && window.scrollY > 0);
+    var end = at === units.length - 1 && step >= reveal.length && !(running() && window.innerHeight + window.scrollY < document.documentElement.scrollHeight - 2);
     var onward = end && document.querySelector('a.rdr-next');
     nextBtn.disabled = end && !onward;
     nextBtn.innerHTML = onward ? 'Next reading &#8594;' : '&#8594;';
@@ -901,6 +944,7 @@
       if (v) v.classList.add('rdr-unit-on');
     });
     units[at][0].classList.add('rdr-unit-first');
+    document.body.classList.toggle('rdr-running', flowing() && units[at].some(isRunning));
     showBefore();
     reveal = [];
     if (building()) {
@@ -912,7 +956,7 @@
     paintReveal();
     fitOpening();
     paintPlace();
-    window.scrollTo(0, 0);
+    window.scrollTo(0, fromEnd && running() ? document.documentElement.scrollHeight : 0);
     /* With the verse before above it, this one still has to be in view. */
     var faint = host.querySelector('.rdr-unit-prev');
     if (faint && document.documentElement.scrollHeight > window.innerHeight + 2) {
@@ -931,7 +975,18 @@
     if (v) v.classList.add('rdr-unit-prev');
   }
 
+  /* A long slide of continuous text turns a screen at a time, keeping a couple of
+     lines in view. */
+  function running() { return document.body.classList.contains('rdr-running'); }
+  function turn(by) {
+    if (!running()) return false;
+    var was = window.scrollY, page = window.innerHeight - bar.offsetHeight;
+    window.scrollTo(0, was + by * page * 0.82);
+    return Math.abs(window.scrollY - was) > 2;
+  }
+
   function forward() {
+    if (turn(1)) return;
     if (step < reveal.length) { step++; paintReveal(); return; }
     if (at < units.length - 1) { show(at + 1); return; }
     nextReading();
@@ -946,11 +1001,12 @@
   }
 
   function back() {
+    if (turn(-1)) return;
     if (step > 1) { step--; paintReveal(); return; }
     if (at > 0) show(at - 1, true);
   }
 
-  function paraAvailable() { buildUnits(); return units.length >= 3; }
+  function paraAvailable() { buildUnits(); return units.length >= (flowing() ? 1 : 3); }
 
   /* Rebuild the slides after a setting changes, staying on the same text. */
   function reslide() {
@@ -986,6 +1042,57 @@
       paintPlace();
     }
     return on;
+  }
+
+  /* The other way round, for a slideshow: where a chhand's Gurmukhi lines are
+     long, break each into even pieces, after a । or a comma if one is near. The
+     breaks are always in the page and only show on a slide (reading.css). */
+  var wrapped = 0;
+
+  function applyWrap() {
+    if (wrapped === S.wrap) return;
+    wrapped = S.wrap;
+    var host = article(), by = {};
+    host.querySelectorAll('br.rdr-wrap').forEach(function (b) { b.remove(); });
+    host.classList.toggle('rdr-wraps', !!S.wrap);
+    host.querySelectorAll('br.rdr-keep').forEach(function (b) { b.classList.remove('rdr-keep'); });
+    if (!S.wrap) return;
+    var all = [].slice.call(host.querySelectorAll('.rdr-verse:not(.rdr-prose)'));
+    all.forEach(function (v) {
+      var m = by[v.dataset.metre] = by[v.dataset.metre] || { g: 0, gl: 0 };
+      m.g += +v.dataset.gw; m.gl += +v.dataset.gl;
+    });
+    all.forEach(function (v) {
+      var avg = by[v.dataset.metre].g / by[v.dataset.metre].gl;
+      /* Two short lines set as one must not come out longer than the limit. */
+      if (avg * 2 > S.wrap) v.querySelectorAll('p.rdr-gm br.rdr-br').forEach(function (b) { b.classList.add('rdr-keep'); });
+      if (avg <= S.wrap) return;
+      v.querySelectorAll('p.rdr-gm').forEach(function (p) {
+        var lines = [[]];
+        p.querySelectorAll('.rdr-w, br').forEach(function (x) {
+          if (x.tagName === 'BR') lines.push([]); else lines[lines.length - 1].push(x);
+        });
+        lines.forEach(function (w) { breakLine(w, Math.ceil(avg / S.wrap)); });
+      });
+    });
+  }
+
+  function breakLine(words, pieces) {
+    var from = 1;
+    for (var k = 1; k < pieces; k++) {
+      var want = words.length * k / pieces, best = 0, score = 1e9;
+      for (var i = from; i < words.length; i++) {
+        var end = words[i - 1].textContent.trim().slice(-1);
+        if (words[i - 1].querySelector('.rdr-akhar')) end = words[i - 1].querySelector('.rdr-akhar').getAttribute('data-gm').slice(-1);
+        var s = Math.abs(i - want) - (/[\u0964\u0965]/.test(end) ? 1.6 : /[,;:]/.test(end) ? 1.1 : 0);
+        if (s < score) { score = s; best = i; }
+      }
+      if (!best) return;
+      var br = document.createElement('br');
+      br.className = 'rdr-wrap';
+      words[best].parentNode.insertBefore(br, words[best]);
+      from = best + 1;
+    }
   }
 
   /* --------------------------------------------------------------- places
@@ -1133,8 +1240,8 @@
     measure();
     var soon = 0;
     function onScroll() {
-      if (para || soon) return;
-      soon = requestAnimationFrame(function () { soon = 0; paintPlace(); });
+      if (soon || (para && !running())) return;
+      soon = requestAnimationFrame(function () { soon = 0; paintPlace(); if (para) paintBar(); });
     }
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
@@ -1262,34 +1369,51 @@
     }
     document.addEventListener('mousedown', function (e) { if (quick && !quick.contains(e.target)) closeQuick(); });
 
-    function accentPicker() {
+    /* A row of colour circles, and a box for any other colour. */
+    function circles(list, get, set, start) {
       var box = el('<div class="rdr-accents"></div>');
       var any = el('<input type="color" aria-label="Any other colour" title="Any other colour">');
-      function paint() {
+      box.repaint = function () {
         box.querySelectorAll('button').forEach(function (b) {
-          b.setAttribute('aria-pressed', String(b.dataset.c === S.accent));
+          b.setAttribute('aria-pressed', String(b.dataset.c === get()));
         });
-        any.value = S.accent || '#ff6e42';
-      }
-      function pick(c) { S.accent = c; apply(); save(); paint(); }
-      [['', 'Orange', '#ff6e42'], ['#d99000', 'Basanti'], ['#2f6fde', 'Blue'], ['#3f51b5', 'Indigo'],
-       ['#1f8a5b', 'Green'], ['#b3261e', 'Red'], ['#8a5a2b', 'Brown'], ['#7a7a7a', 'Grey']].forEach(function (c) {
+        any.value = get() || start();
+      };
+      list.forEach(function (c) {
         var b = el('<button type="button" title="' + c[1] + '" aria-label="' + c[1] + '"></button>');
         b.dataset.c = c[0];
         b.style.background = c[2] || c[0];
-        b.addEventListener('click', function () { pick(c[0]); });
+        b.addEventListener('click', function () { set(c[0]); box.repaint(); });
         box.appendChild(b);
       });
-      any.addEventListener('input', function () { pick(any.value); });
+      any.addEventListener('input', function () { set(any.value); box.repaint(); });
       box.appendChild(any);
-      paint();
+      box.repaint();
       return box;
     }
+    function accentPicker() {
+      return circles([['', 'Orange', '#ff6e42'], ['#d99000', 'Basanti'], ['#2f6fde', 'Blue'], ['#3f51b5', 'Indigo'],
+        ['#1f8a5b', 'Green'], ['#b3261e', 'Red'], ['#8a5a2b', 'Brown'], ['#7a7a7a', 'Grey']],
+        function () { return S.accent; }, function (c) { S.accent = c; apply(); save(); },
+        function () { return '#ff6e42'; });
+    }
+    /* Page colours, light to dark. The text turns light on a dark one. */
+    var themeSeg = seg('theme', [
+      ['auto', 'Auto'], ['day', 'Day'], ['sepia', 'Sepia'], ['night', 'Night']
+    ], function () { return S.theme; }, function (v) { S.theme = v; apply(); save(); bgBox.repaint(); });
+    var bgBox = circles([['#faf6ec', 'Cream'], ['#ecdcb9', 'Old paper'], ['#e4efe2', 'Pale green'], ['#e3ecf6', 'Pale blue'],
+      ['#f6e4e1', 'Rose'], ['#2b2b2b', 'Charcoal'], ['#14213a', 'Navy'], ['#2a1c12', 'Dark brown']],
+      function () { return S.theme === 'custom' ? S.bg : null; },
+      function (c) { S.theme = 'custom'; S.bg = c; apply(); save(); themeSeg.repaint(); },
+      function () { return S.bg; });
+    var bgRow = row('Background', '', themeSeg);
+    bgRow.appendChild(bgBox);
 
     /* Gurmukhi and English. One of the two always stays on. */
     function setGurmukhi(v) {
       S.gurmukhi = v;
       if (!v) S.english = true;
+      if (!v && flowing()) { setLayout('split'); return; }
       apply(); save();
       gmSw.sync(); enSw.sync();
       reslide();
@@ -1305,8 +1429,9 @@
     assistSw.classList.add('rdr-sub');
     assistSw.style.display = S.larivaar ? '' : 'none';
 
-    var enSw = sw('Show English', function () { return S.english; }, function (v) {
+    var enSw = sw('Show English', function () { return S.english && !flowing(); }, function (v) {
       S.english = v;
+      if (v && flowing()) { setLayout('para'); return; }
       if (!v && !S.gurmukhi) S.gurmukhi = true;
       apply(); save();
       gmSw.sync(); enSw.sync();
@@ -1314,12 +1439,28 @@
     });
 
     /* verses and quotes */
-    var layoutRow = row('Verse layout', '', seg('layout', [['split', 'Split view'], ['lines', 'Line by line']],
-      function () { return S.layout; }, function (v) {
-        S.layout = v; apply(); save();
-        paintLayout();
-        reslide();
-      }));
+    function setLayout(v) {
+      /* The page changes length: keep the same verse in view. */
+      var keep = !para && window.scrollY > 200 && hasBlocks() && window.SIKHLIT_READER.here();
+      S.layout = v;
+      if (v === 'flow') S.gurmukhi = true;
+      apply(); save();
+      paintLayout();
+      gmSw.sync(); enSw.sync();
+      reslide();
+      if (keep) window.SIKHLIT_READER.go(keep);
+    }
+    var layoutSeg = seg('layout', [['split', 'Split view'], ['lines', 'Line by line'], ['para', 'Paragraph'], ['flow', 'Continuous']],
+      function () { return S.layout; }, setLayout);
+    layoutSeg.classList.add('rdr-seg4');
+    var layoutRow = row('Verse layout', '', layoutSeg), layoutNote = el('<p class="rdr-note"></p>');
+    layoutRow.appendChild(layoutNote);
+    var SAYS = {
+      split: 'The Gurmukhi line by line, then its English.',
+      lines: 'Each Gurmukhi line with its English under it.',
+      para: 'Each verse or passage as a paragraph, then its English.',
+      flow: 'Gurmukhi only, with no breaks, as in a puratan manuscript.'
+    };
     var joinRow = slideRow('Join short lines', 'join', 0, 10, 1,
       function (v) { return v ? 'up to ' + v + ' words' : 'off'; });
     joinRow.appendChild(el('<p class="rdr-note">A chhand whose lines average this many words or fewer is set two lines to a line.</p>'));
@@ -1333,8 +1474,16 @@
       function (v) { S.build = v; save(); reslide(); });
     buildSw.classList.add('rdr-sub');
     perRow.appendChild(buildSw);
+    var gapRow = slideRow('Gurmukhi to English', 'gap', 0, 400, 10, pct);
+    var wrapRow = slideRow('Wrap long Gurmukhi lines', 'wrap', 0, 16, 1,
+      function (v) { return v ? 'over ' + v + ' words' : 'off'; });
+    wrapRow.appendChild(el('<p class="rdr-note">A chhand whose lines average more words than this has each line broken into even parts.</p>'));
     var perNote = el('<p class="rdr-note">To show or reveal one line at a time, choose Line by line under Layout.</p>');
     function paintLayout() {
+      layoutSeg.repaint();
+      layoutNote.textContent = SAYS[S.layout];
+      gapRow.style.display = S.layout === 'flow' ? 'none' : '';
+      wrapRow.style.display = S.layout === 'split' || S.layout === 'lines' ? '' : 'none';
       joinRow.style.display = S.layout === 'split' ? '' : 'none';
       perRow.style.display = S.layout === 'lines' ? '' : 'none';
       perNote.style.display = S.layout === 'lines' ? 'none' : '';
@@ -1393,9 +1542,7 @@
 
     /* The commonest settings come first, both in the tabs and in each one. */
     tab('Text', [
-      row('Background', '', seg('theme', [
-        ['auto', 'Auto'], ['day', 'Day'], ['sepia', 'Sepia'], ['night', 'Night']
-      ], function () { return S.theme; }, function (v) { S.theme = v; apply(); save(); })),
+      bgRow,
       slideRow('Text size', 'scale', 80, 300, 5, pct),
       picker('Typeface', FONTS, 'font', fontById(S.font).id),
       slideRow('Page width', 'measure', 28, 99, 1, function (v) { return v >= 99 ? 'full' : v + 'rem'; }),
@@ -1408,7 +1555,7 @@
     ] : []);
     tab('Layout', [
       hasVerses && layoutRow,
-      hasVerses && slideRow('Gurmukhi to English', 'gap', 0, 400, 10, pct),
+      hasVerses && gapRow,
       slideRow(hasVerses ? 'Between verses and paragraphs' : 'Between paragraphs', 'pspace', 0, 400, 10, pct),
       slideRow('Between lines', 'leading', 130, 260, 5, function (v) { return (v / 100).toFixed(2); }),
       hasVerses && joinRow,
@@ -1416,7 +1563,7 @@
         function () { return S.align; }, function (v) { S.align = v; apply(); save(); }))
     ]);
     tab('Slides', canShow ? [
-      hasVerses && perRow,
+      hasVerses && perRow, hasVerses && wrapRow,
       hasVerses && beforeSw, wheelSw,
       hasVerses && perNote, note
     ] : []);
@@ -1424,6 +1571,8 @@
     tab('More', [
       verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
       hasPlace && plainSw('Section names at the foot', 'place'), hasPlace && aheadSw,
+      hasPlace && plainSw('Progress bar', 'track'),
+      hasPlace && slideRow('Progress bar size', 'tracksize', 1, 16, 1, function (v) { return v + ' px'; }),
       !home && navSw, !home && tocSw,
       hasQuotes && plainSw('Transliteration in Gurbani quotes', 'translit'),
       hasQuotes && plainSw('Centre Gurbani quotes', 'center'),
@@ -1542,11 +1691,11 @@
     new MutationObserver(function () {
       if (S.theme === 'auto') return;
       var now = document.body.getAttribute('data-md-color-scheme');
-      var want = S.theme === 'night' ? 'slate' : 'default';
+      var want = scheme();
       if (now !== want) {
         S.theme = now === 'slate' ? 'night' : 'day';
         applyTheme(); save();
-        panel.querySelectorAll('.rdr-seg').forEach(function (n) { if (n.repaint) n.repaint(); });
+        panel.querySelectorAll('.rdr-seg, .rdr-accents').forEach(function (n) { if (n.repaint) n.repaint(); });
       }
     }).observe(document.body, { attributes: true, attributeFilter: ['data-md-color-scheme'] });
   }

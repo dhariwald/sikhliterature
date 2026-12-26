@@ -63,9 +63,16 @@ need it; bookmarks stay last, at the end of *Notes*. The tabs are listed near th
 
 ## Verse layout and slideshow
 
-*Verse layout*, in the **Layout** tab, shows each verse either as **Split view** (all the
-Gurmukhi lines, then all the English) or **Line by line** (a Gurmukhi line, its English,
-the next Gurmukhi line...). In a slideshow, line by line can show **one verse** or **one line**
+*Verse layout*, in the **Layout** tab, shows a reading in one of four ways:
+
+- **Split view**: all of a verse's Gurmukhi lines, then all its English.
+- **Line by line**: a Gurmukhi line, its English, the next Gurmukhi line...
+- **Paragraph**: a verse's lines run on as a paragraph, then its English. In prose (Bhagat
+  Mala) each passage has its English under it, and is a slide of its own.
+- **Continuous**: the Gurmukhi alone with no breaks, as in a manuscript. In a slideshow each
+  section is one slide, and the arrows turn it a screen at a time.
+
+In a slideshow, line by line can show **one verse** or **one line**
 on each slide (the **Slides** tab). Two sliders set the space from a verse's Gurmukhi to its
 English, and the space between verses and paragraphs.
 
@@ -84,6 +91,10 @@ End each verse with its number, `॥੩॥` and/or `(3)`. Lines are matched one 
 one English line; a Gurmukhi line holding two padas is halved at its middle `॥` or `।` when
 that makes the counts match. A verse whose line counts can't be matched simply shows as
 written in both layouts.
+
+**Wrap long Gurmukhi lines** (the **Slides** tab) does the opposite of the next one: in a
+slideshow, a chhand averaging more words a line than the slider says has its lines broken into
+even parts, after a danda or comma where one is near.
 
 **Join short lines** (Split view): write every line of a verse on its own line, always. Where
 a chhand's Gurmukhi lines average 6 words or fewer over the page, the site sets them two to a

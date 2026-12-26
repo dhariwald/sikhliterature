@@ -43,7 +43,8 @@ window.SIKHLIT_NOTES = (function () {
   /* Every character a block shows, in order: { c, n, node, a, b, box }. Line by
      line, the Gurmukhi is taken first and then the English, as in split view. */
   function chars(block) {
-    var lines = document.body.classList.contains('rdr-layout-lines');
+    var on = document.body.classList;
+    var lines = on.contains('rdr-layout-lines') || (on.contains('rdr-layout-para') && block.classList.contains('rdr-prose'));
     var hosts = [block];
     if (block.classList.contains('rdr-verse')) {
       hosts = lines ? [].concat([].slice.call(block.querySelectorAll('.rdr-v-lines .rdr-pg')),

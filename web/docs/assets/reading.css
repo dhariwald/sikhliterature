@@ -75,6 +75,28 @@ body[data-reader-tint="sepia"] {
   background-color: #f4ecd8;
 }
 
+/* A page colour of the reader's own: the shades between it and the text are mixed
+   from the two. reader.js picks the light or the dark scheme to go under it. */
+body[data-reader-tint="custom"] {
+  --reader-ink: #212121;
+  --md-default-bg-color:           var(--reader-bg);
+  --md-default-bg-color--light:    color-mix(in srgb, var(--reader-bg) 96%, var(--reader-ink));
+  --md-default-bg-color--lighter:  color-mix(in srgb, var(--reader-bg) 92%, var(--reader-ink));
+  --md-default-bg-color--lightest: color-mix(in srgb, var(--reader-bg) 87%, var(--reader-ink));
+  --md-default-fg-color:           var(--reader-ink);
+  --md-default-fg-color--light:    color-mix(in srgb, var(--reader-ink) 72%, var(--reader-bg));
+  --md-default-fg-color--lighter:  color-mix(in srgb, var(--reader-ink) 45%, var(--reader-bg));
+  --md-default-fg-color--lightest: color-mix(in srgb, var(--reader-ink) 16%, var(--reader-bg));
+  --md-footer-bg-color:            var(--reader-bg);
+  --md-footer-bg-color--dark:      var(--reader-bg);
+  --reader-tint: color-mix(in srgb, var(--reader-ink) 7%, transparent);
+  background-color: var(--reader-bg);
+}
+body[data-reader-tint="custom"][data-md-color-scheme="slate"] { --reader-ink: #e8e6e1; }
+body[data-reader-tint="custom"] .md-main,
+body[data-reader-tint="custom"] .md-container { background-color: var(--reader-bg); }
+.rdr-row .rdr-seg + .rdr-accents { margin-top: .6rem; }
+
 /* ---------------------------------------------------------------------------
    2. Chrome that should disappear into the page
    --------------------------------------------------------------------------- */
@@ -356,6 +378,8 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
 .rdr-label span:last-child { font-weight: 400; letter-spacing: 0; text-transform: none; }
 
 .rdr-seg { display: flex; gap: .3rem; }
+.rdr-seg4 { flex-wrap: wrap; }
+.rdr-seg4 button { flex: 1 1 40%; }
 .rdr-seg button {
   flex: 1;
   padding: .42rem .2rem;
@@ -600,7 +624,7 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
 /* The bar at the foot of the screen. In slideshow mode it holds the buttons and
    the section names; in ordinary scrolling, the names alone in a thin strip.
    reader.js keeps --rdr-bar-h equal to its height. */
-:root { --rdr-bar-h: 0px; }
+:root { --rdr-bar-h: 0px; --rdr-track: 3px; }
 .rdr-bar {
   position: fixed;
   left: 0;
@@ -610,7 +634,7 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  padding: .35rem 1rem calc(.35rem + env(safe-area-inset-bottom));
+  padding: calc(.27rem + var(--rdr-track) / 2) 1rem calc(.35rem + env(safe-area-inset-bottom));
   background: var(--md-default-bg-color);
   border-top: 1px solid var(--md-default-fg-color--lightest);
   font-family: var(--md-text-font-family, system-ui, sans-serif);
@@ -646,9 +670,12 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
 body:not(.rdr-para) .rdr-ctl,
 body:not(.rdr-para) .rdr-exit,
 body.rdr-no-place .rdr-place,
-body.rdr-no-place:not(.rdr-para) .rdr-bar { display: none; }
+body.rdr-no-track .rdr-track,
+body.rdr-no-place.rdr-no-track:not(.rdr-para) .rdr-bar { display: none; }
+/* The line by itself, with no names under it. */
+body.rdr-no-place:not(.rdr-para) .rdr-bar { padding: 0 0 env(safe-area-inset-bottom); height: calc(var(--rdr-track) / 2); border-top: 0; }
 
-body.rdr-para .rdr-bar { padding-top: .7rem; padding-bottom: calc(.7rem + env(safe-area-inset-bottom)); }
+body.rdr-para .rdr-bar { padding-top: calc(.62rem + var(--rdr-track) / 2); padding-bottom: calc(.7rem + env(safe-area-inset-bottom)); }
 @media screen and (min-width: 60em) {
   body.rdr-para .rdr-bar { grid-template-columns: 13rem minmax(0, 1fr) 13rem; }
   body.rdr-para .rdr-exit { grid-column: 3; }
@@ -702,17 +729,17 @@ body.rdr-para .rdr-place { font-size: clamp(.72rem, 1.25vw, 1.1rem); }
   position: absolute;
   left: 0;
   right: 0;
-  top: -.35rem;
-  height: .7rem;
+  top: calc(var(--rdr-track) / -2 - .28rem);
+  height: calc(var(--rdr-track) + .56rem);
   display: flex;
   align-items: center;
   gap: 3px;
   cursor: pointer;
 }
-.rdr-track i { flex: 1 1 0; min-width: 2px; height: 3px; background: var(--md-default-fg-color--lightest); transition: height .12s ease; }
+.rdr-track i { flex: 1 1 0; min-width: 2px; height: var(--rdr-track); background: var(--md-default-fg-color--lightest); transition: height .12s ease; }
 .rdr-track b { display: block; width: 0; height: 100%; background: var(--md-accent-fg-color); }
 body.rdr-para .rdr-track b { transition: width .22s ease; }
-.rdr-track:hover i { height: 7px; }
+.rdr-track:hover i { height: calc(var(--rdr-track) + 4px); }
 .rdr-tip {
   position: absolute;
   bottom: calc(100% + .6rem);
@@ -764,7 +791,7 @@ body.rdr-para .rdr-track b { transition: width .22s ease; }
 /* The slide before, kept faintly above this one. */
 body.rdr-para .md-typeset.md-content__inner > .rdr-unit-prev { display: block; opacity: .38; margin-bottom: 1.6em; }
 body.rdr-para.rdr-one-line .md-typeset .rdr-pair.rdr-unit-prev { display: block; opacity: .38; margin: 0 0 1em; }
-body.rdr-para.rdr-one-line .md-typeset.md-content__inner > .rdr-unit-prev { opacity: 1; margin-bottom: 0; }
+body.rdr-para.rdr-one-line .md-typeset.md-content__inner > .rdr-unit-prev:has(.rdr-unit-prev) { opacity: 1; margin-bottom: 0; }
 
 /* What floats, or ends the page, stays clear of the bar. */
 .md-footer { padding-bottom: var(--rdr-bar-h); }
@@ -839,6 +866,33 @@ body.rdr-layout-lines .md-typeset .rdr-v-split { display: none; }
 .md-typeset .rdr-v-split > p.rdr-gm { margin-bottom: 0; }
 .md-typeset .rdr-v-split > p.rdr-gm + p:not(.rdr-gm) { margin-top: calc(1em * var(--reader-gap)); }
 
+/* Paragraph: a verse's lines run on. Prose keeps each passage with its English. */
+body.rdr-layout-para .md-typeset .rdr-v-split br.rdr-br { display: none; }
+body.rdr-layout-para .md-typeset .rdr-prose .rdr-v-split { display: none; }
+body.rdr-layout-para .md-typeset .rdr-prose .rdr-v-lines { display: block; }
+body.rdr-layout-para .md-typeset .rdr-pair > .rdr-pg { font-weight: inherit; }
+body.rdr-layout-para .md-typeset .rdr-pair > .rdr-pe { margin-top: calc(1em * var(--reader-gap)); }
+
+/* Continuous: every Gurmukhi verse runs on from the last, with the metre's name
+   in its place among them, and the English put away. */
+body.rdr-layout-flow .md-typeset .rdr-verse,
+body.rdr-layout-flow .md-typeset .rdr-v-split,
+body.rdr-layout-flow .md-typeset .rdr-verse p.rdr-gm,
+body.rdr-layout-flow .md-typeset.md-content__inner > p.rdr-gm,
+body.rdr-layout-flow .md-typeset.md-content__inner > p.rdr-metre { display: inline; }
+body.rdr-layout-flow .md-typeset .rdr-verse p:not(.rdr-gm),
+body.rdr-layout-flow .md-typeset .rdr-verse .rdr-v-lines,
+body.rdr-layout-flow .md-typeset .rdr-verse br,
+body.rdr-layout-flow .md-typeset.md-content__inner > p.rdr-gm br,
+body.rdr-layout-flow .md-typeset.md-content__inner > p.rdr-gm + p:not(.rdr-gm, .rdr-metre),
+body.rdr-layout-flow .md-typeset .rdr-metre > em:not(:has(.rdr-gmw)) { display: none; }
+body.rdr-layout-flow .md-typeset .rdr-metre { font-weight: 600; }
+body.rdr-para.rdr-running .md-typeset.md-content__inner { display: block; }
+body.rdr-para.rdr-running .md-typeset.md-content__inner::before,
+body.rdr-para.rdr-running .md-typeset.md-content__inner::after { content: none; }
+body.rdr-para.rdr-running .md-typeset.md-content__inner > :is(.rdr-verse, .rdr-gm, .rdr-metre).rdr-unit-on { display: inline; animation: none; }
+body.rdr-para.rdr-layout-flow .md-typeset.md-content__inner > :is(.rdr-verse, .rdr-gm, .rdr-metre):not(.rdr-unit-on) { display: none; }
+
 /* Slideshow, reveal lines one at a time: lines not yet shown keep their
    place, so the verse does not jump as each one appears. */
 .md-typeset .rdr-pair { transition: opacity .3s ease; }
@@ -878,6 +932,11 @@ body.reader-assist .rdr-w2 { color: var(--md-accent-fg-color); }
 
 /* Split view: short lines set two to a line (applyJoin in reader.js). */
 .md-typeset br.rdr-join { display: none; }
+
+/* Wrap long lines: only on a slide. */
+.md-typeset br.rdr-wrap { display: none; }
+body.rdr-para:not(.rdr-layout-para, .rdr-layout-flow) .md-typeset br.rdr-wrap { display: inline; }
+body.rdr-para .md-typeset br.rdr-join.rdr-keep { display: inline; }
 
 /* English and transliteration switches. */
 body.reader-no-en .md-typeset .rdr-verse .rdr-v-split > p:not(.rdr-gm),
