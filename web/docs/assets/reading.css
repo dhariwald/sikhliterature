@@ -915,7 +915,6 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
 .md-typeset .idx-parts p { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .md-typeset .idx-jump { margin: 0 0 1.6rem; }
 .md-typeset .idx-jump > span { margin-right: .3rem; color: var(--md-default-fg-color--light); }
-@media screen and (max-width: 30em) { .md-typeset .idx-jump > span { flex: 0 0 100%; } }
 .md-typeset .idx-jump a,
 .md-typeset .idx-parts a {
   display: inline-block;
@@ -923,6 +922,12 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
   border: 1px solid var(--md-default-fg-color--lighter);
   border-radius: 6px;
   line-height: 1.35;
+}
+/* On a phone the three grades stay on one line. */
+@media screen and (max-width: 30em) {
+  .md-typeset .idx-jump { gap: .4rem; }
+  .md-typeset .idx-jump > span { flex: 0 0 100%; }
+  .md-typeset .idx-jump a { padding: .5rem .55rem; font-size: .88em; }
 }
 .md-typeset .idx-home .idx-parts p { margin-top: .6em; }
 .md-typeset .idx-parts a { font-size: .88em; color: var(--md-default-fg-color); }
