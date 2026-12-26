@@ -92,7 +92,9 @@ that font's bold. Nothing else to edit.
 Unicode Gurmukhi fonts and older fonts in the **Gurbani Akhar** layout (Riyasti, Puratan
 Hathlikhat) both work. The build looks inside a `.ttf` or `.otf` to see which kind it is, and
 the page's text is put into the older layout while such a font is chosen. A Gurbani Akhar font
-has to be uploaded as `.ttf` or `.otf`; `.woff` and `.woff2` are taken to be Unicode.
+has to be uploaded as `.ttf` or `.otf`; `.woff` and `.woff2` are taken to be Unicode. A
+`.woff2` with the same name can go beside it: it is smaller, so it is the one sent to readers.
+`.eot` and `.svg` fonts are for very old browsers and are not used.
 
 The **Show Gurmukhi** switch in the same panel hides every Gurmukhi verse, line and word
 and leaves the English.

@@ -6,7 +6,8 @@
       that layout, and showAkhar() swaps it in on the page while such a font is
       chosen. The page's own text comes back when another font is picked.
    2. markWords() wraps each word of a verse, so larivaar can close the gaps
-      and larivaar assist can colour every other word. */
+      and larivaar assist can colour every other word. It wraps modern
+      punctuation too, which larivaar leaves out. */
 window.SIKHLIT_GURMUKHI = (function () {
   'use strict';
 
@@ -73,6 +74,28 @@ window.SIKHLIT_GURMUKHI = (function () {
 
   var LETTER = /[\u0A05-\u0A39\u0A59-\u0A5E\u0A72-\u0A74]/;
 
+  /* Commas, quotation marks and the rest, which editors added. The dandis (। ॥)
+     are the text's own and stay; so does a row of dots, which marks a gap in it. */
+  var DOTS = '\\.{3,}|\u2026';
+  var PUNCT = new RegExp('(' + DOTS + ')|[!-/:-@[-`{-~\u00a1-\u00bf\u2010-\u2027\u2030-\u205e]+', 'g');
+
+  function addText(host, t) {
+    var last = 0, m;
+    PUNCT.lastIndex = 0;
+    while ((m = PUNCT.exec(t))) {
+      if (m[1]) continue;
+      if (m.index > last) host.appendChild(document.createTextNode(t.slice(last, m.index)));
+      var s = document.createElement('span');
+      s.className = 'rdr-pn';
+      s.textContent = m[0];
+      host.appendChild(s);
+      last = m.index + m[0].length;
+    }
+    if (last < t.length) host.appendChild(document.createTextNode(t.slice(last)));
+  }
+
+  function bare(t) { return t.replace(PUNCT, function (m, dots) { return dots || ''; }); }
+
   /* Wrap the words of one verse paragraph or line. A space is closed up in
      larivaar only when it stands between two words: the gap after । or ॥ and
      around verse numbers stays. */
@@ -91,16 +114,21 @@ window.SIKHLIT_GURMUKHI = (function () {
           f.appendChild(document.createElement('wbr'));
           return;
         }
+        var core = bare(t);
+        if (!core) {                    /* "!" on its own: no word, and no break between words */
+          addText(f, t);
+          return;
+        }
         if (!LETTER.test(t)) {
           if (gap) gap.className = '';
-          f.appendChild(document.createTextNode(t));
+          addText(f, t);
           ended = true;
         } else {
           var w = document.createElement('span');
           w.className = 'rdr-w' + (n++ % 2 ? ' rdr-w2' : '');
-          w.textContent = t;
+          addText(w, t);
           f.appendChild(w);
-          ended = /[\u0964\u0965]$/.test(t);
+          ended = /[\u0964\u0965]$/.test(core);
         }
         gap = null;
       });

@@ -28,6 +28,14 @@
    1. Colour schemes
    --------------------------------------------------------------------------- */
 
+/* Text colours are solid, not see-through. Gurmukhi letters overlap along the
+   top line, most of all in Riyasti, and see-through ink shows each overlap as a
+   darker patch. */
+[data-md-color-scheme="default"] {
+  --md-default-fg-color:        #212121;
+  --md-default-fg-color--light: #6b6b6b;
+}
+
 /* Night: a true black page, not slate grey. */
 [data-md-color-scheme="slate"] {
   --md-hue: 0;
@@ -35,8 +43,8 @@
   --md-default-bg-color--light:    #0d0d0d;
   --md-default-bg-color--lighter:  #1a1a1a;
   --md-default-bg-color--lightest: #262626;
-  --md-default-fg-color:           hsla(0, 0%, 100%, 0.88);
-  --md-default-fg-color--light:    hsla(0, 0%, 100%, 0.60);
+  --md-default-fg-color:           #e0e0e0;
+  --md-default-fg-color--light:    #999999;
   --md-default-fg-color--lighter:  hsla(0, 0%, 100%, 0.30);
   --md-default-fg-color--lightest: hsla(0, 0%, 100%, 0.12);
   --md-code-bg-color:              #101010;
@@ -689,11 +697,22 @@ body.rdr-para.rdr-one-line .md-typeset .rdr-pair.rdr-unit-on { display: block; m
 .md-typeset p.rdr-gm,
 .md-typeset .rdr-gml { font-size: calc(1em * var(--reader-gm-scale)); }
 
+/* A Gurmukhi font that comes in one weight, like Riyasti, is shown in that weight
+   everywhere. Left alone, the browser smears it to make a false bold. */
+.md-typeset p.rdr-gm,
+.md-typeset .rdr-gml,
+.md-typeset .rdr-gmw,
+.md-typeset .rdr-akhar { font-synthesis: none; }
+
 /* Text set in a Gurbani Akhar font (gurmukhi.js). */
 .md-typeset .rdr-akhar { font-family: var(--reader-akhar), "Noto Serif Gurmukhi", serif; font-style: normal; letter-spacing: 0; }
 
+/* Headings and strong words a little heavier than the verse, by an even outline. */
+.md-typeset :is(h1, h2, h3, h4, strong) .rdr-akhar { -webkit-text-stroke: var(--reader-akhar-heavy, 0) currentcolor; }
+
 /* Larivaar, and larivaar assist. */
-body.reader-larivaar .rdr-sp { display: none; }
+body.reader-larivaar .rdr-sp,
+body.reader-larivaar .rdr-pn { display: none; }
 body.reader-assist .rdr-w2 { color: var(--md-accent-fg-color); }
 
 /* Split view: short lines set two to a line (applyJoin in reader.js). */

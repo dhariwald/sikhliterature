@@ -217,6 +217,8 @@
     document.fonts.load('20px "' + want + '"').then(function (got) {
       if (akhar !== want || !got.length) return;
       root.style.setProperty('--reader-akhar', '"' + want + '"');
+      var bold = (g.faces || []).some(function (x) { return x.weight >= 600; });
+      root.style.setProperty('--reader-akhar-heavy', bold ? '0' : '.02em');
       G.showAkhar(host);
     }, function () { akhar = null; });
   }

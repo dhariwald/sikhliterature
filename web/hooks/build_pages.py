@@ -146,10 +146,15 @@ def _font_list(docs_dir):
     fams = {}
     if not os.path.isdir(folder):
         return []
+    kinds = {}                      # the same font in more than one format
     for name in sorted(os.listdir(folder)):
         stem, ext = os.path.splitext(name)
-        if ext.lower() not in FONT_EXTS:
-            continue
+        if ext.lower() in FONT_EXTS:
+            kinds.setdefault(stem, {})[ext.lower()] = name
+    for stem, found in kinds.items():
+        # Send the smallest file; look inside the .ttf or .otf to see which layout it has.
+        name = next(found[e] for e in FONT_EXTS if e in found)
+        look = found.get('.ttf') or found.get('.otf') or name
         low = stem.lower()
         weight = 700 if 'bold' in low else 400
         style = 'italic' if 'italic' in low else 'normal'
@@ -159,7 +164,7 @@ def _font_list(docs_dir):
         fam = ' '.join(w[:1].upper() + w[1:] for w in fam.split())
         entry = fams.setdefault(fam, {'id': 'local-' + re.sub(r'[^a-z0-9]+', '-', fam.lower()).strip('-'),
                                       'name': fam, 'family': fam, 'faces': [],
-                                      'ascii': not _has_gurmukhi(os.path.join(folder, name))})
+                                      'ascii': not _has_gurmukhi(os.path.join(folder, look))})
         entry['faces'].append({'url': 'fonts/' + name, 'weight': weight, 'style': style})
     return list(fams.values())
 
