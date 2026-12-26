@@ -862,12 +862,14 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
 /* Gurmukhi title first, the English under it. */
 .md-typeset .idx-gm { font-family: "Noto Serif Gurmukhi", serif; }
 .md-typeset h1 .idx-gm,
-.md-typeset h2 .idx-gm { display: block; font-weight: 600; line-height: 1.5; }
+.md-typeset h2 .idx-gm,
+.md-typeset h3 .idx-gm { display: block; font-weight: 600; line-height: 1.5; }
 /* The author, or the granth a division belongs to, sits close under the title. */
 .md-typeset h1:has(.idx-en) { margin-bottom: .5rem; }
 .md-typeset h1:has(.idx-en) + p { margin-top: 0; }
 .md-typeset h1 .idx-en { font-size: .72em; font-weight: 500; }
-.md-typeset .idx h2 .idx-gm + .idx-en { font-size: .8em; }
+.md-typeset .idx h2 .idx-gm + .idx-en,
+.md-typeset .idx h3 .idx-gm + .idx-en { font-size: .8em; }
 .md-typeset .idx-done { font-size: .88em; color: var(--md-default-fg-color--light); }
 
 .idx-tools {
@@ -900,7 +902,44 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
 
 .md-typeset .idx { font-size: calc(1em * var(--idx-zoom, 1)); line-height: 1.5; }
 .md-typeset .idx h2 { font-size: 1.35em; }
-.md-typeset .idx-home h2 { margin: 0; }
+.md-typeset .idx-home h3 { margin: 0; font-size: 1.35em; font-weight: 500; line-height: 1.35; }
+/* "All books", "Grade 10"...: the headings the books sit under. */
+.md-typeset .idx-home .idx-band { margin: 2.2em 0 0; font-size: 1.7em; font-weight: 600; }
+.md-typeset .idx-home .idx-band:first-child { margin-top: 0; }
+.idx-cards .md-typeset .idx-home .idx-band { grid-column: 1 / -1; margin-top: 1em; }
+.idx-cards .md-typeset .idx-home .idx-band:first-child { margin-top: 0; }
+
+/* Straight to a grade, from the top of the main page; and in a grade, the parts
+   of a book that the grade reads. */
+.md-typeset .idx-jump,
+.md-typeset .idx-parts p { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.md-typeset .idx-jump { margin: 0 0 1.6rem; }
+.md-typeset .idx-jump > span { margin-right: .3rem; color: var(--md-default-fg-color--light); }
+@media screen and (max-width: 30em) { .md-typeset .idx-jump > span { flex: 0 0 100%; } }
+.md-typeset .idx-jump a,
+.md-typeset .idx-parts a {
+  display: inline-block;
+  padding: .45rem .8rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 6px;
+  line-height: 1.35;
+}
+.md-typeset .idx-home .idx-parts p { margin-top: .6em; }
+.md-typeset .idx-parts a { font-size: .88em; color: var(--md-default-fg-color); }
+.md-typeset .idx-jump a:hover,
+.md-typeset .idx-parts a:hover { border-color: var(--md-accent-fg-color); color: var(--md-accent-fg-color); }
+
+/* The main page opens with both sidebars closed, whatever the reader chose for
+   the readings; the sidebar button opens them for that visit (index.js). On a
+   phone the left one is the menu drawer and is left alone. */
+@media screen and (min-width: 76.25em) {
+  body:has(.idx-home) .md-sidebar--primary { display: none; }
+  body.idx-side:has(.idx-home) .md-sidebar--primary { display: block; }
+}
+@media screen and (min-width: 60em) {
+  body:has(.idx-home) .md-sidebar--secondary { display: none; }
+  body.idx-side:has(.idx-home) .md-sidebar--secondary { display: block; }
+}
 .md-typeset .idx-home p { margin: .2em 0 0; color: var(--md-default-fg-color--light); }
 .md-typeset .idx-home .idx-item { padding: .9em 0; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
 .md-typeset .idx-empty { opacity: .55; }
@@ -930,8 +969,9 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
 .idx-cards .md-typeset .idx-text .idx-head { display: block; margin-top: .2em; }
 .idx-cards .md-typeset .idx-text .idx-head::before { content: none; }
 /* The whole card is the link. */
-.idx-cards .md-typeset .idx-item h2 > a:not(.headerlink)::after,
+.idx-cards .md-typeset .idx-item h3 > a:not(.headerlink)::after,
 .idx-cards .md-typeset .idx-text li > a::after { content: ""; position: absolute; inset: 0; }
+.idx-cards .md-typeset .idx-parts a { position: relative; z-index: 1; }
 
 @media print { .idx-tools { display: none; } }
 

@@ -12,6 +12,33 @@
 #   leave it out for a book written in English. `short:` on a text is the name
 #   used in the sidebar when the full title is long.
 #   `guru:` on a division is optional; it shows under that division's title.
+#
+# `grades` below makes the class sections on the main page, under the list of all
+# the books. A text can be in more than one grade. `parts:` keeps a grade to some
+# divisions of a text; leave it out for the whole text. Nothing shows until a
+# reading in it is posted.
+
+grades:
+
+  - title: Grade 10
+    books:
+      - {text: suraj-prakash, parts: [ras-2, ras-3, ras-4, ras-5, ras-6, ras-7, ras-8]}
+      - {text: bhagat-mala}
+      - {text: twarikh-guru-khalsa}
+      - {text: life-and-work-of-guru-arjan}
+
+  - title: Grade 11
+    books:
+      - {text: dasam-granth}
+      - {text: suraj-prakash, parts: [rut-1, rut-2, rut-3, rut-4, rut-5, rut-6, ayan-1, ayan-2]}
+      - {text: the-sikh-religion}
+
+  - title: Grade 12
+    books:
+      - {text: panth-prakash}
+      - {text: banda-singh-bahadur}
+      - {text: short-history-of-the-sikhs}
+      - {text: shaheed-bilas}
 
 texts:
 

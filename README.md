@@ -107,6 +107,14 @@ Everything the site knows about is in **`web/contents.yml`**. Nothing else lists
 
 Commit the change and the pages, indexes and navigation all follow.
 
+## The grades on the main page
+
+The main page lists every book, then the books again under Grade 10, 11 and 12. Those
+sections come from `grades:` at the top of `web/contents.yml`. To move a book, cut its line
+and paste it under another grade; a book can be in more than one. `parts:` keeps a grade to
+some of a book's divisions (Grade 10 has the Ras of Suraj Prakash, Grade 11 the Rut and Ayan).
+A part appears by itself once a reading in it is posted.
+
 ## How it works
 
 `web/hooks/build_pages.py` reads `contents.yml` at build time and generates a page for

@@ -48,4 +48,21 @@
   });
 
   paint();
+
+  /* The main page always opens with its sidebars closed (reading.css). There the
+     sidebar button opens them for this visit only, and leaves alone what the
+     reader has chosen for the readings. */
+  if (document.querySelector('.idx-home')) {
+    var mark = function () {        // reader.js makes the button, maybe after this runs
+      var b = document.querySelector('.rdr-navbtn');
+      if (b) b.setAttribute('aria-pressed', String(!document.body.classList.contains('idx-side')));
+    };
+    window.addEventListener('load', mark);
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.rdr-navbtn')) return;
+      e.stopPropagation();
+      document.body.classList.toggle('idx-side');
+      mark();
+    }, true);
+  }
 })();

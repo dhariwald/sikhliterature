@@ -1042,7 +1042,7 @@
     });
     var speedRow = slideRow('Auto-scroll speed', 'speed', 5, 150, 5, function (v) { return String(v); });
     speedRow.appendChild(el('<p class="rdr-note">A click, a key or the mouse wheel stops it.</p>'));
-    group('Screen', [navSw, tocSw, scrollSw, speedRow]);
+    group('Screen', document.querySelector('.idx-home') ? [scrollSw, speedRow] : [navSw, tocSw, scrollSw, speedRow]);
 
     /* Moves the page down at a steady pace until the reader does anything. */
     var scrolling = 0;

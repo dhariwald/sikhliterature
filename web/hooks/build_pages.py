@@ -18,9 +18,36 @@ from mkdocs.structure.files import File
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def _load():
+def _contents():
     with open(os.path.join(_ROOT, 'contents.yml'), encoding='utf8') as fh:
-        return yaml.safe_load(fh)['texts']
+        return yaml.safe_load(fh)
+
+
+def _load():
+    return _contents()['texts']
+
+
+def _grades(texts):
+    '''[(title, [(text, its divisions for this grade, whole text?)])] from `grades:`.
+    A name that matches nothing stops the build, so a typo can't quietly drop
+    a book from a class.'''
+    by_slug = {t['slug']: t for t in texts}
+    out = []
+    for grade in _contents().get('grades') or []:
+        books = []
+        for book in grade['books']:
+            text = by_slug.get(book['text'])
+            if text is None:
+                raise ValueError('contents.yml, ' + grade['title'] + ': no text called ' + book['text'])
+            parts = book.get('parts')
+            unknown = set(parts or []) - {d['slug'] for d in text['divisions']}
+            if unknown:
+                raise ValueError('contents.yml, ' + grade['title'] + ': ' + book['text'] +
+                                 ' has no ' + ', '.join(sorted(unknown)))
+            divs = [d for d in text['divisions'] if not parts or d['slug'] in parts]
+            books.append((text, divs, len(divs) == len(text['divisions'])))
+        out.append((grade['title'], books))
+    return out
 
 
 def _unit(text, div):
@@ -244,18 +271,43 @@ def on_files(files, config):
         '})();\n')))
 
     # ---- home ------------------------------------------------------------
-    # index.js puts the card / list switch and the zoom above these.
-    home = ['# Sikh Literature', '', '<div class="idx idx-home" markdown="1">', '']
+    # Every book first, for any reader, then the same books by grade.
+    # index.js puts the card / list switch and the zoom above these, and keeps
+    # the sidebars closed until the button at the bottom right is pressed.
+    grades = []
+    for title, books in _grades(texts):
+        books = [(t, [d for d in divs if numbers(t, d)], whole) for t, divs, whole in books]
+        books = [b for b in books if b[1]]
+        if books:
+            grades.append((title, 'grade-' + re.sub(r'[^a-z0-9]+', '-', title.lower().replace('grade', '')).strip('-'), books))
+
+    home = ['# Sikh Literature', '']
+    if grades:
+        home += ['<nav class="idx-jump" aria-label="Readings by grade"><span>For class</span>' +
+                 ''.join('<a href="#' + at + '">' + _html.escape(title) + '</a>' for title, at, _ in grades) + '</nav>', '']
+    home += ['<div class="idx idx-home" markdown="1">', '', '## All books {#all-books .idx-band}', '']
     for text in texts:
         live = sum(len(numbers(text, d)) for d in text['divisions'])
         if live:
             home += ['<div class="idx-item" markdown="1">', '',
-                     '## [' + _titled(text) + '](' + text['slug'] + '/index.md)', '']
+                     '### [' + _titled(text) + '](' + text['slug'] + '/index.md)', '']
         else:
-            home += ['<div class="idx-item idx-empty" markdown="1">', '', '## ' + _titled(text), '']
+            home += ['<div class="idx-item idx-empty" markdown="1">', '', '### ' + _titled(text), '']
         if text.get('subtitle'):
             home += [text['subtitle'], '']
         home += ['<span class="idx-done">' + _posted(live, _total(text)) + '</span>', '', '</div>', '']
+
+    for title, at, books in grades:
+        home += ['## ' + title + ' {#' + at + ' .idx-band}', '']
+        for text, divs, whole in books:
+            # A grade that reads only part of a text goes straight to that part.
+            to = text['slug'] + '/index.md' + ('' if whole else '#' + divs[0]['slug'])
+            home += ['<div class="idx-item" markdown="1">', '', '### [' + _titled(text) + '](' + to + ')', '']
+            if len(divs) > 1 or not whole:
+                home += ['<div class="idx-parts" markdown="1">', '',
+                         ' '.join('[' + _titled(d) + '](' + text['slug'] + '/' + d['slug'] + '/index.md)' for d in divs),
+                         '', '</div>', '']
+            home += ['</div>', '']
     home.append('</div>')
     generate('index.md', home)
 
@@ -277,7 +329,7 @@ def on_files(files, config):
 
             span = _posted(len(live), div['to'] - div['from'] + 1)
             guru = _guru(text, div)
-            index += ['## ' + _titled(div) + guru, '', '<span class="idx-done">' + span + '</span>', '']
+            index += ['## ' + _titled(div) + guru + ' {#' + div['slug'] + '}', '', '<span class="idx-done">' + span + '</span>', '']
             division = ['# ' + _titled(div) + guru, '',
                         '[' + _html.escape(text['title']) + '](../index.md)', '',
                         '<span class="idx-done">' + span + '</span>', '',
