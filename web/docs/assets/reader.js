@@ -127,6 +127,9 @@
     perslide: 'verse', // verse | line  -- slideshow, line-by-line layout only
     build: false,    // slideshow, 1 verse per slide: reveal the lines one at a time
     wheel: false,    // slideshow: the mouse wheel changes slide
+    before: false,   // slideshow: show the slide before, faintly, above this one
+    place: true,     // the footer: section before, this section, section after
+    ahead: true,     // name the section after (off: just "Next section")
     scale: 100,      // per cent
     measure: 42,     // rem
     leading: 185,    // hundredths
@@ -197,7 +200,9 @@
       else document.body.style.removeProperty(v);
     });
     applyTheme();
+    document.body.classList.toggle('rdr-no-place', !S.place);
     if (marked) { applyAkhar(g); applyMarks(); applyJoin(); }
+    if (bar) paintPlace();
     if (para) fitOpening();
   }
 
@@ -223,6 +228,8 @@
     }, function () { akhar = null; });
   }
 
+  function bare(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC'); }
+
   /* sākhī / sakhi */
   function applyMarks() {
     if (plain === !S.marks) return;
@@ -231,7 +238,7 @@
       romanised = G.textNodes(article(), /[\u00C0-\u024F\u1E00-\u1EFF]/).filter(function (n) {
         return !n.parentNode.closest('.rdr-akhar');
       }).map(function (n) {
-        return { n: n, full: n.nodeValue, bare: n.nodeValue.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC') };
+        return { n: n, full: n.nodeValue, bare: bare(n.nodeValue) };
       });
     }
     romanised.forEach(function (x) { x.n.nodeValue = plain ? x.bare : x.full; });
@@ -263,7 +270,8 @@
   /* ------------------------------------------------------------ slideshow */
 
   var units = [], at = 0, para = false;
-  var bar, count, prevBtn, nextBtn, progress;
+  var unitSection = [];                      /* which section each slide is in */
+  var bar, count, prevBtn, nextBtn;
 
   function article() { return document.querySelector('article.md-content__inner'); }
 
@@ -537,6 +545,11 @@
 
 
   function buildUnits() {
+    cutUnits();
+    unitSection = units.map(function (u) { return sectionOf(u[0]); });
+  }
+
+  function cutUnits() {
     units = [];
     var host = article();
     if (!host) return;
@@ -639,6 +652,213 @@
     return !/[A-Za-z0-9]/.test(rest) && el.textContent.trim().length < 40;
   }
 
+  /* --------------------------------------------------------------- sections
+     Where the reader is in the reading. The bar at the foot of the screen
+     names the section being read, with the one before it on its left and the
+     one after on its right, under a progress line cut into the same sections.
+     It is there in slideshow mode and in ordinary scrolling.
+
+     The names come from "The story" in the question block:
+         - **38–58** Through the thickets
+     A chapter without that list is one section, called by its own title. Any
+     heading further down the page (Discussion, or the headings of a prose
+     chapter) begins a section too.
+
+     sections[i] = { name, opening: nothing but titles and question block,
+                     el: first block, blocks, stops: the blocks that can be read } */
+
+  var sections = [], verses = [];            /* verses: { n, el }, in page order */
+  var STORY = /^(?:.*?\s)?(\d+)(?:\s*[\u2013-]\s*(\d+))?$/;   /* "38–58", "Opening 1–3" */
+
+  function plainText(e) {
+    var c = e.cloneNode(true);
+    c.querySelectorAll('.headerlink, sup').forEach(function (x) { x.remove(); });
+    return c.textContent.replace(/\s*\([^()]*[\u0A00-\u0A7F][^()]*\)/g, '').replace(/\s+/g, ' ').trim();
+  }
+
+  /* The verse number a block ends with: (12) or, in the Gurmukhi, ॥੧੨॥ */
+  function verseNumber(e) {
+    var p = e;
+    if (e.classList.contains('rdr-verse')) { p = e.querySelectorAll('.rdr-v-split > p'); p = p[p.length - 1]; }
+    else if (!isPara(e)) return 0;
+    var c = p.cloneNode(true);
+    c.querySelectorAll('sup').forEach(function (x) { x.remove(); });
+    var t = c.textContent.trim(), m = /\((\d+)\)$/.exec(t) || /\u0965\s*([\u0A66-\u0A6F]+)\s*\u0965$/.exec(t);
+    return m ? +m[1].replace(/[\u0A66-\u0A6F]/g, function (d) { return d.charCodeAt(0) - 0x0A66; }) : 0;
+  }
+
+  function storyList(q) {
+    var out = [];
+    q.querySelectorAll('li').forEach(function (li) {
+      var b = li.firstElementChild, m = b && b.tagName === 'STRONG' && STORY.exec(b.textContent.trim());
+      if (!m) return;
+      var c = li.cloneNode(true);
+      c.removeChild(c.firstElementChild);
+      out.push({ from: +m[1], name: plainText(c) });
+    });
+    return out;
+  }
+
+  function findSections() {
+    var host = article();
+    sections = []; verses = [];
+    if (!host || document.querySelector('.idx')) return;
+    var flow = [].slice.call(host.children).filter(function (e) {
+      return !/^(HR|BUTTON|AUDIO|STYLE|SCRIPT)$/.test(e.tagName) && !e.matches('.footnote, .md-source-file') && e.textContent.trim();
+    });
+    if (!flow.length) return;
+    function isHead(e) { return !!e && /^H[1-3]$/.test(e.tagName); }
+
+    /* The titles at the top. The subtitle (h2) names the chapter best. */
+    var top = 0, title = '';
+    while (isHead(flow[top])) {
+      var t = plainText(flow[top]);
+      if (/[A-Za-z]/.test(t) && (!title || flow[top].tagName === 'H2')) title = t;
+      top++;
+    }
+    var starts = [{ at: 0, name: title || document.title }], todo = [];
+    var last = 0, free = top;                /* the last verse number, and the first block after it */
+    for (var i = top; i < flow.length; i++) {
+      var e = flow[i];
+      if (isHead(e)) {
+        var name = plainText(e);
+        if (/^notes?$/i.test(name)) break;
+        if (name && !isHead(flow[i - 1])) starts.push({ at: i, name: name });
+        free = i;
+        continue;
+      }
+      if (e.tagName === 'BLOCKQUOTE') {
+        var story = storyList(e);
+        if (story.length) { todo = story; last = 0; free = i + 1; }
+        continue;
+      }
+      var n = verseNumber(e);
+      if (!n) continue;
+      if (!verses.length || verses[verses.length - 1].n !== n) verses.push({ n: n, el: e });
+      for (var k = 0; k < todo.length; k++) {
+        /* its first verse, or one that runs that verse together with others */
+        if (n === todo[k].from || (k === 0 && last < todo[k].from && n > todo[k].from && last < n)) {
+          /* An English paragraph left over from the verse before stays with it. */
+          while (free < i && isPara(flow[free]) && !isLabel(flow[free]) && !isGmText(flow[free].textContent)) free++;
+          starts.push({ at: free, name: todo[k].name });
+          todo = todo.slice(k + 1);
+          break;
+        }
+      }
+      last = n;
+      free = i + 1;
+    }
+    starts.forEach(function (s, k) {
+      var end = k + 1 < starts.length ? starts[k + 1].at : flow.length;
+      var part = flow.slice(s.at, end);
+      if (!part.length) return;
+      var stops = part.filter(function (x) { return !/^H[1-6]$/.test(x.tagName) && !isLabel(x) && !x.matches('.rdr-next'); });
+      sections.push({ name: s.name, opening: s.at === 0 && part[part.length - 1].tagName === 'BLOCKQUOTE', el: part[0], blocks: part, stops: stops.length ? stops : [part[0]] });
+    });
+  }
+
+  function sectionOf(e) {
+    var b = e.closest('.rdr-verse') || e;
+    for (var i = sections.length - 1; i > 0; i--) if (sections[i].blocks.indexOf(b) >= 0) return i;
+    return 0;
+  }
+
+  var track, nowName, prevName, nextName, tip, current = -1;
+
+  /* i = which section, part = how much of it has been read, 0 to 1 */
+  function paintPlace() {
+    if (!sections.length || !track) return;
+    var i, part, k;
+    if (para) {
+      i = unitSection[at];
+      var first = unitSection.indexOf(i), all = unitSection.filter(function (x) { return x === i; }).length;
+      part = (at - first + 1) / all;
+    } else {
+      var line = window.innerHeight * 0.22, doc = document.documentElement;
+      if (window.scrollY > 0 && window.innerHeight + window.scrollY >= doc.scrollHeight - 2) line = window.innerHeight;
+      i = 0;
+      for (k = 1; k < sections.length; k++) if (sections[k].el.getBoundingClientRect().top <= line) i = k;
+      var a = sections[i].el.getBoundingClientRect().top, blocks = sections[i].blocks;
+      var z = blocks[blocks.length - 1].getBoundingClientRect().bottom;
+      part = Math.max(0, Math.min(1, (line - a) / Math.max(1, z - a)));
+      if (!i && window.scrollY <= 0) part = 0;
+    }
+    [].forEach.call(track.children, function (seg, j) {
+      seg.firstChild.style.width = (j < i ? 100 : j > i ? 0 : part * 100) + '%';
+    });
+    current = i;
+    var onward = document.querySelector('a.rdr-next'), after = sections[i + 1];
+    label(nowName, sections[i].name);
+    /* The opening (titles and question block) is not a section to go back to. */
+    label(prevName, i > 1 || (i && !sections[0].opening) ? sections[i - 1].name : '');
+    label(nextName, after ? (S.ahead ? after.name : 'Next section')
+      : onward ? onward.querySelector('.rdr-next__name').textContent.replace(/\s*\u2192$/, '') : '');
+  }
+
+  function label(node, text) {
+    if (!S.marks) text = bare(text);
+    if (node.dataset.name === text) return;
+    node.dataset.name = text;
+    node.firstChild.textContent = text;
+    node.title = text;
+    if (node.tagName === 'BUTTON') node.style.visibility = text ? '' : 'hidden';
+  }
+
+  function goSection(i) {
+    if (i < 0) return;
+    if (i >= sections.length) { nextReading(); return; }
+    if (i === 0 && !para) { window.scrollTo(0, 0); return; }
+    window.SIKHLIT_READER.go(sections[i].el);
+  }
+
+  /* The verse with this number: the next one down the page if the numbering
+     starts again partway, otherwise the only one. */
+  function goVerse(n) {
+    var hits = verses.filter(function (v) { return v.n === n; });
+    if (!hits.length) return false;
+    var here = window.SIKHLIT_READER.here();
+    var on = here && hits.filter(function (v) {
+      return here.compareDocumentPosition(v.el) & Node.DOCUMENT_POSITION_FOLLOWING;
+    })[0];
+    window.SIKHLIT_READER.go((on || hits[0]).el);
+    return true;
+  }
+
+  /* The progress line. Hovering names the section and verse; a click goes there. */
+  function buildTrack() {
+    sections.forEach(function (s) {
+      var seg = el('<i><b></b></i>');
+      seg.style.flexGrow = s.stops.length;
+      track.appendChild(seg);
+    });
+    function under(x) {
+      var j = 0, box;
+      [].forEach.call(track.children, function (seg, k) { if (x >= seg.getBoundingClientRect().left) j = k; });
+      box = track.children[j].getBoundingClientRect();
+      var st = sections[j].stops, f = Math.max(0, Math.min(0.9999, (x - box.left) / box.width));
+      var stop = st[Math.floor(f * st.length)], n = 0;
+      verses.forEach(function (v) { if (v.el === stop) n = v.n; });
+      return { section: j, stop: stop, n: n };
+    }
+    track.addEventListener('pointermove', function (e) {
+      if (e.pointerType === 'touch') return;
+      var u = under(e.clientX), name = sections[u.section].name;
+      if (u.section > current && !S.ahead) name = '';
+      if (!S.marks) name = bare(name);
+      tip.textContent = [name, u.n ? 'verse ' + u.n : ''].filter(Boolean).join(', ');
+      tip.hidden = !tip.textContent;
+      var half = tip.offsetWidth / 2 + 8;
+      tip.style.left = Math.max(half, Math.min(window.innerWidth - half, e.clientX)) + 'px';
+    });
+    track.addEventListener('pointerleave', function () { tip.hidden = true; });
+    track.addEventListener('click', function (e) {
+      var u = under(e.clientX);
+      if (u.section === 0 && u.stop === sections[0].stops[0]) goSection(0);
+      else window.SIKHLIT_READER.go(u.stop);
+      tip.hidden = true;
+    });
+  }
+
   /* Lines revealed one at a time within a slide (line by line, 1 verse per
      slide, "Reveal lines one at a time"). step = how many are showing. */
   var reveal = [], step = 0;
@@ -666,12 +886,14 @@
     var host = article();
     host.querySelectorAll('.rdr-hidden').forEach(function (e) { e.classList.remove('rdr-hidden'); });
     host.querySelectorAll('.rdr-unit-on').forEach(function (e) { e.classList.remove('rdr-unit-on', 'rdr-unit-first'); });
+    host.querySelectorAll('.rdr-unit-prev').forEach(function (e) { e.classList.remove('rdr-unit-prev'); });
     units[at].forEach(function (e) {
       e.classList.add('rdr-unit-on');
       var v = e.classList.contains('rdr-pair') && e.closest('.rdr-verse');
       if (v) v.classList.add('rdr-unit-on');
     });
     units[at][0].classList.add('rdr-unit-first');
+    showBefore();
     reveal = [];
     if (building()) {
       units[at].forEach(function (e) {
@@ -681,14 +903,33 @@
     step = reveal.length ? (fromEnd ? reveal.length : 1) : 0;
     paintReveal();
     fitOpening();
-    progress.style.width = ((at + 1) / units.length * 100) + '%';
+    paintPlace();
     window.scrollTo(0, 0);
+    /* With the verse before above it, this one still has to be in view. */
+    var faint = host.querySelector('.rdr-unit-prev');
+    if (faint && document.documentElement.scrollHeight > window.innerHeight + 2) {
+      units[at][0].scrollIntoView({ block: 'start' });
+    }
     try { localStorage.setItem(POS + location.pathname, String(at)); } catch (e) {}
+  }
+
+  /* The verse before, faintly, so that a verse is not read on its own. */
+  function showBefore() {
+    if (!S.before || !at) return;
+    var was = units[at - 1], e = was[was.length - 1];
+    if (!e.matches('.rdr-verse, .rdr-pair') || !units[at][units[at].length - 1].matches('.rdr-verse, .rdr-pair')) return;
+    e.classList.add('rdr-unit-prev');
+    var v = e.classList.contains('rdr-pair') && e.closest('.rdr-verse');
+    if (v) v.classList.add('rdr-unit-prev');
   }
 
   function forward() {
     if (step < reveal.length) { step++; paintReveal(); return; }
     if (at < units.length - 1) { show(at + 1); return; }
+    nextReading();
+  }
+
+  function nextReading() {
     var link = document.querySelector('a.rdr-next');
     if (link) {
       try { localStorage.setItem(POS + new URL(link.href).pathname, '0'); } catch (e) {}
@@ -723,16 +964,18 @@
     if (on && !paraAvailable()) on = false;
     para = on;
     document.body.classList.toggle('rdr-para', on);
-    bar.hidden = !on;
     if (on) {
       var start = 0;
       try { start = parseInt(localStorage.getItem(POS + location.pathname) || '0', 10) || 0; } catch (e) {}
       show(start);
     } else {
       var keep = units.length ? units[at][0] : null;
-      article().querySelectorAll('.rdr-unit-on').forEach(function (e) { e.classList.remove('rdr-unit-on', 'rdr-unit-first'); });
+      article().querySelectorAll('.rdr-unit-on, .rdr-unit-prev').forEach(function (e) {
+        e.classList.remove('rdr-unit-on', 'rdr-unit-first', 'rdr-unit-prev');
+      });
       fitOpening();
       if (keep) keep.scrollIntoView({ block: 'center' });
+      paintPlace();
     }
     return on;
   }
@@ -828,6 +1071,7 @@
     markGurmukhi();
     markGurbani();
     markOpening();
+    findSections();                          /* before any setting rewrites the text */
     if (article()) {
       article().querySelectorAll('p.rdr-gm, .rdr-gml').forEach(G.markWords);
       marked = true;
@@ -844,16 +1088,42 @@
     fab.appendChild(aaBtn);
     document.body.appendChild(fab);
 
-    /* slideshow furniture */
-    progress = el('<div class="rdr-progress"></div>');
-    bar = el('<div class="rdr-bar" hidden></div>');
-    bar.appendChild(progress);
+    /* the bar at the foot: the sections, and the slideshow's buttons */
+    bar = el('<div class="rdr-bar"></div>');
+    track = el('<div class="rdr-track"></div>');
+    tip = el('<div class="rdr-tip" hidden></div>');
+    var ctl = el('<div class="rdr-ctl"></div>');
     prevBtn = el('<button type="button" aria-label="Previous slide">&#8592;</button>');
     count = el('<span class="rdr-count"></span>');
     nextBtn = el('<button type="button" aria-label="Next slide">&#8594;</button>');
+    ctl.appendChild(prevBtn); ctl.appendChild(count); ctl.appendChild(nextBtn);
+    var place = el('<nav class="rdr-place" aria-label="Sections of this reading"></nav>');
+    prevName = el('<button type="button" class="rdr-was"><span></span></button>');
+    nowName = el('<span class="rdr-now" aria-current="true"><span></span></span>');
+    nextName = el('<button type="button" class="rdr-then"><span></span></button>');
+    place.appendChild(prevName); place.appendChild(nowName); place.appendChild(nextName);
     var exit = el('<button type="button" class="rdr-exit">Exit</button>');
-    bar.appendChild(prevBtn); bar.appendChild(count); bar.appendChild(nextBtn); bar.appendChild(exit);
+    [track, tip, ctl, place, exit].forEach(function (x) { bar.appendChild(x); });
+    bar.hidden = !sections.length;
     document.body.appendChild(bar);
+    buildTrack();
+    [[prevName, -1], [nextName, 1]].forEach(function (x) {
+      x[0].addEventListener('click', function (e) {
+        goSection(current + x[1]);
+        if (e.detail) x[0].blur();           /* a mouse click: give space and the arrows back to the slides */
+      });
+    });
+    /* Everything that floats above the bar needs to know how tall it is. */
+    function measure() { root.style.setProperty('--rdr-bar-h', bar.offsetHeight + 'px'); }
+    if (window.ResizeObserver) new ResizeObserver(measure).observe(bar);
+    measure();
+    var soon = 0;
+    function onScroll() {
+      if (para || soon) return;
+      soon = requestAnimationFrame(function () { soon = 0; paintPlace(); });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
 
     /* the panel: slideshow on top, everything else in groups that fold away */
     var panel = el('<div class="rdr-panel" hidden role="dialog" aria-label="Reader settings"></div>');
@@ -918,9 +1188,49 @@
       function (v) { S.wheel = v; save(); });
     wheelSw.classList.add('rdr-sub', 'rdr-desktop');
     var note = el('<p class="rdr-note">One slide at a time. Move with the arrow buttons, &#8592; &#8594;, space, a presenter clicker, or a swipe.</p>');
+    var beforeSw = sw('Show the verse before, faintly', function () { return S.before; },
+      function (v) { S.before = v; save(); if (para) show(at); });
+    beforeSw.classList.add('rdr-sub');
     panel.appendChild(paraSw);
     panel.appendChild(wheelSw);
+    if (document.querySelector('.rdr-verse')) panel.appendChild(beforeSw);
     panel.appendChild(note);
+
+    /* where you are */
+    if (sections.length) {
+      var aheadSw = plainSw('Name the next section', 'ahead');
+      aheadSw.classList.add('rdr-sub');
+      group('Your place', [
+        verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
+        plainSw('Section names at the foot', 'place'), aheadSw
+      ]);
+    }
+
+    /* Go to verse: in the panel, and by itself with the V key. */
+    function goBox(title, done) {
+      var f = el('<form class="rdr-goto"><label><span>' + title + '</span>' +
+        '<input type="text" inputmode="numeric" maxlength="4" autocomplete="off"></label>' +
+        '<button type="submit">Go</button><p role="status"></p></form>');
+      var box = f.querySelector('input'), says = f.querySelector('p');
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var n = parseInt(box.value, 10);
+        if (goVerse(n)) { says.textContent = ''; box.value = ''; box.blur(); if (done) done(); else panel.hidden = true; }
+        else { says.textContent = box.value.trim() ? 'There is no verse ' + box.value.trim() + ' here.' : ''; box.select(); }
+      });
+      return f;
+    }
+    var quick = null;
+    function closeQuick() { if (quick) { quick.remove(); quick = null; } }
+    function openQuick() {
+      closeQuick();
+      quick = goBox('Go to verse', closeQuick);
+      quick.classList.add('rdr-quick');
+      quick.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.stopPropagation(); closeQuick(); } });
+      document.body.appendChild(quick);
+      quick.querySelector('input').focus();
+    }
+    document.addEventListener('mousedown', function (e) { if (quick && !quick.contains(e.target)) closeQuick(); });
 
     /* page */
     var marks = window.SIKHLIT_BOOKMARKS;
@@ -1116,6 +1426,9 @@
       if ((e.key === 'l' || e.key === 'L') && !e.ctrlKey && !e.metaKey && !e.altKey && hasGm) {
         e.preventDefault(); setLarivaar(!S.larivaar); return;
       }
+      if ((e.key === 'v' || e.key === 'V') && !e.ctrlKey && !e.metaKey && !e.altKey && verses.length > 1) {
+        e.preventDefault(); openQuick(); return;
+      }
       if (!para) return;
       if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ' || e.key === 'Spacebar') {
         e.preventDefault(); forward();
@@ -1176,12 +1489,14 @@
     if (!paraAvailable()) {
       paraSw.style.display = 'none';
       wheelSw.style.display = 'none';
+      beforeSw.style.display = 'none';
       note.style.display = 'none';
     } else if (S.para) {
       setPara(true);
       paraSw.sync();
     }
 
+    paintPlace();
     if (marks && hasBlocks()) marks.start();
 
     /* Keep our tint in step if the theme's own day/night toggle is used. */
