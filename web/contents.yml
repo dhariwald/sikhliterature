@@ -26,6 +26,8 @@ texts:
       - {slug: chandi-di-vaar, gm: ਚੰਡੀ ਦੀ ਵਾਰ, title: "Chandi di Vaar", from: 1, to: 1, unit: Vaar}
       - {slug: charitropakhyan, gm: ਸ੍ਰੀ ਚਰਿਤ੍ਰੋਪਖ੍ਯਾਨ, title: "Sri Charitropakhyan", from: 1, to: 405, unit: Charitar}
       - {slug: chaubis-avatar, gm: ਚੌਬੀਸ ਅਵਤਾਰ, title: "Chaubis Avatar", from: 0, to: 24, unit: Avatar}
+      - {slug: shabad-hazare, gm: ਸ਼ਬਦ ਹਜ਼ਾਰੇ ਪਾਤਿਸਾਹੀ ੧੦, title: "Shabad Hazare Patshahi 10", from: 1, to: 1}
+      - {slug: shastar-nam-mala, gm: ਸਸਤ੍ਰ ਨਾਮ ਮਾਲਾ, title: "Shastar Nam Mala", from: 1, to: 5}
 
   - slug: suraj-prakash
     gm: ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ
