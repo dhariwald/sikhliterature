@@ -55,7 +55,7 @@
   if (document.querySelector('.idx-home')) {
     var mark = function () {        // reader.js makes the button, maybe after this runs
       var b = document.querySelector('.rdr-navbtn');
-      if (b) b.setAttribute('aria-pressed', String(!document.body.classList.contains('idx-side')));
+      if (b) b.setAttribute('aria-pressed', String(document.body.classList.contains('idx-side')));
     };
     window.addEventListener('load', mark);
     document.addEventListener('click', function (e) {

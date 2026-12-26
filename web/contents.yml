@@ -13,10 +13,21 @@
 #   used in the sidebar when the full title is long.
 #   `guru:` on a division is optional; it shows under that division's title.
 #
-# `grades` below makes the class sections on the main page, under the list of all
+# `home` below is the subheading and picture at the top of the main page.
+#
+# `grades` makes the class sections on the main page, under the list of all
 # the books. A text can be in more than one grade. `parts:` keeps a grade to some
 # divisions of a text; leave it out for the whole text. Nothing shows until a
 # reading in it is posted.
+
+home:
+  gm: ਨਾਨਕਸ਼ਾਹੀ ਮਹਾਂ ਗੋਸਟਿ
+  title: "Nanakshahi Maha Goshti"
+  english: "The Great Conversation of Nanak Shah"
+  picture: assets/guru-nanak-siddhas.jpg
+  picture_alt: "Guru Nanak, seated beside Bhai Mardana with his rabab, in conversation with four Siddhas under a tree."
+  caption: "Guru Nanak and Bhai Mardana in goshti with the Siddhas at Achal Batala. Alam Chand Raj, B-40 Janamsakhi, 1733."
+  source: https://commons.wikimedia.org/wiki/File:Nanak_with_Siddhas_in_Achal_Batala.jpg
 
 grades:
 

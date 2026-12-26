@@ -107,6 +107,11 @@ Everything the site knows about is in **`web/contents.yml`**. Nothing else lists
 
 Commit the change and the pages, indexes and navigation all follow.
 
+## The top of the main page
+
+The subheading, the picture and its caption are under `home:` in `web/contents.yml`. To
+change the picture, upload a new one to `web/docs/assets/` and put its name there.
+
 ## The grades on the main page
 
 The main page lists every book, then the books again under Grade 10, 11 and 12. Those

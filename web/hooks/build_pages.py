@@ -281,10 +281,25 @@ def on_files(files, config):
         if books:
             grades.append((title, 'grade-' + re.sub(r'[^a-z0-9]+', '-', title.lower().replace('grade', '')).strip('-'), books))
 
-    home = ['# Sikh Literature', '']
+    top = _contents().get('home') or {}
+    esc = lambda key: _html.escape(str(top.get(key, '')), quote=True)
+    home = [
+            '<div class="home-top" markdown="1">', '', '<div class="home-words" markdown="1">', '',
+            '# Sikh Literature', '']
+    if top.get('title'):
+        home += ['<p class="home-sub">' +
+                 ('<span class="home-gm" lang="pa">' + esc('gm') + '</span>' if top.get('gm') else '') +
+                 '<span class="home-name">' + esc('title') + '</span>' +
+                 '<span class="home-en">' + esc('english') + '</span></p>', '']
     if grades:
         home += ['<nav class="idx-jump" aria-label="Readings by grade"><span>For class</span>' +
                  ''.join('<a href="#' + at + '">' + _html.escape(title) + '</a>' for title, at, _ in grades) + '</nav>', '']
+    home += ['</div>', '']
+    if top.get('picture'):
+        home += ['<figure class="home-pic"><img src="' + esc('picture') + '" alt="' + esc('picture_alt') + '">' +
+                 '<figcaption>' + esc('caption') +
+                 (' <a href="' + esc('source') + '">Source</a>' if top.get('source') else '') + '</figcaption></figure>', '']
+    home += ['</div>', '']
     home += ['<div class="idx idx-home" markdown="1">', '', '## All books {#all-books .idx-band}', '']
     for text in texts:
         live = sum(len(numbers(text, d)) for d in text['divisions'])

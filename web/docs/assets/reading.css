@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Gurmukhi:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Noto+Serif+Gurmukhi:wght@400;600&display=swap');
 
 /* ---------------------------------------------------------------------------
    reading.css — the reading surface.
@@ -979,6 +979,80 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6re
 .idx-cards .md-typeset .idx-parts a { position: relative; z-index: 1; }
 
 @media print { .idx-tools { display: none; } }
+
+/* ---------------------------------------------------------------------------
+   The look of the main page. The colours are taken from the painting at its top:
+   madder red, marigold, and the blue-grey of the evening sky.
+   --------------------------------------------------------------------------- */
+
+body:has(.idx-home) {
+  --home-red: #a12a1c;
+  --home-gold: #d79a2b;
+  --home-title: "EB Garamond", "Noto Serif Gurmukhi", Georgia, serif;
+}
+[data-md-color-scheme="slate"] body:has(.idx-home),
+body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-gold: #c98f2c; }
+
+.md-typeset.md-content__inner:has(.idx-home) { max-width: 60rem; text-align: left; }
+
+.home-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.6rem;
+  margin-bottom: 2.2rem;
+  padding-bottom: 2rem;
+  border-bottom: 3px double var(--home-gold);
+}
+@media screen and (min-width: 52em) {
+  .home-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2.4rem; align-items: center; }
+}
+.md-typeset .home-top h1 { margin: 0; font: 500 2.5rem/1.05 var(--home-title); letter-spacing: -.01em; }
+.md-typeset .home-top .headerlink { display: none; }
+.md-typeset .home-sub { margin: 1.1rem 0 1.5rem; }
+.home-sub > span { display: block; }
+.home-gm { color: var(--home-red); font: 600 1.45rem/1.5 "Noto Serif Gurmukhi", serif; }
+.home-name { margin-top: .15rem; font: 500 1.25rem/1.35 var(--home-title); }
+.home-en { font: 500 1.05rem/1.4 var(--home-title); color: var(--md-default-fg-color--light); }
+.md-typeset .home-top .idx-jump { margin: 0; }
+
+.md-typeset .home-pic { display: block; width: 100%; max-width: none; margin: 0; text-align: left; }
+.md-typeset .home-pic img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 4px;
+  border: 3px solid var(--home-red);
+  outline: 1px solid var(--home-gold);
+  outline-offset: 2px;
+}
+.md-typeset .home-pic figcaption {
+  max-width: none;
+  margin: .7rem 0 0;
+  font-size: .72rem;
+  font-style: normal;
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .home-pic figcaption a { color: inherit; text-decoration: underline; }
+
+/* Titles in ink rather than link orange: easier to read, and calmer. */
+.md-typeset .idx-home .idx-band { font-family: var(--home-title); font-weight: 500; font-size: 2em; }
+.md-typeset .idx-home h3 a { color: var(--md-default-fg-color); }
+.md-typeset .idx-home h3 .idx-gm { color: var(--home-red); }
+.md-typeset .idx-home h3 .idx-en { font-family: var(--home-title); font-weight: 500; }
+.md-typeset .idx-home h3 .idx-gm + .idx-en { font-size: .95em; }
+.md-typeset .idx-home h3 a:hover .idx-en { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.md-typeset .home-top .idx-jump a { color: var(--home-red); border-color: currentcolor; }
+.md-typeset .home-top .idx-jump a:hover { background: var(--home-red); border-color: var(--home-red); color: var(--md-default-bg-color); }
+.md-typeset .idx-home .idx-parts a:hover { color: var(--home-red); border-color: var(--home-red); }
+
+/* The list, two books across where there is room. */
+@media screen and (min-width: 52em) {
+  html:not(.idx-cards) .idx-home { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
+  html:not(.idx-cards) .idx-home .idx-band { grid-column: 1 / -1; }
+}
 
 /* ---------------------------------------------------------------------------
    Bookmarks (bookmarks.js)
