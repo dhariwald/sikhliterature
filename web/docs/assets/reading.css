@@ -477,7 +477,7 @@ body.rdr-para .md-typeset.md-content__inner {
   min-height: 100vh;
   min-height: 100dvh;
   padding-top: 3.2rem;
-  padding-bottom: 6rem;
+  padding-bottom: calc(var(--rdr-bar-h) + 2.4rem);
 }
 /* Two collapsing spacers centre the block vertically when it fits, and give up
    their space when it doesn't, so a long paragraph scrolls instead of being cut
@@ -548,17 +548,20 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
 
 @keyframes rdr-fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 
+/* The bar at the foot of the screen. In slideshow mode it holds the buttons and
+   the section names; in ordinary scrolling, the names alone in a thin strip.
+   reader.js keeps --rdr-bar-h equal to its height. */
+:root { --rdr-bar-h: 0px; }
 .rdr-bar {
   position: fixed;
   left: 0;
   right: 0;
   bottom: 0;
   z-index: 20;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  padding: .7rem 1rem calc(.7rem + env(safe-area-inset-bottom));
+  padding: .35rem 1rem calc(.35rem + env(safe-area-inset-bottom));
   background: var(--md-default-bg-color);
   border-top: 1px solid var(--md-default-fg-color--lightest);
   font-family: var(--md-text-font-family, system-ui, sans-serif);
@@ -566,7 +569,9 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
   color: var(--md-default-fg-color--light);
 }
 .rdr-bar[hidden] { display: none; }
-.rdr-bar button {
+.rdr-ctl { display: flex; align-items: center; gap: .6rem; }
+.rdr-ctl button,
+.rdr-bar .rdr-exit {
   min-width: 2.4rem;
   height: 2.2rem;
   padding: 0 .7rem;
@@ -576,37 +581,150 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
   color: var(--md-default-fg-color);
   font: inherit;
   font-size: .95rem;
+  white-space: nowrap;
   cursor: pointer;
 }
 .rdr-bar button:hover:not(:disabled) { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
 .rdr-bar button:disabled { opacity: .3; cursor: default; }
-.rdr-bar .rdr-count { min-width: 5rem; text-align: center; font-variant-numeric: tabular-nums; }
-.rdr-bar .rdr-exit { font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
-
-/* Lift the floating buttons clear of the paragraph bar. */
-body.rdr-para .rdr-fab { bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 4.4rem); }
-body.rdr-para .rdr-fab .rdr-navbtn { display: none; }
-
-/* The progress line runs along the top edge of the arrow bar. */
-.rdr-progress {
-  position: absolute;
-  left: 0;
-  top: -1px;
-  width: 0;
-  height: 3px;
-  background: var(--md-accent-fg-color);
-  transition: width .22s ease;
-  pointer-events: none;
-}
+.rdr-bar .rdr-count { min-width: 4.4rem; text-align: center; font-variant-numeric: tabular-nums; }
+.rdr-bar .rdr-exit { justify-self: end; font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
 .rdr-bar button.rdr-onward {
   font-size: .72rem;
   letter-spacing: .04em;
   color: var(--md-accent-fg-color);
   border-color: var(--md-accent-fg-color);
 }
+body:not(.rdr-para) .rdr-ctl,
+body:not(.rdr-para) .rdr-exit,
+body.rdr-no-place .rdr-place,
+body.rdr-no-place:not(.rdr-para) .rdr-bar { display: none; }
+
+body.rdr-para .rdr-bar { padding-top: .7rem; padding-bottom: calc(.7rem + env(safe-area-inset-bottom)); }
+@media screen and (min-width: 60em) {
+  body.rdr-para .rdr-bar { grid-template-columns: 13rem minmax(0, 1fr) 13rem; }
+  body.rdr-para .rdr-exit { grid-column: 3; }
+}
+@media screen and (max-width: 59.9375em) {
+  body.rdr-para .rdr-bar { grid-template-columns: minmax(0, 1fr) auto; row-gap: .5rem; }
+  body.rdr-para .rdr-place { grid-row: 1; grid-column: 1 / -1; }
+}
+
+/* Section before, this section, section after. The middle one stays in the
+   middle whatever the length of the other two. */
+.rdr-place {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) fit-content(50%) minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 2.2em;
+  font-size: .68rem;
+  line-height: 1.5;
+}
+body.rdr-para .rdr-place { font-size: clamp(.72rem, 1.25vw, 1.1rem); }
+.rdr-place button,
+.rdr-now { display: flex; min-width: 0; }
+.rdr-place span span,
+.rdr-place button span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rdr-now { color: var(--md-default-fg-color); opacity: .8; }
+.rdr-place button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--md-default-fg-color--light);
+  font: inherit;
+  font-size: .9em;
+  cursor: pointer;
+}
+.rdr-was { justify-self: end; max-width: 100%; }
+.rdr-then { justify-self: start; max-width: 100%; }
+.rdr-was::before { content: "\2039"; margin-right: .5em; }
+.rdr-then::after { content: "\203a"; margin-left: .5em; }
+/* Phones: this section only, with an arrow on each side. */
+@media screen and (max-width: 44.9375em) {
+  .rdr-place { grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem; column-gap: .3rem; align-items: center; }
+  .rdr-place button span { display: none; }
+  .rdr-place button { justify-self: stretch; min-height: 1.9rem; align-items: center; justify-content: center; font-size: 1.5em; line-height: 1; }
+  .rdr-place button::before, .rdr-place button::after { margin: 0; }
+  .rdr-now { justify-content: center; }
+}
+
+/* The progress line along the top edge, one piece to a section. The strip that
+   answers to the mouse is taller than the line. */
+.rdr-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -.35rem;
+  height: .7rem;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+}
+.rdr-track i { flex: 1 1 0; min-width: 2px; height: 3px; background: var(--md-default-fg-color--lightest); transition: height .12s ease; }
+.rdr-track b { display: block; width: 0; height: 100%; background: var(--md-accent-fg-color); }
+body.rdr-para .rdr-track b { transition: width .22s ease; }
+.rdr-track:hover i { height: 7px; }
+.rdr-tip {
+  position: absolute;
+  bottom: calc(100% + .6rem);
+  transform: translateX(-50%);
+  padding: .35rem .65rem;
+  border-radius: 5px;
+  background: var(--md-default-fg-color);
+  color: var(--md-default-bg-color);
+  font-size: .72rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.rdr-tip[hidden] { display: none; }
+
+/* Go to verse: a row in the panel, or a small box above the bar (V key). */
+.rdr-goto { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .6rem; }
+.rdr-goto label { flex: 1 1 auto; display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
+.rdr-goto input,
+.rdr-goto button {
+  height: 1.9rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.rdr-goto input { width: 3.6rem; text-align: center; }
+.rdr-goto button { padding: 0 .8rem; cursor: pointer; }
+.rdr-goto button:hover { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
+.rdr-goto p { flex-basis: 100%; margin: 0; }
+.rdr-goto p:empty { display: none; }
+.rdr-quick {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--rdr-bar-h) + 1.2rem);
+  z-index: 30;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: .8rem 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 10px;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  box-shadow: 0 10px 40px rgba(0,0,0,.30);
+  font: .8rem/1.4 var(--md-text-font-family, system-ui, sans-serif);
+}
+
+/* The slide before, kept faintly above this one. */
+body.rdr-para .md-typeset.md-content__inner > .rdr-unit-prev { display: block; opacity: .38; margin-bottom: 1.6em; }
+body.rdr-para.rdr-one-line .md-typeset .rdr-pair.rdr-unit-prev { display: block; opacity: .38; margin: 0 0 1em; }
+body.rdr-para.rdr-one-line .md-typeset.md-content__inner > .rdr-unit-prev { opacity: 1; margin-bottom: 0; }
+
+/* What floats, or ends the page, stays clear of the bar. */
+.md-footer { padding-bottom: var(--rdr-bar-h); }
+.rdr-fab { bottom: calc(var(--rdr-bar-h) + max(.8rem, env(safe-area-inset-bottom))); }
+.rdr-panel { bottom: calc(var(--rdr-bar-h) + max(.8rem, env(safe-area-inset-bottom)) + 3.2rem); }
+body.rdr-para .rdr-fab .rdr-navbtn { display: none; }
 
 @media print {
-  .rdr-fab, .rdr-panel, .rdr-bar, .rdr-progress { display: none !important; }
+  .rdr-fab, .rdr-panel, .rdr-bar, .rdr-quick { display: none !important; }
 }
 
 /* ---------------------------------------------------------------------------
@@ -830,16 +948,15 @@ body[data-reader-tint="sepia"] .aud-bar { background: var(--md-default-bg-color)
 
 /* Make room for the bar. */
 body.has-audio .md-footer,
-body.has-audio .md-main { padding-bottom: calc(var(--aud-h) + env(safe-area-inset-bottom)); }
+body.has-audio .md-main { padding-bottom: calc(var(--aud-h) + var(--rdr-bar-h) + env(safe-area-inset-bottom)); }
 body.has-audio .md-footer { margin-bottom: 0; }
-body.has-audio .rdr-fab { bottom: calc(var(--aud-h) + max(.6rem, env(safe-area-inset-bottom))); }
-body.has-audio .rdr-panel { bottom: calc(var(--aud-h) + max(.6rem, env(safe-area-inset-bottom)) + 3.2rem); }
+body.has-audio .rdr-fab { bottom: calc(var(--aud-h) + var(--rdr-bar-h) + max(.6rem, env(safe-area-inset-bottom))); }
+body.has-audio .rdr-panel { bottom: calc(var(--aud-h) + var(--rdr-bar-h) + max(.6rem, env(safe-area-inset-bottom)) + 3.2rem); }
 body.has-audio .aud-inner { padding-right: 0; }
 
-/* In paragraph mode the audio bar sits just above the paragraph bar. */
-body.has-audio.rdr-para .aud-bar { bottom: calc(3.6rem + env(safe-area-inset-bottom)); padding-bottom: 0; }
-body.has-audio.rdr-para .rdr-fab { bottom: calc(var(--aud-h) + 4.4rem + max(.6rem, env(safe-area-inset-bottom))); }
-body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(6rem + var(--aud-h)); }
+/* The audio bar sits just above the section bar. */
+body.has-audio .aud-bar { bottom: var(--rdr-bar-h); }
+body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(2.4rem + var(--rdr-bar-h) + var(--aud-h)); }
 
 @media screen and (max-width: 44.9375em) {
   .aud-bar { padding-left: .5rem; padding-right: .5rem; }

@@ -80,6 +80,22 @@ a chhand's Gurmukhi lines average 6 words or fewer over the page, the site sets 
 line, and the English too if its lines are short. The slider in the panel changes the 6 or
 turns it off.
 
+## Section footer
+
+The strip at the foot of a reading names the section before, the section being read and the
+section after, under a progress line cut into the same sections. Hover over the line for the
+section and verse; click it, or a name, to go there. The **V** key goes to a verse by number.
+The switches are under *Your place* in the **Aa** panel.
+
+The names come from **The story** in the question block, so keep this form:
+
+    >**The story**
+    >
+    >- **1–9** Lakhpat's vow
+    >- **10–24** The city begs for the Singhs
+
+A reading without that list shows its title, and any `##` or `###` headings further down.
+
 ## Adding a Gurmukhi font
 
 Readers pick the Gurmukhi typeface in the **Aa** panel (Latin text keeps its own
