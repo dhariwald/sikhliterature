@@ -1,6 +1,6 @@
 /* Bookmarks and "continue reading".
    Everything is kept in this browser, on this computer, and sent nowhere.
-     Reading page   B, or Bookmarks in the Aa panel, marks the verse being read
+     Reading page   B, or Bookmarks in the settings, marks the verse being read
                     (the slide, in slideshow mode); again on the same verse
                     takes the mark off. The last place read is kept by itself.
      Main page      lists the last place read and every bookmark. Each can be
@@ -172,7 +172,7 @@ window.SIKHLIT_BOOKMARKS = (function () {
     return d;
   }
 
-  /* The group in the Aa panel. */
+  /* The list in the settings. */
   function panel() {
     var box = document.createElement('div');
     box.className = 'bm-list';

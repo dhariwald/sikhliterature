@@ -52,12 +52,22 @@ of the reading's `.md` file instead:
     audio: https://example.com/ansu-44.m4a
     ---
 
+## Buttons and settings
+
+Three round buttons float at the bottom right: sidebars, slideshow and settings (the gear).
+The slideshow button shows only on readings, and **Exit** or Esc leaves the slideshow. The
+settings are in five short tabs: **Text**, **Gurmukhi**, **Layout**, **Slides** and **More**.
+A new setting belongs in the tab where a reader would look for it, and in *More* if few will
+need it; bookmarks stay last. The tabs are listed near the end of `build()` in
+`web/docs/assets/reader.js`.
+
 ## Verse layout and slideshow
 
-The **Aa** panel's *Verse layout* shows each verse either as **Split view** (all the
+*Verse layout*, in the **Layout** tab, shows each verse either as **Split view** (all the
 Gurmukhi lines, then all the English) or **Line by line** (a Gurmukhi line, its English,
-the next Gurmukhi line...). In *Slideshow mode*, line by line can show **1 verse per slide**
-or **1 line per slide**.
+the next Gurmukhi line...). In a slideshow, line by line can show **one verse** or **one line**
+on each slide (the **Slides** tab). Two sliders set the space from a verse's Gurmukhi to its
+English, and the space between verses and paragraphs.
 
 A reading can be written either way and both layouts still work:
 
@@ -77,7 +87,7 @@ written in both layouts.
 
 **Join short lines** (Split view): write every line of a verse on its own line, always. Where
 a chhand's Gurmukhi lines average 6 words or fewer over the page, the site sets them two to a
-line, and the English too if its lines are short. The slider in the panel changes the 6 or
+line, and the English too if its lines are short. The slider in the **Layout** tab changes the 6 or
 turns it off.
 
 ## Section footer
@@ -85,7 +95,7 @@ turns it off.
 The strip at the foot of a reading names the section before, the section being read and the
 section after, under a progress line cut into the same sections. Hover over the line for the
 section and verse; click it, or a name, to go there. The **V** key goes to a verse by number.
-The switches are under *Your place* in the **Aa** panel.
+The switches are in the **More** tab.
 
 The names come from **The story** in the question block, so keep this form:
 
@@ -98,7 +108,7 @@ A reading without that list shows its title, and any `##` or `###` headings furt
 
 ## Adding a Gurmukhi font
 
-Readers pick the Gurmukhi typeface in the **Aa** panel (Latin text keeps its own
+Readers pick the Gurmukhi typeface in the **Gurmukhi** tab (Latin text keeps its own
 typeface). Five Google fonts are built in. To add another, unzip it and upload the font file(s) to
 `web/docs/assets/fonts/` (**Add file → Upload files**). `.woff2`, `.woff`, `.ttf` and
 `.otf` all work. The name in the menu comes from the file name
@@ -112,7 +122,7 @@ has to be uploaded as `.ttf` or `.otf`; `.woff` and `.woff2` are taken to be Uni
 `.woff2` with the same name can go beside it: it is smaller, so it is the one sent to readers.
 `.eot` and `.svg` fonts are for very old browsers and are not used.
 
-The **Show Gurmukhi** switch in the same panel hides every Gurmukhi verse, line and word
+The **Show Gurmukhi** switch in the same tab hides every Gurmukhi verse, line and word
 and leaves the English.
 
 ## Adding chapters, volumes or whole texts
@@ -169,6 +179,6 @@ Typography and colours are in `web/docs/assets/reading.css` and the `palette` bl
 In `web/contents.yml`, `gm:` is a Gurmukhi title (shown first), `short:` is the
 name used in the sidebar, and `subtitle:` is the author and year only.
 
-Bookmarks (`web/docs/assets/bookmarks.js`; the B key or the Aa panel) and the
+Bookmarks (`web/docs/assets/bookmarks.js`; the B key or the **More** tab) and the
 last place read are kept in the reader's own browser and are not shared
 between computers.

@@ -122,6 +122,7 @@
                      // fewer has its lines set two by two (0 = never)
     accent: '',      // '' = the site's orange, otherwise #rrggbb
     pspace: 100,     // space between paragraphs and verses, per cent
+    gap: 100,        // space between a verse's Gurmukhi and its English, per cent
     speed: 30,       // auto-scroll, pixels a second
     layout: 'split', // split | lines   -- how a verse is laid out
     perslide: 'verse', // verse | line  -- slideshow, line-by-line layout only
@@ -150,6 +151,8 @@
     try {
       var raw = JSON.parse(localStorage.getItem(KEY) || '{}');
       for (k in DEFAULTS) if (raw[k] !== undefined && raw[k] !== null) out[k] = raw[k];
+      /* One slider used to set both spaces. */
+      if (raw.gap === undefined) out.gap = out.pspace;
     } catch (e) { /* private mode, blocked storage — defaults are fine */ }
     return out;
   }
@@ -178,6 +181,7 @@
     root.style.setProperty('--reader-gm', (g.ascii ? '' : '"' + g.family + '", ') + '"Noto Serif Gurmukhi", serif');
     root.style.setProperty('--reader-gm-scale', (S.gmscale / 100).toFixed(2));
     root.style.setProperty('--reader-para', (S.pspace / 100).toFixed(2));
+    root.style.setProperty('--reader-gap', (S.gap / 100).toFixed(2));
     root.style.setProperty('--reader-scale', (S.scale / 100).toFixed(2));
     root.style.setProperty('--reader-measure', S.measure >= 99 ? '100%' : S.measure + 'rem');
     root.style.setProperty('--reader-grid', S.measure >= 99 ? '100%' : (S.measure + 26) + 'rem');
@@ -1082,10 +1086,16 @@
     var fab = el('<div class="rdr-fab"></div>');
     var navBtn = el('<button type="button" class="rdr-navbtn" title="Sidebars" aria-label="Toggle sidebars">' +
       '<svg viewBox="0 0 24 24"><path d="M3 5h18v2H3V5m0 6h18v2H3v-2m0 6h18v2H3v-2Z"/></svg></button>');
-    var aaBtn = el('<button type="button" title="Reader settings" aria-label="Reader settings">Aa</button>');
+    var showBtn = el('<button type="button" class="rdr-showbtn" title="Slideshow" aria-label="Start the slideshow">' +
+      '<svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M3 3.5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-8V20h3v1.6H8V20h3v-2.5H3a1 1 0 0 1-1-1v-12a1 1 0 0 1 1-1Zm1 2v10h16v-10H4Zm6 2.2 5.2 2.8-5.2 2.8V7.7Z"/></svg></button>');
+    var setBtn = el('<button type="button" class="rdr-setbtn" title="Settings" aria-label="Settings" aria-expanded="false">' +
+      '<svg viewBox="0 0 24 24"><path d="M12 15.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 1 12 8.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 1-3.5 3.5m7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-1l2.11-1.63c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.31-.61-.22l-2.49 1c-.52-.39-1.06-.73-1.69-.98l-.37-2.65A.506.506 0 0 0 14 2h-4c-.25 0-.46.18-.5.42l-.37 2.65c-.63.25-1.17.59-1.69.98l-2.49-1c-.22-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64L4.57 11c-.04.34-.07.67-.07 1s.03.65.07.97l-2.11 1.66c-.19.15-.25.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1.01c.52.4 1.06.74 1.69.99l.37 2.65c.04.24.25.42.5.42h4c.25 0 .46-.18.5-.42l.37-2.65c.63-.26 1.17-.59 1.69-.99l2.49 1.01c.22.08.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.66Z"/></svg></button>');
     var hasGm = !!document.querySelector('.rdr-gm, .rdr-gml, .rdr-gmw');
     fab.appendChild(navBtn);
-    fab.appendChild(aaBtn);
+    /* A slideshow is offered where there is something to page through. */
+    var canShow = !document.querySelector('.idx') && paraAvailable();
+    if (canShow) fab.appendChild(showBtn);
+    fab.appendChild(setBtn);
     document.body.appendChild(fab);
 
     /* the bar at the foot: the sections, and the slideshow's buttons */
@@ -1125,8 +1135,8 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
 
-    /* the panel: slideshow on top, everything else in groups that fold away */
-    var panel = el('<div class="rdr-panel" hidden role="dialog" aria-label="Reader settings"></div>');
+    /* the panel: a few short tabs, one open at a time */
+    var panel = el('<div class="rdr-panel" hidden role="dialog" aria-label="Settings"></div>');
 
     function sw(label, get, set) {
       var l = el('<label class="rdr-switch"><span>' + label + '</span><input type="checkbox"></label>');
@@ -1159,52 +1169,68 @@
     }
     function pct(v) { return v + '%'; }
 
-    var OPEN = 'sikhlit.reader.open', opened;
-    try { opened = JSON.parse(localStorage.getItem(OPEN) || 'null'); } catch (e) {}
-    opened = opened || { Page: true };
-    function group(title, items) {
+    function showPanel(on) {
+      panel.hidden = !on;
+      setBtn.setAttribute('aria-expanded', String(on));
+    }
+
+    /* Tabs. One with nothing in it for this page is left out. */
+    var TAB = 'sikhlit.reader.tab', tabs = [];
+    var tabRow = el('<div class="rdr-tabs" role="tablist"></div>');
+    panel.appendChild(tabRow);
+    function tab(title, items) {
       items = items.filter(Boolean);
       if (!items.length) return;
-      var d = el('<details class="rdr-group"><summary>' + title + '</summary></details>');
-      d.open = !!opened[title];
-      d.addEventListener('toggle', function () {
-        opened[title] = d.open;
-        try { localStorage.setItem(OPEN, JSON.stringify(opened)); } catch (e) {}
-      });
-      items.forEach(function (i) { d.appendChild(i); });
-      panel.appendChild(d);
+      var id = 'rdr-tab-' + title.toLowerCase();
+      var b = el('<button type="button" role="tab" id="' + id + '" aria-controls="' + id + '-in">' + title + '</button>');
+      var box = el('<div class="rdr-tab" role="tabpanel" id="' + id + '-in" aria-labelledby="' + id + '"></div>');
+      items.forEach(function (i) { box.appendChild(i); });
+      b.addEventListener('click', function () { openTab(title); });
+      tabs.push({ title: title, b: b, box: box });
+      tabRow.appendChild(b);
+      panel.appendChild(box);
     }
+    function openTab(title) {
+      var on = tabs.filter(function (t) { return t.title === title; })[0] || tabs[0];
+      tabs.forEach(function (t) {
+        t.box.hidden = t !== on;
+        t.b.setAttribute('aria-selected', String(t === on));
+        t.b.tabIndex = t === on ? 0 : -1;
+      });
+      panel.scrollTop = 0;
+      try { localStorage.setItem(TAB, on.title); } catch (e) {}
+    }
+    tabRow.addEventListener('keydown', function (e) {
+      var by = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!by) return;
+      e.preventDefault(); e.stopPropagation();
+      var i = tabs.findIndex(function (t) { return !t.box.hidden; });
+      var t = tabs[(i + by + tabs.length) % tabs.length];
+      openTab(t.title); t.b.focus();
+    });
 
     /* slideshow */
     var hasVerses = !!document.querySelector('.rdr-verse');
     var hasQuotes = !!document.querySelector('.rdr-gurbani');
-    var paraSw = sw('Slideshow mode', function () { return para; }, function (v) {
-      var on = setPara(v);
-      S.para = on; save();
-      paraSw.sync();
-      if (on) { stopScroll(); panel.hidden = true; }
+    function slideshow(v) {
+      S.para = setPara(v); save();
+      if (S.para) { stopScroll(); showPanel(false); }
+    }
+    showBtn.addEventListener('click', function () {
+      showBtn.blur();                        /* or the space bar would press it again */
+      slideshow(true);
     });
     var wheelSw = sw('Mouse wheel changes slide', function () { return S.wheel; },
       function (v) { S.wheel = v; save(); });
-    wheelSw.classList.add('rdr-sub', 'rdr-desktop');
-    var note = el('<p class="rdr-note">One slide at a time. Move with the arrow buttons, &#8592; &#8594;, space, a presenter clicker, or a swipe.</p>');
+    wheelSw.classList.add('rdr-desktop');
+    var note = el('<p class="rdr-note">Move with &#8592; &#8594;, space, a presenter clicker or a swipe. Esc leaves.</p>');
     var beforeSw = sw('Show the verse before, faintly', function () { return S.before; },
       function (v) { S.before = v; save(); if (para) show(at); });
-    beforeSw.classList.add('rdr-sub');
-    panel.appendChild(paraSw);
-    panel.appendChild(wheelSw);
-    if (document.querySelector('.rdr-verse')) panel.appendChild(beforeSw);
-    panel.appendChild(note);
 
     /* where you are */
-    if (sections.length) {
-      var aheadSw = plainSw('Name the next section', 'ahead');
-      aheadSw.classList.add('rdr-sub');
-      group('Your place', [
-        verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
-        plainSw('Section names at the foot', 'place'), aheadSw
-      ]);
-    }
+    var hasPlace = sections.length > 0;
+    var aheadSw = plainSw('Name the next section too', 'ahead');
+    aheadSw.classList.add('rdr-sub');
 
     /* Go to verse: in the panel, and by itself with the V key. */
     function goBox(title, done) {
@@ -1215,7 +1241,7 @@
       f.addEventListener('submit', function (e) {
         e.preventDefault();
         var n = parseInt(box.value, 10);
-        if (goVerse(n)) { says.textContent = ''; box.value = ''; box.blur(); if (done) done(); else panel.hidden = true; }
+        if (goVerse(n)) { says.textContent = ''; box.value = ''; box.blur(); if (done) done(); else showPanel(false); }
         else { says.textContent = box.value.trim() ? 'There is no verse ' + box.value.trim() + ' here.' : ''; box.select(); }
       });
       return f;
@@ -1231,23 +1257,6 @@
       quick.querySelector('input').focus();
     }
     document.addEventListener('mousedown', function (e) { if (quick && !quick.contains(e.target)) closeQuick(); });
-
-    /* page */
-    var marks = window.SIKHLIT_BOOKMARKS;
-    if (marks && hasBlocks()) group('Bookmarks', [marks.panel()]);
-    group('Page', [
-      row('Background', '', seg('theme', [
-        ['auto', 'Auto'], ['day', 'Day'], ['sepia', 'Sepia'], ['night', 'Night']
-      ], function () { return S.theme; }, function (v) { S.theme = v; apply(); save(); })),
-      row('Accent colour', '', accentPicker()),
-      picker('Typeface', FONTS, 'font', fontById(S.font).id),
-      slideRow('Text size', 'scale', 80, 300, 5, pct),
-      slideRow('Page width', 'measure', 28, 99, 1, function (v) { return v >= 99 ? 'full' : v + 'rem'; }),
-      slideRow('Line spacing', 'leading', 130, 260, 5, function (v) { return (v / 100).toFixed(2); }),
-      slideRow('Paragraph spacing', 'pspace', 0, 300, 10, pct),
-      row('Alignment', '', seg('align', [['left', 'Ragged'], ['justify', 'Justified']],
-        function () { return S.align; }, function (v) { S.align = v; apply(); save(); }))
-    ]);
 
     function accentPicker() {
       var box = el('<div class="rdr-accents"></div>');
@@ -1291,11 +1300,6 @@
     var assistSw = plainSw('Larivaar assist: colour every other word', 'assist');
     assistSw.classList.add('rdr-sub');
     assistSw.style.display = S.larivaar ? '' : 'none';
-    group('Gurmukhi', hasGm ? [
-      gmSw, lariSw, assistSw,
-      picker('Gurmukhi typeface', GM_FONTS, 'gmfont', gmFontById(S.gmfont).id),
-      slideRow('Gurmukhi size', 'gmscale', 70, 220, 5, pct)
-    ] : []);
 
     var enSw = sw('Show English', function () { return S.english; }, function (v) {
       S.english = v;
@@ -1304,11 +1308,6 @@
       gmSw.sync(); enSw.sync();
       reslide();
     });
-    group('English', [
-      (hasVerses || hasQuotes) && enSw,
-      hasQuotes && plainSw('Transliteration in Gurbani quotes', 'translit'),
-      plainSw('Accent marks (s\u0101kh\u012b, not sakhi)', 'marks')
-    ]);
 
     /* verses and quotes */
     var layoutRow = row('Verse layout', '', seg('layout', [['split', 'Split view'], ['lines', 'Line by line']],
@@ -1319,8 +1318,8 @@
       }));
     var joinRow = slideRow('Join short lines', 'join', 0, 10, 1,
       function (v) { return v ? 'up to ' + v + ' words' : 'off'; });
-    joinRow.appendChild(el('<p class="rdr-note">Split view: a chhand whose lines average this many words or fewer is set two lines to a line.</p>'));
-    var perRow = row('Slideshow', '', seg('perslide', [['verse', '1 verse per slide'], ['line', '1 line per slide']],
+    joinRow.appendChild(el('<p class="rdr-note">A chhand whose lines average this many words or fewer is set two lines to a line.</p>'));
+    var perRow = row('Each slide shows', '', seg('perslide', [['verse', 'One verse'], ['line', 'One line']],
       function () { return S.perslide; }, function (v) {
         S.perslide = v; apply(); save();
         paintLayout();
@@ -1330,32 +1329,26 @@
       function (v) { S.build = v; save(); reslide(); });
     buildSw.classList.add('rdr-sub');
     perRow.appendChild(buildSw);
+    var perNote = el('<p class="rdr-note">To show or reveal one line at a time, choose Line by line under Layout.</p>');
     function paintLayout() {
       joinRow.style.display = S.layout === 'split' ? '' : 'none';
       perRow.style.display = S.layout === 'lines' ? '' : 'none';
+      perNote.style.display = S.layout === 'lines' ? 'none' : '';
       buildSw.style.display = S.perslide === 'verse' ? '' : 'none';
     }
     paintLayout();
-    group('Verses and quotes', [
-      hasVerses && layoutRow, hasVerses && joinRow, hasVerses && perRow,
-      document.querySelector('article blockquote') && plainSw('Light tint behind quotes', 'tint'),
-      hasQuotes && plainSw('Centre Gurbani quotes', 'center')
-    ]);
-
     /* screen */
     var navSw = plainSw('Navigation sidebar', 'nav'), tocSw = plainSw('Contents sidebar', 'toc');
     navSw.classList.add('rdr-desktop');
     tocSw.classList.add('rdr-desktop');
     var scrollSw = sw('Auto-scroll', function () { return !!scrolling; }, function (v) {
       if (!v) { stopScroll(); return; }
-      if (para) { setPara(false); S.para = false; save(); paraSw.sync(); }
-      panel.hidden = true;
+      if (para) slideshow(false);
+      showPanel(false);
       startScroll();
     });
     var speedRow = slideRow('Auto-scroll speed', 'speed', 5, 150, 5, function (v) { return String(v); });
     speedRow.appendChild(el('<p class="rdr-note">A click, a key or the mouse wheel stops it.</p>'));
-    group('Screen', document.querySelector('.idx-home') ? [scrollSw, speedRow] : [navSw, tocSw, scrollSw, speedRow]);
-
     /* Moves the page down at a steady pace until the reader does anything. */
     var scrolling = 0;
     function startScroll() {
@@ -1388,14 +1381,60 @@
       save();
       location.reload();
     });
-    panel.appendChild(reset);
+
+    var marks = window.SIKHLIT_BOOKMARKS;
+    marks = marks && hasBlocks() ? marks : null;
+    var markRow = marks && row('Bookmarks', '', marks.panel());
+    if (markRow) markRow.classList.add('rdr-marks');
+
+    /* The commonest settings come first, both in the tabs and in each one. */
+    tab('Text', [
+      row('Background', '', seg('theme', [
+        ['auto', 'Auto'], ['day', 'Day'], ['sepia', 'Sepia'], ['night', 'Night']
+      ], function () { return S.theme; }, function (v) { S.theme = v; apply(); save(); })),
+      slideRow('Text size', 'scale', 80, 300, 5, pct),
+      picker('Typeface', FONTS, 'font', fontById(S.font).id),
+      slideRow('Page width', 'measure', 28, 99, 1, function (v) { return v >= 99 ? 'full' : v + 'rem'; }),
+      row('Accent colour', '', accentPicker())
+    ]);
+    tab('Gurmukhi', hasGm ? [
+      gmSw, enSw, lariSw, assistSw,
+      slideRow('Gurmukhi size', 'gmscale', 70, 220, 5, pct),
+      picker('Gurmukhi typeface', GM_FONTS, 'gmfont', gmFontById(S.gmfont).id)
+    ] : []);
+    tab('Layout', [
+      hasVerses && layoutRow,
+      hasVerses && slideRow('Gurmukhi to English', 'gap', 0, 400, 10, pct),
+      slideRow(hasVerses ? 'Between verses and paragraphs' : 'Between paragraphs', 'pspace', 0, 400, 10, pct),
+      slideRow('Between lines', 'leading', 130, 260, 5, function (v) { return (v / 100).toFixed(2); }),
+      hasVerses && joinRow,
+      row('Right edge', '', seg('align', [['left', 'Ragged'], ['justify', 'Justified']],
+        function () { return S.align; }, function (v) { S.align = v; apply(); save(); }))
+    ]);
+    tab('Slides', canShow ? [
+      hasVerses && perRow,
+      hasVerses && beforeSw, wheelSw,
+      hasVerses && perNote, note
+    ] : []);
+    var home = document.querySelector('.idx-home');
+    tab('More', [
+      verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
+      hasPlace && plainSw('Section names at the foot', 'place'), hasPlace && aheadSw,
+      !home && navSw, !home && tocSw,
+      hasQuotes && plainSw('Transliteration in Gurbani quotes', 'translit'),
+      hasQuotes && plainSw('Centre Gurbani quotes', 'center'),
+      document.querySelector('article blockquote') && plainSw('Light tint behind quotes', 'tint'),
+      plainSw('Accent marks (s\u0101kh\u012b, not sakhi)', 'marks'),
+      scrollSw, speedRow,
+      markRow, reset
+    ]);
+    var lastTab = null;
+    try { lastTab = localStorage.getItem(TAB); } catch (e) {}
+    openTab(lastTab);
 
     document.body.appendChild(panel);
 
-    aaBtn.addEventListener('click', function () {
-      panel.hidden = !panel.hidden;
-      aaBtn.setAttribute('aria-pressed', String(!panel.hidden));
-    });
+    setBtn.addEventListener('click', function () { showPanel(panel.hidden); });
     navBtn.addEventListener('click', function () {
       var on = !(S.nav && S.toc);
       S.nav = on; S.toc = on; apply(); save();
@@ -1407,17 +1446,16 @@
     document.addEventListener('click', function (e) {
       if (panel.hidden) return;
       if (e.target.closest('.rdr-panel') || e.target.closest('.rdr-fab')) return;
-      panel.hidden = true;
-      aaBtn.setAttribute('aria-pressed', 'false');
+      showPanel(false);
     });
 
     /* slideshow wiring */
     prevBtn.addEventListener('click', function () { back(); });
     nextBtn.addEventListener('click', forward);
-    exit.addEventListener('click', function () { setPara(false); S.para = false; save(); paraSw.sync(); });
+    exit.addEventListener('click', function () { slideshow(false); });
 
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !panel.hidden) { panel.hidden = true; return; }
+      if (e.key === 'Escape' && !panel.hidden) { showPanel(false); setBtn.focus(); return; }
       if (e.target.matches('input, select, textarea, [contenteditable]')) return;
       if ((e.key === 'g' || e.key === 'G') && !e.ctrlKey && !e.metaKey && !e.altKey &&
           hasGm) {
@@ -1436,7 +1474,7 @@
         e.preventDefault(); back();
       } else if (e.key === 'Home') { e.preventDefault(); show(0); }
       else if (e.key === 'End') { e.preventDefault(); show(units.length - 1); }
-      else if (e.key === 'Escape') { setPara(false); S.para = false; save(); paraSw.sync(); }
+      else if (e.key === 'Escape') slideshow(false);
     });
 
     /* Mouse wheel (opt-in). A slide taller than the screen scrolls first and
@@ -1485,19 +1523,10 @@
         .forEach(function (e) { ro.observe(e); });
     }
 
-    /* Only offer slideshow mode where there is something to page through. */
-    if (!paraAvailable()) {
-      paraSw.style.display = 'none';
-      wheelSw.style.display = 'none';
-      beforeSw.style.display = 'none';
-      note.style.display = 'none';
-    } else if (S.para) {
-      setPara(true);
-      paraSw.sync();
-    }
+    if (canShow && S.para) setPara(true);
 
     paintPlace();
-    if (marks && hasBlocks()) marks.start();
+    if (marks) marks.start();
 
     /* Keep our tint in step if the theme's own day/night toggle is used. */
     new MutationObserver(function () {
