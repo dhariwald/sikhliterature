@@ -56,9 +56,9 @@ of the reading's `.md` file instead:
 
 Three round buttons float at the bottom right: sidebars, slideshow and settings (the gear).
 The slideshow button shows only on readings, and **Exit** or Esc leaves the slideshow. The
-settings are in five short tabs: **Text**, **Gurmukhi**, **Layout**, **Slides** and **More**.
+settings are in six short tabs: **Text**, **Gurmukhi**, **Layout**, **Slides**, **More** and **Notes**.
 A new setting belongs in the tab where a reader would look for it, and in *More* if few will
-need it; bookmarks stay last. The tabs are listed near the end of `build()` in
+need it; bookmarks stay last, at the end of *Notes*. The tabs are listed near the end of `build()` in
 `web/docs/assets/reader.js`.
 
 ## Verse layout and slideshow
@@ -174,11 +174,19 @@ the page. That is `web/docs/assets/footnotes.js` — no external library, works 
 Typography and colours are in `web/docs/assets/reading.css` and the `palette` block of
 `web/mkdocs.yml`.
 
+### Highlights and notes
+
+Selecting words in a reading offers four colours and a note (`web/docs/assets/notes.js`).
+They are kept in the reader's own browser, like bookmarks, and nobody else can see them. The
+**Notes** tab lists them, hides them, and copies them all as text. A highlight is remembered by
+its verse and its words, so it survives layout changes and edits elsewhere on the page; if the
+highlighted words themselves are changed, it stops showing on the page but stays in the list.
+
 ### Titles and bookmarks
 
 In `web/contents.yml`, `gm:` is a Gurmukhi title (shown first), `short:` is the
 name used in the sidebar, and `subtitle:` is the author and year only.
 
-Bookmarks (`web/docs/assets/bookmarks.js`; the B key or the **More** tab) and the
+Bookmarks (`web/docs/assets/bookmarks.js`; the B key or the **Notes** tab) and the
 last place read are kept in the reader's own browser and are not shared
 between computers.

@@ -205,10 +205,13 @@
     });
     applyTheme();
     document.body.classList.toggle('rdr-no-place', !S.place);
-    if (marked) { applyAkhar(g); applyMarks(); applyJoin(); }
+    if (marked) { applyAkhar(g); applyMarks(); applyJoin(); textChanged(); }
     if (bar) paintPlace();
     if (para) fitOpening();
   }
+
+  /* Tells notes.js to find its words again. */
+  function textChanged() { document.dispatchEvent(new Event('sikhlit:text')); }
 
   /* The parts of the page's text that a setting rewrites. All of it waits until
      build() has worked out what is what (marked). */
@@ -229,6 +232,7 @@
       var bold = (g.faces || []).some(function (x) { return x.weight >= 600; });
       root.style.setProperty('--reader-akhar-heavy', bold ? '0' : '.02em');
       G.showAkhar(host);
+      textChanged();
     }, function () { akhar = null; });
   }
 
@@ -1425,8 +1429,12 @@
       hasQuotes && plainSw('Centre Gurbani quotes', 'center'),
       document.querySelector('article blockquote') && plainSw('Light tint behind quotes', 'tint'),
       plainSw('Accent marks (s\u0101kh\u012b, not sakhi)', 'marks'),
-      scrollSw, speedRow,
-      markRow, reset
+      scrollSw, speedRow, reset
+    ]);
+    var notes = window.SIKHLIT_NOTES, noteList = notes.panel(function () { showPanel(false); });
+    tab('Notes', [
+      noteList && notes.can && sw('Show highlights', notes.shown, notes.show),
+      noteList, markRow
     ]);
     var lastTab = null;
     try { lastTab = localStorage.getItem(TAB); } catch (e) {}
@@ -1509,6 +1517,7 @@
       if (!para || !e.changedTouches.length) return;
       var dx = e.changedTouches[0].clientX - tx;
       var dy = e.changedTouches[0].clientY - ty;
+      if (!getSelection().isCollapsed) return;       /* choosing words, not turning the slide */
       if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) { if (dx < 0) forward(); else back(); }
     }, { passive: true });
 
@@ -1527,6 +1536,7 @@
 
     paintPlace();
     if (marks) marks.start();
+    if (marks) notes.start();
 
     /* Keep our tint in step if the theme's own day/night toggle is used. */
     new MutationObserver(function () {

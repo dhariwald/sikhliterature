@@ -214,5 +214,5 @@ window.SIKHLIT_BOOKMARKS = (function () {
   }
   home();
 
-  return { panel: panel, start: start };
+  return { panel: panel, start: start, verseNo: verseNo };
 })();

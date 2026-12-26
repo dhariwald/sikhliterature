@@ -54,6 +54,7 @@ extra_javascript:
   - assets/footnotes.js
   - assets/gurmukhi.js
   - assets/bookmarks.js
+  - assets/notes.js
   - assets/reader.js
   - assets/index.js
   - assets/audio.js
