@@ -33,6 +33,7 @@ grades:
 
   - title: Grade 10
     books:
+      - {text: sri-guru-granth-sahib, parts: [sukhmani-sahib]}
       - {text: suraj-prakash, parts: [ras-2, ras-3, ras-4, ras-5, ras-6, ras-7, ras-8]}
       - {text: bhagat-mala}
       - {text: twarikh-guru-khalsa}
