@@ -132,7 +132,7 @@
     wheel: false,    // slideshow: the mouse wheel changes slide
     slidenotes: true, // slideshow: a slide's footnotes at its foot
     notesize: 72,    // their size, per cent of the text size
-    before: false,   // slideshow: show the slide before, faintly, above this one
+    before: 'off',   // off | en | both  -- slideshow: the verse before, small, at the top
     /* "The progress bar" is all of it: the slideshow's footer, and the rail on
        the right in ordinary scrolling. */
     place: true,     // section names on it
@@ -168,6 +168,7 @@
       for (k in DEFAULTS) if (raw[k] !== undefined && raw[k] !== null) out[k] = raw[k];
       /* One slider used to set both spaces. */
       if (raw.gap === undefined) out.gap = out.pspace;
+      if (typeof raw.before === 'boolean') out.before = raw.before ? 'en' : 'off';   /* it was a switch */
     } catch (e) { /* private mode, blocked storage — defaults are fine */ }
     return out;
   }
@@ -248,7 +249,7 @@
     if (marked) { applyAkhar(g); applyMarks(); applyJoin(); applyWrap(); textChanged(); }
     document.body.classList.toggle('rdr-no-arrows', !S.arrows);
     if (bar) { settleBar(); layRail(); if (para) paintBar(); }
-    if (para) { fitOpening(); paintNotes(); }
+    if (para) { fitOpening(); paintNotes(); paintBefore(); }
   }
 
   /* Continuous: the Gurmukhi alone, run together as in a manuscript. */
@@ -622,7 +623,7 @@
         el.classList.remove('rdr-unit-on');
       }
       if (tag === 'hr' || el.classList.contains('footnote') || el.classList.contains('md-source-file')) continue;
-      if (!el.textContent.trim() || el === slideNotes) continue;
+      if (!el.textContent.trim() || el === slideNotes || el === beforeBox) continue;
       /* The "Notes" heading: its footnotes are not slides, so neither is it. */
       if (/^h[1-6]$/.test(tag) && /^notes?$/i.test(el.textContent.replace(/\W+$/, '').trim())) continue;
       if (flowing() && buf.some(isRunning) && sections.some(function (s) { return s.el === el; })) { units.push(buf); buf = []; }
@@ -1185,7 +1186,8 @@
     var host = article();
     host.querySelectorAll('.rdr-hidden').forEach(function (e) { e.classList.remove('rdr-hidden'); });
     host.querySelectorAll('.rdr-unit-on').forEach(function (e) { e.classList.remove('rdr-unit-on', 'rdr-unit-first'); });
-    host.querySelectorAll('.rdr-unit-prev').forEach(function (e) { e.classList.remove('rdr-unit-prev'); });
+    var from = at0;
+    at0 = at;
     units[at].forEach(function (e) {
       e.classList.add('rdr-unit-on');
       var v = e.classList.contains('rdr-pair') && e.closest('.rdr-verse');
@@ -1193,7 +1195,6 @@
     });
     units[at][0].classList.add('rdr-unit-first');
     document.body.classList.toggle('rdr-running', flowing() && units[at].some(isRunning));
-    showBefore();
     reveal = [];
     if (building()) {
       units[at].forEach(function (e) {
@@ -1203,25 +1204,65 @@
     step = reveal.length ? (fromEnd ? reveal.length : 1) : 0;
     fitOpening();
     paintNotes();
+    paintBefore(at === from + 1);
     paintReveal();
     paintPlace();
     window.scrollTo(0, fromEnd && running() ? document.documentElement.scrollHeight : 0);
-    /* With the verse before above it, this one still has to be in view. */
-    var faint = host.querySelector('.rdr-unit-prev');
-    if (faint && document.documentElement.scrollHeight > window.innerHeight + 2) {
-      units[at][0].scrollIntoView({ block: 'start' });
-    }
     try { localStorage.setItem(POS + location.pathname, String(at)); } catch (e) {}
   }
 
-  /* The verse before, faintly, so that a verse is not read on its own. */
-  function showBefore() {
-    if (!S.before || !at) return;
+  /* The verse before, small, at the top of the slide, so that a verse is not read
+     on its own. This one stays in the middle, where it would be anyway, as long as
+     there is room. When there is not, it moves down a little, then the margins
+     close up, then the verse before gives up its first lines, and last of all
+     goes, rather than make the slide scroll. */
+  var beforeBox = null, at0 = 0;
+
+  function dropBefore() {
+    if (beforeBox) beforeBox.remove();
+    beforeBox = null;
+    article().classList.remove('rdr-close');
+  }
+
+  function paintBefore(rising) {
+    dropBefore();
+    var host = article(), doc = document.documentElement;
+    if (!para || S.before === 'off' || !at || flowing() || !units.length) return;
     var was = units[at - 1], e = was[was.length - 1];
     if (!e.matches('.rdr-verse, .rdr-pair') || !units[at][units[at].length - 1].matches('.rdr-verse, .rdr-pair')) return;
-    e.classList.add('rdr-unit-prev');
-    var v = e.classList.contains('rdr-pair') && e.closest('.rdr-verse');
-    if (v) v.classList.add('rdr-unit-prev');
+    var both = S.before === 'both' && S.gurmukhi && S.english, gm = both || !S.english;
+    var lines = e.matches('.rdr-pair') ? [e] : S.layout === 'split' ? [e.querySelector('.rdr-v-split')] : [].slice.call(e.querySelectorAll('.rdr-pair'));
+    beforeBox = el('<aside class="rdr-before" aria-hidden="true"><div></div></aside>');
+    lines.forEach(function (l) {
+      [].forEach.call(l.children, function (p) {
+        if (!both && p.classList.contains('rdr-gm') !== gm) return;
+        var c = p.cloneNode(true);
+        c.querySelectorAll('sup').forEach(function (x) { x.remove(); });
+        c.querySelectorAll('[id]').forEach(function (x) { x.removeAttribute('id'); });
+        beforeBox.firstChild.appendChild(c);
+      });
+    });
+    if (!beforeBox.firstChild.firstChild) { beforeBox = null; return; }
+    host.appendChild(beforeBox);
+    var line = parseFloat(getComputedStyle(beforeBox).lineHeight), tall = beforeBox.firstChild.offsetHeight;
+    /* How far the slide is too long, with this much kept free below the verse. */
+    function over(below) {
+      host.style.setProperty('--before-h', below + 'px');
+      return Math.max(0, doc.scrollHeight - window.innerHeight);
+    }
+    var much = over(tall), left = much && over(Math.max(0, tall - much - 1));
+    if (left) {
+      host.classList.add('rdr-close');
+      much = over(tall);
+      left = much && over(Math.max(0, tall - much - 1));
+    }
+    if (left) {
+      tall = Math.floor((tall - left) / line) * line;
+      if (tall < line) { dropBefore(); return; }
+      beforeBox.classList.add('rdr-cut');
+    }
+    beforeBox.style.height = tall + 'px';
+    if (rising) beforeBox.classList.add('rdr-rising');
   }
 
   /* A long slide of continuous text turns a screen at a time, keeping a couple of
@@ -1302,11 +1343,12 @@
       show(start);
     } else {
       var keep = units.length ? units[at][0] : null;
-      article().querySelectorAll('.rdr-unit-on, .rdr-unit-prev').forEach(function (e) {
-        e.classList.remove('rdr-unit-on', 'rdr-unit-first', 'rdr-unit-prev');
+      article().querySelectorAll('.rdr-unit-on').forEach(function (e) {
+        e.classList.remove('rdr-unit-on', 'rdr-unit-first');
       });
       fitOpening();
       paintNotes();
+      paintBefore();
       if (keep) keep.scrollIntoView({ block: 'center' });
       paintPlace();
     }
@@ -1370,7 +1412,7 @@
 
   function blocks() {
     return article() ? [].slice.call(article().children).filter(function (e) {
-      return !/^(HR|H1|DIV|BUTTON|AUDIO)$/.test(e.tagName) && !e.matches('.rdr-metre, .rdr-gm, .rdr-next') || e.matches('.rdr-verse');
+      return !/^(HR|H1|DIV|BUTTON|AUDIO|ASIDE)$/.test(e.tagName) && !e.matches('.rdr-metre, .rdr-gm, .rdr-next') || e.matches('.rdr-verse');
     }) : [];
   }
   function hasBlocks() { return !document.querySelector('.idx') && blocks().length > 2; }
@@ -1607,8 +1649,8 @@
       function (v) { S.wheel = v; save(); });
     wheelSw.classList.add('rdr-desktop');
     var note = el('<p class="rdr-note">Move with &#8592; &#8594;, space, a presenter clicker or a swipe. Esc leaves; with the progress bar off or on the right, so does the screen button above the gear.</p>');
-    var beforeSw = sw('Show the verse before, faintly', function () { return S.before; },
-      function (v) { S.before = v; save(); if (para) show(at); });
+    var beforeRow = row('The verse before, above this one', '', seg('before', [['off', 'Off'], ['en', 'English'], ['both', 'With Gurmukhi']],
+      function () { return S.before; }, function (v) { S.before = v; save(); if (para) show(at); }));
 
     /* where you are */
     var hasPlace = sections.length > 0;
@@ -1890,12 +1932,9 @@
     var hasNotes = !!document.querySelector('a.footnote-ref');
     var noteSize = slideRow('Footnote size', 'notesize', 40, 120, 4, pct);
     noteSize.style.display = S.slidenotes ? '' : 'none';
-    /* The bar's own settings mean nothing while it is off, nor its arrows on the
-       right of a narrow screen, where there is no room for them. */
     var barRow = footPart(row('Progress bar in the slideshow', '', seg('slidebar', [['foot', 'At the foot'], ['side', 'On the right']],
       function () { return S.slidebar; }, function (v) { S.slidebar = v; apply(); save(); if (para) show(at); })));
     tab('Slides', canShow ? [
-      hasPlace && barRow, footPart(plainSw('Arrow buttons', 'arrows')),
       hasNotes && sw('Footnotes at the foot of the slide', function () { return S.slidenotes; }, function (v) {
         S.slidenotes = v; save();
         noteSize.style.display = v ? '' : 'none';
@@ -1903,15 +1942,16 @@
       }),
       hasNotes && noteSize,
       hasVerses && perRow, hasVerses && wrapRow,
-      hasVerses && beforeSw, wheelSw,
+      hasVerses && beforeRow, wheelSw,
       hasVerses && perNote, note
     ] : []);
     var home = document.querySelector('.idx-home');
     tab('More', [
       verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
       (hasPlace || canShow) && plainSw('Progress bar', 'track'),
-      hasPlace && footPart(plainSw('Always show the section names', 'place')), hasPlace && footPart(aheadSw),
       (hasPlace || canShow) && footPart(slideRow('Progress bar size', 'footsize', 60, 200, 10, pct)),
+      hasPlace && footPart(plainSw('Always show the section names', 'place')), hasPlace && footPart(aheadSw),
+      hasPlace && canShow && barRow, canShow && footPart(plainSw('Arrow buttons in the slideshow', 'arrows')),
       !home && navSw, !home && tocSw,
       hasQuotes && plainSw('Transliteration in Gurbani quotes', 'translit'),
       hasQuotes && plainSw('Centre Gurbani quotes', 'center'),

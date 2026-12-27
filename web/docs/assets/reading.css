@@ -814,8 +814,9 @@ body.rdr-para .rdr-place { font-size: calc(clamp(.72rem, 1.25vw, 1.1rem) * var(-
    always, the slideshow if the reader chooses. --rail-x is how far the line is
    from the edge of the screen; on a wide screen that puts it in line with the
    round buttons under it. body.rdr-railed means that it is showing. */
-body { --rail-type: calc(.74rem * min(var(--rdr-foot), 1.5)); --rail-x: 2.3rem; --rail-w: 3.9rem; --rail-foot: 10.4rem; }
-body.rdr-side { --rail-type: calc(clamp(.74rem, 1.15vw, 1rem) * min(var(--rdr-foot), 1.5)); }
+/* Like the bar at the foot, all of it is sized by --rdr-foot. */
+body { --rail-size: var(--rdr-foot); --rail-type: calc(.74rem * var(--rail-size)); --rail-x: 2.3rem; --rail-w: 3.9rem; --rail-foot: 10.4rem; }
+body.rdr-side { --rail-type: calc(clamp(.74rem, 1.15vw, 1rem) * var(--rail-size)); }
 .rdr-rail {
   position: fixed;
   z-index: 3;
@@ -843,7 +844,7 @@ body.rdr-railed :is(.md-main, .md-footer) { padding-right: var(--rail-w); }
   cursor: pointer;
   background: radial-gradient(circle, var(--md-default-fg-color--lighter) 1px, transparent 1.6px) center top / 4px 9px repeat-y;
 }
-.rdr-rail-read { width: 2px; transform: translateX(50%); background: var(--md-accent-fg-color); pointer-events: none; }
+.rdr-rail-read { width: calc(2px * var(--rail-size)); transform: translateX(50%); background: var(--md-accent-fg-color); pointer-events: none; }
 
 .rdr-rail-dot {
   position: absolute;
@@ -861,10 +862,10 @@ body.rdr-railed :is(.md-main, .md-footer) { padding-right: var(--rail-w); }
 .rdr-rail-dot::after {
   content: "";
   position: absolute;
-  right: -.24rem;
-  top: calc(.675em - .24rem);
-  width: .48rem;
-  height: .48rem;
+  right: calc(-.24rem * var(--rail-size));
+  top: calc(.675em - .24rem * var(--rail-size));
+  width: calc(.48rem * var(--rail-size));
+  height: calc(.48rem * var(--rail-size));
   border-radius: 50%;
   background: var(--md-default-fg-color--light);
   box-shadow: 0 0 0 3px var(--md-default-bg-color);
@@ -873,13 +874,13 @@ body.rdr-railed :is(.md-main, .md-footer) { padding-right: var(--rail-w); }
 .rdr-rail-dot[aria-current]::after { background: var(--md-accent-fg-color); }
 .rdr-rail-dot span { display: none; }
 .rdr-rail-dot:hover { color: var(--md-default-fg-color); }
-.rdr-rail-grip { right: var(--rail-x); transform: translate(50%, -50%); }
+.rdr-rail-grip { --grip: 1.5rem; right: var(--rail-x); width: calc(var(--grip) * var(--rail-size)); height: calc(var(--grip) * var(--rail-size)); transform: translate(50%, -50%); }
 .rdr-rail-tip { top: 0; right: calc(var(--rail-x) + 1.2rem); bottom: auto; transform: translateY(-50%); padding: .35rem .65rem; font-size: 1em; }
 
 /* Wide: every name, beside its dot. This says all that the theme's own list of
    headings does, so that one makes way for it. */
 @media screen and (min-width: 60em) {
-  body:not(.rdr-no-place, .rdr-rail-one) { --rail-w: calc(3.6rem + 13 * var(--rail-type)); }
+  body:not(.rdr-no-place, .rdr-rail-one) { --rail-w: min(calc(3.6rem + 13 * var(--rail-type)), 32vw); }
   body.rdr-railed:not(.rdr-no-place, .rdr-rail-one) :is(.md-sidebar--secondary, .rdr-tocsw, .rdr-listbtn) { display: none; }
 }
 body.rdr-rail-one .rdr-listbtn { display: none; }
@@ -890,7 +891,7 @@ body.rdr-rail-one .rdr-listbtn { display: none; }
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  padding-right: 1.25rem;
+  padding-right: calc(.45rem + .8rem * var(--rail-size));
 }
 .rdr-rail-names .rdr-rail-two { height: auto; }
 .rdr-rail-names .rdr-rail-two span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal; text-wrap: balance; }
@@ -901,9 +902,9 @@ body.rdr-rail-one .rdr-listbtn { display: none; }
 /* Phones and small tablets: the line alone, hard against the edge, in what was
    the margin. */
 @media screen and (max-width: 59.9375em) {
-  body { --rail-x: .75rem; --rail-w: 1.5rem; --rail-foot: 10.4rem; }
+  body { --rail-size: min(var(--rdr-foot), 1.6); --rail-x: calc(.3rem + .45rem * var(--rail-size)); --rail-w: calc(2 * var(--rail-x)); --rail-foot: 10.4rem; }
   body.rdr-rail-one { --rail-foot: 7.2rem; }
-  .rdr-rail-grip { width: 1.15rem; height: 1.15rem; }
+  .rdr-rail-grip { --grip: 1.15rem; }
   body.rdr-railed:not(.rdr-para) .md-typeset.md-content__inner { padding-right: .7rem; }
 }
 
@@ -920,10 +921,10 @@ body .rdr-rail.rdr-rail-open {
   overscroll-behavior: contain;
   background: var(--md-default-bg-color);
   box-shadow: -4px 0 30px rgba(0,0,0,.28);
-  font-size: calc(.9rem * min(var(--rdr-foot), 1.3));
+  font-size: calc(.9rem * min(var(--rail-size), 1.3));
   animation: rdr-slide .2s ease-out;
 }
-.rdr-rail-open .rdr-rail-grip { width: 1.5rem; height: 1.5rem; }
+.rdr-rail-open .rdr-rail-grip { --grip: 1.5rem; }
 @keyframes rdr-slide { from { transform: translateX(100%); } }
 .rdr-shade { position: fixed; inset: 0; z-index: 24; background: rgba(0,0,0,.32); }
 .rdr-shade[hidden] { display: none; }
@@ -943,7 +944,7 @@ body.rdr-side .rdr-bar {
 }
 body.rdr-side.has-audio .rdr-bar { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + .5rem + var(--aud-h)); }
 body.rdr-side .rdr-bar > :not(.rdr-ctl) { display: none; }
-body.rdr-side .rdr-ctl { --foot: 1rem; gap: .2rem; }
+body.rdr-side .rdr-ctl { --foot: calc(1rem * min(var(--rail-size), 1.3)); gap: .2rem; }
 body.rdr-side { --rail-foot: 7.2rem; }
 @media screen and (min-width: 60em) {
   body.rdr-side:not(.rdr-no-place, .rdr-rail-one) .rdr-bar { display: block; }
@@ -997,17 +998,38 @@ body.rdr-para .md-typeset.md-content__inner > .rdr-notes {
   color: color-mix(in srgb, var(--md-default-fg-color) 70%, var(--md-default-fg-color--light));
 }
 /* A full slide gives up its empty margins before it has to scroll. */
-body.rdr-para:not(.rdr-opening) .md-typeset.md-content__inner.rdr-tight { padding-top: 1.2rem; padding-bottom: calc(var(--rdr-bar-h) + .8rem); }
+body.rdr-para:not(.rdr-opening) .md-typeset.md-content__inner:is(.rdr-tight, .rdr-close) { padding-top: 1.2rem; padding-bottom: calc(var(--rdr-bar-h) + .8rem); }
 body.rdr-para .md-typeset.md-content__inner.rdr-tight > .rdr-notes { margin-top: .9em; padding-top: .6em; }
 .rdr-note1 { display: flex; gap: .5em; margin-top: .3em; }
 .rdr-note1 > sup { flex: none; min-width: .9em; margin-top: .35em; font-size: .8em; line-height: 1; font-weight: 600; color: var(--md-accent-fg-color); }
 .md-typeset .rdr-note1 p { margin: 0; }
 .rdr-note1.rdr-waits { visibility: hidden; }
 
-/* The slide before, kept faintly above this one. */
-body.rdr-para .md-typeset.md-content__inner > .rdr-unit-prev { display: block; opacity: .38; margin-bottom: 1.6em; }
-body.rdr-para.rdr-one-line .md-typeset .rdr-pair.rdr-unit-prev { display: block; opacity: .38; margin: 0 0 1em; }
-body.rdr-para.rdr-one-line .md-typeset.md-content__inner > .rdr-unit-prev:has(.rdr-unit-prev) { opacity: 1; margin-bottom: 0; }
+/* The verse before, at the top of the slide (reader.js, paintBefore). The space
+   under this verse is made larger by the same amount, which keeps it in the middle. */
+body.rdr-para .md-typeset.md-content__inner > .rdr-before {
+  display: flex;
+  flex: none;
+  order: -1;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  margin: -1.6rem 0 1.6rem;
+  font-size: .72em;
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
+  animation: rdr-fade .22s ease;
+}
+body.rdr-para .md-typeset.md-content__inner:is(.rdr-tight, .rdr-close) > .rdr-before { margin: 0 0 .8rem; }
+body.rdr-para .md-typeset.md-content__inner:has(> .rdr-before)::after { flex-basis: var(--before-h, 0px); }
+.md-typeset .rdr-before > div { flex: none; }
+.md-typeset .rdr-before p { margin: 0; line-height: inherit; font-weight: 400; }
+/* its first lines are missing */
+.rdr-before.rdr-cut { -webkit-mask-image: linear-gradient(transparent, #000 1.5em); mask-image: linear-gradient(transparent, #000 1.5em); }
+/* Going forward, it moves up from where it was being read. */
+body.rdr-para .md-typeset.md-content__inner > .rdr-before.rdr-rising { animation: rdr-rise .35s ease-out; }
+@keyframes rdr-rise { from { opacity: 0; transform: translateY(3.5rem); } }
+@media (prefers-reduced-motion: reduce) { body.rdr-para .md-typeset.md-content__inner > .rdr-before { animation: none !important; } }
 
 /* What floats, or ends the page, stays clear of the bar. */
 .md-footer { padding-bottom: var(--rdr-bar-h); }

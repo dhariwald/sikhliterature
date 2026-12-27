@@ -106,7 +106,7 @@ turns it off.
 ## Progress bar and section names
 
 In the **slideshow** it is a strip at the foot: the section before, the section being read and
-the section after, under a dotted line with a dot for each section. The **Slides** tab can stand
+the section after, under a dotted line with a dot for each section. The **More** tab can stand
 it on the right instead, and can take the arrow buttons away. In **ordinary scrolling** it
 stands upright on the right of the text: a dotted line with a dot and a name for each section,
 solid as far as the reader has come, and a round handle that can be dragged. On a phone there is
