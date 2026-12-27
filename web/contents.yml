@@ -56,9 +56,9 @@ texts:
   - slug: sri-guru-granth-sahib
     gm: ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ
     title: "Sri Guru Granth Sahib"
-    unit: Chapter
+    unit: Translation
     divisions:
-      - {slug: sukhmani-sahib, gm: ਸੁਖਮਨੀ ਸਾਹਿਬ, title: "Sukhmani Sahib", from: 1, to: 1, guru: "Sri Guru Arjan Dev Ji"}
+      - {slug: sukhmani-sahib, gm: ਸੁਖਮਨੀ ਸਾਹਿਬ, title: "Sukhmani Sahib", from: 1, to: 2, guru: "Sri Guru Arjan Dev Ji"}
 
   - slug: dasam-granth
     gm: ਸ੍ਰੀ ਦਸਮ ਗ੍ਰੰਥ ਸਾਹਿਬ
