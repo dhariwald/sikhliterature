@@ -798,9 +798,9 @@ body.rdr-para .md-typeset.md-content__inner > .rdr-notes {
   padding-top: .9em;
   border-top: 1px solid var(--md-default-fg-color--lightest);
   line-height: 1.5;
-  color: var(--md-default-fg-color--light);
+  color: color-mix(in srgb, var(--md-default-fg-color) 70%, var(--md-default-fg-color--light));
 }
-/* A full slide gives up its empty margins before its notes shrink. */
+/* A full slide gives up its empty margins before it has to scroll. */
 body.rdr-para:not(.rdr-opening) .md-typeset.md-content__inner.rdr-tight { padding-top: 1.2rem; padding-bottom: calc(var(--rdr-bar-h) + .8rem); }
 body.rdr-para .md-typeset.md-content__inner.rdr-tight > .rdr-notes { margin-top: .9em; padding-top: .6em; }
 .rdr-note1 { display: flex; gap: .5em; margin-top: .3em; }

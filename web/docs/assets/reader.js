@@ -131,6 +131,7 @@
     build: false,    // slideshow, 1 verse per slide: reveal the lines one at a time
     wheel: false,    // slideshow: the mouse wheel changes slide
     slidenotes: true, // slideshow: a slide's footnotes at its foot
+    notesize: 72,    // their size, per cent of the text size
     before: false,   // slideshow: show the slide before, faintly, above this one
     place: true,     // the footer: section before, this section, section after
     track: true,     // the progress bar
@@ -926,8 +927,8 @@
     paintBar();
   }
 
-  /* The footnotes of what is on the slide, at its foot. They are set smaller if
-     the slide would not fit the screen otherwise; past that, it scrolls. */
+  /* The footnotes of what is on the slide, at its foot. A full slide
+     gives up its empty margins for them; past that, it scrolls. */
   var slideNotes = null;
 
   function paintNotes() {
@@ -954,13 +955,8 @@
     slideNotes = box;
     article().appendChild(box);
     var doc = document.documentElement;
-    var base = parseFloat(getComputedStyle(article()).fontSize);
+    box.style.fontSize = S.notesize + '%';
     article().classList.toggle('rdr-tight', doc.scrollHeight > window.innerHeight + 1);
-    for (var size = 0.72; size >= 0.42; size -= 0.06) {
-      if (size < 0.72 && size * base < 12) break;       /* no smaller than can be read */
-      box.style.fontSize = size.toFixed(2) + 'em';
-      if (doc.scrollHeight <= window.innerHeight + 1) break;
-    }
   }
 
   function paintBar() {
@@ -1606,9 +1602,16 @@
       row('Right edge', '', seg('align', [['left', 'Ragged'], ['justify', 'Justified']],
         function () { return S.align; }, function (v) { S.align = v; apply(); save(); }))
     ]);
+    var hasNotes = !!document.querySelector('a.footnote-ref');
+    var noteSize = slideRow('Footnote size', 'notesize', 40, 120, 4, pct);
+    noteSize.style.display = S.slidenotes ? '' : 'none';
     tab('Slides', canShow ? [
-      document.querySelector('a.footnote-ref') && sw('Footnotes at the foot of the slide',
-        function () { return S.slidenotes; }, function (v) { S.slidenotes = v; save(); if (para) show(at); }),
+      hasNotes && sw('Footnotes at the foot of the slide', function () { return S.slidenotes; }, function (v) {
+        S.slidenotes = v; save();
+        noteSize.style.display = v ? '' : 'none';
+        if (para) show(at);
+      }),
+      hasNotes && noteSize,
       hasVerses && perRow, hasVerses && wrapRow,
       hasVerses && beforeSw, wheelSw,
       hasVerses && perNote, note
