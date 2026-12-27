@@ -99,6 +99,7 @@ texts:
       - {slug: rut-6, gm: ਰੁਤ ੬, title: "Rut 6", from: 1, to: 58, guru: "Sri Guru Gobind Singh Ji"}
       - {slug: ayan-1, gm: ਅਯਨ ੧, title: "Ayan 1", from: 1, to: 51, guru: "Sri Guru Gobind Singh Ji"}
       - {slug: ayan-2, gm: ਅਯਨ ੨, title: "Ayan 2", from: 1, to: 36, guru: "Sri Guru Gobind Singh Ji"}
+      - {slug: nanak-prakash-2, gm: ਸ੍ਰੀ ਨਾਨਕ ਪ੍ਰਕਾਸ਼ ਉੱਤਰਾਰਧ, title: "Sri Nanak Prakash, Part 2", from: 1, to: 57, unit: Chapter, guru: "Sri Guru Nanak Dev Ji"}
 
   - slug: panth-prakash
     gm: ਸ੍ਰੀ ਗੁਰ ਪੰਥ ਪ੍ਰਕਾਸ਼

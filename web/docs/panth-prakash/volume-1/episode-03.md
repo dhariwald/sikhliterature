@@ -3,8 +3,6 @@
 ## The Episode About the First Sikh Guru
 ### Here I Write the Janam Sakhi of the First Mahal (How Nanak Took Birth)
 
-Rattan Singh Bhangoo, completed Sammat 1898 Bikrami (1841 CE). Prose translation from the Gurmukhi text, weighed against the English of Kulwant Singh and the Punjabi steek of Singh Sahib Baba Santa Singh "Akali."
-
 ### Sri Mukhvaak Slok
 
 > ਕਲਿ ਕਾਤੀ ਰਾਜੇ ਕਾਸਾਈ ਧਰਮੁ ਪੰਖ ਕਰਿ ਉਡਰਿਆ ॥\
@@ -157,8 +155,6 @@ In this way he travelled through the Punjab and won the people's trust. In some 
 
 *Here ends the third episode of Sri Gur Panth Prakash, the janam sakhi of the First Mahal, verses 1 to 63.*
 
-Gurmukhi text and the English of Kulwant Singh from *Sri Gur Panth Prakash*, Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81. Punjabi commentary from *Prachin Panth Prakash Steek*, part 1, by Singh Sahib Baba Santa Singh "Akali", Jathedar 96 Krori Budha Dal. Notes tagged [KS] are Kulwant Singh's endnotes, condensed; notes tagged [BSS] are Baba Santa Singh's commentary, distinct from his rendering of the verse itself; untagged notes are the translator's.
-
 ### Notes
 
 Every verse carries a superscript number at its end; the number is the verse number and is a link to that verse's note. Verses with no annotation still carry the number, and the note gives the verse's metre. Notes tagged [KS] are Kulwant Singh's; [BSS] is Baba Santa Singh's commentary; untagged notes are the translator's. Where one verse has several notes they are separated by a middle dot.
@@ -298,16 +294,3 @@ Every verse carries a superscript number at its end; the number is the verse num
 [^62]: **v. 62** *Dohra*. [BSS] "The Sahib toured the Punjab first, gave everyone their conviction, and settled the faith of all of them." · "For those who came into his shelter he had fine dharamsalas built, and showed them the true path: do simran, read bani, wake at Amrit Vela, repeat the Name. Maharaj set out for everyone the whole practice that is auspicious."
 
 [^63]: **v. 63** *Dohra*. Janam Sakhis. [KS] Ancient biographical anthologies of episodes from the life of Guru Nanak and the other Sikh Gurus, written by the Guru's contemporaries and followers. · [BSS] "Bhai Sahib ji says, the whole truth of them, the whole history, I have not written. Whoever has a longing to see further sakhis, look for the episodes in the ancient Janam Sakhis."
-
-### Translator's flags
-
-- **The Sri Mukhvaak slok.** Bhangoo's text prints only the first two lines of the slok, and they are given here exactly as the source prints them, without completing the slok from Guru Granth Sahib. The English of the slok is rendered in the same register as the surrounding prose and is informed by Dr Sant Singh Khalsa's translation; the Fareedkot Teeka could not be reached from this session, so the reading rests on Sant Singh and on Baba Santa Singh's own Punjabi gloss, which is given in the headnote to the slok. The citation, Salok Mahalla 1 in Var Majh at Ang 145, could not be confirmed against an online text of Guru Granth Sahib in this session and should be checked before the file is used in class.
-- **v. 3, the Khatri etymology.** Santa Singh attributes the line "ਜਿਨੇ ਖੇਤ ਮਾਂਡਿਓ ਸੋ ਖੱਤਰੀ ਕਹਾਏ" to Guru Ram Das. I have not been able to locate that line in Guru Granth Sahib in this form, and it is reproduced here as he gives it rather than as a verified citation.
-- **v. 4 and v. 5, the avatar sequence.** Bhangoo places Guru Nanak in a series with Narsingh, Rama and Krishna, and says in verse 3 that the Guru "took avatar" in the Bedi line. Kulwant Singh renders the same words with the same force, and Santa Singh expounds them without qualification. The passage is translated as it stands; it is a well-known point of theological disagreement within the tradition, and the language of avatarhood is Bhangoo's, not a translator's gloss.
-- **v. 6.** Kulwant Singh's English ends this couplet with "Guru Nanak was born here on the auspicious night of the full moon." The Gurmukhi says only that partly by the family's merit and partly by his own, a great blessing appeared; there is no full moon in it. I have translated the line as it stands.
-- **v. 26, the marriage.** Santa Singh says in one breath that the marriage took place at Achal Batala and in the next that it was arranged from Sultanpur, where the Guru had been sent to his brother-in-law's house. The two statements sit uneasily together in his own text, and I have reported both rather than choosing between them. The sons' names, Baba Sri Chand and Lakhmi Das, are his addition; the verse names neither.
-- **v. 33.** The verse gives the time underwater as *ghari* and then *pahar*. I have kept the terms and put the usual equivalents in parentheses: a ghari is about twenty-four to twenty-five minutes and a pahar about three hours. Bhangoo's next verses give the full duration as three days.
-- **v. 54, "Lanji."** Neither commentator glosses this word. It stands in the verse beside Gugga in a list of popular cults, and it is most likely another local shrine or cult figure of the same kind, but I have transliterated rather than guessed at an identification.
-- **v. 58, Bal Gundai's seat.** Kulwant Singh's endnote places him at Achchal, twelve miles south of Batala, which would put him at the same gathering the Guru had just left. Baba Santa Singh places him at Tilla, beyond Gujarat, which fits the verse better, since the Sidhs have to travel to him to complain and the Guru then has to travel after them. The two accounts are irreconcilable and I have translated the verse without resolving them.
-- **v. 39, "the physician's" salok.** The line Santa Singh quotes, "ਭੋਲਾ ਵੈਦੁ ਨ ਜਾਣਈ ਕਰਕ ਕਲੇਜੇ ਮਾਹਿ", is a salok of Guru Nanak and is quoted from the steek. It does not appear in Bhangoo's text, and its citation in Guru Granth Sahib has not been verified in this session.
-- **Vv. 53 to 56.** The episode's account of Guru Nanak dismantling popular cults, and of his reading the Quran to Muslims and the Vedas to Hindus, is rendered at full strength. Santa Singh's expansion of it, in which every pre-Nanak teacher is a deceiver, is his own polemic and is marked as his.

@@ -409,10 +409,6 @@ and cast off every evil of the mind. (49)
 
 *Thus ends the forty-third ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Bhai Manjh.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.43.49.*
-
 ---
 ### Notes
 [^1]: Rajput: the warrior caste · chaudhari: the head of a village or a group of villages.

@@ -499,10 +499,6 @@ and at the end he reached the highest and most beautiful state. (60)
 
 *Thus ends the forty-fourth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Bhai Manjh.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.44.60.*
-
 ---
 ### Notes
 [^1]: Bhai Vir Singh: it was a custom then that one with nothing to pawn could pledge his honour, a loved trait, or his labour, and debts were paid down to sons and grandsons; as Narsi Bhagat once pawned the Kedara raag, Manjh's wife went to serve in the lender's house for as long as it took her pay to clear the money.
