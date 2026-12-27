@@ -135,7 +135,7 @@
     before: false,   // slideshow: show the slide before, faintly, above this one
     place: true,     // the footer: section before, this section, section after
     track: true,     // the progress bar
-    tracksize: 3,    // its thickness, px
+    footsize: 100,   // the whole footer's size, per cent
     ahead: true,     // name the section after (off: just "Next section")
     scale: 100,      // per cent
     measure: 42,     // rem
@@ -224,7 +224,8 @@
     document.body.classList.toggle('rdr-layout-flow', flowing());
     document.body.classList.toggle('rdr-one-line', S.layout === 'para' || (S.layout === 'lines' && S.perslide === 'line'));
     document.body.classList.toggle('rdr-no-track', !S.track);
-    root.style.setProperty('--rdr-track', S.tracksize + 'px');
+    root.style.setProperty('--rdr-foot', (S.footsize / 100).toFixed(2));
+    document.body.classList.toggle('rdr-foot-big', S.footsize > 110);
     ['--md-accent-fg-color', '--md-typeset-a-color'].forEach(function (v) {
       if (S.accent) document.body.style.setProperty(v, S.accent);
       else document.body.style.removeProperty(v);
@@ -1621,7 +1622,7 @@
       verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
       hasPlace && plainSw('Section names at the foot', 'place'), hasPlace && aheadSw,
       hasPlace && plainSw('Progress bar', 'track'),
-      hasPlace && slideRow('Progress bar size', 'tracksize', 1, 16, 1, function (v) { return v + ' px'; }),
+      (hasPlace || canShow) && slideRow('Footer size', 'footsize', 60, 200, 10, pct),
       !home && navSw, !home && tocSw,
       hasQuotes && plainSw('Transliteration in Gurbani quotes', 'translit'),
       hasQuotes && plainSw('Centre Gurbani quotes', 'center'),

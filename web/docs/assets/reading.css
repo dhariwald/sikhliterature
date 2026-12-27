@@ -624,7 +624,11 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
 /* The bar at the foot of the screen. In slideshow mode it holds the buttons and
    the section names; in ordinary scrolling, the names alone in a thin strip.
    reader.js keeps --rdr-bar-h equal to its height. */
-:root { --rdr-bar-h: 0px; --rdr-track: 3px; }
+/* Everything in the bar is measured in --foot, so the Footer size slider sets the
+   names, the arrows, the buttons and the line together. */
+:root { --rdr-bar-h: 0px; --rdr-foot: 1; }
+.rdr-bar { --size: var(--rdr-foot); --foot: calc(1rem * var(--size)); --rdr-track: calc(3px * var(--size)); }
+@media screen and (max-width: 44.9375em) { .rdr-bar { --size: min(var(--rdr-foot), 1.6); } }
 .rdr-bar {
   position: fixed;
   left: 0;
@@ -634,35 +638,35 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  padding: calc(.27rem + var(--rdr-track) / 2) 1rem calc(.35rem + env(safe-area-inset-bottom));
+  padding: calc(calc(.27 * var(--foot)) + var(--rdr-track) / 2) calc(1 * var(--foot)) calc(calc(.35 * var(--foot)) + env(safe-area-inset-bottom));
   background: var(--md-default-bg-color);
   border-top: 1px solid var(--md-default-fg-color--lightest);
   font-family: var(--md-text-font-family, system-ui, sans-serif);
-  font-size: .7rem;
+  font-size: calc(.7 * var(--foot));
   color: var(--md-default-fg-color--light);
 }
 .rdr-bar[hidden] { display: none; }
-.rdr-ctl { display: flex; align-items: center; gap: .6rem; }
+.rdr-ctl { display: flex; align-items: center; gap: calc(.6 * var(--foot)); }
 .rdr-ctl button,
 .rdr-bar .rdr-exit {
-  min-width: 2.4rem;
-  height: 2.2rem;
-  padding: 0 .7rem;
+  min-width: calc(2.4 * var(--foot));
+  height: calc(2.2 * var(--foot));
+  padding: 0 calc(.7 * var(--foot));
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 6px;
   background: transparent;
   color: var(--md-default-fg-color);
   font: inherit;
-  font-size: .95rem;
+  font-size: calc(.95 * var(--foot));
   white-space: nowrap;
   cursor: pointer;
 }
 .rdr-bar button:hover:not(:disabled) { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
 .rdr-bar button:disabled { opacity: .3; cursor: default; }
-.rdr-bar .rdr-count { min-width: 4.4rem; text-align: center; font-variant-numeric: tabular-nums; }
-.rdr-bar .rdr-exit { justify-self: end; font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
+.rdr-bar .rdr-count { min-width: calc(4.4 * var(--foot)); text-align: center; font-variant-numeric: tabular-nums; }
+.rdr-bar .rdr-exit { justify-self: end; font-size: calc(.68 * var(--foot)); letter-spacing: .06em; text-transform: uppercase; }
 .rdr-bar button.rdr-onward {
-  font-size: .72rem;
+  font-size: calc(.72 * var(--foot));
   letter-spacing: .04em;
   color: var(--md-accent-fg-color);
   border-color: var(--md-accent-fg-color);
@@ -675,13 +679,17 @@ body.rdr-no-place.rdr-no-track:not(.rdr-para) .rdr-bar { display: none; }
 /* The line by itself, with no names under it. */
 body.rdr-no-place:not(.rdr-para) .rdr-bar { padding: 0 0 env(safe-area-inset-bottom); height: calc(var(--rdr-track) / 2); border-top: 0; }
 
-body.rdr-para .rdr-bar { padding-top: calc(.62rem + var(--rdr-track) / 2); padding-bottom: calc(.7rem + env(safe-area-inset-bottom)); }
+body.rdr-para .rdr-bar { padding-top: calc(calc(.62 * var(--foot)) + var(--rdr-track) / 2); padding-bottom: calc(calc(.7 * var(--foot)) + env(safe-area-inset-bottom)); }
 @media screen and (min-width: 60em) {
-  body.rdr-para .rdr-bar { grid-template-columns: 13rem minmax(0, 1fr) 13rem; }
+  body.rdr-para .rdr-bar { grid-template-columns: min(calc(13 * var(--foot)), 28vw) minmax(0, 1fr) min(calc(13 * var(--foot)), 28vw); }
   body.rdr-para .rdr-exit { grid-column: 3; }
 }
+/* A large footer has no room for names between the buttons: they go above. */
+body.rdr-para.rdr-foot-big .rdr-bar { grid-template-columns: minmax(0, 1fr) auto; row-gap: calc(.5 * var(--foot)); }
+body.rdr-para.rdr-foot-big .rdr-place { grid-row: 1; grid-column: 1 / -1; }
+body.rdr-para.rdr-foot-big .rdr-exit { grid-column: 2; }
 @media screen and (max-width: 59.9375em) {
-  body.rdr-para .rdr-bar { grid-template-columns: minmax(0, 1fr) auto; row-gap: .5rem; }
+  body.rdr-para .rdr-bar { grid-template-columns: minmax(0, 1fr) auto; row-gap: calc(.5 * var(--foot)); }
   body.rdr-para .rdr-place { grid-row: 1; grid-column: 1 / -1; }
 }
 
@@ -692,10 +700,10 @@ body.rdr-para .rdr-bar { padding-top: calc(.62rem + var(--rdr-track) / 2); paddi
   grid-template-columns: minmax(0, 1fr) fit-content(50%) minmax(0, 1fr);
   align-items: baseline;
   column-gap: 2.2em;
-  font-size: .68rem;
+  font-size: calc(.68 * var(--foot));
   line-height: 1.5;
 }
-body.rdr-para .rdr-place { font-size: clamp(.72rem, 1.25vw, 1.1rem); }
+body.rdr-para .rdr-place { font-size: calc(clamp(.72rem, 1.25vw, 1.1rem) * var(--size)); }
 .rdr-place button,
 .rdr-now { display: flex; min-width: 0; }
 .rdr-place span span,
@@ -716,9 +724,11 @@ body.rdr-para .rdr-place { font-size: clamp(.72rem, 1.25vw, 1.1rem); }
 .rdr-then::after { content: "\203a"; margin-left: .5em; }
 /* Phones: this section only, with an arrow on each side. */
 @media screen and (max-width: 44.9375em) {
-  .rdr-place { grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem; column-gap: .3rem; align-items: center; }
+  /* the slideshow's buttons have to stay on one line */
+  .rdr-ctl, .rdr-bar .rdr-exit { --foot: calc(1rem * min(var(--rdr-foot), 1.15)); }
+  .rdr-place { grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem; column-gap: calc(.3 * var(--foot)); align-items: center; }
   .rdr-place button span { display: none; }
-  .rdr-place button { justify-self: stretch; min-height: 1.9rem; align-items: center; justify-content: center; font-size: 1.5em; line-height: 1; }
+  .rdr-place button { justify-self: stretch; min-height: calc(1.9 * var(--foot)); align-items: center; justify-content: center; font-size: 1.5em; line-height: 1; }
   .rdr-place button::before, .rdr-place button::after { margin: 0; }
   .rdr-now { justify-content: center; }
 }
@@ -729,8 +739,8 @@ body.rdr-para .rdr-place { font-size: clamp(.72rem, 1.25vw, 1.1rem); }
   position: absolute;
   left: 0;
   right: 0;
-  top: calc(var(--rdr-track) / -2 - .28rem);
-  height: calc(var(--rdr-track) + .56rem);
+  top: calc(var(--rdr-track) / -2 - calc(.28 * var(--foot)));
+  height: calc(var(--rdr-track) + calc(.56 * var(--foot)));
   display: flex;
   align-items: center;
   gap: 3px;
@@ -742,13 +752,13 @@ body.rdr-para .rdr-track b { transition: width .22s ease; }
 .rdr-track:hover i { height: calc(var(--rdr-track) + 4px); }
 .rdr-tip {
   position: absolute;
-  bottom: calc(100% + .6rem);
+  bottom: calc(100% + calc(.6 * var(--foot)));
   transform: translateX(-50%);
-  padding: .35rem .65rem;
+  padding: calc(.35 * var(--foot)) calc(.65 * var(--foot));
   border-radius: 5px;
   background: var(--md-default-fg-color);
   color: var(--md-default-bg-color);
-  font-size: .72rem;
+  font-size: calc(.72 * var(--foot));
   line-height: 1.4;
   white-space: nowrap;
   pointer-events: none;
