@@ -24,40 +24,338 @@
 
 ਦੋਹਰਾ *Dohra*
 
-**[1]** When the ninth Patshah, the Guru, went into Baikunth, Gurditta, of the Elder's lineage, saw the whole of it.[^1]
+ਜਬਿ ਨੌਮੇ ਪਤਿਸ਼ਾਹ ਗੁਰ, ਗਏ ਬਿਕੁੰਠ ਮਝਾਰ।\
+ਗੁਰਦਿੱਤਾ ਬ੍ਰਿਧ ਬੰਸ ਕੋ, ਸਰਬ ਪ੍ਰਕਾਰ ਨਿਹਾਰਿ ॥੧॥
+
+When the ninth Patshah, the Guru, went to Baikunth,\
+Gurditta, of the line of the Elder,[^1] saw everything that happened. (1)
 
 ਚੌਪਈ *Chaupai*
 
-**[2-3]** He left Delhi and went away that very moment, and got five kos (about 15 km) from it. He looked for the place of his own great one, where the Elder had stayed some length of time, as the wise knew.[^2] He spread a seat of kusha grass and lay down there, holding Sri Satguru's form in his heart. He broke open the tenth door with the breath, and let his own body go as though it were a blade of grass.[^3]
+ਤਜਿ ਦਿੱਲੀ ਤਤਛਿਨ ਚਲਿ ਗਯੋ। ਪੰਚ ਕੋਸ ਪਰ ਪ੍ਰਾਪਤਿ ਭਯੋ।\
+ਅਪਨਿ ਬਡੇ ਕੋ ਪਿਖਯੋ ਸਥਾਨਾ। ਕਿਤਿਕ ਕਾਲ ਬ੍ਰਿਧ ਰਹਯੋ ਸੁ ਜਾਨਾ ॥੨॥
 
-**[4-5]** Men saw it and cremated him in that place, and the spot has been marked and looked upon down to now. After that Gurditta came his son, Ram Kuir, a good brahmgyānī.[^4] His dwelling was in the village of Ramdas. He gathered his own Sikhs about him. His years were few: three sammats had passed over him at that time.[^5]
+He left Delhi and went away that very moment,\
+and came to a place five kos[^2] from the city.\
+He looked upon the place of his own great forefather,\
+where the Elder was known to have stayed for some time. (2)
 
-**[6-9]** As many wise Sikhs as belonged to that house knew the Satguru's first custom. They took a number of gifts and came, with servants and Sikhs in a body along with them.[^6] As a Patshah has his wazirs, so in the Guru's house this steady judgement was held: that the tilak of the Guruship, as it had been before, should be drawn well by this man's own hand.[^7] Then it becomes certain in the saṅgat: he has become Guru, seated on the gaddi. So it had been after the fifth Patshah, and they give him the kalgi, the hawk, and fine shastars.[^8] They give costly siropās, and cloth and many horses to the Guru's house. How far can I tell all the other names? I speak of those in whose houses there was a mañjī.[^9]
+ਪੌਢਯੋ ਤਹਾਂ ਕੁਸ਼ਾਸਨ ਕਰਿ ਕੈ। ਸ਼੍ਰੀ ਸਤਿਗੁਰ ਮੂਰਤਿ ਉਰ ਧਰਿ ਕੈ।\
+ਦਸਮੋ ਦ੍ਵਾਰ ਪੌਨ ਤੇ ਫੋਰਾ। ਤ੍ਰਿਣ ਸਮ ਨਿਜ ਸਰੀਰ ਕੋ ਛੋਰਾ ॥੩॥
 
-**[10-14]** All those from round about came. They meet one another, and their love increases. The degh in the Guru's house is unbroken; everyone who comes there eats.[^10] Hosts of rāgīs and all the rabābīs come to Anandpur and look on the darshan. A number of dhādhīs came too, who sing the akhāṛās of the warriors.[^11] Doms and bhāts and the rest came for what they might be given, and to look on the true new Guru. They came from many countries, and wherever you looked there were crowds of men.[^12] By the fourth day the gathering had come together. They move about, jostling one another. There is great eagerness in Anandpur, and crowds of men from far off are looking on. Acrobats and dancers came, and kalāvants. They stay, singing the Guru's praise and his qualities. Many such spectacles took place, and delight rose in every heart.[^13]
+He laid down a seat of kusha grass[^3] there and lay on it,\
+and held the form of Sri Satguru in his heart.\
+He opened the tenth door[^4] with his breath\
+and let go of his body as if it were a blade of straw. (3)
 
-**[15-16]** That night there was a jāgran. Kirtan went on, and anaṅd in the heart. The masaṅds sat each within his own saṅgat, and kept a great jāgran.[^14] Morning came, and all set themselves to bathe. They recite the Guru's word in many ways. Putting on new clothes of great price, they say, "Today we shall see the Guru."
+ਹੇਰਿ ਨਰਨਿ ਤਿਹ ਠਾਂ ਸਸਕਾਰਾ। ਅਬਿ ਲੌ ਚਿੰਨ੍ਹਤਿ ਥਾਨ ਨਿਹਾਰਾ।\
+ਤਿਸ ਗੁਰਦਿੱਤੇ ਕੋ ਸੁਤ ਪਾਛੇ। ਰਾਮ ਕੁਇਰ ਬ੍ਰਹਮ ਗਯਾਨੀ ਆਛੇ ॥੪॥
 
-**[17-19]** The Bedi and Trehan lineages had come, and the whole body of Sri Guru Amar Das's descendants. All made themselves ready in their own camps, and sat holding expectation in their minds.[^15] Saṅts, mahaṅts and sādhs of many kinds, eagerness in their minds, and all the other jātis too. Suraj Mal's two grandsons were there as well, holding gladness at the sight.[^16] Sri Gobind Singh's abhishek: many press forward, eager to see it. Taking dastārs and other offerings, they long to meet him, their minds wrapped in love.[^17]
+The people saw this and cremated him in that place;\
+the spot is marked, and it can be seen to this day.[^5]\
+Gurditta left a son behind him,\
+Ram Kuir, a fine man who knew Brahm.[^6] (4)
 
-**[20-23]** Sri Gujri urged her own brother on. "Make everything ready without delay. Dress his body in fine cloth, and put beautiful ornaments on him."[^18] Hearing it, Kirpal set it in order with his own hands, and spoke a hukam to all the servants. "The Damdama is large and stands high. Lay a great and beautiful covering on the floor there.[^19] Let a sūrajmukhī be held in hand and kept steady, and the chaur with its golden staff held ready. Let a beautiful gaddi be made for the Guru, as the custom has run from the beginning.[^20] Bring brocaded velvet cushions and set them beautifully in place. Send word among the saṅgat, so that all of them come to the Damdama."
+ਰਾਮਦਾਸ ਕੇ ਗ੍ਰਾਮ ਅਵਾਸ। ਨਿਜ ਸਿਖ ਕਰੇ ਸਕੇਲਨਿ ਪਾਸ।\
+ਆਰਬਲਾ ਲਘੁ ਹੈ ਜਿਸ ਕੇਰੀ। ਤ੍ਰੈ ਸੰਬਤ ਬੀਤੇ ਤਿਸ ਬੇਰੀ ॥੫॥
 
-**[24-28]** Whatever other work there was, they saw to it carefully in every place. Sri Guru Gobind Singh bathed, and the servants brought fine cloth. He put it on, and his limbs held great beauty; every mind that looked on him was drawn. A beautiful dastār was dressed on his head, and a great string of pearls shone on him. He wore a khaṛag of the finest steel, its golden hilt set with diamonds. A quiver hung with clusters of pearls was filled with a mass of sharp arrows.[^21] A belt was bound about him, though his age was in its tenth year. Khanjar, jamdhar and bichhūā were taken and set skilfully in the waist-belt.[^22] Holding a Lahori bow in his hand, he looks at the arrows, turning them over in his hand. Many ornaments of gold were put on him, each as was fitting.[^23]
+His home was in the village of Ramdas,[^7]\
+and he gathered his Sikhs around him there.\
+He was still very young,\
+only three years old at that time. (5)
 
-**[29]** He made baṅdan at the feet of both mothers, and they, glad at heart, looked on their son. They gave a blessing and passed a hand over his head. "May your good name and your glory be lofty."[^24]
+ਤਿਨ ਘਰ ਜੇਤਿਕ ਸਿੱਖ ਸਯਾਨੇ। ਪ੍ਰਥਮ ਰੀਤਿ ਸਤਿਗੁਰ ਕੀ ਜਾਨੇ।\
+ਲੇ ਕਰਿ ਗਨ ਅਕੋਰ ਚਲਿ ਆਏ। ਸੰਗ ਦਾਸ ਸਿਖ ਕਰਿ ਸਮੁਦਾਏ ॥੬॥
 
-**[30-32]** The perfect Guru came out through the gateway of the house, a beautiful pair of shoes on his lotus feet. Thousands of Sikhs stood there for the darshan, surging like the water of the sea.[^25] They saw Satguru, who is like the moon, and every one of them bowed his head at once. Men held golden staffs ahead of him, and the naqib called out in a high voice.[^26] The bhāts walked before him speaking their kabits. Seeing him come, the Sikhs stood up. Group after group came and met him in front, bowed their heads, and then walked on behind.[^27]
+The wise Sikhs of his house,\
+who knew the custom of the Satgurus from the first,\
+took many gifts and came,\
+and brought with them a crowd of servants and Sikhs. (6)
 
-**[33-35]** A clamour rose through the whole city, and they pressed together to look on him. A horse shone with a golden saddle; strong and quick it was, and the Guru mounted it. Slowly, slowly he set out. Men stood in the lanes, and looked as the chakor looks at the moon, anaṅd in their hearts and their heads bowed.[^28] He goes on, merciful, looking to every side, and the great body of the faithful are made blessed. A vast crowd of people had gathered, and they walk behind, watching the maṅgal.[^29]
+ਪਾਤਿਸ਼ਾਹਿ ਕੇ ਜਥਾ ਵਜ਼ੀਰ। ਤਿਮ ਗੁਰ ਘਰ ਮਹਿਂ ਇਹ ਮਤਿ ਧੀਰ।\
+ਪੂਰਬ ਜੋ ਗੁਰਤਾ ਕੋ ਟੀਕਾ। ਇਹ ਨਿਜ ਹਾਥ ਕਾਢਿਤੇ ਨੀਕਾ ॥੭॥
 
-**[36-38]** In this way they came to the place of the Damdama, which stands high and is very beautiful. He got down from the horse and climbed up there, taking his maternal uncle close beside him. Those who were already there all stood, and made baṅdan with love rising in their hearts. Sri Gobind Singh looked on the takht, joined his hands and bowed to it.[^30] The Bedi, the Trehan and the Bhalla lineages: the crown of the Sodhis looked toward them, and having taken the leave of them all, he mounted, calling on the Gurus.[^31]
+As a wazir is to a Patshah,\
+so was this steadfast, wise family in the Guru's house.\
+From the beginning, the tilak of the Guruship\
+was set, and set well, by their own hand. (7)
 
-**[39-41]** He mounted the chariot of the Guruship, and his splendour was seen like the sun's. The hosts of the saṅgat opened like lotuses, and within them anaṅd grew like nectar. Hosts of kettledrums sounded the shādiyāne. The cry "Jai! Jai! to the Guru" was spoken out. The wise knew it for a maṅgal beyond measure, and brought their own gifts of many kinds.[^32] Then all the masaṅds came, bringing their offerings, Ram Kuir and the great ones foremost, and with them the saṅgats and the whole body of Sikhs, and they reached the Damdama.
+ਤਬਿ ਸੰਗਤਿ ਮਹਿਂ ਨਿਸ਼ਚੈ ਹੋਇ। -ਗੁਰੂ ਭਯੋ ਗਾਦੀ ਪਰ ਸੋਇ-।\
+ਪੰਚਮ ਪਾਤਿਸ਼ਾਹ ਤੇ ਪਾਛੇ। ਕਲਗ਼ੀ, ਬਾਜ਼, ਸ਼ਸਤ੍ਰ ਦੇ ਆਛੇ ॥੮॥
+
+Then the saṅgat would know it for certain:\
+*He is the Guru now; he is seated on the gaddi.*\
+From the time of the fifth Patshah\
+they had also given the kalgi,[^8] the hawk and fine weapons. (8)
+
+ਸਿਰੇਪਾਉ ਬਹੁ ਮੋਲਾ ਦੇਤਿ। ਬਸਤਰ, ਹਯ ਬਹੁ ਗੁਰੂ ਨਿਕੇਤ।\
+ਅਪਰ ਕਹਾਂ ਲਗ ਸਭਿ ਕੇ ਨਾਮ। ਕਹੌਂ ਸੁ ਮੰਜੀ ਜਿਨ ਕੇ ਧਾਮ ॥੯॥
+
+They gave a siropā[^9] of great price,\
+and many clothes and horses, to the Guru's house.\
+How far could I go, giving the names of all the others?\
+I will speak of those whose houses held a manjī.[^10] (9)
+
+ਨਿਕਟ ਨਿਕਟ ਕੇ ਸਭਿ ਚਲਿ ਆਏ। ਮਿਲਹਿਂ ਪਰਸਪਰ ਭਾਉ ਵਧਾਏ।\
+ਦੇਗ਼ ਅਤੋਟ ਗੁਰੂ ਘਰ ਹੋਇ। ਅਚਵਹਿਂ ਤਹਾਂ ਮਿਲੇ ਸਭਿ ਕੋਇ ॥੧੦॥
+
+All those who lived near had come;\
+they met one another, and their love grew.\
+In the Guru's house the deg[^11] never ran out,\
+and everyone who came together ate there. (10)
+
+ਰਾਗੀ ਬ੍ਰਿੰਦ ਰਬਾਬੀ ਸਾਰੇ। ਆਇਂ ਅਨੰਦਪੁਰਿ ਦਰਸ ਨਿਹਾਰੇਂ।\
+ਕੇਤਿਕ ਢਾਢੀ ਚਲਿ ਕਰਿ ਆਏ। ਜਿਨਹੁਂ ਅਖਾਰੇ ਬੀਰਨਿ ਗਾਏ ॥੧੧॥
+
+Many rāgīs and all the rabābīs[^12]\
+came to Anandpur and had his darshan.\
+Many ḍhāḍīs[^13] came as well,\
+who sang of the battlefields of the brave. (11)
+
+ਡੋਮ ਭਾਟ ਆਦਿਕ ਹਿਤ ਜਾਚਾ। ਹੇਰਨਿ ਹੇਤੁ ਨਵੌਂ ਗੁਰ ਸਾਚਾ।\
+ਅਨਿਕ ਦੇਸ਼ ਤੇ ਚਲਿ ਕਰਿ ਆਏ। ਜਿਤ ਕਿਤ ਦੀਖਤਿ ਨਰ ਸਮੁਦਾਏ ॥੧੨॥
+
+Ḍoms and Bhaṭṭs[^14] came to ask for gifts,\
+and others to see the new Guru, the true one.\
+They came from many lands,\
+and wherever you looked there were crowds of people. (12)
+
+ਚੌਥ ਦਿਵਸ ਕੋ ਮੇਲ ਸਕੇਲਾ। ਫਿਰਤਿ ਪਰਸਪਰ ਲਾਗਿ ਧਕੇਲਾ।\
+ਅਤਿ ਉਤਸਾਹ ਅਨੰਦ ਪੁਰਿ ਹੋਵਤਿ। ਦੂਰ ਦੂਰ ਕੇ ਨਰ ਗਨ ਜੋਵਤਿ ॥੧੩॥
+
+On the fourth day (of the moon) the gathering was so thick\
+that they pushed against one another as they moved about.\
+There was the greatest excitement in the city of Anand,\
+and people from far, far away looked on. (13)
+
+ਨਟ ਨਿਰਤਕ ਗਨ ਆਇਂ ਕਲਾਵਤ। ਥਿਰਹਿਂ ਗੁਰੂ ਕੇ ਜਸ ਗੁਨ ਗਾਵਤਿ।\
+ਇੱਤਯਾਦਿਕ ਬਹੁ ਕੌਤਕ ਹੋਤਿ। ਸਭਿ ਕੇ ਹਿਰਦੇ ਮੋਦ ਉਦੋਤ ॥੧੪॥
+
+Acrobats, dancers and many singers came;\
+they stood and sang the glory and the virtues of the Guru.\
+There were many such wonders to see,\
+and gladness rose in every heart. (14)
+
+ਜਾਗ੍ਰਨਿ ਭਯੋ ਨਿਸਾ ਤਿਸ ਮਾਂਹੀ। ਕਿਰਤਨ ਹੋਤਿ ਅਨੰਦ ਉਰ ਮਾਂਹੀ।\
+ਨਿਜ ਨਿਜ ਸੰਗਤਿ ਬਿਖੈ ਮਸੰਦ। ਬੈਠੇ ਜਾਗ੍ਰਨਿ ਕੀਨਿ ਬਿਲੰਦ ॥੧੫॥
+
+That night they kept awake;\
+kīrtan was sung, and there was joy in their hearts.\
+The masaṅds, each among his own saṅgat,\
+sat through the whole of the long night. (15)
+
+ਭਈ ਭੋਰ ਸਭਿ ਠਾਨਿ ਸ਼ਨਾਨਾ। ਪਠਹਿਂ ਗਿਰਾ ਗੁਰ ਕੀ ਬਿਧਿ ਨਾਨਾ।\
+ਬਸਤ੍ਰ ਨਵੀਨੇ ਮੋਲ ਬਡੇਰੇ। ਪਹਿਰਤਿ ਕਹਤਿ 'ਆਜ ਗੁਰ ਹੇਰੇਂ' ॥੧੬॥
+
+Dawn came, and they all bathed\
+and recited the Guru's bāṇī in many ways.\
+They put on new clothes of great price,\
+saying, "Today we will see the Guru." (16)
+
+ਸ਼੍ਰੀ ਬੇਦੀ ਤੇਹਣ ਕੁਲ ਆਈ। ਸ਼੍ਰੀ ਗੁਰ ਅਮਰ ਅੰਸ਼ ਸਮੁਦਾਈ।\
+ਨਿਜ ਨਿਜ ਡੇਰੇ ਸਭਿ ਹ੍ਵੈ ਤਯਾਰ। ਬੈਠੇ ਮਨ ਪ੍ਰਤੀਖਨਾ ਧਾਰਿ ॥੧੭॥
+
+The Bedi and Trehan families had come,\
+and all the descendants of Sri Guru Amar Das.\
+Each in their own camp, they were all ready,\
+and they sat waiting in eagerness. (17)
+
+ਸੰਤ, ਮਹੰਤ, ਸਾਧ ਬਹੁ ਭਾਂਤੀ। ਚਿਤ ਮਹਿਂ ਚੌਂਪ, ਅਪਰ ਸਭਿ ਜਾਤੀ।\
+ਸੂਰਜ ਮਲ ਕੇ ਪੌਤ੍ਰੇ ਦੋਈ। ਦੇਖਨਿ ਹੇਤੁ ਹਰਖ ਧਰਿ ਸੋਈ ॥੧੮॥
+
+There were many kinds of sants, mahants and sādhs,\
+with longing in their hearts, and people of every other caste.\
+The two grandsons of Suraj Mal[^15]\
+were glad too, waiting to see it. (18)
+
+ਸ਼੍ਰੀ ਗੋਬਿੰਦ ਸਿੰਘ ਕੋ ਅਭਿਖੇਕ। ਉਤਲਾਵਤਿ ਹਿਤ ਪਿਖਿਨਿ ਅਨੇਕ।\
+ਲੈ ਦਸਤਾਰ ਆਦਿ ਗਨ ਭੇਟ। ਮਿਲਯੋ ਚਹਤਿ ਚਿਤ ਪ੍ਰੇਮ ਲਪੇਟ ॥੧੯॥
+
+Countless people were impatient to see\
+Sri Gobind Singh[^16] receive the tilak.\
+They had dastārs and many other gifts with them,\
+and they longed to meet him, their hearts wrapped in love. (19)
+
+ਸ਼੍ਰੀ ਗੁਜਰੀ ਭ੍ਰਾਤਾ ਨਿਜ ਪ੍ਰੇਰਾ। 'ਤਯਾਰੀ ਕਰਹੁ ਸਕਲ ਬਿਨ ਬੇਰਾ।\
+ਸੂਖਮ ਬਸਤ੍ਰ ਸਰੀਰ ਸਜਾਵਹੁ। ਰੁਚਿਰ ਬਿਭੂਖਨ ਕੋ ਪਹਿਰਾਵਹੁ' ॥੨੦॥
+
+Sri Gujri urged her brother on:\
+"Make everything ready, without delay.\
+Dress him in fine clothes,\
+and put beautiful ornaments on him." (20)
+
+ਸੁਨਿ ਕ੍ਰਿਪਾਲ ਨਿਜ ਹਾਥ ਸੁਧਾਰਿ। ਸਭਿ ਦਾਸਨਿ ਪਰ ਹੁਕਮ ਉਚਾਰਿ।\
+'ਦੀਹ ਦਮਦਮਾ ਤੁੰਗ ਘਨੇਰਾ। ਰਚਹੁ ਰੁਚਿਰ ਤਹਿਂ ਫਰਸ਼ ਬਡੇਰਾ ॥੨੧॥
+
+Kirpal heard her and made things ready with his own hands,\
+and gave his orders to all the servants:\
+"The Damdama is broad and very high.\
+Lay a beautiful great carpet there. (21)
+
+ਸੂਰਜਮੁਖੀ ਹਾਥ ਗਹਿ ਥਿਰੋ। ਕੰਚਨ ਦੰਡ ਚਵਰ ਕਰ ਧਰੋ।\
+ਸੁੰਦਰ ਗਾਦੀ ਰਚੀਅਹਿ ਗੁਰ ਕੀ। ਜਥਾ ਰੀਤਿ ਬਰਤੈ ਬਰ ਧੁਰ ਕੀ ॥੨੨॥
+
+"Stand and hold the sūrajmukhī[^17] in your hands,\
+and hold the chaur[^18] with the golden handle.\
+Make ready the Guru's beautiful gaddi,\
+in the fine way it has been done from the very first. (22)
+
+ਜ਼ਰੀਦਾਰ ਮਖਮਲ ਉਪਧਾਨੁ। ਕਰਹੁ ਟਿਕਾਵਨਿ ਸੁੰਦਰ ਆਨਿ।\
+ਪਠਹੁ ਮੇਵਰਾ ਸੰਗਤਿ ਮਾਂਹਿ। ਪਹੁਂਚਹਿਂ ਸਕਲ ਦਮਦਮਾ ਜਾਂਹਿ' ॥੨੩॥
+
+"Bring the lovely cushion of velvet,\
+worked with gold, and set it in its place.\
+Send the mevṛā[^19] out among the saṅgat,\
+so that all may come to the Damdama." (23)
+
+ਇੱਤਯਾਦਿਕਿ ਕਾਰਜ ਜੇ ਔਰ। ਸਵਾਧਾਨ ਕੀਨੇ ਸਭਿ ਠੌਰ।\
+ਸ਼੍ਰੀ ਗੁਰ ਗੋਬਿੰਦ ਸਿੰਘ ਸ਼ਨਾਨੇ। ਸੂਖਮ ਬਸਤ੍ਰ ਦਾਸ ਗਨ ਆਨੇ ॥੨੪॥
+
+Whatever other work there was,\
+he had people standing ready for it everywhere.\
+Sri Guru Gobind Singh bathed,\
+and the servants brought him fine clothes. (24)
+
+ਪਹਿਰਤਿ ਭਏ ਅੰਗ ਬਡ ਸ਼ੋਭਾ। ਦੇਖਤਿ ਸਭਿ ਕੋ ਮਨ ਬਹੁ ਲੋਭਾ।\
+ਸੁੰਦਰ ਸਿਰ ਦਸਤਾਰ ਸਜਾਈ। ਮੁਕਤਾ ਮਾਲ ਬਿਸਾਲ ਸੁਹਾਈ ॥੨੫॥
+
+He put them on, and his body shone with beauty;\
+everyone who saw him was captivated.\
+He tied a beautiful dastār on his head,\
+and a long string of pearls looked lovely on him. (25)
+
+ਹੀਰਨਿ ਜਰੇ ਹੇਮ ਕੀ ਮੁਸ਼ਟ। ਪਹਿਰਯੋ ਖੜਗ ਲੋਹ ਬਹੁ ਸੁਸ਼ਟ।\
+ਮੁਕਤਾ ਗੁੱਛੇ ਸੰਗ ਨਿਖੰਗ। ਭਰ ਕਰਿ ਤੀਖਨ ਬ੍ਰਿੰਦ ਖਤੰਗ ॥੨੬॥
+
+He put on a khaṛag, a sword of the finest steel,\
+with a golden hilt set with diamonds.\
+His quiver was hung with clusters of pearls\
+and filled with many sharp arrows. (26)
+
+ਪਾਇ ਗਰੇ ਮਹਿਂ ਬਾਂਧੀ ਕਮਰ। ਸੰਮਤ ਦਸਮੇ ਮਹਿਂ ਜਿਨ ਉਮਰ।\
+ਖੰਜਰ, ਜਮਧਰ, ਬਿਛੂਆ ਲੀਨਿ। ਕਮਰ ਕਸੇ ਮਹਿਂ ਧਾਰਿ ਪ੍ਰਬੀਨ ॥੨੭॥
+
+He hung it from his neck and tied his waist,\
+he who was only in the tenth year of his life.\
+A khanjar, a jamdhar and a bichhūā:[^20]\
+he set them skilfully in his waistband. (27)
+
+ਪਾਨ ਕਮਾਨ ਲਹੌਰੀ ਧਰਿ ਕੈ। ਹੇਰਤਿ ਸਰ ਕਰ ਫੇਰਨਿ ਕਰਿ ਕੈ।\
+ਅਨਿਕ ਬਿਭੂਖਨਿ ਚਾਮੀਕਰ ਕੇ। ਜਥਾ ਜੋਗ ਸਭਿ ਪਹਿਰਨ ਕਰਿ ਕੈ ॥੨੮॥
+
+He held a bow from Lahore in his hand,\
+and looked at an arrow, turning it in his fingers.\
+He put on many ornaments of gold,\
+each in the place where it belonged. (28)
+
+ਜੁਗ ਮਾਤਨਿ ਕੋ ਕਰਿ ਪਦ ਬੰਦਨ। ਅਭਿਨੰਦਨ ਹ੍ਵੈ ਦੇਖਯੋ ਨੰਦਨ।\
+ਦੇਤਿ ਅਸੀਸ, ਸੀਸ ਕਰ ਫੇਰਾ। 'ਹੋਵਹੁ ਸੁਜਸੁ ਪ੍ਰਤਾਪ ਉਚੇਰਾ' ॥੨੯॥
+
+He bowed at the feet of both his mothers,[^21]\
+and they looked at their son with delight.\
+They gave him their blessing and passed their hands over his head:\
+"May your good name and your glory rise high." (29)
+
+ਨਿਕਸੇ ਸਦਨ ਪੌਰ ਗੁਰ ਪੂਰੇ। ਪੰਕਜ ਪਾਇ ਉਪਾਨਯ ਰੂਰੇ।\
+ਦਰਸ ਹੇਤੁ ਸਿਖ ਖਰੇ ਹਜ਼ਾਰੋਂ। ਉਮਗੇ ਜਨੁ ਜਲ ਪਾਰਾਵਾਰੋ ॥੩੦॥
+
+The perfect Guru came out through the door of the house\
+with beautiful shoes on his lotus feet.\
+Thousands of Sikhs were standing there for his darshan,\
+as if the waters of the ocean had surged up. (30)
+
+ਸਤਿਗੁਰ ਚੰਦ ਮਨਿੰਦੇ ਦੇਖਾ। ਸਿਰ ਨੰਮ੍ਰੀ ਇਕ ਬਾਰਿ ਅਸ਼ੇਖਾ।\
+ਹੇਮ ਲਸ਼ਟਕਾ ਗਹੇ ਅਗਾਰੀ। ਊਚ ਅਵਾਜ ਨਕੀਬ ਉਚਾਰੀ ॥੩੧॥
+
+They saw the Satguru, like the moon,\
+and all of them at once bowed their heads.\
+Men walked in front of him holding golden staffs,\
+and the herald called out in a loud voice. (31)
+
+ਬੋਲਤਿ ਭਾਟ ਕਬਿੱਤਨਿ ਚਾਲੇ। ਲਖਿ ਆਗਵਨ ਸਿੱਖ ਸੰਭਾਲੇ।\
+ਆਨਿ ਆਨਿ ਗਨ ਮਿਲਹਿਂ ਅਗਾਰੀ। ਸੀਸ ਨੰਮ੍ਰਿ ਪੁਨ ਚਲਹਿਂ ਪਿਛਾਰੀ ॥੩੨॥
+
+He went forward with the Bhaṭṭs reciting their kabitts.[^22]\
+The Sikhs knew he was coming and stood ready.\
+Crowd after crowd came forward to meet him,\
+bowed their heads, and then walked behind him. (32)
+
+ਸਭਿ ਪੁਰਿ ਬਿਖੈ ਕੁਲਾਹਲ ਹੋਵਾ। ਹਿਤ ਜੋਵਨ ਕੇ ਕੀਨਸਿ ਢੋਵਾ।\
+ਕੰਚਨ ਜ਼ੀਨ ਤੁਰੰਗਮ ਸੋਹੇ। ਬਲੀ ਚਪਲ ਪੈ ਗੁਰੂ ਅਰੋਹੇ ॥੩੩॥
+
+The whole city was filled with a joyful din,\
+and the people gathered to see him.\
+There was a splendid horse with a golden saddle,\
+strong and full of fire, and the Guru mounted it. (33)
+
+ਸਨੇ ਸਨੇ ਤਬਿ ਕੀਨਿ ਪਯਾਨਾ। ਗਰੀਅਨਿ ਮਹਿਂ ਠਾਂਢੇ ਨਰ ਆਨਾ।\
+ਮਨਹੁਂ ਚਕੋਰ ਚੰਦ ਕੋ ਜੋਵੈਂ। ਰਿਦੈ ਅਨੰਦ ਨੰਮ੍ਰਿ ਸਿਰ ਹੋਵੈਂ ॥੩੪॥
+
+Slowly, slowly, he rode out.\
+The people came and stood in the lanes,\
+gazing at him like chakors at the moon,[^23]\
+with joy in their hearts and their heads bowed. (34)
+
+ਸਭਿ ਦਿਸ਼ਿ ਦੇਖਤਿ ਜਾਤਿ ਕ੍ਰਿਪਾਲ। ਹੁਇਂ ਨਿਹਾਲ ਸ਼ਰਧਾਲੁ ਬਿਸਾਲ।\
+ਭਈ ਭੀਰ ਬਹੁ ਮਾਨਵ ਕੇਰੀ। ਚਲਹਿਂ ਪਿਛਾਰੀ ਮੰਗਲ ਹੇਰੀ ॥੩੫॥
+
+The merciful one looked to every side as he went,\
+and those of great faith were raised up.\
+There was a great press of people,\
+and they walked behind him and saw the celebration. (35)
+
+ਇਸ ਬਿਧਿ ਗਏ ਦਮਦਮੇ ਥਾਨ। ਅਹੈ ਉਤੰਗ ਸੁ ਚਾਰੁ ਮਹਾਨ।\
+ਉਤਰਿ ਤੁਰਂਗ ਤੇ ਤਹਿਂ ਚਢਿ ਗਏ। ਮਾਤੁਲ ਨਿਕਟ ਸੰਗ ਨਿਜ ਲਿਏ ॥੩੬॥
+
+In this way he came to the Damdama,\
+which is high and very beautiful.\
+He got down from his horse and went up,\
+taking his uncle with him, close beside him. (36)
+
+ਹੁਤੇ ਜੁ ਆਗੇ, ਸਭਿ ਤਬਿ ਠਾਢੇ। ਬੰਦਨ ਕਰਹਿਂ ਪ੍ਰੇਮ ਉਰ ਬਾਢੇ।\
+ਸ਼੍ਰੀ ਗੋਬਿੰਦ ਸਿੰਘ ਤਖਤ ਨਿਹਾਰਾ। ਜੋਰਤਿ ਕਰ ਪ੍ਰਣਾਮ ਕੋ ਧਾਰਾ ॥੩੭॥
+
+Those who were there before him all stood up\
+and bowed to him, their hearts swelling with love.\
+Sri Gobind Singh looked at the throne,\
+folded his hands, and bowed before it. (37)
+
+ਬੇਦੀ, ਤ੍ਰੇਹਣ, ਭੱਲੇ ਬੰਸ। ਤਿਨ ਦਿਸ਼ਿ ਪਿਖਿ ਸੋਢੀ ਅਵਿਤੰਸ਼।\
+ਸਭਿਹਿਨਿ ਕੀ ਆਇਸੁ ਕੋ ਪਾਇ। ਭਏ ਅਰੂਢਨਿ ਗੁਰਨਿ ਮਨਾਇ ॥੩੮॥
+
+He, the jewel of the Sodhi line,\
+looked toward the Bedis, the Trehans and the Bhallas.\
+When he had the leave of every one of them,\
+he called on the Gurus and took his seat. (38)
+
+ਗੁਰਤਾ ਸਯੰਦਨ ਪਰ ਆਰੋਹੇ। ਦਿਖਯੋ ਪ੍ਰਤਾਪ ਦਯੋਸਪਤਿ ਮੋਹੇ।\
+ਗਨ ਸੰਗਤਿ ਪੰਕਜ ਬਿਗਸੰਤੇ। ਬਿਚ ਮਕਰੰਦ ਅਨੰਦ ਬਧੰਤੇ ॥੩੯॥
+
+He had mounted the chariot of the Guruship;\
+his glory was seen, as splendid as the sun.\
+The whole saṅgat opened like lotuses,\
+and the joy, which is their nectar, grew within them. (39)
+
+ਗਨ ਦੁੰਦਭਿ ਬਾਜੇ ਸ਼ਦਿਯਾਨੇ। 'ਜੈ ਜੈ ਗੁਰ ਕੀ' ਬਾਕ ਬਖਾਨੇ।\
+ਅਤਿਸ਼ੈ ਮੰਗਲ ਜਾਨਿ ਸੁਜਾਨੇ। ਨਾਨਾ ਅਪਨਿ ਅਕੋਰਨਿ ਆਨੇ ॥੪੦॥
+
+Many dundabhi war drums beat out the music of celebration,\
+and they called aloud, "Jai! Jai to the Guru!"\
+The wise knew it for the greatest of blessings,\
+and they brought their many gifts. (40)
+
+ਸਭਿ ਆਏ ਲੇ ਤਬਹਿ ਮਸੰਦ। ਰਾਮਕੁਇਰ ਤੇ ਆਦਿ ਬਿਲੰਦ।\
+ਸੰਗ ਸੰਗਤਾਂ ਸਿਖ ਸਮੁਦਾਇ। ਪਹੁਂਚੇ ਤਬਹਿ ਦਮਦਮੇ ਆਇ ॥੪੧॥
+
+Then all the masaṅds came, bringing theirs,\
+with Ram Kuir and the other great ones before them.\
+With their saṅgats and with crowds of Sikhs\
+they came then and arrived at the Damdama. (41)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁੱਤੇ 'ਤਖਤ ਬੈਠਨਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਪੰਚਮੋ ਅੰਸੂ ॥੫॥
 
-*Thus in the Sri Gur Pratap Suraj Granth, in the first Rut, the fifth ansu, named the telling of the prasang of "sitting on the takht".*
+*Thus ends the fifth ansu of the first Rut of the Sri Gur Pratap Suraj Granth, named "Sitting on the Throne".*
 
 ---
 ### Discussion
@@ -68,35 +366,26 @@
 ---
 ### Notes
 
-[^1]: Patshah: the holder of supreme rule, a word the text uses of the Gurus and of the Mughals alike; the ninth Patshah is Guru Tegh Bahadur Ji, executed at Delhi in the ansu before this one. Baikunth: the heavenly abode. Gurditta is Bhai Gurditta, of the line of Baba Buddha Ji, whose family had the right of drawing the tilak that installs a new Guru. The Elder: Baba Buddha Ji, who anointed the Gurus from Guru Angad Dev Ji onward.
-[^2]: kos: a distance of about three kilometres.
-[^3]: kusha: the sharp grass spread as a seat for rites and for meditation. The tenth door: in Indic physiology the opening at the crown of the head, through which the breath is said to leave at a willed death.
-[^4]: brahmgyānī: one who has the knowledge of Brahm. Bhai Vir Singh says the poet saw this spot himself and that it must have existed, but that it cannot now be found despite much searching; he guesses it lay across the Jamna from Majnu's Tilla, some two miles out in the grass pasture, or that a flood of the river wiped it out.
-[^5]: Ramdas is a town in the Amritsar district. Bhai Vir Singh gives Ram Kuir's age as three when Bhai Gurditta died. sammat: a year.
-[^6]: The first custom is the drawing of the tilak by a Sikh of Baba Buddha Ji's line.
-[^7]: wazir: a minister of a Patshah. tilak: the mark of installation, drawn on the forehead.
-[^8]: saṅgat: the gathered congregation. gaddi: the seat of the Guruship. The fifth Patshah is Guru Arjan Dev Ji; the arms and the hawk came in with his son, Guru Hargobind Sahib Ji. kalgi: the plume worn on the turban. shastar: a weapon.
-[^9]: siropā: a robe of honour given by the Guru. mañjī: a preaching seat appointed by the Guru; the families that held one carried that standing for generations.
-[^10]: degh: the cooking pot, and so the food cooked in it and given out to all.
-[^11]: rāgī: one who sings the Guru's word to its rāg. rabābī: a player of the rabab, the stringed instrument. dhādhī: a singer of the ballads of war and of the Gurus, who plays the dhad. akhāṛā: the cycle of heroic ballads a dhādhī sings through.
-[^12]: Dom and bhāt: two hereditary groups of singers and panegyrists who recited at courts and at celebrations. The verse reads "the true new Guru"; it could be read as "the true ninth Guru", but the poet uses another word for the ninth in verse 1.
-[^13]: kalāvant: a singer of a particular trained kind.
-[^14]: jāgran: a night kept awake in singing and recitation. kirtan: devotional singing of the Guru's word. anaṅd: bliss. masaṅd: an agent appointed by the Guru to lead a local saṅgat, gather its offerings and bring them in.
-[^15]: The Bedis are the family of Guru Nanak Dev Ji, the Trehans of Guru Angad Dev Ji. Guru Amar Das Ji's family are the Bhallas, who come in at verse 38. The Sodhis, the fourth of these families, are the Guru's own.
-[^16]: saṅt, sādh: holy men, those who have given their lives to religion. mahaṅt: the head of a religious establishment. jāti: caste, the group a person is born into. Suraj Mal is Baba Suraj Mal, a son of Guru Hargobind Sahib Ji, so the grandsons are of the Guru's own family.
-[^17]: abhishek: the anointing that installs someone in an office. dastār: the turban. The poet calls him Gobind Singh throughout, though he is nine years old here and receives that name at the founding of the Khalsa twenty-three years later.
-[^18]: Sri Gujri is Mata Gujri, the Guru's mother; her brother is Kirpal Chand, his maternal uncle.
-[^19]: hukam: a command, an order given. The Damdama is the raised mound at Anandpur on which the darbar was held.
-[^20]: sūrajmukhī: a sun-shaped ceremonial fan carried beside what is honoured. chaur: the whisk waved over what is honoured.
-[^21]: khaṛag: a sword.
-[^22]: He is nine, and so in his tenth year. khanjar: a dagger. jamdhar: the katar, a short thrusting dagger with a crossways grip. bichhūā: a small curved dagger, named for the scorpion.
-[^23]: A Lahori bow is one made at Lahore, which was known for them.
-[^24]: baṅdan: bowing in salutation. The two mothers are Mata Gujri and Mata Nanaki.
-[^25]: darshan: the sight of what is sacred.
-[^26]: naqib: the herald who walks before a ruler and calls out his approach.
-[^27]: kabit: a long metre, used by bards for praise.
-[^28]: chakor: the bird said to gaze at the moon and to live on its light.
-[^29]: maṅgal: an auspicious event, and the singing that marks it.
-[^30]: takht: the throne, the seat of authority.
-[^31]: The crown of the Sodhis is the Guru himself.
-[^32]: shādiyāna: the music the drummers play to mark a joyful occasion.
+[^1]: The Elder: Baba Buddha Ji, who set the tilak on the early Gurus.
+[^2]: Kos: about three km, so some 15 km from Delhi.
+[^3]: Kusha: the sacred grass laid down as a seat for prayer and at the time of death.
+[^4]: The tenth door: beyond the nine openings of the body, the hidden door at the crown of the head, through which a yogi's breath leaves.
+[^5]: Bhai Vir Singh writes that the poet must have seen the place himself. By his own time it could not be found, even after a long search.
+[^6]: Ram Kuir: the son of Bhai Gurditta. He later took Amrit and became Bhai Gurbaksh Singh, and it is from him that the poet says this history comes.
+[^7]: Ramdas: a town in the district of Amritsar.
+[^8]: Kalgi: the plume worn on the turban, a sign of kingship.
+[^9]: Siropā: a robe of honour.
+[^10]: Manjī: a seat, and with it the charge of teaching the Sikhs of a region.
+[^11]: Deg: the great cooking pot, and so the Guru's free kitchen, open to all.
+[^12]: Rāgīs and rabābīs: singers of kīrtan. The rabābīs play the rabāb.
+[^13]: Ḍhāḍīs: singers of heroic ballads.
+[^14]: Ḍoms and Bhaṭṭs: families of singers and of praise-poets, who live by the gifts they are given.
+[^15]: Suraj Mal: a son of Guru Hargobind Ji, so these two are cousins in the Guru's own family.
+[^16]: The poet uses the name the Guru took later. At this time he was called Gobind Rai.
+[^17]: Sūrajmukhī: a great round standard shaped like the sun, carried beside a king.
+[^18]: Chaur: the whisk of white hair waved over the Guru.
+[^19]: Mevṛā: a messenger of the Guru's court.
+[^20]: Three daggers. The khanjar is a curved dagger; the jamdhar is a broad dagger for thrusting; the bichhūā is a small one, bent like the sting of a scorpion.
+[^21]: Both his mothers: his mother, Mata Gujri Ji, and his grandmother, Mata Nanaki Ji.
+[^22]: Kabitt: a long four-line verse, often used for praise.
+[^23]: Chakor: a partridge that is said to love the moon and gaze at it all night.

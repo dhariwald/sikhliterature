@@ -20,257 +20,607 @@
 
 ਦੋਹਰਾ *Dohra*
 
-**[1]** Joy rose in the Satguru's heart as he heard the Elder[^1] out. *Buddha has praised him, and
-with that Sri Arjan has become the moon of the lineage.*
+ਸੁਨਿ ਕੈ ਬ੍ਰਿਧ ਕੇ ਬਚਨ ਕੋ, ਸਤਿਗੁਰ ਰਿਦੈ ਅਨੰਦ।\
+-ਇਨਹੁਂ ਸਰਾਹਯੋ ਤਬਿ ਭਯੋ, ਸ਼੍ਰੀ ਅਰਜਨ ਕੁਲ ਚੰਦ ॥੧॥
+
+Hearing the words of the Elder,[^1] the Satguru felt joy fill his heart.\
+*He has praised him, and with that Sri Arjan has become the moon of our line.* (1)
 
 ਚੌਪਈ *Chaupai*
 
-**[2]** *The Guruship has been carried on many days now, and in that time he has gained the eye that
-tells substance from worthlessness. When the chief jeweller appraises a jewel, the world learns what
-it is worth.*[^2]
+ਬਰਤੀ ਦਿਨਹੁ ਬਹੁਤ ਗੁਰਿਆਈ। ਸਾਰ ਅਸਾਰ ਪਰਖਨਾ ਪਾਈ।\
+ਮੁਖਯ ਜੋਹਰੀ ਜਬਹਿ ਜਵਾਹਰ। ਪਰਖਹਿ, ਤਬਿ ਹੋਵੈ ਜਗ ਜ਼ਾਹਰ- ॥੨॥
 
-**[3-5]** A coconut and five paise (the customary offering at an installation) were sent for, and
-Sikhs called in from wherever they were. The whole saṅgat gathered and closed around him on all four
-sides. Everyone was watching. *What will he do? Will he hold anger in his heart against the eldest
-son?* Then Sri Ram Das stood, took the coconut and the coins in his hand, and walked three times
-round his son, keeping him on his right, and so recognised Sri Arjan as worthy. He set the offering
-down before him and touched his forehead to the ground. There was great joy; it was an ocean of vivek
-(discernment).
+*He has watched the Guruship at work for many days,*\
+*and he has learned to tell the true from the worthless.*\
+*When the master jeweller tests a jewel,*\
+*then its worth is known to the whole world.* (2)
 
-**[6]** Then, at the Satguru's command, Buddha rose with a glad heart and set the tilak (the mark
-that installs a man in office) with his own hand on that fine forehead, filled as it was with
-fortune.
+ਸ਼੍ਰੀਫਲ ਪੈਸੇ ਪੰਚ ਮੰਗਾਏ। ਜਹਿਂ ਕਹਿਂ ਤੇ ਸਿਖ ਸਰਬ ਬੁਲਾਏ।\
+ਸਭਿ ਸੰਗਤਿ ਕੋ ਮੇਲਾ ਭਯੋ। ਚਹੁਂਦਿਸ਼ ਪਰਵਾਰਤਿ ਹੁਇ ਗਯੋ ॥੩॥
 
-**[7-9]** The Satguru spoke to them all. "Listen, Sikhs: you are all dear to the Guru. Look on Sri
-Arjan as my own form, and hold him in your heart exactly as you hold me. He is settled now on the
-seat of Guruship, and the whole burden of this world and the next is laid on him; he will carry the
-saṅgat's suffering across, and accomplish many works in the world. Rise, all of you, and bow to him,
-and give offerings of every kind." At his words the Sikhs rejoiced and called out "Jai! Jai!" aloud.
+He sent for a coconut and five paise,[^2]\
+and called in all the Sikhs from wherever they were.\
+The whole saṅgat came together in a great gathering,\
+and they closed around him on all four sides. (3)
 
-**[10]** Each man set gifts before him as his means allowed, and bowed with folded hands. There was
-celebration among all the Sikhs, and they looked on Sri Arjan as the rising sun.
+ਸਰਬ ਨਿਹਾਰਤ -ਕਹਾਂ ਕਰਹਿਂਗੇ? ਬਡਿ ਸੁਤ ਸੋਂ ਉਰ ਕ੍ਰੋਧ ਧਰਹਿਂਗੇ-।\
+ਤਬਿ ਸ਼੍ਰੀ ਰਾਮਦਾਸ ਉਠਿ ਕਰਿ ਕੈ। ਸ਼੍ਰੀਫਲ ਅਰ ਪੈਸੇ ਕਰ ਧਰਿ ਕੈ ॥੪॥
 
-**[11-13]** The Guru's servants opened like a bed of lotuses, and the seekers were delighted, a swarm
-of bees. But the hope in the hearts of Mahadev and Prithi[^3] was a night thick with the darkness of
-delusion, and that night was destroyed. Their partisans hid themselves away like stars, and the
-slanderers shut their eyes and their mouths like owls. Prithi Chand's brightness had been the moon's;
-in that very instant it went pale and dim. He burned, and suffered greatly, and bent his neck, and
-nothing was in his power. Mahadev stayed silent and unmoved, and let neither gladness nor grief into
-his heart.
+They were all watching. *What is he going to do?*\
+*Will he show his anger against his eldest son?*\
+Then Sri Ram Das rose to his feet\
+and took the coconut and the paise in his hand. (4)
 
-**[14-15]** When the mother[^4] heard, she knew herself greatly fortunate. *Arjan has become Guru.*
-Her delight was great, and her father's words came back to her and settled her. *The Guruship will
-not pass out of the lineage. What my father the Guru said is unshakeable. Sumeru[^5] may move; that
-will not move.* Then Sri Satguru took his seat in the assembly, the whole saṅgat around him on all
-four sides.
+ਤੀਨ ਪ੍ਰਦੱਛਨ ਕੋ ਤਬਿ ਦੀਨ। ਸ਼੍ਰੀ ਅਰਜਨ ਸੁਤ ਲਾਇਕ ਚੀਨ।\
+ਤਿਨ ਆਗੇ ਧਰਿ ਮਸਤਕ ਟੇਕਾ। ਅਤਿ ਅਨੰਦ ਭਾ ਜਲਧਿ ਬਿਬੇਕਾ ॥੫॥
 
-**[16-18]** He turned to his son Sri Arjan, his mind especially glad, and spoke. "A shabad has four
-pads (stanzas) in all. Three are made; one is wanted now. Compose a fine pad here beside me, and keep
-your mind steady as you bring the shabad to its completion, so that many Sikhs in the world will read
-it and hear it and take great joy in it." The Elder, glad to hear it, said, "The Satguru's word is
-fitting indeed." Sri Arjan bowed to his father there and then, and composed the pad.
+Three times he made pradakshiṇā (walking in a circle) around his son,\
+knowing that Sri Arjan was worthy.\
+He laid the offering before him and bowed his forehead to the ground;\
+the ocean of discernment[^3] was filled with joy. (5)
 
-> *Sri Guru Granth Sahib, Raag Majh, Mahalla 4; Ang 96 to 97. The fourth pad, by Sri Guru Arjan Dev
-> Ji, completing Guru Ram Das Ji's shabad ਮੇਰਾ ਮਨੁ ਲੋਚੈ ਗੁਰ ਦਰਸਨ ਤਾਈ.*
+ਪੁਨ ਸਤਿਗੁਰ ਕੀ ਆਇਸੁ ਪਾਇ। ਬੁੱਢਾ ਉਠਯੋ ਰਿਦੇ ਹਰਖਾਇ।\
+ਭਰਯੋ ਭਾਗ ਸੋਂ ਭਾਲ ਜੁ ਨੀਕਾ। ਨਿਜ ਕਰ ਤੇ ਸੁਠ ਕੀਨਸਿ ਟੀਕਾ ॥੬॥
+
+Then, at the Satguru's command,\
+Buddha rose with gladness in his heart.\
+On that fine forehead, full of good fortune,\
+he set the beautiful tilak with his own hand. (6)
+
+ਸਭਿ ਸੋਂ ਸਤਿਗੁਰ ਬਾਕ ਉਚਾਰੇ। 'ਸੁਨਹੁ ਸਿੱਖ! ਸਭਿ ਤੁਮ ਗੁਰ ਪਯਾਰੇ।\
+ਸ਼੍ਰੀ ਅਰਜਨ ਮਮ ਰੂਪ ਨਿਹਾਰਹੁ। ਜਿਮ ਮੁਝ ਲਖਹੁ ਤਥਾ ਉਰ ਧਾਰਹੁ ॥੭॥
+
+The Satguru spoke these words to them all:\
+"Listen, Sikhs, all of you who love the Guru!\
+See my own form in Sri Arjan.\
+As you have known me, so hold him in your hearts. (7)
+
+ਗੁਰਤਾ ਗਾਦੀ ਪਰ ਇਹ ਥਿਰਯੋ। ਹਲਤ ਪਲਤ ਭਾਰ ਜੁ ਸਭਿ ਧਰਯੋ।\
+ਸੰਗਤ ਕੋ ਦੁਖ ਪਾਰ ਉਤਾਰਹਿ। ਕਾਰਜ ਅਨਿਕ ਜਗਤ ਮਹਿਂ ਸਾਰਹਿ ॥੮॥
+
+"He is seated on the throne of the Guruship;\
+he has taken on the whole weight of this world and the next.\
+He will carry the saṅgat across its sorrows,\
+and bring countless works to completion in the world. (8)
+
+ਉਠਹੁ ਸਕਲ ਬੰਦਨ ਇਸ ਕੀਜਹਿ। ਨਾਨਾ ਭਾਂਤਿ ਉਪਾਇਨ ਦੀਜਹਿ।'\
+ਸੁਨਿ ਸਤਿਗੁਰ ਕੇ ਬਚਨ ਅਨੰਦੇ। ਬੋਲਤਿ ਜੈ ਜੈ ਕਾਰ ਬਿਲੰਦੇ ॥੯॥
+
+"Rise, every one of you, and bow to him,\
+and give him gifts of many kinds."\
+Hearing the Satguru's words, they were filled with joy,\
+and their cries of "Jai! Jai!" rang out. (9)
+
+ਜਥਾ ਸ਼ਕਤਿ ਧਰਿ ਨਿਕਟ ਅਕੋਰ। ਨਮਸਕਾਰ ਕੀਨਸਿ ਕਰ ਜੋਰਿ।\
+ਉਤਸਵ ਸਭਿ ਸਿੱਖਨ ਮਹਿਂ ਹੋਵਾ। ਸ਼੍ਰੀ ਅਰਜਨ ਰਵਿ ਉੱਦਯਤਿ ਜੋਵਾ ॥੧੦॥
+
+Each one laid an offering before him, as much as he could give,\
+and bowed to him with folded hands.\
+There was a festival among all the Sikhs;\
+they had seen Sri Arjan rise like the sun. (10)
+
+ਦਾਸ ਤਾਮਰਸ ਬਿਕਸੇ ਬ੍ਰਿੰਦ। ਜਗਯਾਸੀ ਗਨ ਮੁਦਿਤ ਮਲਿੰਦ।\
+ਮਹਾਂ ਦੇਵ ਪ੍ਰਿਥੀਏ ਉਰ ਆਸਾ। ਭ੍ਰਮ ਤਮ ਜੁਤ ਇਹ ਨਿਸਾ ਬਿਨਾਸਾ ॥੧੧॥
+
+His servants opened like throngs of lotuses,\
+and the seekers rejoiced like bees around them.\
+The hope that Mahadev and Prithia[^4] had kept in their hearts,\
+a night dark with delusion, was at an end. (11)
+
+ਇਨ ਕੇ ਪੱਖੀ ਉਡਗਨ ਦੁਰੇ। ਨਿੰਦਕ ਪੇਚਕ ਮੁਖ ਦ੍ਰਿਗ ਜੁਰੇ।\
+ਪ੍ਰਿਥੀ ਚੰਦ ਦੁਤਿ ਚੰਦ ਮਨਿੰਦ। ਫੀਕੋ ਪਰਯੋ ਤਿਸੀ ਛਿਨ ਮੰਦ ॥੧੨॥
+
+Those who took their side vanished like the stars;\
+the slanderers, like owls, shut their mouths and their eyes.\
+The splendour of Prithi Chand, which had been like the moon's,[^5]\
+grew pale and dim in that very moment. (12)
+
+ਜਰ ਬਰ ਗਯੋ ਅਧਿਕ ਦੁਖ ਪਾਵਤਿ। ਨੀਵ ਗ੍ਰੀਵ ਕਰਿ ਬਸ ਨ ਬਸਾਵਤਿ।\
+ਮਹਾਂ ਦੇਵ ਤੂਸ਼ਨਿ ਥਿਰ ਥਿਯੋ। ਹਰਖ ਨ ਸ਼ੋਕ ਰਿਦੈ ਕੁਛ ਕਿਯੋ ॥੧੩॥
+
+He burned and smouldered, in terrible pain;\
+he hung his head, for there was nothing he could do.\
+Mahadev stayed silent and still,\
+and let neither joy nor grief into his heart. (13)
+
+ਸੁਨਿ ਜਨਨੀ ਬਡਭਾਗਾ ਭਾਨੀ। -ਗੁਰ ਅਰਜਨ ਭਾ- ਮੁਦਿਤ ਮਹਾਂਨੀ।\
+ਸਿਮਰਤਿ ਪਿਤਾ ਬਾਕ ਸੁਖ ਪਾਇਵ। -ਨਹੀਂ ਬੰਸ ਤੇ ਗੁਰਤਾ ਜਾਇਵ- ॥੧੪॥
+
+When their mother, the fortunate Bhani,[^6] heard of it,\
+that Arjan was now the Guru, she rejoiced greatly.\
+She remembered her father's words and was at peace:\
+*The Guruship will not leave your line.* (14)
+
+ਪਿਤਾ ਗੁਰੂ ਕੋ ਕਹਯੋ ਅਟਲ ਹੈ। ਚਲਹਿ ਸੁਮੇਰੁ ਨਹੀਂ ਸੋ ਚਲਿ ਹੈ।\
+ਸਭਾ ਬਿਖੈ ਸ਼੍ਰੀ ਸਤਿਗੁਰ ਤਬੈ। ਬੈਠੇ ਚਹੁਂਦਿਸ਼ ਸੰਗਤ ਸਬੈ ॥੧੫॥
+
+What her father the Guru had said could not be shaken;\
+Mount Meru[^7] might move, but his word would not.\
+In the assembly at that time sat Sri Satguru,\
+with the whole saṅgat seated on all four sides. (15)
+
+ਸ਼੍ਰੀ ਅਰਜਨ ਸੁਤ ਕੀ ਦਿਸ਼ ਦੇਖਿ। ਕਹਯੋ ਬਾਕ ਮਨ ਮੁਦਿਤਿ ਵਿਸ਼ੇਖ਼।\
+'ਹੋਤਿ ਸ਼ਬਦ ਕੇ ਚਤੁਰਥ ਪਦ ਸਭਿ। ਕਰੇ ਤੀਨ ਇਕ ਚਹੀਅਤਿ ਹੈ ਅਬਿ ॥੧੬॥
+
+He looked toward his son, Sri Arjan,\
+and spoke, his mind filled with delight:\
+"Every shabad has four pads.[^8]\
+Three have been made; now one more is needed. (16)
+
+ਰਚਹੁ ਸੁਪਦ ਸ਼ੁਭ ਨਿਕਟ ਹਮਾਰੇ। ਪਾਵਹੁ ਸ਼ਬਦ ਭੋਗ ਮਤਿਧਾਰੇ।\
+ਜਿਸ ਕੋ ਜਗ ਮਹਿਂ ਸਿੱਖਯ ਘਨੇਰੇ। ਪਠਹਿਂ ਸੁਨਹਿਂ ਮੁਦ ਪਾਇਂ ਬਡੇਰੇ' ॥੧੭॥
+
+"Compose that beautiful pad here beside me,\
+and with your wisdom bring the shabad to its close.\
+Then countless Sikhs all over the world\
+will read it and hear it, and find great joy." (17)
+
+ਮੁਦਿਤਿ ਬ੍ਰਿੱਧ ਹੁਇ ਕਰਿ ਤਬਿ ਕਹੈ। 'ਸਤਿਗੁਰ ਬਾਕ ਉਚਿਤ ਹੀ ਅਹੈ।'\
+ਸ਼੍ਰੀ ਅਰਜਨ ਸੁਨਿ ਕੈ ਤਿਹ ਸਮੋ। ਰਚਯੋ ਸੁ ਪਦ ਪਿਤ ਕੋ ਕਰਿ ਨਮੋ ॥੧੮॥
+
+The Elder was delighted and said,\
+"The Satguru's words are only right."\
+Hearing this, Sri Arjan bowed to his father\
+and composed the pad then and there. (18)
+
+> *Sri Guru Granth Sahib, Raag Majh, Mahalla 5; Ang 97. The fourth pad and the rahao.*
 >
 > ਭਾਗੁ ਹੋਆ ਗੁਰਿ ਸੰਤੁ ਮਿਲਾਇਆ ॥\
 > *bhāg hoā gur sant milāiā*\
-> Good fortune came, and the Guru brought me to the Sant.[^6]
+> By good fortune the Guru has led me to the Saint;
 >
 > ਪ੍ਰਭੁ ਅਬਿਨਾਸੀ ਘਰ ਮਹਿ ਪਾਇਆ ॥\
-> *prabh abināsī ghar meh pāiā*\
-> I found the imperishable Prabhu[^7] within my own house.
+> *prabhu abināsī ghar mahi pāiā*\
+> I have found the undying Prabhu in my own home.
 >
 > ਸੇਵ ਕਰੀ ਪਲੁ ਚਸਾ ਨ ਵਿਛੁੜਾ ਜਨ ਨਾਨਕ ਦਾਸ ਤੁਮਾਰੇ ਜੀਉ ॥੪॥\
-> *sev karī pal chasā na vichhuṛā jan nānak dās tumāre jīu 4*\
-> I do seva, and am not parted from you for a moment, not for an instant; Nanak your servant, your slave.
+> *sev karī pal chasā na vichhuṛā jan nānak dās tumāre jīu*\
+> Now I will serve you and not be parted for a moment or an instant; servant Nanak is your slave.
 >
 > ਹਉ ਘੋਲੀ ਜੀਉ ਘੋਲਿ ਘੁਮਾਈ ਜਨ ਨਾਨਕ ਦਾਸ ਤੁਮਾਰੇ ਜੀਉ ॥ ਰਹਾਉ ॥੧॥੮॥\
-> *hau gholī jīu ghol ghumāī jan nānak dās tumāre jīu rahāu 1 8*\
-> I am a sacrifice, my soul a sacrifice; Nanak your servant, your slave.
+> *hau gholī jīu ghol ghumāī jan nānak dās tumāre jīu, rahāu*\
+> I am a sacrifice, my life is a sacrifice to you; servant Nanak is your slave. (Rahao)
 
 ਚੌਪਈ *Chaupai*
 
-**[19-21]** Sri Guru Ram Das was gladdened to hear it, and judged: *He will compose a great body of
-sacred verse.* He saw that the making of it was fine and clear, and that it had come at once, with no
-delay taken. Then he instructed his son from his own mouth. "Make the shabad with humility, so that
-whoever reads it, hears it and reflects on it has his pride taken away, and his vices with it." Sri
-Arjan folded his hands as he listened, gave himself over wholly, and bowed. "You alone are the doer
-and the cause of doing. I follow always as you say."
+ਸ਼੍ਰੀ ਗੁਰ ਰਾਮਦਾਸ ਸੁਨਿ ਹਰਖੇ। -ਬਾਣੀ ਬਹੁਤ ਕਰਹਿਂਗੇ- ਪਰਖੇ।\
+ਆਛੀ ਸਾਫ ਬਨਾਵਟ ਹੇਰੀ। ਰਚੀ ਤੁਰਤ ਨਹਿਂ ਲਾਗਸੁ ਦੇਰੀ ॥੧੯॥
 
-**[22]** The assembly rose, and the men went off to their own places saying, "This is good." Prithia
-met Bhai the Elder. He was burning, and nothing was in his power.
+Sri Guru Ram Das heard it and rejoiced.\
+He saw that his son would compose a great deal of bāṇī.\
+He looked at how well and how clearly it was made,\
+and it had been composed at once, without any delay. (19)
 
-**[23-25]** "Listen, Buddha. We knew you. We held your greatness equal to Guru Nanak's, and that is
-what my mind has been until today; no faith is left in me now that I have seen what you did. You
-stayed with the Satguru through all of it, and watched the whole account from the beginning. I am the
-eldest, and capable besides, and the Guruship after my father was rightly mine. You considered none
-of it. You have grown old, and the strength of your mind has failed. My father was Guru in name
-alone; it was I who ran the greater part of the affairs.
+ਸ਼੍ਰੀ ਮੁਖ ਤੇ ਸੁਤ ਸੋਂ ਫੁਰਮਾਇਵ। 'ਸਹਤ ਨੰਮ੍ਰਤਾ ਸ਼ਬਦ ਬਨਾਇਵ।\
+ਜਿਸ ਕੋ ਪਠਿ ਸੁਨਿ ਕਰੇ ਬਿਚਾਰਨ। ਹਰੇ ਹੰਕਾਰ ਸਮੇਤ ਬਿਕਾਰਨ' ॥੨੦॥
 
-**[26-27]** "You know what I am capable of in every kind of matter. The whole saṅgat took me for the
-Guru," he said. "What is this deed you have suddenly done? You rose and gave the tilak on the spot.
-If I overturn it by my own strength, what honour of yours will be left? There was never any mention
-of this before. Why did you do so improper a thing, and so suddenly?
+With his own holy lips he told his son,\
+"You have made this shabad with humility.\
+Whoever reads it, hears it and reflects on it\
+will be rid of pride, and of every other vice." (20)
 
-**[28-30]** "If my father resolved on this in anger, and agreed to follow an improper practice, even
-then it was for you to counsel him and speak good sense to him: 'This right belongs to the eldest
-son, and he is capable in every way besides. All the father's affairs pass through him, and he
-manages them with a generous good sense.' You should have said such things and counselled him, and
-kept the Guruship from the younger son. That was the proper course for you, and every mind would have
-thought you wise for it.
+ਹਾਥ ਜੋਰਿ ਪਿਤ ਤੇ ਸੁਨਿ ਬਾਨੀ। ਅਤਿ ਅਧੀਨ ਹੁਇ ਬੰਦਨ ਠਾਨੀ।\
+'ਕਰਨ ਕਰਾਵਨ ਤੁਮ ਹੀ ਅਹੋ। ਮੈਂ ਅਨੁਸਾਰਿ ਸਦਾ ਜਿਮ ਕਹੋ' ॥੨੧॥
 
-**[31-33]** "That good thing you did not do. You rose and gave the tilak on the instant. Will the
-wise Sikhs of the saṅgat not condemn what you did? I have seen your conduct now. They call you a man
-of sense, and you have done an unseemly thing. From now on I will make constant effort, and I will
-snatch the seat away from him. I will spend wealth in quantity and take it, and what all of you have
-done I will overturn."
+He heard these words from his father with folded hands,\
+and bowed to him in all humility.\
+"It is you who act, and you who cause all to act.\
+I will always do just as you say." (21)
 
-**[33-36]** The Elder answered him. "Why hold anger in your heart? You put no love into your father's
-seva. Had he been pleased with you, he would have given it to you unasked, if he had seen you worthy
-of it. Backbiting will not bring it to your hand; take hold of humility, and you get what you want.
-You did not properly accept your father's word, and that is why the tilak was not yours. You are a
-Guru's son; great is your greatness; you are worthy of honour. What of it, if it did not come to
-hand? Leave anger and quarrelling, and find ease. Gladden your heart in whatever your father does. He
-is master of faith and of the world; who can answer him to his face?"
+ਸਭਾ ਉਠੀ ਜਬਿ ਨਿਜ ਨਿਜ ਥਾਨ। ਪਹੁਂਚੇ ਸਭਿ 'ਸ਼ੁਭ' ਕਰਤਿ ਬਖਾਨ।\
+ਭਾਈ ਬ੍ਰਿੱਧ ਸੋਂ ਪ੍ਰਿਥੀਆ ਮਿਲਯੋ। ਜਰ ਬਰ ਰਹਯੋ ਨ ਬਸ ਕੁਛ ਚਲਯੋ ॥੨੨॥
 
-**[37]** With that the Elder fell silent. Prithia went into the house, and speaking harsh words and
-holding his anger, he came before his father, heavy with grievance.
+When the assembly rose, they all went to their own places,\
+calling it blessed.\
+Prithia came upon Bhai Buddha.\
+He was burning up, and there was nothing he could do. (22)
 
-**[38-41]** Bitter words began to come out of him. "What contrary thing have you resolved on? You
-have given what is mine to the younger. Who does such a thing? It has not happened before. You did it
-thinking ill of me. What fault did you see, that you cast me aside? You will see the fruit of what
-you have done to me in what comes. Wealth in quantity is close at hand for me now. I will join
-whichever king is powerful, and make him my own by giving him wealth, and show you suffering, father
-and son both. When nothing at all is in your power, the Guruship will be mine without my lifting a
-hand." He raised much quarrelling of this kind, and to that Sri Guru uttered a shabad.
+'ਸੁਨਿ ਬੁੱਢੇ! ਹਮ ਤੁਝ ਕੋ ਜਾਨਹਿਂ। ਗੁਰ ਨਾਨਕ ਸਮ ਮਹਿਮਾ ਮਾਨਹਿਂ।\
+ਇਸ ਬਿਧਿ ਆਜ ਤੀਕ ਮਤਿ ਮੇਰੀ। ਰਹੀ ਨ ਅਬ ਸ਼ਰਧਾ ਕ੍ਰਿਤ ਹੇਰੀ ॥੨੩॥
+
+"Listen, Buddha! I know you.\
+I have held your glory equal to Guru Nanak's.\
+That was how I thought of you until today,\
+but I have seen what you did, and my faith in you is gone. (23)
+
+ਰਹਯੋ ਸੰਗ ਸਭਿ ਹੀ ਸਤਿਗੁਰ ਕੇ। ਦੇਖਤਿ ਰਹਯੋ ਬ੍ਰਿਤਾਂਤ ਸੁ ਧੁਰ ਕੇ।\
+ਮੈਂ ਜੇਸ਼ਟ ਅਰੁ ਲਾਇਕ ਆਛੇ। ਉਚਿਤ ਹੁਤੀ ਗੁਰਤਾ ਪਿਤ ਪਾਛੈ ॥੨੪॥
+
+"You have lived beside all the Satgurus;\
+you have watched everything from the very beginning.\
+I am the eldest, and I am able and worthy.\
+After my father, the Guruship was rightly mine. (24)
+
+ਸੋ ਤੁਮ ਨੇ ਕਛੁ ਨਹੀਂ ਬਿਚਰਾਯੋ। ਭਯੋ ਬ੍ਰਿੱਧ ਕੈ ਬੁਧਿ ਬਲ ਹਾਰਯੋ।\
+ਪਿਤ ਤੌ ਗੁਰੂ ਨਾਮੁ ਇਕ ਬਨੇ। ਮੈਂ ਬਿਵਹਾਰ ਚਲਾਵਤਿ ਘਨੇ ॥੨੫॥
+
+"You gave no thought to that at all.\
+You have grown old, and your mind has lost its strength.\
+My father has been the Guru only in name;\
+it is I who have run all these many affairs. (25)
+
+ਸਭਿ ਬਿਧਿ ਕੀ ਬੁਧਿ ਤੂੰ ਮਮ ਜਾਨਤਿ। ਸਭਿ ਸੰਗਤਿ ਗੁਰ ਮੁਹਿ ਅਨੁਮਾਨਤਿ।\
+ਕਿੱ੍ਰਤਿ ਅਚਾਨਕ ਇਹ ਕਯਾ ਕੀਨ। ਤੈਂ ਉਠਿ ਤੁਰਤ ਤਿਲਕ ਕਰਿ ਦੀਨ ॥੨੬॥
+
+"You know how capable I am in every way;\
+the whole saṅgat takes me to be the Guru.\
+What is this thing you have done without warning,\
+getting up and setting the tilak on him at once? (26)
+
+ਮੈਂ ਨਿਜ ਬਲ ਤੋ ਦਯੋਂ ਉਲਟਾਇ। ਤੌ ਤੁਮਰੀ ਕਯਾ ਪਤਿ ਰਹਿ ਜਾਇ।\
+ਆਗੈ ਜ਼ਿਕਰ ਨ ਕਬਿਹੂੰ ਭਯੋ। ਤੁਰਤ ਅਨੁਚਿਤ ਕਹਾਂ ਕਰਿ ਦਯੋ ॥੨੭॥
+
+"If I use my power to overturn it,\
+what honour will you have left?\
+Nothing was ever said about this before.\
+Why did you rush into such a wrong? (27)
+
+ਜੇ ਪਿਤ ਰਿਸ ਕਰਿ ਕੇ ਇਮ ਠਾਨੀ। ਰੀਤਿ ਅਨੁਚਿਤ ਕਰਨ ਕੋ ਮਾਨੀ।\
+ਤਊ ਤੁਮਹੁ ਕੋ ਲਾਇਕ ਹੁਤੀ। ਸਮਝਾਵਨ ਕਹਿ ਕੈ ਸ਼ੁਭ ਮਤੀ ॥੨੮॥
+
+"If my father did this out of anger\
+and made up his mind to do what was not right,\
+even then it was your place\
+to give him good counsel and make him understand. (28)
+
+-ਬਡ ਸੁਤ ਕੋ ਹੈ ਇਹੁ ਅਧਿਕਾਰਾ। ਪੁਨ ਸਭਿ ਬਿਧਿ ਲਾਇਕ ਨਿਰਧਾਰਾ।\
+ਪਿਤ ਕੇ ਹੋਵਤਿ ਸਭਿ ਬਿਵਹਾਰਾ। ਕਰੇ ਸੰਭਾਰਨ ਸੁਮਤਿ ਉਦਾਰਾ- ॥੨੯॥
+
+"'This is the right of the eldest son,\
+and he is known to be worthy in every way.\
+While his father has lived, he has taken care of it all,\
+for he is wise and generous.' (29)
+
+ਇੱਤਯਾਦਿਕ ਕਹਿ ਕਰਿ ਸਮਝਾਵਤਿ। ਗੁਰਤਾ ਲਘੁ ਸੁਤ ਤੇ ਬਰਜਾਵਤਿ।\
+ਤੁਮ ਕੋ ਉਚਿਤ ਹੁਤੀ ਇਹੁ ਰੀਤਿ। ਤੌ ਸਯਾਨੋ ਸਮਝਤਿ ਸਭਿ ਚੀਤ ॥੩੦॥
+
+"You should have said such things and made him see,\
+and kept the Guruship from his youngest son.\
+That was the right way for you to act;\
+then everyone would have thought you wise. (30)
+
+ਸੋ ਤੌ ਬਾਤ ਨ ਕੀਨਸਿ ਨੀਕਾ। ਤੌਂ ਉਠਿ ਦੀਨ ਤੁਰਤ ਹੀ ਟੀਕਾ।\
+ਤੁਵ ਕ੍ਰਿਤ ਕੋ ਕਯਾ ਨਿੰਦਹਿਂ ਨਾਂਹੀ? ਜੇ ਸਿਖ ਸਯਾਨੇ ਸੰਗਤਿ ਮਾਂਹੀ ॥੩੧॥
+
+"But you did no such good thing.\
+You got up and set the tilak on him at once.\
+Will they not condemn what you have done,\
+all the wise Sikhs in the saṅgat? (31)
+
+ਦੇਖਿ ਲਈ ਤੁਮਰੀ ਕਰਤੂਤ। ਕਹਤਿ ਸੁਮਤਿ ਜੁਤਿ ਕੀਨ ਕਸੂਤ।\
+ਅਬਿ ਮੈ ਕਰਿਹੌਂ ਨਿਤ ਉਤਸਾਹੂ। ਛੀਨ ਲੇਹੁਂ ਗਾਦੀ ਤਿਸ ਪਾਹੂ ॥੩੨॥
+
+"I have seen your work now.\
+They call you a man of good sense, and you have made a tangle of it.\
+From now on I will strive every single day,\
+and I will snatch the seat away from him. (32)
+
+ਦਰਬ ਬ੍ਰਿੰਦ ਖਰਚਨ ਕਰਿ ਲੈਹੌਂ। ਸਭਿ ਕੀ ਕਰੀ ਉਲਟ ਅਬਿ ਦੈ ਹੌਂ।'\
+ਬ੍ਰਿੱਧ ਕਹਯੋ 'ਰਿਸ ਕਯੋਂ ਉਰ ਕਰੈਂ? ਪਿਤ ਸੇਵਾ ਮਹਿਂ ਨਹਿਂ ਹਿਤ ਧਰੈਂ ॥੩੩॥
+
+"I will pour out heaps of wealth,\
+and overturn what all of you have done."\
+The Elder said, "Why do you keep such anger in your heart?\
+You never put any love into serving your father. (33)
+
+ਰੀਝਹਿਂ, ਬਿਨਾ ਕਹੇ ਤੁਝ ਦੈ ਹੈਂ। ਜੇ ਕਰਿ ਲਾਇਕ ਕੋ ਪਿਖਿ ਲੈਹੈਂ।\
+ਕਰੈਂ ਬਖੀਲੀ ਹਾਥ ਨ ਆਵੈ। ਗਹਿਹ ਨੰਮ੍ਰਤਾ ਬਾਂਛਤ ਪਾਵੈਂ ॥੩੪॥
+
+"Had he been pleased with you, he would have given it to you without being asked,\
+if he had seen that you were worthy.\
+Backbiting[^9] will bring nothing into your hands;\
+take hold of humility, and you will have what you long for. (34)
+
+ਪਿਤ ਕੋ ਕਹਯੋ ਨ ਮਾਨਯੋ ਨੀਕਾ। ਯਾਂ ਤੇ ਨਹੀਂ ਭਯੋ ਤੁਵ ਟੀਕਾ।\
+ਗੁਰੂ ਪੁੱਤ੍ਰ, ਤੁਮ, ਬਡੀ ਬਡਾਈ। ਮਾਨਨੀਯ, ਕਯਾ ਹਾਥ ਨ ਆਈ ॥੩੫॥
+
+"You did not truly obey what your father said,\
+and that is why the tilak was not yours.\
+You are the Guru's son, and that is a great honour.\
+You are respected; what does it matter that this did not come to you? (35)
+
+ਕ੍ਰੋਧ ਬਿਖਾਦ ਛੋਡ ਸੁਖ ਪਾਵਹੁ। ਪਿਤਾ ਕਰੇ ਤਿਮ ਉਰ ਹਰਖਾਵਹੁ।\
+ਦੀਨ ਦੁਨੀ ਕੇ ਮਾਲਿਕ ਅਹੈਂ। ਤਿਨ ਸਨਮੁਖ ਕੋ ਉੱਤਰ ਕਹੈ?' ॥੩੬॥
+
+"Let go of your anger and bitterness, and find peace.\
+Be glad in your heart at whatever your father does.\
+He is the master of the faith and of the world.\
+Who can stand before him and talk back?" (36)
+
+ਇਮ ਕਹਿ ਬ੍ਰਿਧ ਮੁਖ ਧਾਰੀ ਮੌਨ। ਪ੍ਰਿਥੀਆ ਜਾਇ ਪ੍ਰਵੇਸ਼ਯੋ ਭੋਨ।\
+ਗਿਰਾ ਕਠੋਰ ਕਹਤਿ ਰਿਸ ਧਾਰੇ। ਪਿਤ ਕੇ ਨਿਕਟ ਗਯੋ ਦੁਖ ਭਾਰੇ ॥੩੭॥
+
+So the Elder spoke, and then he fell silent.\
+Prithia went off and entered the house.\
+Speaking harsh words, full of rage,\
+he came to his father, weighed down with misery. (37)
+
+ਮੁਖ ਤੇ ਕਹਿਨ ਲਾਗਿ ਕਟੁ ਬਾਨੀ। 'ਕਯਾ ਬਿਪਰੀਤਿ ਆਪ ਨੇ ਠਾਨੀ?\
+ਮੇਰੀ ਵਸਤੁ ਅਲਪ ਕੋ ਦਈ। ਕੋ ਇਮੁ ਕਰਿਹ?, ਨ ਆਗੇ ਭਈ ॥੩੮॥
+
+Bitter words began to pour from his mouth.\
+"What is this backward thing you have done?\
+You gave what was mine to the youngest.\
+Who does such a thing? It has never been done before. (38)
+
+ਮੋ ਸੰਗ ਖੋਟ ਜਾਨਿ ਕੈ ਕਰਯੋ। ਕੌਨ ਦੋਸ਼ ਲਖਿ ਕੈ ਪਰਹਰਯੋ।\
+ਜਿਸ ਪ੍ਰਕਾਰ ਤੁਮ ਮੁਝ ਸੋਂ ਠਾਨੀ। ਇਸ ਕੋ ਫਲ ਦੇਖੋ ਅਗਵਾਨੀ ॥੩੯॥
+
+"You have knowingly dealt falsely with me.\
+What fault did you see in me, that you threw me aside?\
+For what you have done to me\
+you will see the fruit in the days to come. (39)
+
+ਦਰਬ ਬ੍ਰਿੰਦ ਅਬਿ ਮੋਹਿ ਸਮੀਪਿ। ਮਿਲਿ ਹੌਂ ਬਲੀ ਜੁ ਹੋਹਿ ਮਹੀਪਿ।\
+ਦੇ ਕਰਿ ਧਨੁ ਕੋ ਤਿਸੁ ਅਪਨਾਵਹੁਂ। ਪਿਤ ਸੁਤ ਤੁਮ ਕੋ ਕਸ਼ਟ ਦਿਖਾਵਹੁਂ ॥੪੦॥
+
+"I have heaps of wealth with me now.\
+I will go to some powerful raja,\
+give him money and make him my own,\
+and make both of you, father and son, suffer for it. (40)
+
+ਜਬਿ ਤੁਮਰੋ ਬਸ ਚਲਹਿ ਨ ਕੋਈ। ਬਿਨਾ ਕਰੇ ਗੁਰਤਾ ਮੁਝ ਹੋਈ।'\
+ਇੱਤਯਾਦਿਕ ਝਗਰਾ ਬਹੁ ਠਾਨਯੋ। ਤਿਸ ਪਰ ਸ਼੍ਰੀ ਗੁਰ ਸ਼ਬਦ ਬਖਾਨਯੋ ॥੪੧॥
+
+"When there is nothing left that you can do,\
+the Guruship will be mine without your giving it."\
+He went on quarrelling in many such ways,\
+and to this Sri Guru answered with a shabad. (41)
 
 > *Sri Guru Granth Sahib, Raag Sarang, Mahalla 4, Ghar 3, Dupada; Ang 1200.*
 >
 > ਸਾਰਗ ਮਹਲਾ ੪ ਘਰੁ ੩ ਦੁਪਦਾ\
+> *sārag mahalā 4 ghar 3 dupadā*
+>
 > ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥\
-> *sārag mahalā 4 gharu 3 dupadā, ik oaṅkār satigur prasād*
+> *ik oaṅkār satgur prasād*
 >
 > ਕਾਹੇ ਪੂਤ ਝਗਰਤ ਹਉ ਸੰਗਿ ਬਾਪ ॥\
 > *kāhe pūt jhagrat hau saṅg bāp*\
-> Why do you quarrel with your father, son?
+> Why do you quarrel with your father, my son?
 >
 > ਜਿਨ ਕੇ ਜਣੇ ਬਡੀਰੇ ਤੁਮ ਹਉ ਤਿਨ ਸਿਉ ਝਗਰਤ ਪਾਪ ॥੧॥ ਰਹਾਉ ॥\
-> *jin ke jaṇe badīre tum hau, tin siu jhagrat pāp 1 rahāu*\
-> He fathered you and brought you up; to quarrel with him is a sin.
+> *jin ke jaṇe baḍīre tum hau tin siu jhagrat pāp, rahāu*\
+> It is a sin to quarrel with those who gave you birth and raised you. (Rahao)
 >
 > ਜਿਸੁ ਧਨ ਕਾ ਤੁਮ ਗਰਬੁ ਕਰਤ ਹਉ ਸੋ ਧਨੁ ਕਿਸਹਿ ਨ ਆਪ ॥\
-> *jis dhan kā tum garab karat hau, so dhan kiseh na āp*\
-> The wealth you take pride in belongs to no one.
+> *jis dhan kā tum garab karat hau so dhan kisahi na āp*\
+> That wealth you are so proud of belongs to no one.
 >
 > ਖਿਨ ਮਹਿ ਛੋਡਿ ਜਾਇ ਬਿਖਿਆ ਰਸੁ ਤਉ ਲਾਗੈ ਪਛੁਤਾਪ ॥੧॥\
-> *khin meh chhod jāi bikhiā ras, tau lāgai pachhutāp 1*\
-> In an instant the relish of that poison leaves you, and then regret sets in.
+> *khin mahi chhoḍ jāi bikhiā ras tau lāgai pachhutāp*\
+> In an instant you must leave this poisonous pleasure, and then you will be left to regret.
 >
 > ਜੋ ਤੁਮਰੇ ਪ੍ਰਭ ਹੋਤੇ ਸੁਆਮੀ ਹਰਿ ਤਿਨ ਕੇ ਜਾਪਹੁ ਜਾਪ ॥\
-> *jo tumre prabh hote suāmī har, tin ke jāpahu jāp*\
-> Hari,[^8] who was your Prabhu and your master: say his name over.
+> *jo tumre prabh hote suāmī har tin ke jāpahu jāp*\
+> Repeat the name of Hari, who is your Prabhu, your Master.
 >
 > ਉਪਦੇਸੁ ਕਰਤ ਨਾਨਕ ਜਨ ਤੁਮ ਕਉ ਜਉ ਸੁਨਹੁ ਤਉ ਜਾਇ ਸੰਤਾਪ ॥੨॥੧॥੭॥\
-> *updes karat nānak jan tum kau, jau sunahu tau jāi saṅtāp 2 1 7*\
-> Nanak the servant gives you this teaching: if you listen, your torment goes.
+> *updes karat nānak jan tum kau jau sunahu tau jāi santāp*\
+> Servant Nanak gives you this teaching: if you listen, your pain will go.
 
 ਚੌਪਈ *Chaupai*
 
-**[42-43]** "Prithia, listen. What pride is there in wealth, which forsakes a man and will not stay
-an instant for anyone? Regret is what is left behind, and quarrelling with a father brings no honour.
-So repeat the Name of Hari, Hari, and hold to this good teaching. It destroys every torment of body
-and mind, and greed and grave sin take no hold again."
+'ਪ੍ਰਿਥੀਆ! ਸੁਨਹੁ ਗਰਬ ਕਯਾ ਧਨ ਕੋ। ਜਿਸ ਕੋ ਤਯਾਗਤਿ ਟਿਕਹਿ ਨ ਖਿਨ ਕੋ।\
+ਪਛੁਤਾਵਨ ਪੀਛੇ ਰਹਿ ਜੈ ਹੈ। ਪਿਤ ਸੋਂ ਝਗਰਤਿ ਲਾਜ ਨ ਪੈ ਹੈ ॥੪੨॥
 
-**[44-46]** That galled Prithia worse than before. "'Repeat the Name of Hari, Hari, Gupal',[^9] you
-tell me, having given the Guruship to the younger son and dishonoured me in front of everyone. You
-see me as fit only to be preached at, and you have picked a fine moment to speak: 'Put the hope of
-Guruship out of your heart, and worship Hari, and be a servant.' I shall take up this teaching of
-yours! Fine work you will make of carrying me across the ocean of existence! You do what is unfit and
-consider nothing, and now it is 'Repeat the Name of Hari, Hari.'"
+"Listen, Prithia! What is there to be proud of in wealth?\
+It leaves a man, and it does not stay for an instant.\
+Afterwards only regret is left behind.\
+Are you not ashamed to quarrel with your father? (42)
 
-**[47]** Sri Ram Das heard the crooked words. *He will not turn back, whoever tries to stop him. His
-one love is in the doing of wrong.* Then he composed a second shabad and recited it.
+ਯਾਂ ਤੇ ਹਰਿ ਹਰਿ ਸਿਮਰਨ ਕਰਹੁ। ਨੀਕੋ ਇਹੁ ਉਪਦੇਸ਼ ਜਿ ਧਰਹੁ।\
+ਤਨ ਮਨ ਕੇ ਸਭਿ ਹਤਹਿਂ ਸੰਤਾਪ। ਬਹੁਰ ਨ ਬਯਾਪਹਿ ਲੋਭ ਸੁਪਾਪ' ॥੪੩॥
+
+"So do the simran of Hari, Hari.\
+If you take this good teaching to heart,\
+all the pains of your body and mind will be destroyed,\
+and the great sin of greed will not take hold of you again." (43)
+
+ਸੁਨਿ ਪ੍ਰਿਥੀਆ ਪੁਨ ਖਿਝਯੋ ਬਿਸਾਲਾ। '-ਸਿਮਰਹੁ ਹਰਿ ਹਰਿ ਨਾਮ ਗੁਪਾਲਾ-।\
+ਗੁਰਿਆਈ ਲਘੁ ਸੁਤ ਕੋ ਦੈ ਕੈ। ਮੋਹਿ ਅਨਾਦਰਿ ਸਭਿ ਮਹਿਂ ਕੈ ਕੈ ॥੪੪॥
+
+Hearing this, Prithia was galled even more.\
+"'Repeat the name of Hari, Hari, of Gupal,' you tell me.\
+You gave the Guruship to your younger son\
+and dishonoured me in front of everyone, (44)
+
+ਉਪਦੇਸ਼ਨ ਕੋ ਲਖਿ ਅਧਿਕਾਰੀ। ਭਲੋ ਸਮੇਂ ਅਬ ਗਿਰਾ ਉਚਾਰੀ।\
+-ਗੁਰਤਾ ਕੀ ਧਰਿ ਕਰਿ ਉਰ ਆਸਾ। ਹਰਿ ਕੋ ਭਜੋ ਹੋਇ ਕਰਿ ਦਾਸਾ- ॥੪੫॥
+
+"and now you find me fit to be taught!\
+What a fine moment you have chosen to say this:\
+'Give up your heart's hope for the Guruship,\
+become a servant and worship Hari.' (45)
+
+ਇਹੁ ਧਰਿਹੌਂ ਉਪਦੇਸ਼ ਤੁਮਾਰਾ। ਭਲੇ ਕਰਹੁਗੇ ਭਵਜਲ ਪਾਰਾ।\
+ਕਰਤਿ ਅਜੋਗ ਨ ਕਛੂ ਬਿਚਾਰੇ। -ਸਿਮਰਹੁ ਹਰਿ ਹਰਿ- ਅਬਹਿ ਉਚਾਰੇ' ॥੪੬॥
+
+"So I am to accept this teaching of yours,\
+and you will kindly carry me across the ocean of the world!\
+You gave no thought to the wrong you were doing,\
+and now you tell me, 'Repeat Hari, Hari.'" (46)
+
+ਸੁਨਿ ਸ਼੍ਰੀ ਰਾਮਦਾਸ, ਬਚ ਖੋਟੇ। -ਹਟਹਿ ਨਹੀਂ, ਕੋ ਕਿਸ ਬਿਧਿ ਹੋਟੇ।\
+ਏਕ ਪ੍ਰੀਤਿ ਜਿਸ ਕਰਨ ਖੁਟਾਈ-। ਪੁਨ ਇਕ ਸ਼ਬਦ ਬਨਾਇ ਸੁਨਾਈ ॥੪੭॥
+
+Sri Ram Das heard these false words.\
+*He will not turn back, whoever tries to stop him, and however they try.*\
+*The one thing he loves is doing mischief.*\
+Then he composed another shabad and recited it. (47)
 
 > *Sri Guru Granth Sahib, Raag Suhi, Mahalla 4; Ang 733.*
 >
 > ਸੂਹੀ ਮਹਲਾ ੪ ॥\
 > *sūhī mahalā 4*
 >
-> ਤਿਨ੍ਹੀ ਅੰਤਰਿ ਹਰਿ ਆਰਾਧਿਆ ਜਿਨ ਕਉ ਧੁਰਿ ਲਿਖਿਆ ਲਿਖਤੁ ਲਿਲਾਰਾ ॥\
-> *tinhī antar har ārādhiā, jin kau dhur likhiā likhat lilārā*\
-> They have worshipped Hari within, on whose foreheads it was written from the beginning.
+> ਤਿਨ੍ਹੀ ਅੰਤਰਿ ਹਰਿ ਆਰਾਧਿਆ\
+> *tinhī antar har ārādhiā*\
+> They alone worship Hari within themselves
 >
-> ਤਿਨ ਕੀ ਬਖੀਲੀ ਕੋਈ ਕਿਆ ਕਰੇ ਜਿਨ ਕਾ ਅੰਗੁ ਕਰੇ ਮੇਰਾ ਹਰਿ ਕਰਤਾਰਾ ॥੧॥\
-> *tin kī bakhīlī koī kiā kare, jin kā aṅg kare merā har kartārā 1*\
-> What can anyone's backbiting do to them, whose side my Hari the Creator takes?
+> ਜਿਨ ਕਉ ਧੁਰਿ ਲਿਖਿਆ ਲਿਖਤੁ ਲਿਲਾਰਾ ॥\
+> *jin kau dhur likhiā likhat lilārā*\
+> on whose foreheads it was written from the very beginning.
 >
-> ਹਰਿ ਹਰਿ ਧਿਆਇ ਮਨ ਮੇਰੇ ਮਨ ਧਿਆਇ ਹਰਿ ਜਨਮ ਜਨਮ ਕੇ ਸਭਿ ਦੂਖ ਨਿਵਾਰਣਹਾਰਾ ॥੧॥ ਰਹਾਉ ॥\
-> *har har dhiāi man mere, man dhiāi har janam janam ke sabh dūkh nivāraṇhārā 1 rahāu*\
-> Meditate on Hari, my mind; meditate, my mind, on Hari, the remover of the sufferings of birth after birth.
+> ਤਿਨ ਕੀ ਬਖੀਲੀ ਕੋਈ ਕਿਆ ਕਰੇ\
+> *tin kī bakhīlī koī kiā kare*\
+> What can anyone's backbiting do to them
+>
+> ਜਿਨ ਕਾ ਅੰਗੁ ਕਰੇ ਮੇਰਾ ਹਰਿ ਕਰਤਾਰਾ ॥੧॥\
+> *jin kā aṅg kare merā har kartārā*\
+> when my Hari, the Creator, is on their side?
+>
+> ਹਰਿ ਹਰਿ ਧਿਆਇ ਮਨ ਮੇਰੇ ਮਨ ਧਿਆਇ\
+> *har har dhiāi man mere man dhiāi*\
+> Meditate on Hari, Hari, my mind; meditate, my mind,
+>
+> ਹਰਿ ਜਨਮ ਜਨਮ ਕੇ ਸਭਿ ਦੂਖ ਨਿਵਾਰਣਹਾਰਾ ॥੧॥ ਰਹਾਉ ॥\
+> *har janam janam ke sabhi dūkh nivāraṇhārā, rahāu*\
+> on Hari, who takes away the sorrows of birth after birth. (Rahao)
 >
 > ਧੁਰਿ ਭਗਤ ਜਨਾ ਕਉ ਬਖਸਿਆ ਹਰਿ ਅੰਮ੍ਰਿਤ ਭਗਤਿ ਭੰਡਾਰਾ ॥\
-> *dhur bhagat janā kau bakhsiā har amrit bhagti bhaṇdārā*\
-> From the beginning Hari granted his devotees the amrit treasury of devotion.
+> *dhur bhagat janā kau bakhsiā har ammrit bhagat bhaṇḍārā*\
+> From the beginning Hari gave his bhagats the treasury of amrit, the treasury of bhagti.
 >
 > ਮੂਰਖੁ ਹੋਵੈ ਸੁ ਉਨ ਕੀ ਰੀਸ ਕਰੇ ਤਿਸੁ ਹਲਤਿ ਪਲਤਿ ਮੁਹੁ ਕਾਰਾ ॥੨॥\
-> *mūrakh hovai su un kī rīs kare, tis halat palat muhu kārā 2*\
-> Whoever competes with them is a fool; his face is blackened in this world and the next.
+> *mūrakhu hovai su un kī rīs kare tis halat palat muhu kārā*\
+> Whoever tries to rival them is a fool; his face is blackened here and hereafter.
 >
 > ਸੇ ਭਗਤ ਸੇ ਸੇਵਕਾ ਜਿਨਾ ਹਰਿ ਨਾਮੁ ਪਿਆਰਾ ॥\
-> *se bhagat se sevkā, jinā har nām piārā*\
-> They are the devotees, they are the servants, to whom Hari's Name is dear.
+> *se bhagat se sevkā jinā har nām piārā*\
+> They are the bhagats, they are the servants, who love the Name of Hari.
 >
 > ਤਿਨ ਕੀ ਸੇਵਾ ਤੇ ਹਰਿ ਪਾਈਐ ਸਿਰਿ ਨਿੰਦਕ ਕੈ ਪਵੈ ਛਾਰਾ ॥੩॥\
-> *tin kī sevā te har pāīai, sir nindak kai pavai chhārā 3*\
-> Through their seva Hari is obtained, and ashes fall on the slanderer's head.
+> *tin kī sevā te har pāīai sir nindak kai pavai chhārā*\
+> By serving them Hari is found; ashes fall on the slanderer's head.
 >
-> ਜਿਸੁ ਘਰਿ ਵਿਰਤੀ ਸੋਈ ਜਾਣੈ ਜਗਤ ਗੁਰ ਨਾਨਕ ਪੂਛਿ ਕਰਹੁ ਬੀਚਾਰਾ ॥\
-> *jis ghar virtī soī jāṇai, jagat gur nānak pūchh karahu bīchārā*\
-> He in whose house it works, he alone knows it; ask Nanak, Guru of the world, and reflect.
+> ਜਿਸੁ ਘਰਿ ਵਿਰਤੀ ਸੋਈ ਜਾਣੈ\
+> *jis ghar virtī soī jāṇai*\
+> Only the one in whose house it has happened knows it;
 >
-> ਚਹੁ ਪੀੜੀ ਆਦਿ ਜੁਗਾਦਿ ਬਖੀਲੀ ਕਿਨੈ ਨ ਪਾਇਓ ਹਰਿ ਸੇਵਕ ਭਾਇ ਨਿਸਤਾਰਾ ॥੪॥੨॥੯॥\
-> *chahu pīṛī ād jugād bakhīlī kinai na pāio, har sevak bhāi nistārā 4 2 9*\
-> Through four generations, from the beginning of the ages, no one has gained by backbiting; deliverance comes by the servant's way.
+> ਜਗਤ ਗੁਰ ਨਾਨਕ ਪੂਛਿ ਕਰਹੁ ਬੀਚਾਰਾ ॥\
+> *jagat gur nānak pūchhi karahu bīchārā*\
+> ask Nanak, the Guru of the world, and reflect on it.
+>
+> ਚਹੁ ਪੀੜੀ ਆਦਿ ਜੁਗਾਦਿ ਬਖੀਲੀ ਕਿਨੈ ਨ ਪਾਇਓ\
+> *chahu pīṛī ād jugād bakhīlī kinai na pāio*\
+> In the four generations of the Gurus, and from the beginning of time, no one has ever found him by backbiting;
+>
+> ਹਰਿ ਸੇਵਕ ਭਾਇ ਨਿਸਤਾਰਾ ॥੪॥੨॥੯॥\
+> *har sevak bhāi nistārā*\
+> it is by serving Hari with love that one is set free.
 
 ਚੌਪਈ *Chaupai*
 
-**[48-51]** "The love of Hari is fixed within the man whose good fortune is written from the
-beginning, and Sri Arjan's helper, always, is Hari the Creator, lord of the whole world. What
-backbiting can you do against a man in whom that sweet love of Hari is fixed? The devotee's blessing
-too was seen from the beginning, and the amrit treasury of devotion is his to use. Whoever competes
-with such men is a fool, and his face is blackened in this world and the next. The man to whom Hari's
-Name and devotion are dear is a servant, and it is through such men that the light of Prabhu is
-obtained. Nothing comes to the slanderer's hand. Ashes fall on his head, and afterwards he repents.
-The man in whose heart the love of Hari is at work is the one who knows the Satguru's greatness.
+'ਤਿਸ ਕੇ ਅੰਤਰ ਹਰਿ ਲਿਵ ਲਾਗੇ। ਜਿਸ ਕੇ ਲਿਖਯੋ ਧੁਰਹੁਂ ਵਡਭਾਗੇ।\
+ਸ਼੍ਰੀ ਅਰਜਨ ਕੋ ਸਦਾ ਸਹਾਇਕ। ਹਰਿ ਕਰਤਾਰ ਜੁ ਸਭਿ ਜਗੁ ਨਾਇਕ ॥੪੮॥
 
-**[52-53]** "Sri Nanak; Guru Angad, the moon; Sri Guru Amar Das, the root of ease: the fourth
-generation of the Guruship has reached me, and all the ages have watched it. Backbiting did not bring
-it to your hand. The supreme state is gained by doing seva, and seva never once came near you. You
-were filled with pride, and your mind was steeped in deceit.
+"He alone has the love of Hari fixed within him\
+whose great good fortune was written from the beginning.\
+Forever helping Sri Arjan\
+is Hari, Kartar, the Lord of the whole world. (48)
 
-**[54-55]** "You took me for a man of little knowledge. You practised deceit and held yourself great.
-Out of envy you took the letters[^10] and hid them away, as an enemy would. We questioned you again
-and again, and you would not admit it; fearless and ill-minded, you swore an oath on it. You counted
-the fault of a false oath as nothing, and went on taking me for a man who did not know.
+ਤਿਸ ਕੀ ਤੂੰ ਕਯਾ ਕਰਹਿਂ ਬਖੀਲੀ। ਜਿਸ ਕੇ ਹਰਿ ਲਿਵ ਲਗੀ ਰਸੀਲੀ।\
+ਲਖਯੋ ਭਗਤ ਬਖਸ਼ਸ਼ ਭੀ ਧੁਰ ਤੇ। ਅੰਮ੍ਰਿਤ ਭਗਤਿ ਭੰਡਾਰ ਸੁ ਬਰਤੇ ॥੪੯॥
 
-**[56-58]** "Without humility there is no seva.[^11] Where is seva here? There is only great
-egotism. Faith is the great root of it all, and love the sprout that grows from it and gives ease;
-seva is the bark that makes the tree firm, vairāg (detachment) its great branches spreading wide,
-Hari's Name the flowers that blossom out of it, and in the true saṅgat it sways, and is beautiful.
-The many virtues of divine wealth are its leaves, a mass of virtue strong with vivek, and knowledge
-of the self hangs on it as beautiful fruit, with great joy for the juice inside.
+"What can your backbiting do to him,\
+when he is steeped in the love of Hari?\
+Know that he has been blessed as a bhagat from the very beginning;\
+the treasuries of amrit, of bhagti, are in his keeping. (49)
 
-**[59-60]** "Ten million wishing-trees[^12] are not its equal, and a man finds it within himself by
-Prabhu's grace. Why writhe now, and take suffering on yourself? Without fortune it does not come to
-hand. Even now, live always in accord. Put pride away, and let the mind be low." With such words he
-counselled Prithia, and much restrained him from quarrelling.
+ਰੀਸ ਕਰੈ, ਮੂਰਖ ਹੈ ਸੋਇ। ਹਲਤਿ ਪਲਤਿ ਮੁਖ ਕਾਰੋ ਹੋਇ।\
+ਪ੍ਰਿਯ ਹਰਿਨਾਮ ਭਗਤਿ ਸੋ ਦਾਸ। ਤਿਨ ਤੇ ਪਾਈਅਹਿ ਪ੍ਰਭੂ ਪ੍ਰਕਾਸ਼ ॥੫੦॥
+
+"Whoever tries to rival him is a fool;\
+his face will be blackened in this world and the next.\
+Those who love Hari's Name and are devoted are his servants,\
+and through them Prabhu's light is found. (50)
+
+ਨਿੰਦਕ ਕੇ ਕੁਛ ਹਾਥ ਨ ਆਵੈ। ਛਾਰ ਪਰੈ ਸਿਰ ਫਿਰ ਪਛੁਤਾਵੈ।\
+ਜਿਸ ਕੇ ਉਰ ਬਰਤਹਿ ਲਿਵ ਹਰਿ ਕੀ। ਸੋ ਜਾਨਹਿ ਮਹਿਮਾ ਸਤਿਗੁਰ ਕੀ ॥੫੧॥
+
+"The slanderer gets nothing into his hands;\
+ashes fall on his head, and then he regrets it.\
+The one in whose heart the love of Hari dwells\
+knows the glory of the Satguru. (51)
+
+ਸ਼੍ਰੀ ਨਾਨਕ ਗੁਰ ਅੰਗਦ ਚੰਦ। ਸ਼੍ਰੀ ਗੁਰ ਅਮਰਦਾਸ ਸੁਖਕੰਦ।\
+ਚਤੁਰਥ ਪੀੜੀ ਗੁਰਤਾ ਕੇਰੀ। ਹਮ ਲਗ ਹੋਈ ਸਭਿ ਜੁਗ ਹੇਰੀ ॥੫੨॥
+
+"Sri Nanak, then Guru Angad Chand,\
+then Sri Guru Amar Das, the Root of all peace:\
+the fourth generation of the Guruship\
+has come down to me, as all the world has seen. (52)
+
+ਕਰੇ ਬਖੀਲੀ ਕਰ ਨਹਿਂ ਆਈ। ਲਹਯੋ ਪਰਮ ਪਦ ਕਰਿ ਸਿਵਕਾਈ।\
+ਸੋ ਤੇਰੇ ਕਬਿ ਤੀਰ ਨ ਹੋਈ। ਭਰੇ ਗਰਬ ਸੋਂ ਮਤ ਛਲ ਭੋਈ ॥੫੩॥
+
+"No one ever gained it by backbiting;\
+they reached the highest state by serving.\
+That service never once came near you.\
+You were full of pride, and your mind was soaked in deceit. (53)
+
+ਹਮ ਕੋ ਤੈਂ ਅਲਪੱਗਯ ਪਛਾਨਾ। ਆਪ ਕਰੇ ਛਲ ਮਾਨਿ ਮਹਾਂਨਾ।\
+ਮਤਸਰ ਧਰਿ ਕਰਿ ਲੇ ਕਰਿ ਪਾਤੀ। ਕਰੀ ਛੁਪਾਵਨ ਮਨਹੁਂ ਅਰਾਤੀ ॥੫੪॥
+
+"You took me for a man who knew little.\
+You thought yourself great, and you practised your tricks.\
+Out of envy you took the letters\
+and hid them, as if you were an enemy.[^10] (54)
+
+ਹਮ ਤੁਝ ਬੂਝ ਰਹੇ, ਨਹਿਂ ਮਾਨੀ। ਨਿਡਰ ਕੁਮਤਿ ਧਰਿ ਸਪਤ ਬਖਾਨੀ।\
+ਕੂਰ ਸਪਤ ਕੋ ਦੋਸ਼ ਨ ਮਾਨਾ। ਹਮ ਕੋ ਜਾਨਤਿ ਰਹਯੋ ਅਜਾਨਾ ॥੫੫॥
+
+"I asked you about it, and you did not own up.\
+Fearless and wicked, you swore an oath.\
+You did not think it wrong to swear falsely;\
+you went on believing that I did not know. (55)
+
+ਬਿਨਾਂ ਨੰਮ੍ਰਤਾ ਹੋਇ ਨ ਸੇਵਾ। ਸੇਵਾ ਕਹਾਂ ਮਹਾਂ ਅਹੰਮੇਵਾ।\
+ਸ਼ਰਧਾ ਸਭਿ ਕੀ ਮੂਲ ਮਹਾਂਨੀ। ਅੰਕੁਰੁ ਪ੍ਰੇਮ ਹੋਤਿ ਸੁਖਦਾਨੀ ॥੫੬॥
+
+"Without humility there can be no seva.\
+Where was the seva, when there was so much ego?\
+Shardhā (faith) is the great root of it all,\
+and love is the shoot that grows from it and gives joy. (56)
+
+ਤੁਚ ਸੇਵਾ ਜਿਸ ਕੋ ਦਿਢਿ ਕਰਤਾ। ਕਾਂਡ ਬਡੇ ਵੈਰਾਗ ਪ੍ਰਵਿਰਤਾ।\
+ਹਰਿ ਕਾ ਨਾਮ ਸੁਮਨ ਤੇ ਫੂਲਾ। ਸਤਿ ਸੰਗਤਿ ਮਹਿਂ ਸ਼ੋਭਤਿ ਝੂਲਾ ॥੫੭॥
+
+"Seva is the bark, which makes it strong;[^11]\
+its great branches spread out as vairāg.[^12]\
+Hari's Name is the flower it blooms with,\
+and it sways in beauty in the satsaṅgat. (57)
+
+ਦੈਵਿ ਸੰਪਦਾ ਗੁਣ ਜਿ ਅਨੇਕਾ। ਗੁਣ ਦਲ ਕਲਿਤ ਸੁ ਬਲਿਤ ਬਿਬੇਕਾ।\
+ਆਤਮ ਗਯਾਨ ਲਗਯੋ ਫਲ ਸੁੰਦਰ। ਅਤਿ ਅਨੰਦ ਰਸ ਜਿਸ ਕੇ ਅੰਦਰ ॥੫੮॥
+
+"The many virtues of the divine wealth\
+are the lovely leaves that cover it, with discernment among them.\
+Knowledge of the self is the beautiful fruit it bears,\
+and inside that fruit is the juice of the greatest joy. (58)
+
+ਕੋਟਿ ਕਲਪਤਰੁ ਹ੍ਵੈ ਨ ਪਟੰਤਰ। ਪ੍ਰਭੂ ਕ੍ਰਿਪਾ ਤੇ ਲਹੈ ਸੁ ਅੰਤਰ।\
+ਕਯੋਂ ਤਰਫਤਿ ਅਬਿ ਦੁਖ ਕੋ ਪਾਇ। ਬਿਨਾਂ ਭਾਗ ਤੇ ਹਾਥ ਨ ਆਇ ॥੫੯॥
+
+"Ten million wishing-trees are not its equal.\
+By Prabhu's kindness it is found within.\
+Why do you writhe now in your pain?\
+Without good fortune it does not come to hand. (59)
+
+ਅਬਿ ਭੀ ਰਹੁ ਅਨੁਸਾਰਿ ਸਦੀਵਾ। ਹਰਿ ਹੰਕਾਰ ਹੋਹੁ ਮਨ ਨੀਵਾਂ।'\
+ਇੱਤਯਾਦਿਕ ਪ੍ਰਿਥੀਆ ਸਮੁਝਾਇਵ। ਬਾਦ ਕਰਨ ਤੇ ਬਹੁ ਬਰਜਾਇਵ ॥੬੦॥
+
+"Even now, be obedient always.\
+Get rid of your pride, and let your mind be humble."\
+In such ways he tried to make Prithia understand,\
+and again and again he told him to stop quarrelling. (60)
 
 ---
 ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਸ੍ਰੀ ਅਰਜਨ ਕੋ ਗੁਰਿਆਈ ਦੈਨਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਦੁਇ ਬਿੰਸਤੀ ਅੰਸੂ ॥੨੨॥
 
-*Thus in the Sri Gur Pratap Suraj Granth, in the second Ras, the twenty-second ansu, named "The
-Description of the Episode of Giving the Guruship to Sri Arjan".*
+*Thus ends the twenty-second ansu of the second Ras of the Sri Gur Pratap Suraj Granth, named "The Giving of the Guruship to Sri Arjan".*
 
 ---
 ### Discussion
@@ -281,15 +631,15 @@ Description of the Episode of Giving the Guruship to Sri Arjan".*
 ---
 ### Notes
 
-[^1]: The Elder is Baba Buddha Ji, who had served the Gurus from Guru Nanak Sahib Ji's time and who installed each new Guru in turn. He is called Buddha and Bhai the Elder further on. The word is capitalised where it designates him and left lowercase where it means an aged man.
-[^2]: The chief jeweller is the Elder and the jewel is Sri Arjan; Bhai Vir Singh reads the appraising of this verse as his.
-[^3]: Prithi Chand and Mahadev, the two elder sons of Guru Ram Das Ji, of whom Sri Arjan was the youngest brother. Prithi Chand is called Prithia through the rest of the ansu.
-[^4]: Bibi Bhani Ji, wife of Guru Ram Das Ji; the father whose words she remembers is her own father, Guru Amar Das Ji.
-[^5]: The golden world mountain of Indic cosmology, greatest of all peaks and proverbially immovable.
-[^6]: Sant here is the Guru himself, the holy one the seeker is brought to.
-[^7]: Prabhu: the Lord, one of the names of the divine used throughout the Guru Granth Sahib.
-[^8]: Hari: another name of the divine, and the one most often on Guru Ram Das Ji's lips; Gupal, below, is a third.
-[^9]: Prithia is throwing his father's own words back at him.
-[^10]: The correspondence coming in to the Guru from the saṅgats, which Prithi Chand is said to have intercepted before it reached his father.
-[^11]: Bhai Vir Singh's reading is that what Prithia calls seva, the running of the household and its management, was pride: he did it in pride, and there was no faith and no love in it at all, only greed for the seat, while Sri Arjan Dev Ji lived absorbed in the love of the Name and of the Satguru.
-[^12]: The kalpataru of Indic cosmology, which gives whatever is asked of it. The verse says a crore of them, that is ten million.
+[^1]: The Elder: Baba Buddha Ji, who had served the Gurus since Guru Nanak's time and set the tilak on each new Guru.
+[^2]: A coconut and five paise: the offering laid before a new Guru.
+[^3]: The ocean of discernment: Guru Ram Das Ji.
+[^4]: Mahadev and Prithia: the two elder sons of Guru Ram Das Ji. Prithia is Prithi Chand, the eldest.
+[^5]: The poet plays on his name: chand (ਚੰਦ) is the moon, which fades when the sun comes up.
+[^6]: Bhani: Bibi Bhani Ji, wife of Guru Ram Das Ji and daughter of Guru Amar Das Ji.
+[^7]: Meru: the golden mountain at the centre of the world.
+[^8]: Pad (ਪਦ): a stanza of a shabad. The three already made are the ones Arjan had written to his father from Lahore, in longing to see him.
+[^9]: Backbiting: the verse has bakhīlī (ਬਖੀਲੀ), the same word the Guru uses in his shabad after verse 47.
+[^10]: Prithi Chand had hidden the letters that Arjan sent to his father from Lahore.
+[^11]: Bhai Vir Singh reads the bark as seva: as bark protects a tree, seva makes love firm.
+[^12]: Vairāg: letting go of the pull of the world.

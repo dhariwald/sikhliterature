@@ -20,48 +20,360 @@
 
 ਦੋਹਰਾ *Dohra*
 
-**[1-2]** Having done all his father's rites as the elders directed, Sikhs and masaṅds came in a body from wherever they had heard of it.[^1] The Bedi lineage and the Trehans met there, and the Bhallas heard and came too. They sat close by the Guru, and stayed in shivirs of their own.[^2]
+ਸਕਲ ਕ੍ਰਿਆ ਕਰਿ ਪਿਤਾ ਕੀ, ਬ੍ਰਿੱਧਨਿ ਜਥਾ ਬਤਾਇ।\
+ਜਹਿਂ ਕਹਿਂ ਸੁਨਿ ਸੁਨਿ ਆਇਗੇ, ਸਿਖ ਮਸੰਦ ਸਮੁਦਾਇ ॥੧॥
 
-ਪਾਧੜੀ ਛੰਦ *Padhari Chhand*
+He did all the rites for his father, as the elders told him to.\
+Sikhs and masaṅds[^1] heard of it everywhere, and they came in crowds. (1)
 
-**[3-4]** Sri Mother Nanaki lamented. She shed tears, and her mind grew weak. Gujri too raised great grief, and daily the water ran from her eyes.[^3] Satguru considered it and sent the masaṅds. "Go and give the mothers great patience. There should be no grieving in the Guru's house. Let them abide in one unbroken anaṅd."[^4]
+ਬੇਦੀ ਕੁਲ ਤੇਹਣ ਮਿਲੇ, ਭੱਲੇ ਸੁਨਿ ਸਭਿ ਆਏ।\
+ਬੈਠਿ ਬੈਠਿ ਗੁਰ ਕੇ ਨਿਕਟ, ਰਹੇ ਸਿਵਰ ਨਿਜ ਪਾਇ ॥੨॥
 
-**[5-7]** Hearing this they went to the mahal and saw them. They made namaskār and sat in their places. Joining their hands they said, "Mother, listen. So much attachment as this is not fitting for you.[^5] The Guru gave up the body freely. He kept the dharam of the world, and upheld the Hindus. The Turk lord took the sin of that head upon himself. The last hour of the body had come.[^6] Now look on the son in his place, and hold the mind's leaning back from grief."
+The Bedi family came, and the Trehans; the Bhallas heard, and they all came.[^2]\
+They sat for a long time close to the Guru, and stayed there, each in their own shivir.[^3] (2)
 
-**[7-10]** Kirpal, the brother, was standing near, and hearing this talk he said at once,[^7] "Sister, take thought in your mind. What is to be never fails to be. Satguru wrote a shalok and sent it. Why do you not settle its meaning in your heart?[^8] Their son will be a Guru, and lofty; his glory is plain to see. Look on him and take anaṅd. He is dear to all as the moon is to the chakor.[^9] He said it again and again in what he sent you: hold affection, go and give them comfort."
+ਪਾਧੜੀ ਛੰਦ *Padhri Chhand*
 
-**[10-13]** Hearing it, both mothers considered well of it in their minds; they put grief aside and held love for the son. "As the custom is for the tying of the pag, the things needed should be brought in. If they can be found in this place, then buy them here; if not, send money to another city."[^10] Hearing it, the masaṅds sent and gave out money. They had a number of pags and cloths brought in. Costly wool and cloth were sent for, and then silk stuffs were fetched and stored. Money was given to a number of villages, and abundant ghee. White sugar was gathered and heaped up. Such things were all made ready. As much as was wanted was taken, and more.
+ਸ਼੍ਰੀ ਨਾਨਕੀ ਮਾਤ ਬ੍ਰਿਲਾਪ ਕੀਨਿ। ਆਂਸੂਨਿ ਡਾਰਿ ਚਿਤ ਹੋਤਿ ਖੀਨਿ।\
+ਤਿਮ ਗੁਜਰੀ ਅਤਿ ਸ਼ੋਕਹਿ ਉਪਾਇ। ਨਿਤ ਬਹਯੋ ਦ੍ਰਿਗਨਿ ਤੇ ਨੀਰ ਜਾਇ ॥੩॥
 
-**[14-16]** The word was spoken and heard through the country. They come with longing in their hearts, every one of them. Servants and masaṅds made themselves ready. They took costly and beautiful dastārs.[^11] Gathering the saṅgat, they told out the greatness of it. "The Guru is of new years, and his abhishek is to be. There will be a great gathering at Anandpur. Join and come quickly; it is a lofty festival."[^12] In all four directions the Sikhs heard at once. They made no delay in setting out. On the road were great trains of the saṅgat. Meeting throng upon throng, they arrive quickly.
+Sri Nanaki,[^4] the mother, wept aloud;\
+her tears fell, and her heart was wasting away.\
+Gujri[^5] too was overcome with grief,\
+and every day the water ran from her eyes. (3)
 
-**[17-18]** A great crowd goes on gathering at Anandpur. The Sikhs meet each other and talk. Hearing Satguru's qualities again and again, they are in anaṅd. His body of new years, his face like the moon. They all make namaskār and look on the form. His understanding quick and clever, beautiful, matchless. "Blessed, blessed is the Guru," their mouths say. His eyes are lively and modest and wide.
+ਸਤਿਗੁਰ ਬਿਚਾਰਿ ਭੇਜੇ ਮਸੰਦ। 'ਦੇਹੁ ਮਾਤ ਜਾਇ ਧੀਰਜ ਬਿਲੰਦ।\
+ਗੁਰ ਸਦਨ ਸ਼ੋਕ ਹੋਵੰਤਿ ਨਾਂਹਿ। ਇਕ ਰਸ ਅਨੰਦ ਮਹਿਂ ਸਥਿਤਿ ਪਾਹਿਂ' ॥੪॥
 
-**[19-20]** Then the mother said to all the masaṅds, "Perform a yagya, and get many kinds of things for it. Call the hosts of sādhs and saṅts from wherever they are, and give them food with honour."[^13] The Guru's officers heard a hukam of this kind and quickly set about the work in that way. They called for cooks. All were put to the work, each as was fitting.[^14]
+The Satguru thought about this and sent the masaṅds.\
+"Go and give the mothers great strength.\
+There should be no grieving in the Guru's house,\
+for it rests in a joy that does not change." (4)
 
-**[21-23]** Sweets were brought in, and much ghee was given. Wheat flour and maidā were taken. Many pūps and pūrikās were then cooked, and piled in a heap in a good place.[^15] Many great karāhīs were set on the fire. They prepare the tihāval and go on setting it down. Many bare and kachaurīs were made ready, and skilled hands set to it quickly.[^16] The cooking was accomplished in many ways, and heaps of pūp and pūrikā were piled. Wherever there were mahaṅts and saṅts of holy garb, from there they called them and brought them.[^17]
+ਸੁਨਿ ਗਏ ਮਹਿਲ ਦੇਖੀ ਸੁ ਜਾਇ। ਕਰਿ ਨਮਸਕਾਰ ਬੈਠੇ ਸੁ ਥਾਇਂ।\
+ਕਰ ਜੋਰਿ ਕਹਯੋ 'ਮਾਤਾ! ਸੁਣੇਹੁ। ਤੁਮ ਉਚਿਤ ਨਾਂਹਿ ਏਤਿਕ ਸਨੇਹੁ ॥੫॥
 
-**[24-26]** Companies come in crowds from here and there. Many Brahmins came, and people of other jātis. All were seated with fitting honour, and the Nāth climbed to a high mahal and looked on.[^18] The masaṅds make up the paṅgat. Wherever it seemed fitting, there they seat them. The crowd grew great, and the host gave them patience, speaking to them and settling them in a long paṅgat.[^19] The hosts began to serve out the food. They put down as much at once as would satisfy. Quickly they set the whole of it before everyone. Then all began to eat and to taste.
+They heard him and went to the mahal[^6] and saw her;\
+they bowed and sat down in their places.\
+They folded their hands and said, "Mother, listen!\
+So much attachment is not right for you. (5)
 
-**[27-30]** They praise it again and again. Their mouths say, "Why should such food not be? It is made for the sake of Gurdev, for the Guru's son, who is himself skilled in cause and effect." One distributed panchāmrit; another gave out pūp and pūrikā. They run and serve dahī bare with jīrā. Without being asked they watch, and pour out more.[^20] They are satisfied, and eat much that is savoury. "Take, take," they call, going about quickly. Much that is sweet, much that is sour and much that is pungent: all of it they eat, slowly, slowly. One gives clear water again and again. The mind delights, satisfied, tasting the food. Then, having drunk the water, they wash their hands. "Blessed, blessed is the Guru" is the word.
+ਗੁਰ ਤਜਯੋ ਦੇਹਿ ਹ੍ਵੈ ਕੈ ਸੁਛੰਦ। ਜਗ ਧਰਮ ਰਖਯੋ ਹਿੰਦੁਨਿ ਬਿਲੰਦ।\
+ਤੁਰਕੇਸ਼ ਸੀਸ ਦੋਸ਼ਹਿ ਚਢਾਇ। ਤਨ ਅੰਤ ਸਮਾ ਪਹੁਂਚਯੋ ਸੁ ਆਇ ॥੬॥
 
-**[31-34]** Then Satguru the wise, with the mother, gave much money into the masaṅds' hands. "Go and give to everyone, so that there is no uproar. Take it in order; let no one be left empty." The masaṅds took it and gave it to all. They marked out the dwijas, the saṅts and the mahaṅts especially. The whole assembly rejoiced and praised it greatly. "We have got glory in the Guru's first yagya.[^21] The Guru is complete in all kalā, and lofty. He is the like of Sri Hari Gobind. His zeal and his understanding are of the same nature, and his heart is very generous; so it is known.[^22] He makes the host of people lofty and blessed, and grants anaṅd, becoming merciful."
+"The Guru gave up his body of his own free will.\
+He saved the great dharam of the Hindus in this world.\
+He laid the guilt on the head of the Turk lord,[^7]\
+for the last hour of his body had come. (6)
 
-**[34-37]** Hearing it another speaks, telling out a wonder. "What his father and his grandfather were! Sri Arjan, and Guru Ram Das, who set free countless of their own servants. His birth is in such a line as that. Great is the fortune of those who stay near them."[^23] Telling such glory, all were satisfied, and dakshiṇā, money, was given. They give many blessings, taking anaṅd. "May the Guru's son's years be greatly increased.[^24] As long as Jamuna and Ganga are in the world, so long may you live in joy."
+ਅਬਿ ਤਿਨ ਸਥਾਨ ਸੁਤ ਕੋ ਬਿਲੋਕ। ਮਨ ਬ੍ਰਿਤੀ ਸ਼ੋਕ ਤੇ ਰਾਖਿ ਰੋਕਿ।'\
+ਥਿਤ ਹੁਤੋ ਨਿਕਟ ਭ੍ਰਾਤਾ ਕ੍ਰਿਪਾਲ। ਸੁਨਿ ਇਹ ਪ੍ਰਸੰਗ ਕਹਿ ਤਾਤਕਾਲ ॥੭॥
 
-**[37-39]** So the yagya was done, with a great crowd of people, and in the city of Anand there was great anaṅd. The Sikh saṅgat were all fully satisfied. Then as many masaṅds as there were ate the food. Men of many countries came and came, and pitched their shivirs with longing in their hearts. That day passed, and then the night passed. All sang the Guru's shabad at daybreak. There was a great festive clamour, and the minds of all delighted. Men meet each other and hold love.[^25]
+"Now look at your son, who is in his place,\
+and hold your mind back from grief."\
+Kirpal, her brother, was sitting close by.\
+He heard what they said, and at once he spoke: (7)
 
-**[40-41]** "The auspicious month of Phalgun (February to March), the first paksha, the fifth day, counting the chief lagan: this was worked out for the tying of the dastār. Those of great understanding fixed it exactly."[^26] Word was sent out first and made known wherever it could be, and those who learned of it came quickly. Lavpuri and Sudhasar and the rest gathered; the Sikh saṅgat heard, and all took the road.[^27]
+'ਹੇ ਭਗਨਿ! ਲੇਹੁ ਚਿਤ ਮਹਿਂ ਬਿਚਾਰ। ਨਹਿਂ ਮਿਟਹਿ ਕਬਹੁਂ ਜੋ ਹੋਨਹਾਰ।\
+ਸਤਿਗੁਰ ਸ਼ਲੋਕ ਲਿਖਿ ਕੈ ਪਠਾਇ। ਤਿਹ ਅਰਥ ਰਿਦੇ ਕਯੋਂ ਨਹਿਂ ਬਸਾਇਂ ॥੮॥
 
-**[42-43]** Those close to Sri Nanak, Angad and Amar, in whose houses was the rank of sitting on a mañjī, who had received the greatness of the blessing from the nine Gurus: all of them came into the city of Anand.[^28] The Sikh saṅgats pitched their shivirs in numbers, and made great encampments here and there. In all four directions, in the cities and villages nearby, the whole gathering heard of it and was in lofty anaṅd.
+"Sister, think about it in your heart.\
+What is to be can never be wiped away.\
+The Satguru wrote saloks and sent them to you.[^8]\
+Why do you not let their meaning live in your heart? (8)
+
+ਤਿਨ ਪੁੱਤ੍ਰ ਗੁਰੂ ਬਨਿ ਹੈ ਬਿਲੰਦ। ਜਿਨ ਕੋ ਪ੍ਰਤਾਪ ਦੀਖਤਿ ਸੁਛੰਦ।\
+ਤਿਹ ਪਿਖਹੁ ਆਪ ਕੀਜਹਿ ਅਨੰਦ। ਪ੍ਰਿਯ ਸਭਿਨਿ ਚਕੋਰਨਿ ਮਨਹੁਂ ਚੰਦ ॥੯॥
+
+"His son has become the Guru, and a great one;\
+his glory can be seen, and it is his own.\
+Look at him yourself, and be joyful.\
+He is dear to all, like the moon to the chakors.[^9] (9)
+
+ਕਹਿ ਬਾਰ ਬਾਰ ਤੁਮ ਪਹਿ ਪਠਾਇ। ਹਿਤ ਧਰਹੁ ਦਿਲਾਸਾ ਦੇਹੁ ਜਾਇ।'\
+ਸੁਨਿ ਦੁਹੁਨਿ ਮਾਤ ਚਿਤ ਸ਼ੁਭ ਬਿਚਾਰਿ। ਤਜਿ ਸ਼ੋਕ ਦੀਨਿ ਸੁਤ ਪ੍ਰੇਮ ਧਾਰਿ ॥੧੦॥
+
+"Again and again he has sent us to you, saying,\
+'Show her your love; go and comfort her.'"\
+Hearing the two of them, the mother thought it over well;\
+she let go of her grief and gave her love to her son. (10)
+
+'ਜਿਮ ਪਾਗ ਬਾਂਧਿਬੇ ਰੀਤਿ ਹੋਇ। ਚਹਿਯੰਤਿ ਵਸਤੁ ਅਨਵਾਇ ਸੋਇ।\
+ਇਹ ਠਾਂਇ ਲਭੈ ਤਬਿ ਮੋਲ ਲੇਹੁ। ਨਤੁ ਅਪਰ ਨਗਰ ਧਨ ਭੇਜਿ ਦੇਹੁ' ॥੧੧॥
+
+"Whatever is needed for the custom\
+of tying the turban, have it brought.[^10]\
+If it can be found here, then buy it here.\
+If not, send money to some other city." (11)
+
+ਸੁਨਿ ਸੁਨਿ ਮਸੰਦ ਪਠਿ ਦਰਬ ਦੀਨਿ। ਗਨ ਪਾਗ ਬਸਤ੍ਰ ਅਨਵਾਇ ਲੀਨਿ।\
+ਬਹੁ ਮੋਲ ਪਸ਼ਮ ਅੰਬਰ ਮੰਗਾਇ। ਪੁਨ ਚੀਰ ਰੇਸ਼ਮੀ ਲੇ ਧਰਾਇ ॥੧੨॥
+
+The masaṅds heard her and sent out the money,\
+and had many turbans and much cloth brought in.\
+They sent for woollen cloth of great price,\
+and then they bought silks and laid them by. (12)
+
+ਗਨ ਗ੍ਰਾਮ ਦਰਬ ਦੇ ਘ੍ਰਿਤ ਬਿਸ਼ਾਲ। ਸਰਕਰਾ ਸੇਤ ਕਰਿ ਸੰਚਿ ਜਾਲ।\
+ਇੱਤਯਾਦਿ ਵਸਤੁ ਸਭਿ ਤਯਾਰ ਕੀਨਿ। ਜਿਤਨੀ ਸੁ ਚਾਹਿ ਸੋ ਅਧਿਕ ਲੀਨਿ ॥੧੩॥
+
+They gave money to many villages for a great deal of ghee,\
+and heaped up a store of white sugar.\
+In this way they made everything ready,\
+and took more than they needed. (13)
+
+ਕਹਿਯੰਤਿ ਬਾਤ ਸੁਨਿਯੰਤਿ ਦੇਸ਼। ਚਹਿਯੰਤ ਚਿਤ ਆਵਤਿ ਅਸ਼ੇਸ਼।\
+ਸੇਵਕ ਮਸੰਦ ਹ੍ਵੈ ਹੈ ਸੁ ਤਯਾਰ। ਬਹੁ ਮੋਲ ਲੇਤਿ ਦਸਤਾਰ ਚਾਰੁ ॥੧੪॥
+
+The news was spoken and heard across the land,\
+and everyone came with longing in their hearts.\
+The servants and the masaṅds made ready\
+and bought fine dastārs of great price. (14)
+
+ਸੰਗਤਿ ਬਟੋਰਿ ਮਹਿਮਾ ਸੁਨਾਹਿਂ। 'ਗੁਰ ਬਯ ਨਵੀਨ ਅਭਿਖੇਕ ਤਾਂਹਿ।\
+ਬਹੁ ਮੇਲ ਹੋਇ ਹੈ ਪੁਰਿ ਅਨੰਦ। ਮਿਲਿ ਚਲਹੁ ਸ਼ੀਘ੍ਰ ਉਤਸਵ ਬਿਲੰਦ' ॥੧੫॥
+
+They gathered their saṅgats and told them of his glory:\
+"The Guru is young, and now he will receive the tilak.\
+There will be a great gathering in the city of Anand.\
+Come together, let us go at once; it is a great festival." (15)
+
+ਚਹੁੰ ਦਿਸ਼ਿਨਿ ਸਿੱਖ ਸੁਨਿ ਤੁਰੰਤ। ਨਹਿਂ ਕਰਤਿ ਬਿਲਮ ਆਵਨਿ ਕਰੰਤਿ।\
+ਮਗ ਮਹਿਂ ਬਹੀਰ ਸੰਗਤਿ ਬਿਸਾਲ। ਮਿਲਿ ਬ੍ਰਿੰਦ ਬ੍ਰਿੰਦ ਪਹੁਂਚਹਿਂ ਉਤਾਲ ॥੧੬॥
+
+On all four sides the Sikhs heard, and at once,\
+without any delay, they started out.\
+Great crowds of the saṅgat filled the roads;\
+they came together in their numbers and hurried on. (16)
+
+ਬਹੁ ਭੀਰ ਅਨੰਦਪੁਰਿ ਮਿਲਤਿ ਜਾਤਿ। ਸਿਖ ਮਿਲਹਿਂ ਪਰਸਪਰ ਕਰਹਿਂ ਬਾਤ।\
+ਸਤਿਗੁਰੂ ਗੁਨਨਿ ਸੁਨਿ ਸੁਨਿ ਅਨੰਦ। ਤਨ ਬਯ ਨਵੀਨ ਮੁਖ ਮਨਹੁਂ ਚੰਦ ॥੧੭॥
+
+A great multitude was gathering at Anandpur.\
+Sikhs met one another and talked together;\
+they rejoiced to hear, over and over, how good the Satguru was,\
+so young in body, and his face like the moon. (17)
+
+ਸਭਿ ਕਰਤਿ ਨਮੋ ਦਰਸੰਤਿ ਰੂਪ। ਮਤਿ ਚਤੁਰ ਚਪਲ ਸੁੰਦਰ ਅਨੂਪ।\
+'ਗੁਰ ਧੰਨ ਧੰਨ' ਮੁਖ ਭਨਤਿ ਬੈਨ। ਚੰਚਲ ਸਲਾਜ ਬਿਸਤਿਰਤਿ ਨੈਨ ॥੧੮॥
+
+All of them bowed and gazed at his form,\
+wise and quick of mind, beautiful beyond compare.\
+"Blessed, blessed is the Guru," they said aloud.\
+His wide eyes were lively, and yet they were modest. (18)
+
+ਤਬਿ ਸਭਿ ਮਸੰਦ ਸੋਂ ਕਹਤਿ ਮਾਤ। 'ਕੀਜਹਿ ਸੁ ਜੱਗਯ ਲਹਿ ਬਹੁਤ ਭਾਂਤਿ।\
+ਗਨ ਸਾਧ ਸੰਤ ਜਿਤ ਕਿਤ ਹਕਾਰਿ। ਸਨਮਾਨ ਸਹਿਤ ਦੀਜਹਿ ਅਹਾਰ' ॥੧੯॥
+
+Then the mother said to all the masaṅds,\
+"Let there be a good yagya, with food of many kinds.\
+Call sādhs and sants from here, there and everywhere,\
+and give them food with honour." (19)
+
+ਗੁਰ ਕਾਰਦਾਰ ਸੁਨਿ ਹੁਕਮ ਏਮ। ਧਰਿ ਸ਼ੀਘ੍ਰ ਕਰਤਿ ਭੇ ਕਾਰ ਤੇਮ।\
+ਪਕਵਾਨ ਕਰਨ ਹਾਰੇ ਹਕਾਰਿ। ਸਭਿ ਜਥਾ ਜੋਗ ਪਰਬਿਰਤਿ ਕਾਰ ॥੨੦॥
+
+The Guru's officers heard this order\
+and quickly set about doing just that.\
+They called in the men who cook fine food\
+and put each of them to the work that suited him. (20)
+
+ਮਿਸ਼ਟਾਨ ਆਨਿ ਘ੍ਰਿਤ ਅਧਿਕ ਦੀਨਿ। ਗੋਧੂਮ ਚੂਨ ਮੈਦਾ ਸੁ ਲੀਨਿ।\
+ਬਹੁ ਪੂਪ ਪੂਰਿਕਾ ਤਬਿ ਪਕਾਇ। ਸ਼ੁਭ ਥਾਨ ਬਿਖੈ ਅੰਬਾਰ ਲਾਇ ॥੨੧॥
+
+They brought sweet things and gave out plenty of ghee,\
+and took wheat flour and flour ground fine.\
+Then they cooked many pūṛe and pūrīs[^11]\
+and piled them in heaps in a clean place. (21)
+
+ਬਹੁ ਦੀਹ ਕਰਾਹੇ ਦਿਯ ਚੜਾਇ। ਕਰਿ ਤਯਾਰ ਤਿਹਾਵਲ ਧਰਤਿ ਜਾਇਂ।\
+ਬਹੁ ਬਰੇ ਕਚੌਰੀ ਤਯਾਰ ਕੀਨਿ। ਗਨ ਲਗੇ ਠਾਨਿ ਤੂਰਨ ਪ੍ਰਬੀਨ ॥੨੨॥
+
+They set many huge iron pans on the fire,\
+and as the tihāval[^12] was ready they laid it by.\
+They made many baṛe and kachaurīs;[^13]\
+a crowd of skilled men worked at it, and they worked fast. (22)
+
+ਭਾ ਪਾਕ ਸਿੱਧ ਬਿਧਿ ਬਿਬਿਧਿ ਕੇਰ। ਗਨ ਪੂਪ ਪੂਰਿਕਾ ਲਗਤਿ ਢੇਰ।\
+ਜਹਿਂ ਜਹਿਂ ਮਹੰਤ ਸ਼ੁਭ ਬੇਖ ਸੰਤ। ਤਹਿਂ ਤਹਿਂ ਹਕਾਰਿ ਲਯਾਵਤਿ ਕਰੰਤਿ ॥੨੩॥
+
+The cooking was done, food of many kinds,\
+and the pūṛe and pūrīs stood in heaps.\
+Wherever there were mahants,[^14] or sants in holy dress,\
+they called them from there and brought them in. (23)
+
+ਆਵਤਿ ਸਮੂਹ ਜਿਤ ਕਿਤ ਜਮਾਤ। ਬਹੁ ਬਿੱਪ੍ਰ ਆਇਂ ਅਰੁ ਅਪਰ ਜਾਤਿ।\
+ਸਭਿ ਜਥਾ ਜੋਗ ਸਨਮਾਨ ਸਾਥ। ਚਢਿ ਊਚ ਮਹਲ ਪਰ ਪਿਖਤਿ ਨਾਥ ॥੨੪॥
+
+They came in their companies from every side,\
+many Brahmins, and people of every other caste,\
+and all were received with the honour that was due.\
+From the top of the high mahal the Master was watching.[^15] (24)
+
+ਸਗਰੇ ਮਸੰਦ ਪੰਗਤਿ ਬਨਾਇ। ਜਸ ਉਚਿਤ ਪਿਖਹਿਂ ਤਸ ਥਲ ਬਿਠਾਇਂ।\
+ਬਹੁ ਭਈ ਭੀਰ ਦੇ ਧੀਰ ਬ੍ਰਿੰਦ। ਕਹਿ ਕਹਿ ਟਿਕਾਇ ਪੰਕਤਿ ਬਿਲੰਦ ॥੨੫॥
+
+All the masaṅds made the people sit in rows,\
+looking to see which place was right for each.\
+The crowd was very great; they calmed them all,\
+and spoke to them again and again, and settled the long rows. (25)
+
+ਗਨ ਲਗੇ ਪਰੋਸਨ ਕੋ ਅਹਾਰ। ਤ੍ਰਿਪਤਹਿਂ ਸੁ ਜਿਤਿਕ ਇਕ ਬਾਰ ਡਾਰਿ।\
+ਤੂਰਨ ਕਰੰਤਿ ਸਭਿ ਅੱਗ੍ਰ ਦੀਨਿ। ਪੁਨ ਲਗੇ ਅਚਨ ਸਭਿ ਸ੍ਵਾਦ ਲੀਨਿ ॥੨੬॥
+
+Many men began to serve out the food,\
+and gave enough at one time to fill each person.\
+They worked quickly and set it down in front of everyone,\
+and then all began to eat and to enjoy the taste. (26)
+
+ਬਹੁ ਕਰਤਿ ਸਰਾਹਨ ਬਾਰ ਬਾਰ। ਮੁਖ ਕਹਤਿ 'ਕਯੋਂ ਨ ਹੁਇ ਅਸ ਅਹਾਰ।\
+ਗੁਰਦੇਵ ਹੇਤੁ ਗੁਰ ਨੰਦ ਕੀਨਿ। ਜੋ ਆਪ ਕਰਨ ਕਾਰਨ ਪ੍ਰਬੀਨ' ॥੨੭॥
+
+Again and again they praised it warmly,\
+saying, "Why should the food not be like this?\
+The Guru's son has given it for the sake of Gurdev,\
+he who is able himself to do all things, and to cause all to be done." (27)
+
+ਕਿਨ ਪੰਚਾਂਮ੍ਰਿਤ ਬਰਤਾਇ ਦੀਨਿ। ਕਿਨ ਪੂਪ, ਪੂਰਿਕਾ ਦੀਨਿ ਕੀਨਿ।\
+ਦਧਿ ਬਰੇ ਸਜੀਰਕ ਦੇਤਿ ਧਾਇ। ਬਿਨ ਜਾਚੇ ਦੇਖਤਿ ਅਧਿਕ ਪਾਇ ॥੨੮॥
+
+Some gave out the panchāmrit;[^16]\
+some gave out the pūṛe and the pūrīs.\
+They ran with baṛe in curd and cumin,\
+and where they saw a need they gave more, before anyone could ask. (28)
+
+ਹੁਇ ਤ੍ਰਿਪਤ ਖਾਇਂ ਸ੍ਵਾਦਿਲ ਬਿਸਾਲ। ਕਹਿਂ 'ਲੇਹੁ ਲੇਹੁ' ਫਿਰਤੇ ਉਤਾਲ।\
+ਬਹੁ ਮਧੁਰ ਤੁਰਸ਼ ਅਰੁ ਤਿਕਤ ਜੋਇ। ਸਭਿ ਸਨੇ ਸਨੇ ਅਚਵੰਤਿ ਸੋਇ ॥੨੯॥
+
+They ate those delicious things until they were full,\
+while the servers hurried about, saying, "Take some, take some."\
+There was food that was sweet, and sour, and hot with spice,\
+and slowly, slowly, they all ate it. (29)
+
+ਇਕ ਬਿਮਲ ਬਾਰਿ ਦੇ ਬਾਰਿ ਬਾਰਿ। ਚਿਤ ਮੁਦਤਿ ਤ੍ਰਿਪਤ ਸ੍ਵਾਦਤਿ ਅਹਾਰ।\
+ਪੁਨ ਪਾਨਿ ਪਾਨ ਕਰਿ ਪਾਨ ਧੋਇ। 'ਗੁਰ ਧੰਨ ਧੰਨ' ਇਹ ਸ਼ਬਦ ਹੋਇ ॥੩੦॥
+
+Some gave out clear water, time after time.\
+Their hearts were glad; they were filled, and the food was good.\
+Then they drank the water and washed their hands,\
+and the words rose, "Blessed, blessed is the Guru." (30)
+
+ਤਬਿ ਮਾਤ ਸਹਿਤ ਸਤਿਗੁਰ ਸੁਜਾਨ। ਬਹੁ ਦਰਬ ਮਸੰਦਨ ਦੀਨਿ ਪਾਨ।\
+'ਦਿਹੁ ਸਭਿਨਿ ਜਾਇ ਨਹਿਂ ਰੌਰ ਹੋਇ। ਬਿਧਿ ਸਾਥ ਲੇਹੁ ਨਹਿਂ ਛੂਛ ਕੋਇ' ॥੩੧॥
+
+Then the wise Satguru, with his mother,\
+put a great deal of money into the hands of the masaṅds.\
+"Go and give it to all, and let there be no uproar.\
+Do it in good order, and let no one be left empty." (31)
+
+ਲੇ ਗਨ ਮਸੰਦ ਸਭਿਹੂਨਿ ਦੀਨਿ। ਦਿਜ ਸੰਤ ਮਹੰਤਨਿ ਅਧਿਕ ਚੀਨਿ।\
+ਹਰਖੇ ਸੰਬੂਹ ਬਹੁ ਕਰਿ ਸਰਾਹਿਂ। 'ਜਸ ਲਿਯੋ ਪ੍ਰਥਮ ਗੁਰ ਜੱਗਯ ਮਾਂਹਿ ॥੩੨॥
+
+The masaṅds took it and gave to every one of them,\
+and more to the Brahmins, the sants and the mahants, for they knew their worth.\
+The whole crowd rejoiced and praised him warmly:\
+"See what glory the Guru has won with his first yagya! (32)
+
+ਗੁਰ ਸਕਲ ਕਲਾ ਪੂਰਨ ਬਿਲੰਦ। ਸ਼੍ਰੀ ਹਰਿ ਗੁਬਿੰਦ ਕੇ ਹੁਇ ਮਨਿੰਦ।\
+ਉਤਸਾਹ ਬੁਧਿ ਤੈਸੋ ਸੁਭਾਇ। ਉਰ ਅਤਿ ਉਦਾਰ ਜਾਨੇ ਸੁ ਜਾਇਂ ॥੩੩॥
+
+"The Guru is great, and perfect in every power.\
+He will be like Sri Hargobind.\
+He has the same fire, the same wisdom, the same nature,\
+and we can see that his heart is very generous. (33)
+
+ਜਨ ਬ੍ਰਿੰਦ ਬਿਲੰਦੈ ਕਰਿ ਨਿਹਾਲ। ਬਖਸ਼ਹਿਂ ਅਨੰਦ ਹ੍ਵੈ ਕਰਿ ਕ੍ਰਿਪਾਲ।'\
+ਸੁਨਿ ਦੁਤੀ ਕਹੈ ਅਚਰਜ ਸੁਨਾਇ। 'ਇਨ ਪਿਤਾ ਪਿਤਾਮਾ ਕੈਸਿ ਆਹਿ ॥੩੪॥
+
+"He will raise up countless people, and great ones,\
+and in his mercy he will give them joy."\
+Someone who heard this told of another wonder:\
+"What were his father and his father's fathers like! (34)
+
+ਸ਼੍ਰੀ ਅਰਜਨ ਅਰੁ ਗੁਰ ਰਾਮਦਾਸ। ਨਿਜ ਦਾਸ ਅਨੇਕਨਿ ਕਰਿ ਖਲਾਸ।\
+ਅਸ ਬੰਸ ਬਿਖੈ ਜਿਨ ਜਨਮ ਆਹਿ। ਬਡਭਾਗ ਜਿਨਹੁਂ ਸੇ ਰਹਹਿਂ ਪਾਹਿ' ॥੩੫॥
+
+"There was Sri Arjan, and there was Guru Ram Das,\
+who set so many of their servants free.\
+He has been born into such a line as that.\
+Great is the fortune of those who live near him." (35)
+
+ਇੱਤਯਾਦਿ ਕੀਰਤੀ ਕਹਤਿ ਸਰਬ। ਭੇ ਤ੍ਰਿਪਤ ਦੱਛਨਾ ਦੀਨਿ ਦਰਬ।\
+ਬਹੁ ਦੇਤਿ ਆਸ਼ਿਖਾ ਅਨਂਦ ਪਾਇ। 'ਗੁਰ ਪੁੱਤ੍ਰ ਆਰਬਲ ਬਡ ਬਧਾਇ ॥੩੬॥
+
+In such ways they all told his glory.\
+They were filled, and were given dakshiṇā[^17] in money.\
+They were joyful, and they gave him many blessings:\
+"May the life of the Guru's son be long, and grow longer! (36)
+
+ਜਬਿ ਲਗੇ ਜਗਤ ਮਹਿਂ ਜਮਨ ਗੰਗ। ਤਬਿ ਲਗੈ ਜਿਵਹੁ ਹੁਇ ਹਰਖ ਸੰਗ।'\
+ਇਮ ਭਯੋ ਜੱਗ ਨਰ ਭੀਰ ਬ੍ਰਿੰਦ। ਪੁਰਿ ਅਨਂਦ ਬਿਖੈ ਹ੍ਵੈ ਅਤਿ ਅਨੰਦ ॥੩੭॥
+
+"As long as the Yamuna and the Ganga are in the world,\
+so long may you live, and live in gladness."\
+That was the yagya, with its great crowds of people;\
+in the city of Anand there was the greatest joy.[^18] (37)
+
+ਸਿਖ ਸੰਗਤਿ ਸਭਿ ਤ੍ਰਿਪਤੇ ਬਿਲੰਦ। ਪੁਨ ਅਚਯੋ ਅਹਾਰ ਜੇਤਿਕ ਮਸੰਦ।\
+ਨਰ ਅਨਿਕ ਦੇਸ਼ ਕੇ ਆਇ ਆਇ। ਕਰਿ ਦੀਏ ਸਿਵਰ ਚਿਤ ਚਾਇ ਚਾਇ ॥੩੮॥
+
+All the Sikhs and the saṅgat were well filled,\
+and after them all the masaṅds ate.\
+People from many lands kept coming, and coming,\
+and they gladly gave each of them a place to camp. (38)
+
+ਸੋ ਦਿਵਸ ਬਿਤਯੋ ਪੁਨ ਬੀਤ ਰਾਤਿ। ਸਭਿ ਗੁਰੂ ਸ਼ਬਦ ਕੌ ਗਾਇਂ ਪ੍ਰਾਤਿ।\
+ਬਡ ਭਯੋ ਕੁਲਾਹਲ ਮੁਦਤਿ ਚੀਤ। ਨਰ ਮਿਲਹਿਂ ਪਰਸਪਰ ਧਾਰਿ ਪ੍ਰੀਤ ॥੩੯॥
+
+That day passed, and then the night passed,\
+and at dawn they all sang the Guru's shabads.\
+There was a great joyful din, and their hearts were happy;\
+people met one another with love. (39)
+
+'ਸ਼ੁਭ ਮਾਸ ਫਾਲਗੁਨ ਪ੍ਰਥਮ ਪੱਖਯ। ਦਿਨ ਪੰਚਮੀ ਸੁ ਗਿਨ ਲਗਨ ਮੁੱਖਯ।\
+ਦਸਤਾਰ ਬਾਂਧਿਬੇ ਹੇਤੁ ਸੋਧ । ਠਹਿਰਾਇ ਠੀਕ ਜਿਨ ਅਧਿਕ ਬੋਧ ॥੪੦॥
+
+"In the good month of Phalgun, in the first half,\
+on the fifth day, at the best hour the stars can give:[^19]\
+this has been worked out for tying the dastār,\
+and fixed as right by men of great learning." (40)
+
+ਜਹਿਂ ਕਹਿਂ ਸੁਨਾਇ ਪ੍ਰਥਮੈ ਪਠਾਇ। ਸੁਧ ਭਈ ਜਿਨਹੁਂ ਕਰਿ ਬੇਗ ਆਇ।\
+ਲਵਪੁਰੀ ਸੁਧਾਸਰ ਆਦਿ ਮੇਲ। ਸਿਖ ਸੰਗਤਿ ਸੁਨਿ ਸਭਿ ਚਲਿਯ ਗੈਲ ॥੪੧॥
+
+This was sent out first and told everywhere.\
+All who had the news came quickly.\
+At Lahore, at Amritsar and at other places\
+the Sikhs and the saṅgat heard, and all took to the road. (41)
+
+ਸ਼੍ਰੀ ਨਾਨਕ, ਅੰਗਦ, ਅਮਰ ਪਾਸ। ਮੰਜੀ ਸਥਿਰਨ ਪਦ ਜਿਨ ਅਵਾਸ।\
+ਨੌ ਗੁਰਨਿ ਬਡਾਈ ਬਖਸ਼ ਜਾਹਿਂ। ਸਭਿ ਚਲੇ ਆਇਂ ਪੁਰਿ ਅਨਂਦ ਮਾਂਹਿ ॥੪੨॥
+
+There were families to whom Sri Nanak, Angad and Amar\
+had given the rank of sitting on a manjī;[^20]\
+there were others to whom the nine Gurus had granted honour.\
+All of them came to the city of Anand. (42)
+
+ਸਿਖ ਸੰਗਤਾਂਨਿ ਗਨ ਸਿਵਰ ਘਾਲਿ। ਕੀਨੇ ਮੁਕਾਮ ਜਹਿਂ ਕਹਿਂ ਬਿਸਾਲ।\
+ਚਹੁਂਦਿਸ਼ਾ ਨਿਕਟਿ ਪੁਰਿ ਗ੍ਰਾਂਮ ਬ੍ਰਿੰਦ। ਸੁਨਿ ਸੁਨਿ ਸਮੂਹ ਆਨਂਦ ਬਿਲੰਦ ॥੪੩॥
+
+The Sikhs and the saṅgats set up many shivirs\
+and made their great camps everywhere.\
+In all the towns and villages near by, on all four sides,\
+the people heard, and there was great joy. (43)
 
 ਦੋਹਰਾ *Dohra*
 
-**[44]** They come and offer their gifts, bringing shardhā with them. "Blessed is the Guru, who kept the dastār on the head of the Hindu."[^29]
+ਆਨਿ ਅਕੋਰਨਿ ਅਰਪਤੇ, ਆਨੀ ਸ਼ਰਧਾ ਧਾਰਿ।\
+'ਧੰਨ ਗੁਰੂ ਜਿਨ ਹਿੰਦੁ ਕੀ, ਰਾਖੀ ਸਿਰ ਦਸਤਾਰ' ॥੪੪॥
+
+They came and laid their gifts before him, gifts they had brought with shardhā (faith).\
+"Blessed is the Guru, who saved the turban on the head of the Hindus."[^21] (44)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਜੱਗਯ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਚਤੁਰਥੋ ਅੰਸੂ ॥੪॥
 
-*Thus in the Sri Gur Pratap Suraj Granth, in the first Rut, the fourth ansu, named the telling of the prasang of "the yagya".*
+*Thus ends the fourth ansu of the first Rut of the Sri Gur Pratap Suraj Granth, named "The Yagya".*
 
 ---
 ### Discussion
@@ -72,32 +384,24 @@
 ---
 ### Notes
 
-[^1]: The father is Guru Tegh Bahadur Ji, and the rites are the cremation told in the ansu before this one. masaṅd: an agent appointed by the Guru to lead a local saṅgat, gather its offerings and bring them in.
-[^2]: The Bedis are the family of Guru Nanak Dev Ji, the Trehans of Guru Angad Dev Ji, the Bhallas of Guru Amar Das Ji. The Sodhis, the fourth of these families, are the Guru's own. shivir: a camp, a pitched tent.
-[^3]: Sri Mother Nanaki is Mata Nanaki, widow of Guru Hargobind Sahib Ji and mother of Guru Tegh Bahadur Ji. Gujri is Mata Gujri, Guru Tegh Bahadur Ji's wife and the mother of the boy Guru, who is nine years old.
-[^4]: anaṅd: bliss.
-[^5]: mahal: the house, here the mothers' quarters. namaskār: the bow of greeting.
-[^6]: dharam: righteous duty, the order that holds a world together. The Turk lord is Aurangzeb, on whose order Guru Tegh Bahadur Ji was executed at Delhi.
-[^7]: Kirpal is Kirpal Chand, Mata Gujri's brother and so the boy Guru's maternal uncle.
-[^8]: shalok: a couplet. Guru Tegh Bahadur Ji's shaloks, sent from Delhi before his execution, stand at the very end of the Guru Granth Sahib.
-[^9]: chakor: the bird said to gaze at the moon and to live on its light.
-[^10]: pag: the turban. The custom is the dastar-bandi, the tying of the turban that installs a new Guru in front of the saṅgat, the ceremony this whole ansu is preparing for.
-[^11]: dastār: the turban.
-[^12]: saṅgat: the gathered congregation. abhishek: the anointing that installs someone in an office.
-[^13]: yagya: a sacrificial rite. Here, and everywhere in this ansu, it means the feeding of holy men and Brahmins in the Guru's name. sādh, saṅt: holy men, those who have given their lives to religion.
-[^14]: hukam: a command, an order given.
-[^15]: maidā: fine white flour. pūp: a fried sweet cake. pūrikā: a puri, bread fried in ghee.
-[^16]: karāhī: the wide iron pan. tihāval: karah prashad, made of flour, ghee and sugar in equal parts. bare: fried lentil cakes. kachaurī: a fried bread stuffed with spiced lentils.
-[^17]: mahaṅt: the head of a religious establishment.
-[^18]: jāti: caste, the group a person is born into. Nāth: master, a name for the Guru. Bhai Vir Singh sets a second reading beside this one, in which it is the Nāth, from the high mahal, who looks on everyone with the honour due to them.
-[^19]: paṅgat: the row in which everyone sits on the floor at the same level to eat the same food.
-[^20]: panchāmrit: a mixture of five sweet things. dahī bare: the lentil cakes served in yogurt. jīrā: cumin.
-[^21]: dwij: twice-born, a Brahmin.
-[^22]: kalā: power, faculty; to be complete in all kalā is to lack nothing. Sri Hari Gobind is Guru Hargobind Sahib Ji, the sixth Guru, the boy's great-grandfather.
-[^23]: Sri Arjan is Guru Arjan Dev Ji, the fifth Guru, and Guru Ram Das Ji the fourth; the speaker is running back up the line.
-[^24]: dakshiṇā: the offering given to those who officiate at a rite or are fed at it.
-[^25]: shabad: a hymn of the Gurus, the divine word.
-[^26]: paksha: half of a lunar month; the first is the bright half, when the moon is waxing. lagan: the exact moment fixed by calculation as auspicious for a ceremony. Bhai Vir Singh sets against this date the Twarikh Khalsa, which gives the Gurgaddi as Vaisakhi of Sammat 1733 (1676 CE) and puts Guru Tegh Bahadur Ji's yagya on Poh vadi 9 of Sammat 1732 (1675 CE), performed on the seventeenth day by the Guru's rite.
-[^27]: Lavpuri is Lahore, and Sudhasar, the pool of nectar, is Amritsar.
-[^28]: Sri Nanak, Angad and Amar are the first three Gurus. mañjī: a preaching seat appointed by the Guru; the families that held one carried that standing for generations.
-[^29]: shardhā: trusting faith. To keep the dastār on someone's head is to keep their honour.
+[^1]: Masaṅds: men the Gurus appointed to teach the saṅgats and bring in their offerings.
+[^2]: Bedi, Trehan, Bhalla: the families of Guru Nanak Dev Ji, Guru Angad Dev Ji and Guru Amar Das Ji.
+[^3]: Shivir: a camp.
+[^4]: Mata Nanaki Ji, the mother of Guru Tegh Bahadur Ji.
+[^5]: Mata Gujri Ji, the wife of Guru Tegh Bahadur Ji.
+[^6]: Mahal: the great house where the family lived.
+[^7]: The Turk lord: the Mughal Patshah Aurangzeb.
+[^8]: The saloks: sent by Guru Tegh Bahadur Ji from Delhi; Saloks, Mahalla 9, near the end of Guru Granth Sahib.
+[^9]: Chakor: a partridge that is said to love the moon and gaze at it all night.
+[^10]: Tying the turban: when a father dies, a turban is tied on his son before everyone, to show that he now takes his father's place.
+[^11]: Pūṛe are sweet pancakes; pūrīs are flat breads fried in ghee.
+[^12]: Tihāval: karah parshad, made of equal parts of flour, sugar and ghee.
+[^13]: Baṛe are fried lentil cakes, often served in curd; kachaurīs are fried breads with a filling.
+[^14]: Mahant: the head of a dera or a religious order.
+[^15]: Bhai Vir Singh gives a second reading: all of them look up at the Master, who has gone up on the high mahal.
+[^16]: Panchāmrit (ਪੰਚਾਂਮ੍ਰਿਤ), five nectars: here, karah parshad.
+[^17]: Dakshiṇā: the gift of money given to Brahmins and holy men after a rite.
+[^18]: The poet plays on the name: anand (ਅਨੰਦ) means joy.
+[^19]: Phalgun falls in February and March. Bhai Vir Singh takes "the first half" as the bright half of the month. He adds that the Twarikh Khalsa has other dates: the yagya on the ninth of the dark half of Poh, 1732 (1675 CE), and the seating of the Guru at Vaisakhi, 1733 (1676 CE).
+[^20]: Manjī: a seat, and with it the charge of teaching the Sikhs of a region.
+[^21]: The turban stands for a person's honour. To lose it is to be shamed.

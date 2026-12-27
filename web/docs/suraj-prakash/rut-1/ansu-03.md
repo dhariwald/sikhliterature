@@ -20,48 +20,296 @@
 
 ਦੋਹਰਾ *Dohra*
 
-**[1]** Sri Nanaki was there, and Gujri with her, and Satguru went to them. "Where shall we cremate the Guru's head?" He asked how it might best be arranged.[^1]
+ਗੁਜਰੀ ਜੁਤਿ ਸ਼੍ਰੀ ਨਾਨਕੀ, ਤਿਨ ਢਿਗ ਸਤਿਗੁਰ ਜਾਇ।\
+'ਕਿਤ ਸਸਕਾਰਹਿਂ ਗੁਰੂ ਸਿਰ? ਬੂਝਯੋ ਜਿਮ ਬਨਿ ਆਇ' ॥੧॥
 
-ਸਵੈਯਾ *Svaiya*
+Sri Nanaki was there, and Gujri with her, when the Satguru went to them.[^1]\
+"Where shall we cremate the Guru's head?" he asked, wanting to do what was right. (1)
 
-**[2]** The whole body of masaṅds spoke with folded hands. "Guru Hargobind Ji was cremated at Kiratpur, and from that day the whole line of the Sodhis has been cremated within that city. Now let it be as you wish; weigh it with sound judgement."
+ਸ੍ਵੈਯਾ *Savaiya*
 
-**[2-4]** Sri Gujri heard them out and did not agree, and she spoke aloud.[^2] "The others had founded no city of their own, and for that reason they carried their dead there and cremated them. He who took up the Guruship at that time left his former home and rose with this in his heart: that the kinsmen keep their envy, and that it is not good to fall into quarrels. Ever of peaceful and matchless form, he came to this place and saw that it was auspicious.[^3] The masaṅds gave money, land was bought, and every kind of effort was made. Seeing how great the place was, he gave it the name Anand, and by that name it became known. Bring the head here and do the cremation here. His aged mother weeps bitterly. Let her look on that beautiful face; know that this is best of all."[^4]
+ਬ੍ਰਿੰਦ ਮਸੰਦ ਕਹਯੋ ਕਰ ਬੰਦਿ 'ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਜੀ ਸਸਕਾਰੇ।\
+ਤਾਂ ਦਿਨ ਤੇ ਗਨ ਸੋਢਿਨਿ ਬੰਸ ਸਭੈ ਪੁਰਿ ਕੀਰਤਿ ਕੇਰ ਮਝਾਰੇ।\
+ਜਯੋਂ ਮਰਜ਼ੀ ਅਬਿ ਰਾਵਰ ਕੀ ਕਰਿਯੇ ਤਿਮ ਆਛਿਯ ਬੁੱਧਿ ਬਿਚਾਰੇ।'\
+ਸ੍ਰੀ ਗੁਜਰੀ ਸੁਨਿ ਕੈ ਤਿਨ ਤੇ ਨਹਿਂ ਮਾਨਤਿ ਭੀ ਮੁਖ ਬਾਕ ਉਚਾਰੇ ॥੨॥
 
-**[5-7]** As she said it her throat filled, and out of great love the words would not come. The perfect Guru heard his mother out, knew that she was right, and it pleased his mind. He made ready to bring the head into the city, and settled both mothers in the house. He took a great company with him, and the whole gathering lifted up the head and set out. A heap of money was piled up, and the beautiful bimān was raised and carried at the head of them all. The masaṅds, and the Sikhs and servants who had come, followed close behind Sri Guru. They recited the great Gurbānī as they went, water running from their eyes. They came into the city of Kirat, and the whole gathering told out the Guru's glory.[^5] They went out beyond the town, to where the Sikh who had taken up the Guru's head was. Men and women heard the whole matter with their own ears, and there was terrible anguish and grief. Crying out, stricken with pain, they all went and joined him, taking the sorrow upon themselves. At once the head was laid within the bimān, and it was lifted, and the whole gathering bowed.
+The masaṅds[^2] all folded their hands and said, "Guru Hargobind Ji was cremated at Kiratpur,\
+and since that day the whole Sodhi line has been cremated in that same town.\
+Now let it be done as you wish; you have the wisdom to judge what is good."\
+Sri Gujri heard them, but she did not agree, and she spoke out: (2)
 
-**[8-10]** Chaur whisks were waved from all four sides, and costly dushālās were laid on in numbers. One sprinkled rose water, another a wonderful gulāl; great woven garlands were placed upon it. Perfumes were poured out in heaps, and such a fragrance rose as they went forward. They sang Sri Guru's words in their rāgs, with a host of mridaṅg and rabāb together.[^6] They sang Maru joined with Vadhans, standing in front and setting a pauṛī to it. They took money along the road of the city, and then scattered it over the bimān. They strewed golden flowers and lāj, and men and women grieved to see it. Some of the servants took the coin by handfuls and rained it down.[^7] Slowly, slowly they came on toward Anandpur, raising a loud lament. The masaṅds, the servants and the Sikhs went on all four sides of the bimān. Conches were sounded with force. They cursed the Turk emperor and spoke abuse of him. "May his root fall into the salt sea and burn away. He has proved an unworthy son; the rule of his line will be destroyed."[^8]
+'ਔਰਨਿ ਕੋ ਨ ਰਚਯੋ ਪੁਰਿ ਕੋ ਇਸ ਕਾਰਨ ਤੇ ਤਹਿਂ ਲੇ ਸਸਕਾਰੇ।\
+ਏ ਜਿਸ ਕਾਲ ਲਈ ਗੁਰਤਾ ਤਜਿ ਪੂਰਬ ਬਾਸ ਉਠੇ ਉਰ ਧਾਰੇ।\
+-ਈਰਖਾ ਧਾਰਿ ਸ਼ਰੀਕ ਰਹੈਂ ਇਹ ਨੀਕ ਨਹੀਂ ਪਰਿ ਹੈ ਬਿਚ ਰਾਰੇ-।\
+ਸ਼ਾਤਿ ਸਰੂਪ ਅਨੂਪ ਸਦਾ ਇਤ ਆਵਤਿ ਭੇ ਸ਼ੁਭ ਥਾਨ ਨਿਹਾਰੇ ॥੩॥
 
-**[11-13]** When they came near Anandpur, child and elder, men and women, heard of it. Sri Gujri left the house and came out of the city to meet them on the way. Mother Nanaki was kept back, strengthless and aged, bearing a heavy affliction. All the rest came out in haste, and there was a wailing beyond what was fitting. Seeing the great splendour of the bimān, she remembered in her heart her husband's great qualities. "Your son's years are not many; his aged mother bears great affliction." She made her baṅdan with folded hands, bowed her head and shed tears. Then they brought the bimān to that place where the load of sandalwood had been set out ready.[^9] Mother Nanaki came and met it there, calling out and speaking his name aloud. "My son, of peaceful and matchless form, let me look on that face this once. I shall die of grief now. How is there any living, in this manner of suffering?" As soon as this lament was heard, the Guru's leave was taken and the bimān was set down.
+"The others never built a town of their own, and so they were taken there and cremated.\
+But he, when he took the Guruship, gave up his old home and left it, thinking in his heart,\
+'My kinsmen are full of envy, and it is not good to be drawn into quarrels.'\
+He was always the very form of peace, beyond compare; he came this way and found this blessed place. (3)
 
-**[14-15]** They drew back all the cloths and looked on Sri Guru's face, Gujri and her son together. Mother Nanaki looks on, weeping hard, laying her own hands upon him. As though the light were living still, so auspiciously did the face and forehead shine. Both eyes are closed in such a way as the petals of a lotus shrink when the water is gone. Black and white hair mingled, shining on the beard and on the face. The masaṅds, the great Sikhs and the servants long to look. A crowd had gathered; all bow, holding great love, their hearts shaken. They made the covering and built the pyre, and grief and sorrow pricked them like a thorn.
+ਬਿੰ੍ਰਦ ਦਯੋ ਧਨ, ਮੋਲ ਲਈ ਧਰ ਔਰ ਉਪਾਇ ਕਰੇ ਸਭਿ ਭਾਂਤੀ।\
+ਆਨਂਦ ਦਾ ਪਿਖਿ ਥਾਨ ਮਹਾਂਨ ਧਰਯੋ ਤਬਿ ਨਾਮ ਭਯੋ ਬੱਖਯਾਤੀ।\
+ਆਨਿ ਕਰੋ ਸਸਕਾਰ ਇਹਾਂ, ਬਿਰਧਾ ਤਿਨ ਮਾਤ ਬਡੀ ਬਿਲਲਾਤੀ।\
+ਸੁੰਦਰ ਸ੍ਰੀ ਮੁਖ ਕੌ ਦਰਸੈਂ, ਸਭਿ ਤੇ ਸ਼ੁਭ ਜਾਨਹੁਂ ਹੈ ਇਹ ਬਾਤੀ' ॥੪॥
 
-**[16-17]** They laid him on the sandalwood pyre, and every mind was humbled in that hour. The servants gave the fire into Sri Guru's hand, and it was kindled, and the flame was bright on all four sides. Then they made pardachhan and bowed in salutation, holding great love. Kalgīdhar performed the whole rite, and the throng of people bathed in the water.[^10] They all sat down on the bank of the Satluj, singing the Guru's comforting word. With one mind, one listens with his ears; another holds dhiān on the Guru's form, dear to the mind. They gave tilāñjul for Sri Pati, as the custom has always run in the world. They took the wet clothes off the body, put on others, and settled there.[^11]
+"He gave heaps of money, bought the land, and did all that had to be done.\
+He saw that this great place would give joy, and he named it for that, and the name became famous.[^3]\
+Bring him here and cremate him here. His mother is old, and she is weeping bitterly.\
+Let her see his beautiful face. Know that this is the best thing of all." (4)
+
+ਯੌਂ ਭਨਤੇ ਭਰਿ ਕੰਠ ਗਯੋ ਬਡ ਪ੍ਰੇਮ ਤੇ ਬਾਕ ਕਹਯੋ ਨਹਿਂ ਜਾਈ।\
+ਮਾਤ ਕੀ ਬਾਤ ਸੁਨੀ ਗੁਰ ਪੂਰਨ, ਜਾਨਿ ਕੈ ਨੀਕ ਭਲੇ ਮਨ ਭਾਈ।\
+ਤਯਾਰ ਭਏ ਹਿਤ ਲਯਾਵਨ ਕੇ ਪੁਰਿ ਦੋਨਹੁਂ ਮਾਤ ਅਵਾਸ ਟਿਕਾਈ।\
+ਔਰ ਸਮਾਜ ਬਿਸਾਲ ਲਿਯੋ ਸੰਗ ਸੀਸ ਉਠਾਇ ਚਲੇ ਸਮੁਦਾਈ ॥੫॥
+
+As she said this her throat closed; her love was so great that she could not speak another word.\
+The perfect Guru heard what his mother said; he knew that it was right, and it pleased his heart.\
+He settled both mothers in the house and made ready to go and bring the head to the city.\
+He took a great company with him, and they all set out to lift up the head and carry it. (5)
+
+ਪੁੰਜ ਲਗਯੋ ਧਨ, ਚਾਰੁ ਬਿਮਾਨ ਉਠਾਇ ਕਰਯੋ ਸਭਿ ਤੇ ਅਗਵਾਈ।\
+ਬ੍ਰਿੰਦ ਮਸੰਦ ਮਿਲੇ ਸਿਖ ਸੇਵਕ ਸ਼੍ਰੀ ਗੁਰ ਸੰਗ ਭਲੇ ਪਿਛਵਾਈ।\
+ਪਾਠ ਕਰੈਂ ਗੁਰਬਾਨਿ ਮਹਾਨ ਕੋ ਲੋਚਨ ਤੇ ਜਲ ਮੋਚਤਿ ਜਾਈ।\
+ਜਾਤਿ ਭਏ ਪੁਰਿ ਕੀਰਤਿ ਮੈਂ, ਗੁਰ ਕੀਰਤਿ ਕੋ ਬਰਨੈਂ ਸਮੁਦਾਈ ॥੬॥
+
+A great deal of money was spent on a beautiful bimān;[^4] they lifted it and put it in front of them all.\
+The masaṅds came together, with Sikhs and servants, and walked close behind Sri Guru.\
+They recited the great Gurbānī, and the tears kept falling from their eyes.\
+So they came to Kiratpur, all of them telling the glory of the Guru. (6)
+
+ਜਹਿਂ ਸੀਸ ਲਿਏ ਗੁਰ ਕੋ ਸਿਖ ਥੋ ਪੁਰਿ ਤੇ ਪਰਿ ਬਾਹਰ ਜਾਤਿ ਭਏ।\
+ਨਰ ਨਾਰਿਨਿ, ਸ਼੍ਰੌਨ ਸੁਨਯੋ ਸਭਿ ਕਾਰਨ, ਦਾਰੁਨ ਸੰਕਟ ਸ਼ੋਕ ਭਏ।\
+ਹਹਕਾਰ ਉਚਾਰਤਿ, ਹੋਤਿ ਦੁਖਾਰਤ, ਜਾਇ ਮਿਲੇ ਸਭਿ ਦੋਖ ਲਏ।\
+ਤਤਕਾਲ ਬਿਮਾਲ ਕੇ ਬੀਚ ਟਿਕਾਇ ਉਠਾਇ ਸਮੂਹ ਨਮੋ ਸੁ ਕਏ ॥੭॥
+
+They went out beyond the town, to the place where the Sikh was waiting with the Guru's head.\
+The men and women heard all that had happened, and a terrible pain and grief came over them.\
+They cried aloud, broken with sorrow, and all went and met him, taking the grief as their own.\
+At once they laid the head in the bimān and lifted it, and the whole crowd bowed. (7)
+
+ਚੌਰ ਢੁਰੈਂ ਚਹੁਂ ਓਰਨਿ ਤੇ ਬਹੁ ਮੋਲਨਿ ਕੇ ਗਨ ਪਾਇ ਦੁਸ਼ਾਲੇ।\
+ਕੋ ਛਿਰਕਾਵ ਗੁਲਾਬ ਅਜਾਬ ਤੇ, ਗੂੰਦਿ ਬਿਸਾਲ ਹੀ ਮਾਲਨਿ ਡਾਲੇ।\
+ਪੁੰਜ ਸੁਗੰਧਿਨਿ ਸੀਂਚਤਿ ਹੈਂ ਮਹਿਕਾਰ ਉਠਯੋ ਇਮ ਅੱਗ੍ਰਯ ਚਾਲੇ।\
+ਗਾਵਤਿ ਰਾਗਨਿ ਸ਼੍ਰੀ ਗੁਰ ਬਾਕਨਿ ਬ੍ਰਿੰਦ ਮ੍ਰਿਦੰਗ ਰਬਾਬਨਿ ਨਾਲੇ ॥੮॥
+
+Chaurs[^5] swayed on all four sides, and many costly dushāle shawls were spread over it.\
+Some sprinkled wonderful rosewater;[^6] great garlands were woven and laid upon it.\
+They showered it with many perfumes, and as the fragrance rose they moved forward,\
+singing the words of Sri Guru in their rāgas, to the sound of many mridangs and rabābs.[^7] (8)
+
+ਮਾਰੂ ਮਿਲੇ ਵਡਹੰਸ ਕੋ ਗਾਵਤਿ ਲਾਵਤਿ ਪੌੜੀ ਥਿਰੰਤਿ ਅਗਾਰੀ।\
+ਲੇ ਧਨ ਕੋ ਗਮਨੈਂ ਪੁਰਿ ਪੰਥ ਬਿਮਾਨ ਕੇ ਊਪਰਿ ਕੋ ਪੁਨ ਡਾਰੀ।\
+ਕੰਚਨ ਫੂਲ ਸੁ ਲਾਜ ਬਿਖੇਰੈਂ, ਹੇਰਤਿ ਸ਼ੋਕ ਕਰੈਂ ਨਰ ਨਾਰੀ।\
+ਕੇਤਿਕ ਸੇਵਕ ਲੈ ਧਨ ਕੋ ਗਨ, ਕੈ ਬਰਖਾ ਬਹੁ ਮੂਠਨਿ ਡਾਰੀ ॥੯॥
+
+They sang in Maru and in Vadhans,[^8] and stood still in front of it to sing each pauṛī.[^9]\
+They walked the road to the city with money in their hands and threw it over the bimān.\
+They scattered golden flowers and puffed rice, and the men and women who saw it grieved.\
+Many servants carried heaps of money and rained it down by the fistful. (9)
+
+ਮੰਦ ਹੀ ਮੰਦ ਅਨੰਦਪੁਰੇ ਕਹੁ ਆਵਤਿ ਸ਼ੋਕ ਬਿਲੰਦ ਉਪਾਏ।\
+ਬ੍ਰਿੰਦ ਮਸੰਦਨਿ ਸੇਵਕ ਸਿੱਖ ਬਿਮਾਨ ਚਹੂੰ ਦਿਸ਼ਿ ਹ੍ਵੈ ਗਮਨਾਏ।\
+ਸੰਖਨ ਸ਼ੋਰ ਸ ਜ਼ੋਰ ਕਰੈਂ, ਤੁਰਕੇਸ਼ੁਰ ਸ੍ਰਾਪਹਿਂ ਗਾਰਿ ਅਲਾਏ।\
+'ਸਾਗਰ ਖਾਰਪਰੀ ਜਰ ਜਾਇ, ਕੁਪੂਤ ਭਯੋ, ਕੁਲ ਰਾਜ ਨਸਾਏ' ॥੧੦॥
+
+Slowly, slowly, they came toward Anandpur, their hearts heavy with a great grief.\
+The masaṅds, the servants and the Sikhs walked on all four sides of the bimān.\
+They blew conches with all their strength, and they cursed the Turk lord[^10] and reviled him:\
+"His root has fallen into the salt sea and will rot. He was a bad son, who destroyed the rule of his own line." (10)
+
+ਆਇ ਸਮੀਪ ਅਨੰਦਪੁਰੇ ਜਬਿ ਬਾਲਿਕ ਬ੍ਰਿੱਧ ਸੁਨਯੋ ਨਰ ਨਾਰੀ।\
+ਸ਼੍ਰੀ ਗੁਜਰੀ ਤਜਿ ਮੰਦਰਿ ਕੋ ਨਿਕਸੀ ਪੁਰਿ ਤੇ ਮਿਲਿਬੇ ਅਗਵਾਰੀ।\
+ਨਾਨਕੀ ਮਾਤ ਟਿਕਾਇ ਰਖੀ ਬਲ ਹੀਨ ਬ੍ਰਿਧਾ ਲਹਿਂ ਸੰਕਟ ਭਾਰੀ।\
+ਔਰ ਸਭਹਿ ਨਿਕਸੇ ਉਤਲਾਵਤਿ ਭਾ ਹਹਕਾਰ ਅਜੋਗ ਬਿਚਾਰੀ ॥੧੧॥
+
+When they drew near Anandpur, the children and the old, the men and the women, all heard of it.\
+Sri Gujri left the house and went out of the city to meet them.\
+Mother Nanaki was kept at home; she was old and had no strength, and she was in terrible pain.\
+All the others came hurrying out, and a cry went up, for they felt the wrong that had been done. (11)
+
+ਦੇਖਿ ਬਿਮਾਨ ਮਹਾਨ ਪ੍ਰਭਾ, ਪਤਿ ਕੇ ਸਿਮਰੰਤਿ ਰਿਦੇ ਗੁਨ ਭਾਰੀ।\
+'ਰਾਵਰਿ ਨੰਦਨ ਬੈਸ ਬਿਲੰਦਨ, ਮਾਤ ਬ੍ਰਿਧਾ ਬਹੁ ਸੰਕਟ ਧਾਰੀ।'\
+ਬੰਦਤਿ ਹਾਥਨਿ ਬੰਦਨ ਕੋ ਕਰਿ ਸੀਸ ਨਿਵਾਵਤਿ ਆਂਸੁਨਿ ਡਾਰੀ।\
+ਲਯਾਵਤਿ ਭੇ ਤਿਸ ਥਾਨ ਤਬੈ ਜਹਿਂ ਚੰਦਨ ਭਾਰ ਟਿਕਾਇ ਅਗਾਰੀ ॥੧੨॥
+
+She saw the great splendour of the bimān, and her heart remembered all that was good in her husband.\
+"Your son is so young, and your mother is old and bears so much pain."\
+She folded her hands and bowed to him, and her tears fell as she bent her head.\
+Then they brought him to the place where the load of sandalwood had been laid ready. (12)
+
+ਆਨਿ ਮਿਲੀ ਤਹਿਂ ਨਾਨਕੀ ਮਾਤ ਪੁਕਾਰਤਿ ਊਚੌ ਨਾਮ ਉਚਾਰੀ।\
+'ਮੋ ਸੁਤ ਸ਼ਾਂਤਿ ਸਰੂਪ ਅਨੂਪ ਸ਼੍ਰੀ ਮੁਖ ਦੇਖਿ ਲਵੌਂ ਇਸ ਬਾਰੀ।\
+ਮੈਂ ਮਰਿ ਹੌਂ ਧਰਿ ਸ਼ੋਕ ਅਬੈ ਕਿਮ ਜੀਵਨ ਹ੍ਵੈ ਇਸ ਰੀਤਿ ਦੁਖਾਰੀ।\
+ਯੌਂ ਬਿਰਲਾਪ ਸੁਨਯੋਂ ਜਬਿ ਹੀ, ਗੁਰ ਆਇਸੁ ਪਾਇ, ਬਿਮਾਨ ਉਤਾਰੀ ॥੧੩॥
+
+Mother Nanaki came to them there, crying aloud and calling his name.\
+"My son, the very form of peace, beyond compare! Let me look at his face this one time.\
+I will die now of this grief. How can there be any life for me in such pain?"\
+When the Guru heard her weep like this, he gave the word, and they set the bimān down. (13)
+
+ਟਾਰਿ ਸਭੈ ਪਟ ਸ਼੍ਰੀ ਗੁਰ ਕੋ ਮੁਖ ਦੇਖਤਿ ਭੇ ਗੁਜਰੀ ਸੁਤ ਸਾਥਾ।\
+ਨਾਨਕੀ ਮਾਤ ਬਿਲੋਕਤਿ ਹੈ ਬਹੁ ਰੋਦਤਿ ਆਪ ਲਗਾਵਤਿ ਹਾਥਾ।\
+ਜਯੋਂ ਦੁਤਿ ਜੀਵਤਿ ਥੀਵਹਿ ਹੈ ਤਿਮ ਹੀ ਸ਼ੁਭ ਸ਼ੋਭਤਿ ਆਨਨ ਮਾਥਾ।\
+ਮੁੰਦਤਿ ਲੋਚਨ ਦੋਨਹੁਂ ਯਾ ਬਿਧਿ ਜਯੋਂ ਸੁਕੁਚੇ ਦਲ ਕੰਜ ਅਪਾਥਾ ॥੧੪॥
+
+They drew back all the cloths, and Gujri and her son looked upon the face of Sri Guru.\
+Mother Nanaki gazed at him; she wept and wept, and touched him with her own hands.\
+His face and his brow were as beautiful and as full of light as when he was alive.\
+Both his eyes were closed, like the petals of a lotus folded shut when there is no water. (14)
+
+ਮੇਚਕ ਸੇਤ ਸੁ ਕੇਸ ਮਿਲੇ ਸ਼ਮਸ਼੍ਰਾਨਨ ਕੇ ਸ਼ੁਭ ਸ਼ੋਭਤਿ ਹੈਂ।\
+ਬ੍ਰਿੰਦ ਮਸੰਦ ਬਡੇ ਸਿਖ ਸੇਵਕ ਹੇਤੁ ਬਿਲੋਕਨਿ ਲੋਭਤਿ ਹੈਂ।\
+ਭੀਰ ਭਈ, ਸਭਿ ਬੰਦਤਿ ਹੈ, ਬਡ ਪ੍ਰੇਮ ਧਰੇ ਉਰ ਛੋਭਤਿ ਹੈਂ।\
+ਛਾਦਨ ਕੀਨਿ ਚਿਖਾ ਰਚਿ ਕੈ, ਦੁਖ ਸ਼ੋਕ ਜਯੋਂ ਸੰਕਟ ਚੋਭਤਿ ਹੈਂ ॥੧੫॥
+
+The black and the white mingled in his beard and his kesh, and they were beautiful.\
+The masaṅds, the great Sikhs and the servants all longed to look at him.\
+The crowd pressed in, and everyone bowed; their love was great, and their hearts shook.\
+They built the pyre and covered him, while pain and grief pierced them like thorns. (15)
+
+ਚੰਦਨ ਕੀ ਚਿਖ ਪੈ ਧਰਿ ਦੀਨਿ, ਭਏ ਮਨ ਦੀਨ, ਸਭੈ ਤਿਸ ਕਾਲਾ।\
+ਸ਼੍ਰੀ ਗੁਰ ਕੇ ਕਰ ਦੇ ਕਰਿ ਦਾਸਨਿ ਕੀਨਿ ਪ੍ਰਕਾਸ਼ ਚਹੂੰ ਦਿਸ਼ ਜ੍ਵਾਲਾ।\
+ਫੇਰ ਪ੍ਰਦੱਛਨ ਕੋ ਕਰਿ ਕੈ ਅਭਿਬੰਦਨ ਹ੍ਵੈ ਧਰਿ ਪ੍ਰੇਮ ਬਿਸਾਲਾ।\
+ਕੀਨਿ ਕ੍ਰਿਆ ਸਗਰੀ ਕਲਗ਼ੀਧਰ, ਨੀਰ ਸ਼ਨਾਨ ਕਰਯੋ ਨਰ ਜਾਲਾ ॥੧੬॥
+
+They laid him on the pyre of sandalwood, and in that hour every heart was broken.\
+The servants put the fire in Sri Guru's hand, and he lit it, and the flames rose on all four sides.\
+Then they made pradakshiṇā (walking in a circle around the pyre) and bowed to him with great love.\
+Kalgidhar[^11] did all the last rites, and the whole crowd bathed in the water. (16)
+
+ਤੀਰ ਸਤੁੱਦ੍ਰਵ ਬੈਠਿ ਗਏ ਸਭਿ ਗਾਇ ਗਿਰਾ ਗੁਰ ਕੀ ਸੁਖਦਾਈ।\
+ਏਕ ਮਨੇ ਹੁਇ ਸ਼੍ਰੋਨ ਸੁਨੈਂ ਇਕ, ਧਯਾਨ ਧਰੈ ਗੁਰ ਮੂਰਤਿ ਭਾਈ।\
+ਦੀਨਿ ਤਿਲਾਂਜੁਲ ਸ਼੍ਰੀ ਪਤਿ ਕੇ ਹਿਤ ਜਯੋਂ ਸਭਿ ਰੀਤਿ ਚਲੀ ਜਗ ਆਈ।\
+ਚੀਰ ਸਨੀਰ ਉਤਾਰਿ ਸਰੀਰ ਧਰੇ ਪੁਨ ਔਰ, ਥਿਰੇ ਬਿਚ ਆਈ ॥੧੭॥
+
+They all sat down on the bank of the Satluj and sang the Guru's words, which give peace.\
+Some listened with their whole minds; some rested their thoughts on the form of the Guru they loved.\
+He gave the tilāñjul[^12] for his lord and father, in the way that has come down in the world.\
+They took off their wet clothes, put on others, and came back and sat together. (17)
 
 ਦੋਹਰਾ *Dohra*
 
-**[18]** Hearing it, they sang the shabad, and then set a pauṛī to it. They took the bhog, did ardās, and every one of them bowed his head.[^12]
+ਸੁਨਿ ਕੈ ਗਾਵਤਿ ਸ਼ਬਦ ਕੋ, ਪੁਨ ਪੌੜੀ ਤਹਿਂ ਲਾਇ।\
+ਭੋਗ ਪਾਇ ਅਰਦਾਸ ਕਰਿ, ਸਭਿਹੂੰ ਸੀਸ ਨਿਵਾਇ ॥੧੮॥
 
-ਸਵੈਯਾ *Svaiya*
+They listened to the singing of the shabads, and then the pauṛī was sung there;\
+they completed the bhog,[^13] made the ardās, and all of them bowed their heads. (18)
 
-**[19-21]** The tihāval came in plenty, and was distributed among the whole saṅgat. Putting Sri Kalgīdhar in front, they went slowly to their homes. All went and settled in the sitting place, and gave Sri Guru long praise. "He has become the very limit of patience in the world, and holds forgiveness; it is not to be found in anyone else.[^13] The lord of Delhi has committed a great crime; being of foolish mind, he will get the pain of hell. He kept the support of the Hindu by giving his head, so that the maryādā that had come down from before might go on. Otherwise the Vedas, the Puranas, the tīraths, the devtās, the dehurās, the whole way of it would have been wiped out. Who is there but Sri Gurdev who would give his life and set dharam firm in the world?[^14] Blessed for ever is Guru Tegh Bahadur, who did the deed of courage and showed that it could be kept."
+ਸ੍ਵੈਯਾ *Savaiya*
 
-**[21]** Then the Sikh who had brought the head from the city was questioned, and they seated him near. "How did you come by it? Did no one see you? Were you nowhere stopped? They had many men standing on watch; how did they lose their wits? Tell us."
+ਆਇ ਤਿਹਾਵਲ ਬ੍ਰਿੰਦ ਗਯੋ ਬਰਤਾਇ ਦਿਯੋ ਸਭਿ ਸੰਗਤਿ ਮਾਂਹੀ।\
+ਸ਼੍ਰੀ ਕਲਗ਼ੀਧਰ ਕੋ ਕਰਿ ਅੱਗ੍ਰਯ ਮੰਦਹਿ ਮੰਦ ਚਲੇ ਘਰ ਜਾਂਹੀ।\
+ਬੈਠਨਿ ਥਾਨ ਮਹਿਂ ਜਾਇ ਟਿਕੇ ਸਭਿ, ਸ਼੍ਰੀ ਗੁਰ ਕੋ ਜਸੁ ਦੀਰਘ ਪ੍ਰਾਹੀਂ।\
+'ਔਧਿ ਭਏ ਜਗ ਧੀਰ, ਛਿਮਾ ਧਰਿ, ਆਨ ਕਿਸੂ ਮਹਿਂ ਪ੍ਰਾਪਤਿ ਨਾਂਹੀ ॥੧੯॥
 
-**[22-23]** He joined his hands and gave his account. "The work was done by Gurdev's help. The moment the head flew from the body, a great dust rose and fell in everyone's eyes. Nobody looked; I took it up, and my heart did not fear. An uproar broke out among them all; hearing it I moved and went quickly, and no one laid hold of me. Many men were standing at the gateway. I took courage and ran at speed. Not one of them stopped me or challenged me; I left the city and went my way. Afterward they all set about searching, and were astonished when they did not find it. They guessed that someone had carried it off, and mounted a body of riders.[^15]
+A great deal of tihāval[^14] was brought and given out to the whole saṅgat.\
+They put Sri Kalgidhar in front and went home, slowly, slowly.\
+They came to the sitting place and settled there, and spoke at length of the glory of Sri Guru:\
+"No one in the world was more steadfast, or more forgiving. It will not be found in anyone else. (19)
 
-**[24-25]** "They came up with me some way off, and when I saw them my mind was afraid. Seeing carts going along the road, I set the Guru's head in one of them. Those riders were shouting threats, looking at and searching whatever man they came upon. They came to me and said, 'Stand still', and had my clothes opened, and looked. Then they set about inspecting the carts, stopping them and beginning the search. When they looked at the one behind, the head had gone to the one in front. When it was not found there, they turned eagerly to search the ones in front, and the head came back again into the one behind. The fools were beaten; so were they cheated.
+ਕੀਨਿ ਮਹਾਂ ਅਪਰਾਧ ਦਿਲੇਸ਼੍ਵਰ ਮੂੜ੍ਹ ਮਤੀ ਦੁਖ ਦੋਜ਼ਕ ਪਾਵੈ।\
+ਹਿੰਦੁ ਕੀ ਟੇਕ ਰਖੀ ਸਿਰ ਦੇ ਕਰਿ ਪੂਰਬ ਕੀ ਮਿਰਜਾਦ ਜੁ ਆਵੈ।\
+ਨਾਂਹਿ ਤ ਬੇਦ ਪੁਰਾਨ ਜਿ ਤੀਰਥ ਦੇਵਨ ਦੇਹੁਰੇ ਰੀਤਿ ਮਿਟਾਵੈ।\
+ਸ਼੍ਰੀ ਗੁਰਦੇਵ ਬਿਨਾ ਹੁਇ ਕੌਨ, ਜੁ ਪ੍ਰਾਨ ਕੋ ਦੇ ਜਗ ਧਰਮ ਟਿਕਾਵੈ ॥੨੦॥
+
+"The lord of Delhi has done a terrible crime. May the fool suffer the pains of dojak.[^15]\
+The Guru gave his head and saved what the Hindus stand on, the way of life that has come down from old.\
+If he had not, the Vedas, the Puranas, the tiraths and the temples of the gods would have been wiped out, with all their ways.\
+Who is there but Sri Gurdev who would give his own life to keep dharam standing in the world? (20)
+
+ਧੰਨ ਸਦਾ ਗੁਰ ਤੇਗ ਬਹਾਦਰ, ਕੀਨਿ ਬਹਾਦਰੀ ਰਾਖਿ ਦਿਖਾਏ।'\
+ਜੋ ਪੁਰਿ ਤੇ ਸਿਖ ਸੀਸ ਕੋ ਲਯਾਇਵ ਬੂਝਤਿ ਤਾਂਹਿ ਸਮੀਪ ਬਿਠਾਏ।\
+'ਕਯੋਂ ਕਰਿ ਤੋਹਿ ਕੋ ਪ੍ਰਾਪਤਿ ਭਾ ਕਿਨ ਹੂੰ ਨ ਪਿਖਯੋ, ਨ ਕਹੂੰ ਅਟਕਾਏ?\
+ਰਾਖੇ ਖਰੇ ਗਨ ਹੋਇ ਸੁਚੇਤ, ਅਚੇਤ ਭਏ ਕਿਮ? ਦੇਹੁ ਬਤਾਏ' ॥੨੧॥
+
+"Blessed forever is Guru Tegh Bahadur! He held to courage and showed it to the world."[^16]\
+The Guru seated close beside him the Sikh who had brought the head from the city, and asked him,\
+"How did you come to have it? Did no one see you, or stop you anywhere?\
+Many guards had been set there, wide awake. How did they come to miss you? Tell me." (21)
+
+ਹਾਥ ਕੋ ਜੋਰਿ ਬਖਾਨ ਕਰਯੋ 'ਗੁਰਦੇਵ ਸਹਾਇ ਤੇ ਕਾਜ ਸਰੇ।\
+ਸੀਸ ਉਡਯੋ ਧਰ ਤੇ ਜਬਿਹੀ ਬਹੁ ਧੂਰ ਉਡੀ ਸਭਿ ਨੈਨ ਪਰੇ।\
+ਨਾਂਹਿ ਕਿਨੂ ਅਵਿਲੋਕਨਿ ਕੀਨਿ ਲਿਯੋ ਮੈਂ ਸੰਭਾਲ ਨ ਹੀਯ ਡਰੇ।\
+ਰੌਰ ਪਰਯੋ ਸਭਿ ਮੈਂ ਸੁਨਿ ਕੈ ਚਲਿ ਸ਼ੀਘ੍ਰ ਪਰਯੋ, ਗਹਿਬੋ ਨ ਕਰੇ ॥੨੨॥
+
+He folded his hands and said, "It was done with the help of Gurdev.\
+The moment his head flew from his body, a great dust flew up and got into every eye.\
+No one saw. I took it up in my care, and there was no fear in my heart.\
+An uproar broke out among them all. I heard it and went quickly, and no one seized me. (22)
+
+ਪੌਰਿ ਕੇ ਠੌਰ ਖਰੇ ਨਰ ਕੇਤਿਕ ਮੈਂ ਕਰਿ ਸਾਹਸ ਬੇਗ ਹੀ ਧਾਯੋ।\
+ਰੋਕ ਨ ਟੋਕ ਕਰੀ ਕਿਨਹੂੰ ਪੁਰਿ ਤਯਾਗਤਿ ਆਪਨੇ ਪੰਥ ਸਿਧਾਯੋ।\
+ਸੋ ਪਸ਼ਚਾਤ ਲਗੇ ਸਭਿ ਖੋਜਨਿ, ਹੋਤਿ ਅਚੰਭ, ਨਹੀਂ ਜਬਿ ਪਾਯੋ।\
+-ਲੇ ਗਮਨਯੋਂ ਅਨੁਮਾਨ ਕਰਯੋ ਤਿਨ, ਤੌ ਅਸਵਾਰਨਿ ਬ੍ਰਿੰਦ ਚਢਾਯੋ ॥੨੩॥
+
+"There were many men standing at the gate, but I took courage and ran past them fast.[^17]\
+No one stopped me or challenged me; I left the city and went on my way.\
+Afterwards they all began to search, and they were amazed when they could not find it.\
+They guessed that someone had carried it off, and they sent out many horsemen. (23)
+
+ਆਨਿ ਮਿਲੇ ਮੁਝ ਕੇਤਿਕ ਦੂਰ ਲਖਯੋ ਤਿਨ ਕੋ ਮਨ ਮੈਂ ਡਰਪਾਯੋ।\
+ਮਾਰਗ ਮੈਂ ਸਕਟੇ ਗਮਨੈਂ ਪਿਖਿ ਏਕ ਮੈਂ ਸੀਸ ਗੁਰੂ ਕੋ ਟਿਕਾਯੋ।\
+ਸੇ ਅਸਵਾਰ ਵਡੇ ਤਰਜੈਂ ਅਵਿਲੋਕਤਿ ਖੋਜਤਿ ਜੋ ਨਰ ਪਾਯੋ।\
+ਮੋ ਕਹੁ ਆਨਿ ਕਹਯੋ -ਥਿਰ ਹੋਵਹੁ- ਦੇਖਤਿ ਭੇ ਪਟ ਕੋ ਛੁਟਕਾਯੋ ॥੨੪॥
+
+"They caught up with me when I had gone some way. I saw them, and my heart was afraid.\
+There were carts going along the road. I saw one and set the Guru's head down in it.\
+The horsemen shouted threats; they looked at every man they found, and they searched him.\
+They came to me and said, 'Stand still,' and made me open my cloth, and looked. (24)
+
+ਫੇਰ ਲਗੇ ਸਕਟੇ ਅਵਿਲੋਕਨਿ ਰੋਕਿ ਖਰੇ ਕਰਿ ਖੋਜਨਿ ਲਾਗੇ।\
+ਪਾਛਲ ਕੋ ਜਬਿ ਦੇਖਤਿ ਭੇ ਤਬਿ ਸੀਸ ਗਯੋ ਜੁ ਹੁਤੋ ਸਭਿ ਆਗੇ।\
+ਨਾਹਨ ਪ੍ਰਾਪਤਿ ਭਾ ਜਬਿਹੂੰ ਤਬਿ ਆਗਲੇ ਹੇਰਨਿ ਕੋ ਅਨੁਰਾਗੇ।\
+ਪਾਛਲਿ ਮੈਂ ਪੁਨ ਆਇ ਗਯੋ ਸਿਰ, ਹਾਰ ਪਰੇ ਸਠ ਸੋ ਇਮ ਠਾਗੇ ॥੨੫॥
+
+"Then they began to look at the carts; they stopped them, made them stand, and searched.\
+When they looked in the carts at the back, the head went to the very front.\
+When they did not find it there, they were eager to look in the ones ahead,\
+and the head came round to the back again. So those fools were cheated, and they gave up. (25)
 
 ਦੋਹਰਾ *Dohra*
 
-**[26-28]** "The Guru's head was visible to me alone; no other could see it. The men gave up searching the road and went back to their own city. When they had gone out of sight and were left behind, I took the head up, wrapped it in cloths, and carried it on my own head. I did not tire on the road, nor did fear come on me in the night. I went fearless and of one mind, as the hukam had been.[^16]
+ਗੁਰ ਸਿਰ ਇਕ ਮੋ ਕਹੁ ਦਿਖਤਿ, ਅਪਰ ਨ ਦੇਖਤਿ ਕੋਇ।\
+ਖੋਜ ਹਟੇ ਨਰ ਪੰਥ ਕੋ, ਗਮਨੇ ਪੁਰਿ ਨਿਜ ਸੋਇ ॥੨੬॥
 
-**[29-31]** "As the Guru had explained it to me, so I did, without a doubt. He became my helper himself; he gave me a single jām.[^17] He brought me out from there and delivered me here, though many stood on guard. The tilak and the janeū of the Hindu: Satguru kept their support.[^18] An uproar has fallen on Delhi, and I know nothing of it. Ask that closely of whoever comes from there; he will tell it."
+"I alone could see the Guru's head; no one else saw it.\
+They stopped searching the road and went back to their own city. (26)
+
+ਗਏ ਦਿਖਨਿ ਤੇ ਰਹਿ ਗਏ, ਤਬਿ ਮੈਂ ਸੀਸ ਸੰਭਾਰਿ।\
+ਬਸਤ੍ਰਨਿ ਬਿਖੈ ਲਪੇਟਿ ਕੇ, ਲੀਨਹੁਂ ਨਿਜ ਸਿਰ ਧਾਰਿ ॥੨੭॥
+
+"When they had gone and were out of sight, I took up the head;\
+I wrapped it in cloths and carried it on my own head. (27)
+
+ਸ਼੍ਰਮਤਿ ਭਯੋ ਨਹਿਂ ਮਗ ਬਿਖੈ, ਨਿਸ ਮਹਿਂ ਨਹਿਂ ਡਰ ਪਾਇ।\
+ਹੁਇ ਨਿਸ਼ੰਕ ਇਕ ਮਨ ਚਲਯੋ, ਹੁਤੋ ਹੁਕਮ ਜਿਸ ਭਾਇ ॥੨੮॥
+
+"I did not grow tired on the road, and at night I felt no fear.\
+Without a doubt, with one mind, I walked on, just as I had been commanded. (28)
+
+ਮੁਹਿ ਸਮੁਝਾਯੋ ਜਿਮ ਗੁਰੂ, ਬਿਨ ਸੰਕਾ ਤਿਮ ਕੀਨਿ।\
+ਭਏ ਸਹਾਇਕ ਆਪ ਹੀ, ਇਕ ਜਮ ਮੋ ਕਹੁ ਦੀਨਿ ॥੨੯॥
+
+"As the Guru had told me, so I did, and I did not doubt.\
+He himself was my helper; this one honour he gave to me.[^18] (29)
+
+ਪਹੁਂਚਾਯੋ ਤਹਿਂ ਤੇ ਨਿਕਸਿ, ਰਾਖੇ ਖਰੇ ਅਨੇਕ।\
+ਤਿਲਕ ਜਨੇਊ ਹਿੰਦੁ ਕੀ, ਰਾਖੀ ਸਤਿਗੁਰ ਟੇਕ ॥੩੦॥
+
+"He brought me out of there and led me here, though so many had been set on guard.\
+The Satguru has saved the tilak and the janeu, which the Hindus hold to. (30)
+
+ਖਲਹਲ ਦਿੱਲੀ ਮੋਂ ਪਰਯੋ, ਮੋ ਕਹੁ ਸੁਧ ਕੁਛ ਨਾਂਹਿ।\
+ਬੂਝਹੁ ਨੀਕੇ ਕਰਿ ਤਿਸੈ, ਤਹਿਂ ਤੇ ਆਇ ਜੁ ਪ੍ਰਾਹਿ' ॥੩੧॥
+
+"Delhi was thrown into turmoil. I have no news beyond that.\
+Whoever comes from there, ask him closely, and he will tell you." (31)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਸੀਸ ਸਸਕਾਰਨ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਤ੍ਰਿਤੀਓ ਅੰਸੂ ॥੩॥
 
-*Thus in the Sri Gur Pratap Suraj Granth, in the first Rut, the third ansu, named the telling of the prasang of "the cremation of the head".*
+*Thus ends the third ansu of the first Rut of the Sri Gur Pratap Suraj Granth, named "The Cremation of the Head".*
 
 ---
 ### Discussion
@@ -72,21 +320,21 @@
 ---
 ### Notes
 
-[^1]: Satguru here is Guru Gobind Rai, nine years old, Guru since his father's death. Sri Nanaki is Guru Tegh Bahadur Ji's mother; Gujri is his wife and the boy's mother. The head is Guru Tegh Bahadur Ji's, brought from Delhi in the ansu before this one.
-[^2]: masaṅd: an agent appointed by the Guru to lead a local saṅgat and bring in its offerings. The Sodhis are the Guru's own family. Kiratpur: the town on the Satluj founded by Guru Hargobind Sahib Ji, where the family's dead had been cremated since his time.
-[^3]: The one who took up the Guruship is Guru Tegh Bahadur Ji.
-[^4]: The aged mother is Mata Nanaki.
-[^5]: bimān: the bier on which a body is carried in procession. Gurbānī: the revealed word of the Gurus. The city of Kirat is Kiratpur.
-[^6]: chaur: the whisk waved over what is honoured. dushālā: a costly shawl of two widths. gulāl: coloured powder. mridaṅg: a two-headed drum. rabāb: a stringed instrument.
-[^7]: Maru and Vadhans: two rāgs, sung at a death. pauṛī: a stanza of a var, sung. lāj: parched grain, scattered as an offering.
-[^8]: The Turk emperor is Aurangzeb. Bhai Vir Singh: "Its root has fallen into the salt sea. That is, it will burn away and not remain."
-[^9]: She is Mata Gujri, speaking to her husband. baṅdan: bowing in salutation.
-[^10]: Kalgīdhar, the wearer of the kalgi, is a name for Guru Gobind Singh Ji. pardachhan: circling something in reverence, keeping it on the right hand.
-[^11]: Satluj: the river that runs below both Kiratpur and Anandpur, called Shatadru here. dhiān: meditative attention held on one thing. Sri Pati: the revered lord, meaning Guru Tegh Bahadur Ji. tilāñjul: the offering of water and sesame made for the dead.
-[^12]: shabad: a hymn of the Gurus, the divine word. bhog: the completing of a reading. ardās: the standing petition made at the end of it.
-[^13]: tihāval: karah prashad, made of flour, ghee and sugar in equal parts. saṅgat: the gathered congregation.
-[^14]: maryādā: the settled way of doing things, the code a community lives by. tīrath: a place of pilgrimage. devtā: a god. dehurā: a temple. dharam: righteous duty.
-[^15]: The verse does not name this Sikh. Bhai Vir Singh: "It is written in the Twarikh Khalsa that this Sikh's name was Jaita; he was a Mazhabi Sikh, and on taking Amrit his name became Bhai Jiuṇ Singh. It is also written that Guru Ji at this time gave Bhai Jaita the blessing 'Rangharete Guru ke bete'. Bhai Jivan Singh Ji took part in the tenth Patshah's wars and battles, and remained a recipient of Guru Ji's grace."
-[^16]: hukam: a command, an order given.
-[^17]: jām: a watch of about three hours.
-[^18]: tilak: the mark made on the forehead. janeū: the sacred thread.
+[^1]: Sri Nanaki is Mata Nanaki Ji, the mother of Guru Tegh Bahadur Ji. Gujri is Mata Gujri Ji, his wife. The Satguru here is their son, nine years old, who has just received the Guruship.
+[^2]: Masaṅds: men the Gurus appointed to teach the saṅgats and bring in their offerings.
+[^3]: Anandpur: the city of joy, from anand (ਅਨੰਦ), joy.
+[^4]: Bimān (ਬਿਮਾਨ): a sky chariot of the gods; here, the decorated bier made to carry the Guru's head.
+[^5]: Chaur: the whisk of white hair waved over the Guru.
+[^6]: The verse has gulāb, rose. Bhai Vir Singh takes it as gulāl, red powder.
+[^7]: Mridang: a long two-headed drum. Rabāb: the stringed instrument that Bhai Mardana played for Guru Nanak Dev Ji.
+[^8]: Maru and Vadhans: rāgas of Guru Granth Sahib. Both hold shabads of parting and death.
+[^9]: Pauṛī: a stanza.
+[^10]: The Turk lord: the Mughal Patshah Aurangzeb, in Delhi.
+[^11]: Kalgidhar: the one who wears the kalgi, the plume on the turban; a name for the tenth Guru.
+[^12]: Tilāñjul: sesame and water offered from cupped hands to the one who has died.
+[^13]: Bhog: the close of a reading of Gurbani.
+[^14]: Tihāval: karah parshad, made of equal parts of flour, sugar and ghee.
+[^15]: Dojak (ਦੋਜ਼ਕ): hell, in the Muslim tradition.
+[^16]: The poet plays on his name: bahādur (ਬਹਾਦਰ) means brave.
+[^17]: Bhai Vir Singh, citing the Twarikh Khalsa, gives his name as Jaita. After taking Amrit he was Bhai Jiwan Singh, and the Guru called him "Ranghreta, the Guru's own son" (ਰੰਘਰੇਟੇ ਗੁਰੂ ਕੇ ਬੇਟੇ).
+[^18]: This one honour: the printed word is jam (ਜਮ), which gives no clear sense here. It is read as jas (ਜਸ), honour or glory. The reading is not certain.

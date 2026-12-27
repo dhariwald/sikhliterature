@@ -13,137 +13,409 @@
 >- **1–10** Mata Bhani asks to go with him
 >- **11–18** The Guru leaves the body
 >- **19–28** Baba Buddha tells them to begin the work
->- **29–41** The walk to the Bipasha
+>- **29–41** The walk to the Beas
 >- **42–49** Three days of kirtan at Goindval
 >
 >**Key lines:** 9, 16, 43
 
 ਦੋਹਰਾ *Dohra*
 
-**[1]** Seeing the Satguru's preparation, Bhani, greatly fortunate, folded her hands and made her bandan, and
-love welled up in her heart.[^1]
+ਲਖਿ ਤਯਾਰੀ ਸਤਿਗੁਰੂ ਕੀ, ਤਬਿ ਭਾਨੀ ਬਡਿਭਾਗ।\
+ਹਾਥ ਬੰਦਿ ਬੰਦਨ ਕਰੀ, ਉਰ ਉਮਗਾ ਅਨੁਰਾਗ ॥੧॥
+
+When the most fortunate Bhani[^1] saw that the Satguru was ready to leave,\
+she folded her hands and bowed to him, and love welled up in her heart. (1)
 
 ਚੌਪਈ *Chaupai*
 
-**[2-4]** "You are able in every way, giver of sukh. Only the greatly fortunate know you. Be my help in this
-world and the next, and arrange it as you wish, Gusain.[^2] Let me go with you. Without you I will
-not keep my hold on life. Attachment and aversion, great joy and grief: to live in this world is to
-live joined to these. My son Prithia will raise trouble, and seeing it my mind will take pain.
-Your dwelling is in the greatest anaṅd. Let me dwell there with you, and put my care away."[^3]
+'ਸਰਬ ਰੀਤਿ ਸਮਰਥ ਸੁਖ ਦਾਤੇ! ਜਿਨ ਬਡਿਭਾਗ ਤਿਨਹੁਂ ਤੁਮ ਜਾਤੇ।\
+ਹਲਤ ਪਲਤ ਮਹਿਂ ਹੋਹੁ ਸਹਾਈ। ਜਿਮ ਚਾਹੋ ਤਿਮ ਠਟਹੁ ਗੁਸਾਈਂ ॥੨॥
 
-**[5-7]** Hearing this tender speech from Bhani, Ram Das the Satguru spoke. "Listen, woman of great fame,
-greatly fortunate. There is no other woman equal to you. Her father is Sri Guru Amar Das: who can
-be called her equal? And I have been pleased with you throughout; whatever word you say, I
-accept. Sri Arjan has proved a capable son, and he has made the Sodhi lineage bright. He has kept
-the seniority of the Guruship where it belongs, and kept it from passing to another house.[^4]
+"Giver of peace, you have every power!\
+Those with great good fortune are the ones who know you.\
+You help us in this world and the next;\
+whatever you wish, Lord, you bring about. (2)
 
-**[8-10]** "Your birth in the world has borne its fruit, and all that was fitting to do you have done. Some days
-of breath remain in your body; hold patience, and live out your prārabdh.[^5] Then leave the body at
-ease, and come and meet me, fortunate one. Joy and grief, attachment and aversion: from now on let
-none of these be in you at all." Having given her this comfort, a treasury of ease, he looked
-toward Buddha and Gurdas, and commended Sri Arjan to them all, the Guru, the tilak of the Sodhi
-lineage.[^6]
+ਮੈਂ ਰਾਵਰ ਕੇ ਸੰਗ ਸਿਧਾਰੌਂ। ਤੁਮ ਬਿਨ ਨਹੀਂ ਜੀਵਬੋ ਧਾਰੌਂ।\
+ਰਾਗ ਦ੍ਵੈਖ ਬਡ ਹਰਖ ਰੁ ਸ਼ੋਕ। ਇਨ ਜੁਤਿ ਬਸਿਬੋ ਹੈ ਇਸ ਲੋਕ ॥੩॥
 
-**[11]** He settled himself on a seat of kusha grass, lay down, and covered his face. As an elephant casts off
-a garland of flowers, so he left the body and went to Baikunth.[^7]
+"Let me go with you.\
+I will not go on living without you.\
+To live in this world is to live\
+with desire and hatred, with great joy and grief. (3)
 
-**[12-14]** Out in front came the devtās, all the foremost of them, and Brahma, Narad and Shambhu shone there. A
-vast light filled the sky, and there were many bimāns, bright with strings of jewels.[^8] Dhanad and
-Barun came, and all the guardians of the worlds, and countless devtās came in that instant. The cry
-"Jai! Jai!" rose among them, and they raised a clamour, looking on at the maṅgal.[^9] They held
-celebration of many kinds, filling their cupped hands with flowers again and again and casting them
-down. A great fragrance spread everywhere, and men and women were astonished at the sight.
+ਸੁਤ ਪ੍ਰਿਥੀਆ ਉਤਪਾਤ ਉਠੈ ਹੈ। ਦੇਖਤਿ, ਦੁਖ ਮੇਰੋ ਮਨ ਪੈਹੈ।\
+ਅਤਿ ਅਨੰਦ ਮਹਿਂ ਬਾਸ ਤੁਮਾਰੋ। ਬਸੌਂ ਸੰਗ ਮੈਂ ਚਿੰਤ ਨਿਵਾਰੋ' ॥੪॥
 
-**[15-17]** A multitude of people stood by the baoli, and the saṅgat heard and came surging in. "Blessed is the
-Guru; his state cannot be known." The mine of virtues had left the body at his own will.[^10] A
-wailing arose among them all, and the company of loving Sikhs wept, remembering the Guru's updesh
-over and over. "After me let there be not a trace of grief.[^11] Read, do kirtan of Sri Satnam;
-gather together, all of you, and do bhajan." The wise Sikhs restrained them, speaking to them and
-repeating the Guru's own words.[^12]
+"My son Prithia will stir up trouble;\
+my mind will suffer when it sees it.\
+Where you will live, there is the greatest joy.\
+Let me live there with you; take my worry away." (4)
 
-**[18]** Bhani took patience, but it would not hold. She sat close beside her husband. On one side, near at
-hand, were her two brothers; on the other side sat Sri Arjan, burning.[^13]
+ਸੁਨਿ ਭਾਨੀ ਤੇ ਕੋਮਲ ਬਾਨੀ। ਰਾਮਦਾਸ ਸਤਿ ਗੁਰੂ ਬਖਾਨੀ।\
+'ਮਹਾਂਜਸੇ ਸੁਨਿ ਭਾਗ ਮਹਾਂਨੀ! ਅਪਰ ਨ ਤ੍ਰਿਯ ਕੋ ਤੋਹਿ ਸਮਾਨੀ ॥੫॥
 
-**[19-20]** They kept silence, astonished in heart. Buddha rose and spoke. "How will sitting serve at this hour?
-Do the great work that is fitting. That was the last darshan of the Guru. You have seen and you
-have heard, and you have taken your bow. Now his body must be cremated. Sri Arjan, be ready.[^14]
+Hearing these gentle words from Bhani,\
+Satguru Ram Das said to her,\
+"You of great glory, listen! You are greatly blessed;\
+there is no other woman like you. (5)
 
-**[21-23]** "Gather everything together. Bring all the Sikhs and the saṅgat into one assembly. Have many flowers
-made of gold. Fetch barley, sesame, chandan and ghee.[^15] Build a bimān, sparing no wealth. Bring
-woollen cloth of great price. Have men gather wood and carry it, and have it delivered to the bank of
-the Bipasha,[^16] where Sri Amar Das's mandir stands. That place is beautiful, and it pleases
-everyone."
+ਸ਼੍ਰੀ ਗੁਰ ਅਮਰਦਾਸ ਪਿਤ ਜਿਸ ਕੇ। ਕੌਨ ਪਟੰਤਰ ਕਹੀਅਹਿ ਤਿਸ ਕੇ।\
+ਪੁਨ ਤੁਵ ਪਰ ਪ੍ਰਸੰਨ ਹਮ ਰਹੇ। ਮਾਂਨਹਿਂ ਤਥਾ ਜਥਾ ਬਚ ਕਹੇਂ ॥੬॥
 
-**[23-25]** Hearing the Elder, they rose that instant, and Mohri at once took a company of men.[^17] He set groups
-of men to one seva each, telling every one of them where to stand; then he came himself and joined
-the Elder, and joined with Sri Arjan too.[^18] With dahī they washed the hair thoroughly, and bathed
-every limb in clean water. Fine new clothes were made ready, and put on the whole body.[^19]
+"Who can be called the equal\
+of one whose father is Sri Guru Amar Das?\
+And I have always been pleased with you;\
+whatever I have said, you have done. (6)
 
-**[26-27]** By then a beautiful bimān had come, finely made, with cloth stretched over it. Great garlands of
-flowers were made, and hung from it on all four sides. They sprinkled a great fragrance over it,
-brought it, and set it down at that place. Then they lifted the Satguru and laid him in it, and put
-the woollen cloth over him.
+ਸ਼੍ਰੀ ਅਰਜਨ ਭਾ ਪੁੱਤ੍ਰ ਪ੍ਰਬੀਨਾ। ਸੋਢੀ ਕੁਲ ਜਿਨ ਉੱਜਲ ਕੀਨਾ।\
+ਰਾਖੀ ਗੁਰਤਾ ਕੇਰਿ ਜਿਠਾਈ। ਅਪਰ ਬੰਸ ਤੇ ਰਾਖਿ ਹਟਾਈ ॥੭॥
 
-**[28-29]** The Sikhs and the saṅgat gathered in a crowd and rained down handfuls of flowers. A loud cry of "Jai
-Jaikar" went up, and it was as though one were looking at a bimān of the heavens. They put Sri
-Arjan in front. They lifted it and set it on their shoulders, making their own lives greatly fruitful,
-and a throng of Sikhs went along with the bimān.
+"Sri Arjan, your son, is wise,\
+and he has made the Sodhi[^2] line shine.\
+You kept the greatness of the Guruship here,\
+and held it back from going to any other family. (7)
 
-**[30-32]** Flowers made of gold were mixed in with lājā and showered down. Much other wealth besides was cast
-over it, and they called out, "Blessed is Sri Satguru Ji."[^20] The rabābīs, who could recite in deep
-vairāg, sang shabads then; and when they stood and set a pauṛī going, people went up to them and gave
-them wealth.[^21] Thousands walked along with the saṅgat, casting lājā, flowers and wealth. Beautiful
-chaurs waved on both sides, so white that they might have been swans.[^22]
+ਤੇਰੋ ਸਫਲ ਜਨਮ ਜਗ ਭਇਊ। ਕਰਿਬੇ ਉਚਿਤ ਸਕਲ ਕਰਿ ਲਇਊ।\
+ਕਿਤਿਕ ਦਿਨਾ ਤਵ ਸ੍ਵਾਸ ਸਰੀਰ। ਪਰਾਰਬਧ ਭੋਗੋ ਧਰਿ ਧੀਰ ॥੮॥
 
-**[33]** Doing this they reached the place where Sri Guru Amar Das's dehura stands. Their love for Sri Satguru
-was great, and water fell from every eye.[^23]
+"Your birth in this world has borne its fruit.\
+All that was right for you to do, you have done.\
+For some days yet there is breath in your body;\
+be patient, and live out what is written for you. (8)
 
-**[34-35]** They set it down by the bank of the Bipasha, and crowds closed round on all four sides. A multitude
-of conches sounded, many times over. All together they made the pyre ready there. They built it
-high with much chandan and laid the Satguru's body within. Sri Arjan took fire in his hand and set it
-there, weeping as he did.
+ਪੁਨ ਸੁਖੇਨ ਹੀ ਤਨ ਕੋ ਤਯਾਗ। ਆਇ ਮਿਲਹਿਂ ਹਮ ਸੋਂ, ਬਡਭਾਗ!\
+ਹਰਖ ਸ਼ੋਕ ਅਰੁ ਰਾਗ ਜੁ ਦ੍ਵੈਸ਼। ਅਬਿ ਤੇ ਤੋਹਿ ਨ ਹੋਹਿ ਅਸ਼ੇਸ਼ ॥੯॥
 
-**[36-37]** When the Satguru's son wept aloud, Bhani and all the rest looked on. Overcome with love they let
-their tears fall, and the minds of all were steeped in grief. They wiped their faces with their
-clothes; the faces were drenched, and water ran from the eyes. The Elder saw those eyes and spoke.
-"Why do you not remember the Satguru's own words?
+"Then leave your body in peace\
+and come and join me, most fortunate one!\
+Joy and grief, desire and hatred:\
+from now on you will feel none of them at all." (9)
 
-**[38]** "After him, hold anaṅd: kathā, kirtan, bhajan of Mukand, by which the good of all comes about. This is
-what those who love him rightly do."[^24]
+ਇਮ ਧੀਰਜ ਦੇ ਕਰਿ ਸੁਖ ਰਾਸ। ਦੇਖਯੋ ਦਿਸ਼ ਬੁੱਢੇ, ਗੁਰਦਾਸ।\
+ਸ਼੍ਰੀ ਅਰਜਨ ਹਿਤ ਕਹਿ ਸਭਿ ਹੀ ਕੋ। ਬਹੁਰ ਗੁਰੂ ਸੋਢੀ ਕੁਲ ਟੀਕੋ ॥੧੦॥
 
-**[39]** Speaking so to them all, he gave them patience. They were dejected in mind, deep under grief. Sri
-Arjan, capable, accepted it in his mind; he rose, and then performed the kapal kriya.[^25]
+So the treasure of peace gave her strength,\
+and he looked toward Buddha and Gurdas.[^3]\
+He spoke to them all for Sri Arjan's sake,\
+he, the Guru, the tilak on the brow of the Sodhi line. (10)
 
-**[40-41]** The Guru's body was well cremated. Seeing the beautiful bank of the Bipasha, they put Sri Arjan in
-front, and came and bathed in the clean water. With the Elder he gave the tilāñjul, remembering
-his father's name and performing the rite. Slowly all came back to the town, and went and sat by the
-baoli.[^26]
+ਰਚਯੋ ਕੁਸ਼ਾਸਨ ਪਰ ਥਿਤ ਹ੍ਵੈ ਕੈ। ਪੌਢੇ ਮੁਖ ਕੋ ਛਾਦਨ ਕੈ ਕੈ।\
+ਜਯੋਂ ਗਜ ਫੂਲਮਾਲ ਕੋ ਡਾਰੇ। ਤਯੋਂ ਤਨ ਤਜਿ ਬੈਕੁੰਠ ਪਧਾਰੇ ॥੧੧॥
 
-**[42-44]** A great multitude of people, calling the Guru's many virtues to mind again and again, spoke his
-praise much among themselves. "He took a body for the sake of parupkār.[^27] As, for the good fortune
-of the world, clouds appear in the sky and let fall streams of water, and having done good to all
-dissolve again, so the Satguru takes a body and comes into the world. Having brought about the
-good of the Sikhs, he goes again to the place of Baikunth." Saying such things over and over, the
-wise Sikhs looked again and again toward Sri Arjan.
+He settled on a seat of kusha grass,[^4]\
+covered his face, and lay down.\
+As an elephant lets fall a garland of flowers,\
+so he let go of his body and went to Baikunth. (11)
 
-**[45-46]** Bhani met again and again with her sisters in law, and many other women came walking up. All of them
-wept over and over, turning the Satguru's virtues in their minds again and again. Bhani took
-patience into her heart, and went on taking it, holding the Guru's form before her mind. She made her
-mind calm and grew steady, resting on the dhyān of her husband.[^28]
+ਅੱਗ੍ਰ ਪੁਰੋਗਮ ਸੁਰ ਸਭਿ ਆਏ। ਬ੍ਰਹਮਾ, ਨਾਰਦ, ਸ਼ੰਭੁ ਸੁਹਾਏ।\
+ਭਯੋ ਪ੍ਰਕਾਸ਼ ਅਕਾਸ਼ ਬਿਸਾਲਾ। ਬਹੁ ਬਿਮਾਨ ਦੀਪਤਿ ਮਣਿ ਮਾਲਾ ॥੧੨॥
 
-**[47-48]** Many women and men came, and great numbers sat near Sri Arjan. They made bandan and went off to their
-own houses; in this way some came while others went. In whatever village and town the news
-reached, the Sikhs and saṅgats all arrived. All of them met, and then went home. A great crowd
-gathered at Goindval.
+All the foremost of the gods came to meet him;\
+Brahma, Narad and Shambhu[^5] shone in their splendour.\
+The whole sky was filled with light,\
+and many sky chariots[^6] gleamed with strings of jewels. (12)
 
-**[49]** Three days passed in this manner, and shabad and kirtan went on in abundance. In the middle sat
-Mohri, the Elder and the rest, with Sri Arjan among them.
+ਧਨਦ, ਬਰੁਣ, ਸਭਿ ਲੋਕਨਿ ਪਾਲਕ। ਦੇਵ ਅਨਿਕ ਆਏ ਤਤਕਾਲਕ।\
+'ਜੈ ਜੈ' ਸ਼ਬਦ ਸੁਰਨ ਮਹਿਂ ਹੋਵਾ। ਕਰਤਿ ਕੁਲਾਹਲ ਮੰਗਲ ਜੋਵਾ ॥੧੩॥
+
+Dhanad and Barun[^7] came, with all the guardians of the worlds,\
+and countless gods arrived in that moment.\
+The cry of "Jai! Jai!" rose among the gods;\
+they made a joyful din and looked on at the festival. (13)
+
+ਉਤਸਵ ਕਰਹਿਂ ਅਨੇਕ ਪ੍ਰਕਾਰੇ। ਭਰਿ ਭਰਿ ਫੂਲਨ ਅੰਜੁਲੁ ਡਾਰੇ।\
+ਜਹਿਂ ਕਹਿਂ ਬਹੁ ਸੁਗੰਧਿ ਬਿਸਤਾਰੀ। ਬਿਸਮੈ ਭਏ ਹੇਰਿ ਨਰ ਨਾਰੀ ॥੧੪॥
+
+They celebrated in many different ways,\
+filling their cupped hands with flowers, again and again, and throwing them down.\
+A great fragrance spread everywhere,\
+and the men and women who saw it were filled with wonder. (14)
+
+ਬਾਪੀ ਪਾਸ ਨਰਨ ਸਮੁਦਾਇ। ਸੰਗਤਿ ਸੁਨਿ ਆਈ ਉਮਡਾਇ।\
+'ਧੰਨ ਗੁਰੂ ਗਤਿ ਜਾਇ ਨ ਜਾਨੀ।' ਤਨ ਸੁਛੰਦ ਤਯਾਗਯੋ ਗੁਨ ਖਾਨੀ ॥੧੫॥
+
+A great crowd of people stood by the stepwell,[^8]\
+and the saṅgat heard and came surging in.\
+"Blessed is the Guru; no one can know his ways."\
+The mine of virtues had left his body by his own will. (15)
+
+ਹਾਹਾਕਾਰ ਸਭਿਨਿ ਮਹਿਂ ਹੋਵਾ। ਪ੍ਰੇਮੀ ਸਿੱਖਯਨ ਕੋ ਗਨ ਰੋਵਾ।\
+ਸਿਮਰਿ ਸਿਮਰਿ ਗੁਰ ਕੇ ਉਪਦੇਸ਼। -ਮਮ ਪਾਛੇ ਹੁਇ ਸ਼ੋਕ ਨ ਲੇਸ਼ ॥੧੬॥
+
+A cry of grief went up from them all,\
+and the loving Sikhs wept in their crowds.\
+They remembered, over and over, what the Guru had taught:\
+"After me, let there not be a trace of grief. (16)
+
+ਪਠਨ ਕੀਰਤਨ ਸ਼੍ਰੀ ਸਤਿਨਾਮੁ। ਕਰਹੁ ਭਜਨ ਮਿਲਿ ਕੈ ਨਰ ਗ੍ਰਾਮ-।\
+ਸਯਾਨੇ ਸਿਖ ਬਰਜੈਂ ਕਹਿ ਬਾਨੀ। ਗਿਰਾ ਗੁਰੂ ਕੀ ਕਰੈਂ ਬਖਾਨੀ ॥੧੭॥
+
+"Read, sing kīrtan, repeat Sri Satnam;\
+come together, all of you, and worship."\
+The wise Sikhs held the others back from weeping,\
+repeating to them the words of the Guru. (17)
+
+ਧਰੀ ਧੀਰ ਭਾਨੀ ਨਹਿਂ ਹੋਈ। ਬੈਠੀ ਪਤੀ ਸਮੀਪੀ ਹੋਈ।\
+ਨਿਕਟਿ ਹੁਤੇ ਇਕ ਦਿਸ਼ ਜੁਗ ਭ੍ਰਾਤਾ। ਦਿਸ ਦੂਸਰ ਸ਼੍ਰੀ ਅਰਜਨ ਤਾਤਾ ॥੧੮॥
+
+Bhani tried to be strong, but she could not.\
+She sat down close beside her husband.\
+Near her on one side were her two brothers;[^9]\
+on the other side was her son, Sri Arjan. (18)
+
+ਤੂਸ਼ਨਿ ਠਾਨਿ ਰਿਦੇ ਬਿਸਮਾਏ। ਉਠਿ ਬੁੱਢੇ ਇਮ ਬਾਕ ਅਲਾਏ।\
+'ਬੈਠਨ ਕਯੋਂ ਬਨਿ ਹੈ ਇਸ ਕਾਲਾ। ਹੋਇ ਉਚਿਤ ਕ੍ਰਿਤ ਕਰਹੁ ਬਿਸਾਲਾ ॥੧੯॥
+
+They sat in silence, their hearts stunned.\
+Then Buddha rose and said,\
+"Why should we sit here at such a time?\
+Do the great work that has to be done. (19)
+
+ਹੁਤੋ ਦਰਸ ਗੁਰ ਪਾਛਲ ਸਮੋ। ਪਿਖੇ ਸੁਨੇ ਕਰਿ ਲੀਨਸਿ ਨਮੋ।\
+ਅਬਿ ਇਨ ਕੇ ਤਨ ਕੋ ਸਸਕਾਰ। ਕਰਹਿਂ ਹੋਹਿ ਸ਼੍ਰੀ ਅਰਜਨ ਤਯਾਰ ॥੨੦॥
+
+"That was our last sight of the Guru.\
+You have seen him and heard him, and bowed to him.\
+Now let us cremate his body.\
+Let Sri Arjan make himself ready. (20)
+
+ਸਕਲ ਵਸਤੁ ਕੋ ਕਰਹੁ ਸਕੇਲਾ। ਸਗਰੇ ਸਿਖ ਸੰਗਤਿ ਕਰਿ ਮੇਲਾ।\
+ਬਹੁ ਕੰਚਨ ਕੇ ਕੁਸਮ ਘਰਾਵਹੁ। ਜਵ, ਤਿਲ, ਚੰਦਨ, ਘ੍ਰਿੱਤ ਅਨਾਵਹੁ ॥੨੧॥
+
+"Gather everything that is needed,\
+and bring all the Sikhs and the saṅgat together.\
+Have many flowers made of gold;\
+send for barley, sesame, sandalwood and ghee. (21)
+
+ਬਹੁ ਧਨ ਸੰਗ ਬਿਮਾਨ ਬਨਾਵਹੁ। ਪਸ਼ਮੰਬਰ ਬਹੁ ਮੋਲ ਲਿਆਵਹੁ।\
+ਕਾਸ਼ਟ ਸੰਚੈ ਨਰ ਲੈ ਜਾਵਹੁ। ਤੀਰ ਬਿਪਾਸਾ ਪਾਸ ਪੁਚਾਵਹੁ ॥੨੨॥
+
+"Build a bimān, and spend freely on it;\
+bring fine woollen cloth of great price.\
+Let men gather wood and carry it off,\
+and take it to the bank of the Beas,[^10] (22)
+
+ਜਹਿਂ ਸ਼੍ਰੀ ਅਮਰਦਾਸ ਕੋ ਮੰਦਰ। ਸਭਿ ਕੋ ਰੁਚਹਿ ਸੁ ਥਲ ਹੈ ਸੁੰਦਰ।'\
+ਸੁਨਿ ਬ੍ਰਿਧ ਤੇ ਉਠਿ ਕਰਿ ਤਤਕਾਲਾ। ਤੁਰਤ ਮੋਹਰੀ ਲੇ ਨਰ ਜਾਲਾ ॥੨੩॥
+
+"where the shrine of Sri Amar Das stands.\
+That place is beautiful, and everyone loves it."\
+Hearing the Elder, Mohri rose at once\
+and quickly took a crowd of men with him. (23)
+
+ਇਕ ਇਕ ਸੇਵਾ ਪਰ ਨਰ ਗਨ ਕੋ। ਕਰੇ ਖਰੇ ਕਹਿ ਕਹਿ ਸਭਿਹਿਨਿ ਕੋ।\
+ਆਪੁ ਆਇ ਬ੍ਰਿਧ ਕੇ ਸੰਗ ਮਿਲਿ ਕੈ। ਸ਼੍ਰੀ ਅਰਜਨ ਕੇ ਸੰਗ ਸੁ ਰਲਿ ਕੈ ॥੨੪॥
+
+He set a group of men to each seva,\
+telling them all what to do, and stood them at their places.\
+Then he came back and joined the Elder,\
+and stood together with Sri Arjan. (24)
+
+ਦਧਿ ਸੋਂ ਸ਼ਮਸ ਸੁ ਕੇਸ ਪਖਾਰੇ। ਬਿਮਲ ਨੀਰ ਮੱਜੇ ਅੰਗ ਸਾਰੇ।\
+ਸੁੰਦਰ ਵਸਤ੍ਰ ਨਵੀਨ ਬਨਾਏ। ਸਰਬ ਅੰਗ ਮਹਿਂ ਲੇ ਪਹਿਰਾਏ ॥੨੫॥
+
+They washed his beard and his kesh with curd,\
+and bathed his whole body in pure water.\
+Beautiful new clothes had been made,\
+and they dressed him in them from head to foot. (25)
+
+ਤਬਿ ਲਗ ਆਇਵ ਰੁਚਿਰ ਬਿਮਾਨਾ। ਰਚਯੋ ਰੁਚਿਰ ਸ਼ੁਭ ਅੰਬਰ ਤਾਨਾ।\
+ਫੂਲਨ ਮਾਲ ਬਿਸਾਲ ਬਨਾਈ। ਚਹੁਂ ਦਿਸ਼ ਮਹਿਂ ਜਿਸ ਕੇ ਲਰਕਾਈ ॥੨੬॥
+
+By then the lovely bimān had come,\
+finely built, with rich cloth stretched over it.\
+Great garlands of flowers had been made for it\
+and hung down on all four sides. (26)
+
+ਮਹਾਂ ਸੁਗੰਧਿ ਉਲੀਚਨ ਕਰੇ। ਲਯਾਇ ਉਤਾਰਯੋ ਤਿਸ ਥਲ ਤਰੇ।\
+ਤਬਿ ਉਠਾਇ ਸਤਿਗੁਰ ਪੌਢਾਏ। ਪਸ਼ਮੰਬਰ ਕੋ ਊਪਰ ਪਾਏ ॥੨੭॥
+
+They sprinkled a great deal of perfume,\
+and brought it and set it down in that place.\
+Then they lifted the Satguru, laid him in it,\
+and spread the fine woollen cloth over him. (27)
+
+ਸਿਖ ਸੰਗਤਿ ਮਿਲਿ ਕੈ ਸਮੁਦਾਏ। ਅੰਜਲੁ ਫੂਲਨਿ ਕੇ ਬਰਖਾਏ।\
+ਜੈ ਜੈਕਾਰ ਊਚ ਧੁਨਿ ਹੋਵਾ। ਮਨਹੁਂ ਬਿਮਾਨ ਸੁਰਗ ਕੋ ਜੋਵਾ ॥੨੮॥
+
+The Sikhs and the saṅgat came together in their crowds\
+and rained down handfuls of flowers.\
+The cry of "Jai! Jai!" rang out loudly;\
+it was like seeing a sky chariot of heaven. (28)
+
+ਸ਼੍ਰੀ ਅਰਜਨ ਕੋ ਆਗੈ ਕਰੇ। ਲੀਨ ਉਠਾਇ ਕੰਧ ਪਰ ਧਰੇ।\
+ਕਰੈਂ ਅਪਨਪੌ ਸਫਲ ਬਿਸ਼ਾਲਾ। ਲਗੇ ਬਿਮਾਨ ਸਾਥ ਸਿਖ ਜਾਲਾ ॥੨੯॥
+
+They put Sri Arjan in front,\
+lifted the bimān and set it on their shoulders.\
+Making their own lives truly fruitful,\
+a throng of Sikhs went along with it. (29)
+
+ਚਾਮੀਕਰ ਕੇ ਕੁਸਮ ਬਨਾਏ। ਲਾਜਾ ਮਹਿਂ ਮਿਲਾਇ ਬਰਖਾਏ।\
+ਅਪਰ ਦਰਬ ਊਪਰ ਬਹੁ ਡਾਰਤਿ। 'ਸ਼੍ਰੀ ਸਤਿਗੁਰ ਜੀ ਧੰਨਯ' ਉਚਾਰਤਿ ॥੩੦॥
+
+Flowers made of gold\
+were mixed with puffed rice and showered down.\
+They threw down much other wealth as well,\
+calling out, "Blessed is Sri Satguru Ji." (30)
+
+ਬਹੁ ਬਿਰਾਗ ਪਠਿਬੇ ਜਿਨ ਆਵਤਿ। ਸੋ ਤਬਿ ਸ਼ਬਦ ਰਬਾਬੀ ਗਾਵਤਿ।\
+ਖਰੇ ਹੋਇ ਪੌਰੀ ਜਬਿ ਲਾਵਤਿ। ਦੇਤਿ ਦਰਬ ਤਿਨ ਆਗੇ ਜਾਵਤਿ ॥੩੧॥
+
+The rabābīs,[^11] who knew the shabads of deep vairāg,\
+were singing them as they went.\
+When they stood still to sing a pauṛī,[^12]\
+people went up to them and gave them money. (31)
+
+ਸੰਗਤਿ ਸੰਗ ਹਜ਼ਾਰਹੁਂ ਚਾਲਤਿ। ਲਾਜਾ, ਫੂਲ, ਦਰਬ, ਕੋ ਡਾਲਤਿ।\
+ਚਮਰ ਚਾਰੁ ਡੋਰਤਿ ਦਿਸ਼ ਦੋਇ। ਊਜਲ ਮਨਹੁਂ ਹੰਸ ਹੀ ਹੋਇਂ ॥੩੨॥
+
+Thousands walked with the saṅgat,\
+throwing puffed rice, flowers and wealth.\
+Lovely chaurs[^13] swayed on both sides,\
+as white as if they were swans. (32)
+
+ਸ਼੍ਰੀਗੁਰ ਅਮਰ ਦੇਹੁਰਾ ਜਹਾਂ। ਇਮ ਕਰਤੇ ਪਹੁਂਚਤਿ ਭੇ ਤਹਾਂ।\
+ਪ੍ਰੇਮ ਅਧਿਕ ਸ਼੍ਰੀ ਸਤਿਗੁਰ ਕੇਰਾ। ਸਭਿਨਿ ਬਿਲੋਚਨ ਤੇ ਜਲ ਗੇਰਾ ॥੩੩॥
+
+In this way they reached the place\
+where the shrine of Sri Guru Amar Das stands.\
+Their love for Sri Satguru was very great,\
+and tears fell from every eye. (33)
+
+ਤੀਰ ਬਿਪਾਸਾ ਪਾਸ ਉਤਾਰੇ। ਚਹੁਂਦਿਸ਼ ਮਹਿਂ ਨਰ ਗਨ ਪਰਵਾਰੇ।\
+ਬ੍ਰਿੰਦ ਸੰਖ ਬਾਜਤਿ ਬਹੁਬਾਰੀ। ਸਭਿ ਮਿਲਿ ਕਰਿ ਤਹਿਂ ਚਿਖਾ ਸੁਧਾਰੀ ॥੩੪॥
+
+They set him down by the bank of the Beas,\
+and the crowds closed around on all four sides.\
+Conch after conch was sounded, many times over,\
+and there they all prepared the pyre together. (34)
+
+ਬਹੁ ਚੰਦਨ ਤੇ ਊਚੀ ਕਰਿ ਕੈ। ਸਤਿਗੁਰ ਕੋ ਸਰੀਰ ਵਿਚ ਧਰਿ ਕੈ।\
+ਸ਼੍ਰੀ ਅਰਜਨ ਲੈ ਅਗਨੀ ਹਾਥ। ਲਾਇ ਤਬੈ ਰੋਦਨ ਕੇ ਸਾਥ ॥੩੫॥
+
+They built it high with a great deal of sandalwood\
+and laid the Satguru's body within it.\
+Sri Arjan took the fire in his hand\
+and lit it, weeping as he did. (35)
+
+ਜਬਿ ਊਚੇ ਸਤਿਗੁਰ ਸੁਤ ਰੋਵਾ। ਭਾਨੀ ਆਦਿ ਸਭਿਨਿ ਨੇ ਜੋਵਾ।\
+ਪ੍ਰੇਮਾਤੁਰ ਹੁਇ ਆਂਸੂ ਛੋਰੇ। ਸ਼ੋਕ ਬਿਖੈ ਸਭਿ ਕੇ ਮਨ ਭੋਰੇ ॥੩੬॥
+
+When the Satguru's son wept aloud,\
+Bhani and all the others saw him.\
+Overcome with love, they let their tears fall,\
+and the minds of all were drowned in grief. (36)
+
+ਵਸਤ੍ਰਨਿ ਸਾਥ ਪੌਛਬੋ ਕਰੈਂ। ਮੁਖ ਪਰਿਪੁਲਤ ਦ੍ਰਿਗਨ ਜਲ ਢਰੈਂ।\
+ਬ੍ਰਿਧ ਨੇ ਭਨਯੋ ਦੇਖਿ ਕਰਿ ਨੈਨ। 'ਸਿਮਰਹੁ ਕਿਯੋਂ ਨਹਿਂ ਸਤਿਗਰੁ ਬੈਨ ॥੩੭॥
+
+They kept wiping their faces with their clothes;\
+their faces were wet through, and water streamed from their eyes.\
+The Elder saw their eyes and said,\
+"Why do you not remember the Satguru's words? (37)
+
+ਇਨ ਕੇ ਪਾਛੈ ਕਰਹੁ ਅਨੰਦ। ਕਥਾ ਕੀਰਤਨ ਭਜਨ ਮੁਕੰਦ।\
+ਜਿਸ ਤੇ ਹੁਇ ਸਭਿਹਿਨਿ ਕੱਲਯਾਨੁ। ਕਰਨ ਉਚਿਤ ਇਮ ਜੋ ਹਿਤਮਾਨ' ॥੩੮॥
+
+"After he is gone, be joyful.\
+Tell his story, sing kīrtan, worship the Liberator.[^14]\
+From this comes the good of everyone,\
+and this is what those who love him should do." (38)
+
+ਸਭਿਹਿਨਿ ਸੋਂ ਕਹਿ ਧੀਰਜ ਦੀਨ। ਦੀਨ ਮਨੇ ਬਹੁ ਸ਼ੋਕ ਅਧੀਨ।\
+ਸ਼੍ਰੀ ਅਰਜਨ ਮਨ ਮਾਨਿ ਪ੍ਰਬੀਨ। ਉਠਯੋ ਕਪਾਲ ਕ੍ਰਿਆ ਤਬਿ ਕੀਨ ॥੩੯॥
+
+He spoke to them all and gave them strength,\
+for their minds were low and in the grip of grief.\
+Sri Arjan, wise as he was, took this to heart;\
+he rose, and then performed the kapāl kriyā.[^15] (39)
+
+ਗੁਰ ਸਰੀਰ ਨੀਕੇ ਸਸਕਾਰਾ। ਹੇਰਿ ਬਿਪਾਸਾ ਰੁਚਿਰ ਕਿਨਾਰਾ।\
+ਸ਼੍ਰੀ ਅਰਜਨ ਕੋ ਕਰੇ ਅਗਾਰੀ। ਆਇ ਸ਼ਨਾਨੇ ਨਿਰਮਲ ਬਾਰੀ ॥੪੦॥
+
+The Guru's body was well cremated.\
+Then, looking on the lovely bank of the Beas,\
+they put Sri Arjan in front\
+and came and bathed in the pure water. (40)
+
+ਬ੍ਰਿਧ ਕੇ ਸੰਗ ਤਿਲਾਂਜੁਲਿ ਦੀਨੀ। ਪਿਤੁ ਕੋ ਨਾਮ ਸਿਮਰਿ ਬਿਧਿ ਕੀਨੀ।\
+ਸਨੈ ਸਨੈ ਸਭਿ ਹੀ ਪੁਰਿ ਆਏ। ਬੈਠੇ ਤੀਰ ਬਾਪਿਕਾ ਜਾਏ ॥੪੧॥
+
+With the Elder he gave the tilāñjul;[^16]\
+remembering his father's name, he did it as it is done.\
+Slowly, slowly, they all came back to the town\
+and went and sat beside the stepwell. (41)
+
+ਮਾਨਵ ਕੋ ਸਮੁਦਾਇ ਮਹਾਂਨਾ। ਸਿਮਰਿ ਸਿਮਰਿ ਗੁਰ ਕੇ ਗੁਨ ਨਾਨਾ।\
+ਸੁਜਸ ਕਰਹਿਂ ਬਹੁ ਆਪਸ ਮਹੀਆ। 'ਪਰਉਪਕਾਰ ਹੇਤ ਤਨ ਲਹੀਆ ॥੪੨॥
+
+That great multitude of people\
+remembered the Guru's many virtues, again and again.\
+They praised him warmly among themselves:\
+"He took a body only to do good to others. (42)
+
+ਜਿਮ ਲੋਕਨ ਕੇ ਭਾਗਨ ਕਾਰਨ। ਨਭ ਘਨ ਬਿਦਤਹਿ ਤਜਿ ਜਲ ਧਾਰਨ।\
+ਸਭਿ ਕੋ ਹਿਤ ਕਰਿ ਬਹੁਰ ਸਮਾਵਹਿਂ। ਤਿਮ ਸਤਿਗੁਰ ਤਨ ਧਰਿ ਜਗੁ ਆਵਹਿਂ ॥੪੩॥
+
+"For the good fortune of the people,\
+clouds appear in the sky and pour down streams of water.\
+They do good to all, and then they melt away;\
+so the Satguru takes a body and comes into the world. (43)
+
+ਸਿੱਖਯਨ ਕੋ ਕਰਿ ਕੈ ਕੱਲਯਾਨ। ਗਮਨਹਿਂ ਬਹੁਰ ਬਿਕੁੰਠ ਸਥਾਨ।'\
+ਇੱਤਯਾਦਿਕ ਸਿੱਖ ਸਯਾਨੇ ਕਹਿ ਕਹਿ। ਸ਼੍ਰੀ ਅਰਜਨ ਕੀ ਦਿਸ਼ ਸਭਿ ਲਹਿ ਲਹਿ ॥੪੪॥
+
+"He brings about the liberation of his Sikhs,\
+and then he goes back to his place in Baikunth."\
+The wise Sikhs said such things again and again,\
+and they all kept looking toward Sri Arjan. (44)
+
+ਭਾਨੀ ਭਰਜਾਈਅਨਿ ਸੰਗ ਮਿਲਿ ਮਿਲਿ। ਅਪਰ ਅਨਿਕ ਤਿਯ ਆਵਤਿ ਚਲਿ ਚਲਿ।\
+ਰੁਦਨ ਕਰਤਿ ਹੈਂ ਸਗਰੀ ਪੁਨ ਪੁਨ। ਬਾਰ ਬਾਰ ਸਤਿਗੁਰ ਕੇ ਗੁਨ ਗੁਨਿ ॥੪੫॥
+
+Bhani met with her brothers' wives, one after another,\
+and many other women came walking in.\
+All of them wept, over and over,\
+dwelling again and again on the Satguru's virtues. (45)
+
+ਉਰ ਧੀਰਜ ਕੋ ਭਾਨੀ ਧਰਿ ਧਰਿ। ਗੁਰ ਮੂਰਤਿ ਕੋ ਚਿਤਵਨ ਕਰਿ ਕਰਿ।\
+ਸ਼ਾਂਤਿ ਮਤੀ ਕਰਿ ਕੈ ਥਿਰ ਸੋਈ। ਪਤਿ ਕੇ ਧਯਾਨ ਪਰਾਇਣ ਹੋਈ ॥੪੬॥
+
+Again and again Bhani steadied her heart\
+and brought the Guru's form before her mind.\
+She calmed her thoughts and became still,\
+and rested wholly in the thought of her husband. (46)
+
+ਇਸਤ੍ਰੀ ਪੁਰਖ ਆਇਂ ਬਹੁਤੇਰੇ। ਸ਼੍ਰੀ ਅਰਜਨ ਢਿਗ ਬੈਠਿ ਘਨੇਰੇ।\
+ਬੰਦਨ ਕਰਿ ਨਿਜ ਸਦਨ ਸਿਧਾਵਹਿਂ। ਇਸ ਪ੍ਰਕਾਰ ਆਵਹਿਂ ਇਕ ਜਾਵਹਿਂ ॥੪੭॥
+
+Men and women came in great numbers,\
+and many of them sat near Sri Arjan.\
+Then they bowed and went home;\
+in this way some came as others went. (47)
+
+ਗ੍ਰਾਮ ਨਗਰ ਜਹਿਂ ਜਹਿਂ ਸੁਧਿ ਹੋਈ। ਸਿਖ ਸੰਗਤ ਪਹੁਂਚਹਿਂ ਸਭਿ ਕੋਈ।\
+ਮਿਲਿ ਮਿਲਿ ਸਗਰੇ ਸਦਨ ਸਿਧਾਏ। ਗੋਇੰਦਵਾਲ ਭੀਰ ਸਮੁਦਾਏ ॥੪੮॥
+
+In every village and town the news reached,\
+all the Sikhs and the saṅgat set out and came.\
+They met together, and then they all went home;\
+there were great crowds at Goindval. (48)
+
+ਦਯੋਸ ਤੀਨ ਇਸ ਰੀਤਿ ਬਿਤਾਏ। ਸ਼ਬਦ ਕੀਰਤਨ ਹ੍ਵੈ ਅਧਿਕਾਏ।\
+ਬੀਚ ਮੋਹਰੀ ਬ੍ਰਿਧ ਆਦਿਕ ਗਨ। ਬੈਠਤਿ ਹੈਂ ਲੈ ਕਰਿ ਸ਼੍ਰੀ ਅਰਜਨੁ ॥੪੯॥
+
+Three days passed like this,\
+with a great deal of shabad and kīrtan.\
+In the middle sat Mohri, the Elder and the others,\
+with Sri Arjan among them. (49)
 
 ---
 ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਸ਼੍ਰੀ ਰਾਮਦਾਸ ਬੈਕੁੰਠ ਗਮਨ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਚੁਤਰ ਬਿੰਸਤੀ ਅੰਸੂ ॥੨੪॥
 
-*Thus in the Sri Gur Pratap Suraj Granth, in the second Ras, the twenty-fourth ansu, named "The
-Description of the Episode of Sri Ram Das's Going to Baikunth".*
+*Thus ends the twenty-fourth ansu of the second Ras of the Sri Gur Pratap Suraj Granth, named "Sri Ram Das Goes to Baikunth".*
 
 ---
 ### Discussion
@@ -154,31 +426,19 @@ Description of the Episode of Sri Ram Das's Going to Baikunth".*
 ---
 ### Notes
 
-[^1]: Bhani: Bibi Bhani Ji, daughter of Guru Amar Das Ji, wife of Guru Ram Das Ji and mother of Sri Arjan Dev Ji. bandan: bowing in salutation.
-[^2]: sukh: ease, well being. Gusain: lord, master; a name of the divine, used here for the Guru.
-[^3]: Prithia is Prithi Chand, the eldest of Guru Ram Das Ji's three sons, who has just been passed over for the Guruship. anaṅd: bliss.
-[^4]: Sodhi: the clan of Guru Ram Das Ji, and of every Guru after him.
-[^5]: prārabdh: the portion of past karam that has begun to bear fruit in this life and must be lived out.
-[^6]: Buddha is Baba Buddha Ji, called the Elder through the rest of the ansu; Gurdas is Bhai Gurdas Ji, Bibi Bhani Ji's cousin, later the scribe of the Adi Granth. tilak: the mark set on the forehead that installs a man in office, and so the one installed.
-[^7]: kusha: the sacred grass laid down for a ritual seat. Baikunth: the heavenly abode.
-[^8]: devtā: a god. Brahma, the creator of Indic cosmology; Narad, the divine sage who carries word between the worlds; Shambhu is Shiv. bimān: a celestial chariot, and later in this ansu the bier built in its likeness.
-[^9]: Dhanad is Kuber, the god of wealth, and Barun is Varun, god of the waters; the guardians of the worlds are the lokpals, who hold the directions. maṅgal: an auspicious event, and the singing that marks it.
-[^10]: baoli: the stepped well at Goindval, the town on the Bipasha founded by Guru Amar Das Ji, who had it built. saṅgat: the gathered congregation.
-[^11]: updesh: instruction.
-[^12]: Satnam: the True Name. kirtan: the singing of sacred hymns. bhajan: devotional recitation.
-[^13]: Her two brothers are Mohan and Mohri, the sons of Guru Amar Das Ji.
-[^14]: darshan: sight of the sacred, and the being seen by it.
-[^15]: chandan: sandalwood.
-[^16]: Bipasha: the river Beas.
-[^17]: mandir: the building raised over Guru Amar Das Ji's place at Goindval, on the bank of the Beas; verse 33 calls the same place a dehura.
-[^18]: seva: service given without return; here, an assigned task in the work.
-[^19]: dahī: curd.
-[^20]: lājā: parched grain, scattered as an offering.
-[^21]: rabābī: a player of the rabab, of the hereditary line of musicians who sang for the Gurus. vairāg: detachment from the world. shabad: a hymn. pauṛī: a stanza of a var, sung.
-[^22]: chaur: the whisk waved over what is honoured.
-[^23]: dehura: a memorial shrine.
-[^24]: kathā: discourse on scripture. Mukand: a name of the divine, the giver of liberation.
-[^25]: kapal kriya: the breaking of the skull, performed some time after the fire is given.
-[^26]: tilāñjul: the offering of water and sesame made for the dead. simran: remembrance, the repeating of the Name. gurmat: the Guru's teaching taken as the rule of practice. Bhai Vir Singh sets beside this the instruction the Second Guru gave at the end of his life, at Ras 1, Ansu 28, verse 13: "Whatever customs there are of the world and of the family, do none of them for me. Read and hear the praise, do simran of the Name, hold anaṅd and maṅgal, and give the body to fire for cremation." From that time, his reading is, gurmat was settled on this, and the performing of such rites no longer seems right.
-[^27]: parupkār: doing good for others.
-[^28]: dhyān: sustained meditative attention.
+[^1]: Bhani: Bibi Bhani Ji, daughter of Guru Amar Das Ji, wife of Guru Ram Das Ji and mother of Guru Arjan Dev Ji.
+[^2]: Sodhi: the Khatri clan of Guru Ram Das Ji and all the Gurus after him.
+[^3]: Buddha and Gurdas: Baba Buddha Ji, whom the poet also calls the Elder, and Bhai Gurdas Ji.
+[^4]: Kusha: the sacred grass laid down as a seat for prayer and at the time of death.
+[^5]: Brahma, the creator; Narad, the sage who sings to the vina; Shambhu, a name of Shiva.
+[^6]: Sky chariots: bimān (ਬਿਮਾਨ), the flying chariots of the gods. The poet uses the same word below for the decorated bier.
+[^7]: Dhanad is Kubera, the god of wealth; Barun is Varuna, the god of the waters.
+[^8]: The baoli that Guru Amar Das Ji had dug at Goindval.
+[^9]: Her two brothers: Baba Mohan and Baba Mohri, sons of Guru Amar Das Ji.
+[^10]: The Beas: the poet's Bipasha (ਬਿਪਾਸਾ), the river that flows past Goindval.
+[^11]: Rabābīs: singers of kīrtan who play the rabāb.
+[^12]: Pauṛī: a stanza of a var.
+[^13]: Chaur: the whisk of white hair waved over the Guru.
+[^14]: The Liberator: mukand (ਮੁਕੰਦ), the one who gives liberation.
+[^15]: Kapāl kriyā: the breaking of the skull on the pyre, done some time after the fire is lit.
+[^16]: Tilāñjul: sesame and water offered from cupped hands to the one who has died. Bhai Vir Singh doubts this was done, since Guru Angad Dev Ji had told his Sikhs to keep no such rites, only kīrtan and the Name.

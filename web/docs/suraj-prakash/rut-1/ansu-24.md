@@ -25,60 +25,370 @@
 
 ਦੋਹਰਾ *Dohra*
 
-**[1]** Raja Ratan Rai[^1] went away, having made his gift of the elephant, and the thought of the Guru left him overcome even as he went. He praised that gentle form, and his praise was great.
+ਗਯੋ ਨ੍ਰਿਪਤ ਗਜ ਕੋ ਅਰਪਿ, ਚਿਤਵਤਿ ਗੁਰੂ ਬਿਹਾਲ।\
+ਜਥਾ ਸੁਸ਼ੀਲ ਸਰੂਪ ਕੋ, ਕਰਤਿ ਸਰਾਹ ਬਿਸ਼ਾਲ ॥੧॥
+
+The raja[^1] gave his elephant and went home, and the thought of the Guru overwhelmed him.\
+Again and again he praised that gracious form. (1)
 
 ਚੌਪਈ *Chaupai*
 
-**[2-3]** Anandpur stood high in joy, and Guru Mukand[^2] made it bright. Saṅgats came in from wherever they were, and new companies sat down in the paṅgat[^3] every day. Gifts arrived in heaps, and open-handed men brought horses from one country after another. The Guru gave his hukam, and his servants gladly began to settle near him.
+ਪੁਰੀ ਅਨੰਦ ਅਨੰਦ ਬਿਲੰਦ। ਕਰਤਿ ਪ੍ਰਕਾਸ਼ਨਿ ਗੁਰੂ ਮੁਕੰਦ।\
+ਚਲੀ ਆਇ ਜਹਿਂ ਕਹਿਂ ਕੀ ਸੰਗਤਿ। ਨਿਤ ਨਵੀਨ ਗਨ ਬੈਠਹਿਂ ਪੰਗਤਿ ॥੨॥
 
-**[4-5]** They took up arms and worked at the practice of them, plying arrow, musket and sword. Men of every jāti[^4] became soldiers, and bīr ras[^5] rose high in their hearts. A good many came and took service, drawing a daily wage and receiving money in quantity, and an army of thousands gathered about the Guru, raising the cry of "Jai! Jai!" and looking on him.
+In the city of Anand there was great joy,[^2]\
+for the Guru, the Liberator, gave it his light.\
+Saṅgats came from everywhere,\
+and every day new people sat down in the rows (of the langar). (2)
 
-**[6]** The Guru made gifts to the whole company, and knowing them for his own he was open-handed with them. He had them take sharp weapons in hand, and he gave them swift strong horses and set them galloping.
+ਆਇਂ ਅਕੋਰਨਿ ਕੇ ਅੰਬਾਰ। ਦੇਸ਼ ਦੇਸ਼ ਕੇ ਤੁਰੰਗ ਉਦਾਰ।\
+ਪਾਇ ਹੁਕਮ ਗੁਰ ਕੋ ਗਨ ਦਾਸ। ਰਹਨਿ ਲਗੇ ਹਰਖਤਿ ਹੁਇ ਪਾਸ ॥੩॥
 
-**[7-8]** In all that force there was not a war drum to be seen, and Sri Satguru turned it over in his mind. *A war drum should be had made now, and made and sounded for the spirit of the thing. Let it stay in the Guru's house always, in the time that is coming. Wherever the companies of Sikhs hold rule, over all the land of the earth as far as the ocean, let the Guru's glorious nagārā[^6] sound.*
+Gifts came in heaps,\
+and splendid horses from many lands.\
+Many servants, at the Guru's order,\
+gladly began to live near him. (3)
 
-**[9]** Having thought so in his heart, he spoke his hukam aloud. "Have a great nagārā forged. Put it in the hands of a good craftsman, one who will bring it right in every particular."
+ਸ਼ਸਤ੍ਰ ਗਹੈਂ ਅੱਭਯਾਸ ਕਮਾਵੈਂ। ਤੀਰ ਤੁਪਕ ਤਰਵਾਰ ਚਲਾਵੈਂ।\
+ਸਭਿ ਜਾਤਿਨਿ ਕੇ ਬਨਹਿਂ ਸਿਪਾਹੀ। ਵਧਹਿ ਬੀਰ ਰਸ ਬਹੁ ਉਰ ਮਾਂਹੀ ॥੪॥
 
-**[10-12]** Nand Chand[^7] took the order and went, and called a smith in for the forging, and told him what the Guru had said. The smith thought it over and sent for good iron, and whatever weight would be left when all the forging was done, he had four times that much weighed out.[^8] Many men set to the work at once, and being skilled they made it shapely. They got both shells ready and brought them in, and Satguru saw that they were fine and was glad. He gave out a great sum of money, and then gave the hukam for the covering.[^9]
+They took up weapons and practised with them;\
+they shot arrows and guns, and they fought with swords.\
+Men of every caste became soldiers,\
+and the spirit of heroes grew strong in their hearts. (4)
 
-**[13]** When the masaṅds[^10] got word of it, they turned it over together in their hearts. *Day by day he gathers a greater force, and he has set his love on arms and horses.*
+ਕੇਤਿਕ ਕਰਹਿਂ ਨੌਕਰੀ ਆਇ। ਲੇਹਿਂ ਰੁਜ਼ੀਨਾ ਧਨ ਗਨ ਪਾਇ।\
+ਭਈ ਫੌਜ ਗੁਰ ਸੰਗ ਹਜ਼ਾਰੈਂ। ਕਹਿ ਜੈ ਕਾਰਾ ਦਰਸ ਨਿਹਾਰੈਂ ॥੫॥
 
-**[14-16]** *Now he has had a war drum forged, and when he has it sounded in this country there is Bhim Chand, the raja of Kahlur,[^11] with a great army about him. He was away elsewhere before; his seat is at Bilaspur now, and he goes about his own country as he pleases. Word of the drum thundering will reach him. It cannot fall out otherwise, and it will go wrong: he will take the Guru for a claimant on his raj, and he will fight. We can see the trouble that will come of it, and the whole business will be spoiled.*
+Many came and took service with him;\
+they drew their daily pay and were given much money.\
+The Guru's army grew to thousands,\
+who shouted the jaikārā and had his darshan. (5)
 
-**[17-19]** *Living here will grow hard for us too, and those whose kingdom it is will drive us out. If war falls, great wealth will be wanted, and the whole weight of it will come down on our heads. So let us all take counsel now and see to it that he does not keep the war drum. The Guru is young in years, and being skilled he makes whatever takes his mind. Nothing can be said in his presence, and no one speaks a word against him to his face. Let us go to the mother first, and tell her the whole account, and our fear along with it.*
+ਬਖਸ਼ਿਸ਼ ਬਖਸ਼ਹਿਂ ਗੁਰ ਸਮੁਦਾਯਾ। ਅਪਨੋ ਜਾਨਿ ਕਰਹਿਂ ਬਹੁਦਾਯਾ।\
+ਤੀਖਨ ਸ਼ਸਤ੍ਰਨਿ ਕੋ ਗਹਿਵਾਵੈਂ। ਚਪਲ ਬਲੀ ਹਯ ਦੇਤਿ ਧਵਾਵਹਿਂ ॥੬॥
 
-**[20]** Having taken such counsel, the masaṅds went to Sri Gujri[^12] in a body. They touched their foreheads to the ground, sat down beside her, and with folded hands made their ardās.[^13]
+The Guru gave gifts to every one of them;\
+he knew them as his own and was very kind to them.\
+He put sharp weapons into their hands,\
+and gave them strong, spirited horses and had them gallop. (6)
 
-**[21-23]** "Mata Ji, hear the whole matter, and how things stand with Sri Satguru. He has gathered a force and keeps companies of them, and the warriors stay on wanting money. There is the cost of the degh[^14] for one thing, and it is heavy, for food is made ready there for men beyond counting; whoever comes, though he come three hours into the night, eats his fill from the degh and is satisfied. Then there is the warriors' half-yearly pay, and not one of them will stay without taking it. Only a man who has the rule of a country can carry an expense like that.
+ਨਹੀਂ ਦਮਾਮਾ ਦਲ ਮਹਿਂ ਚੀਨਾ। ਸ਼੍ਰੀ ਸਤਿਗੁਰੂ ਬਿਚਾਰਨਿ ਕੀਨਾ।\
+-ਅਬਿ ਦੁੰਦਭਿ ਚਹੀਅਹਿ ਬਨਿਵਾਯੋ। ਹਿਤ ਉਤਸਾਹ ਬਨਹਿ ਬਜਵਾਯੋ ॥੭॥
 
-**[24-25]** "Sikhs and saṅgats come to his house of their own accord and offer what they are able, and nothing is taken from anyone by command, out of which the army's costs might be met. Even so there is no talk of it and no anxiety," they said. "He does not stop to consider that the income is only what it is. And now he has given the word and had a war drum forged, and it is being made ready, and everyone has seen it.
+There was no war drum to be seen in the army.\
+Sri Satguru thought about this:\
+*Now we should have a dundabhi made.*\
+*Let it be beaten, to raise their courage.* (7)
 
-**[26-27]** "Great trouble will come of it, whenever he rides out and has it sounded. There is Bhim Chand, the raja of Kahlur, with many companies at his back. He rules a great country, and the lords of the hills follow him always. He will hear the sound of that great drum and he will not bear it, and he will reckon up his envy in his mind.
+ਰਹਹਿ ਸਦਨ ਗੁਰ ਸਦਾ ਭਵਿੱਖਯ। ਜਹਿਂ ਕਹਿਂ ਰਾਜ ਕਰਹਿਂ ਗਨ ਸਿੱਖਯ।\
+ਸਾਗਰ ਲੌ ਅਵਨੀ ਥਲ ਸਾਰਾ। ਬਜਹਿ ਪ੍ਰਤਾਪੀ ਗੁਰੂ ਨਗਾਰਾ- ॥੮॥
 
-**[28-29]** "A second nagārā in his own country: how, in his pride, will he let it sound? And the Guru is young in years. He will not draw back, and he holds firm in his heart. From this we can see the mischief coming, and a war breaking out with the lords of the hills.[^15] Many troubles will rise in the course of it, and even living here will be thrown into doubt.
+*It will stay in the Guru's house for all time to come,*\
+*and everywhere the Sikhs will rule in their numbers.*\
+*Over all the land, as far as the ocean,*\
+*the Guru's mighty nagārā will sound.* (8)
 
-**[30-31]** "Counsel your son now. Stop him, and let the war drum not be sounded. The great Guru, the sixth,[^16] made war, and he had to leave his dwelling at Amritsar.[^17] Troubles of many kinds followed, and you have heard of them and seen them many times over. You know the country and you know the time.[^18] Restrain Satguru, and speak gently to him.
+ਇਮ ਚਿਤਵਤਿ ਚਿਤ ਹੁਕਮ ਬਖਾਨਾ। 'ਕਰਹੁ ਘਰਾਵਨਿ ਦੀਹ ਨਿਸ਼ਾਨਾ।\
+ਨੀਕੇ ਕਾਰੀਗਰ ਕੇ ਪਾਸ। ਜੋ ਸਭਿ ਬਿਧਿ ਤੇ ਆਨਹਿ ਰਾਸ' ॥੯॥
 
-**[32]** "Let him take his other pleasures as his mind likes, but turn him away from what will scatter into trouble. Live at ease in your own city, and turn good counsel over in your heart."
+With this in his heart he gave the order:\
+"Have a great war drum made.\
+Go to a good craftsman,\
+one who can do the whole work properly." (9)
 
-**[33]** Sri Gujri heard the masaṅds out, and took anxiety into her heart. *They say well. Let the drum not be made. The trouble will only grow, and the house will come to grief.*
+ਨੰਦ ਚੰਦ ਲੇ ਆਇਸ ਗਯੋ। ਘਰਿਬੇ ਹੇਤੁ ਹਕਾਰਤਿ ਭਯੋ।\
+ਕਹਯੋ ਗੁਰੂ ਕੋ ਤਾਂਹਿ ਸੁਨਾਯੋ। ਕਰਿ ਬਿਚਾਰ ਸ਼ੁਭ ਲੋਹ ਮੰਗਾਯੋ ॥੧੦॥
 
-**[34-35]** She held her silence a while, and then spoke to the masaṅds with that anxiety still on her. "I shall restrain him. I shall call my son to me and tell him the prasaṅg[^19] of the sixth Guru. And as for all those who sit close about him, I shall make them understand this counsel too: *make no talk in the Sahibzada's[^20] company that gives him spirit.*
+Nand Chand[^3] took the order and went,\
+and sent for a man to forge it.\
+He told him what the Guru had said.\
+The smith thought it over and asked for good iron. (10)
 
-**[36-38]** "I shall call my own brother[^21] now, and have him hold them back from such talk. And the Guru's nephews,[^22] I shall make them understand: *do not set talk of war going. Go hunting, but do not go far; take his mind off it and bring him home.* By whatever means," she said, "keep him from these things. Why become troublemakers for nothing? *If he keeps warriors, let him keep them so, and let him spend as the money comes in; only let no quarrel fall out with the rajas, for the masters of these countries have heavy forces.*"
+ਜੇਤਿਕ ਘਰਤਿ ਘਰਤਿ ਰਹਿ ਜਾਇ। ਤਿਸਤੇ ਚੌਗੁਨ ਲੀਨਿ ਤੁਲਾਇ।\
+ਬੁਹ ਨਰ ਲਗੇ ਘਰਨਿ ਤਤਕਾਲਾ। ਹੁਤੇ ਸੁਜਾਨ ਬਨਾਇ ਸੁਢਾਲਾ ॥੧੧॥
 
-**[39-41]** The masaṅds heard the mother out and said, "Make the Satguru's son understand it in this way. *We are worshipped by the whole world, and we look on all men with an equal eye. Know your own servants on every side, and recognise enmity with no one. Keeping warriors, and a nagārā along with them, these are the great affairs of kings. Killing and being killed bring great suffering, and it is not fitting for you to earn such things.* Say this and the like, if he will take it. And forbid them all, so that none of them speaks of it in his hearing."
+Iron is lost as it is hammered and hammered,\
+so four times the weight was measured out.\
+Many men set to work on it at once;\
+they were skilled, and they gave it a fine shape. (11)
 
-**[42]** Having counselled the mother so, the whole body touched their foreheads to the ground and rose. Whichever of the Guru's close Sikhs met whichever of the masaṅds, the masaṅd instructed him in the purpose he held in his heart.
+ਦੋਨਹੁ ਦੌਰ ਤਯਾਰ ਕਰਿ ਲਯਾਏ। ਰੁਚਿਰ ਹੇਰਿ ਸਤਿਗੁਰ ਹਰਖਾਏ।\
+ਦਰਬ ਬਿਸਾਲ ਬਖਸ਼ ਕਰਿ ਦੀਨੋ। ਮਢਿਬੇ ਹੇਤੁ ਹੁਕਮ ਤਬਿ ਕੀਨੋ ॥੧੨॥
 
-**[43]** Gujri called her own brother and put it all to him: "Hold him back." He spoke to his sister and told her, "What the Guru undertakes, who is able to stop?
+They made the two halves[^4] and brought them;\
+the Satguru saw how handsome they were and was glad.\
+He gave the men a great deal of money,\
+and then he ordered the skin to be put on. (12)
 
-**[44-45]** "When men hear his purpose they honour it, every one of them, and they speak as he speaks. It is he who gives instruction to them all, and no one can say a contrary word in his presence. If the restraining of him can be done by you, then say it, and counsel him well. What power have the rest of us to speak of it? Whoever speaks, repents of it afterwards."
+ਸਕਲ ਮਸੰਦਨ ਜਬਿ ਸੁਧਿ ਪਾਈ। ਚਿਤਹਿਂ ਬਿਚਾਰ ਕਰਤਿ ਸਮੁਦਾਈ।\
+-ਸੈਨ ਸਕੇਲਤਿ ਦਿਨ ਪ੍ਰਤਿ ਭਾਰੀ। ਸ਼ਸਤ੍ਰ ਤੁਰੰਗਨ ਸੋਂ ਹਿਤ ਧਾਰੀ ॥੧੩॥
+
+When all the masaṅds[^5] came to know of it,\
+they all began to worry in their hearts:\
+*Every day he gathers a bigger army,*\
+*and his love is all for weapons and horses.* (13)
+
+ਅਬਹਿ ਗੁਰੂ ਦੁੰਦਭਿ ਘਰਿਵਾਯਹੁ। ਜਬਿ ਇਸ ਦੇਸ਼ ਵਿਖੈ ਬਜਵਾਯਹੁ।\
+ਭੀਮਚੰਦ ਕਹਿਲੂਰੀ ਰਾਜਾ। ਜਿਹ ਸਮੀਪ ਬਡ ਸੈਨ ਸਮਾਜਾ ॥੧੪॥
+
+*Now the Guru has had a dundabhi made.*\
+*When he has it beaten in this country,*\
+*there is Bhim Chand, the raja of Kahlur,*\
+*who has a great army with him.* (14)
+
+ਪ੍ਰਥਮ ਹੁਤੋ ਗਮਨਯੋ ਕਿਤ ਓਰ। ਅਬਿ ਬਿਲਾਸ ਪੁਰ ਕੀ ਬਸਿ ਠੌਰ।\
+ਫਿਰਹਿਂ ਦੇਸ਼ ਨਿਜ ਸਹਿਜ ਸੁਭਾਇ। ਧੌਂਸਾ ਧੁੰਕਾਰਤਿ ਸੁਧਿ ਪਾਇ ॥੧੫॥
+
+*He had gone off somewhere before this,*\
+*but now he is living at Bilaspur.*\
+*He goes about his own country as he pleases,*\
+*and he will know of it when the drum booms.* (15)
+
+ਅਸ ਨਹਿਂ ਹੋਇ ਬਿਗਰ ਕਰਿ ਪਰੈ। ਦਾਵੇਦਾਰ ਜਾਨਿ ਕਰਿ ਲਰੈ।\
+ਲਖੀਅਹਿ ਇਸ ਤੇ ਹੁਇ ਉਤਪਾਤ। ਬਿਗਰ ਜਾਇਗੀ ਸਗਰੀ ਬਾਤ ॥੧੬॥
+
+*Let it not be that he turns on us and attacks,*\
+*and makes war, thinking us rivals for his kingdom.*\
+*You can see that trouble will come of this,*\
+*and everything will be ruined.* (16)
+
+ਇਹਾਂ ਬਸਨ ਭੀ ਮੁਸ਼ਕਲ ਹੋਇ। ਜਿਨ ਕੋ ਰਾਜ, ਨਿਕਾਸਹਿਂ ਸੋਇ।\
+ਪਰੇ ਜੰਗ ਧਨ ਚਹਿਯ ਮਹਾਨਾ। ਹਮ ਸਿਰ ਪਰਹਿ ਜ਼ੋਰ ਸਭਿ ਆਨਾ ॥੧੭॥
+
+*It will be hard for us even to live here;*\
+*those who rule the land will drive us out.*\
+*If there is war, a huge amount of money will be needed,*\
+*and the whole weight of it will fall on our heads.* (17)
+
+ਯਾਂ ਤੇ ਅਬਿ ਮਸਲਤ ਕਰਿ ਸਾਰੇ। ਕਰਹੁ ਜਤਨ ਦੁੰਦਭਿ ਨਹਿਂ ਧਾਰੇਂ।\
+ਉਮਰ ਗੁਰੂ ਕੀ ਅਹੈ ਨਵੀਨ। ਮਨ ਭਾਵਤਿ ਕੋ ਰਚਹਿਂ ਪ੍ਰਬੀਨ ॥੧੮॥
+
+*So let us all take counsel now,*\
+*and find some way to stop him from keeping the drum.*\
+*The Guru is young in years;*\
+*he is clever, and he does whatever pleases him.* (18)
+
+ਤਿਨ ਕੇ ਸੰਗ ਕਹਯੋ ਨਹਿਂ ਜੈ ਹੈ। ਸਮੁਖ ਬਾਕ ਬਿੱਪ੍ਰੈ ਨ ਕਹੈ ਹੈ।\
+ਪ੍ਰਥਮ ਮਾਤ ਕੇ ਨਿਕਟ ਸਿਧਾਰਹੁ। ਤ੍ਰਾਸ ਸਮੇਤ ਬ੍ਰਿਤੰਤ ਉਚਾਰਹੁ- ॥੧੯॥
+
+*We cannot say anything to him.*\
+*No one speaks against him to his face.*\
+*Let us go to his mother first,*\
+*and tell her the matter, and make her afraid.* (19)
+
+ਅਸ ਮਸਲਤ ਕਰਿ ਸਕਲ ਮਸੰਦ। ਸ਼੍ਰੀ ਗੁਜਰੀ ਢਿਗ ਗਮਨੇ ਬ੍ਰਿੰਦ।\
+ਮਸਤਕ ਟੇਕਿ ਬੈਠਿਗੇ ਪਾਸ। ਬੋਲੇ ਹਾਥ ਜੋਰਿ ਅਰਦਾਸ ॥੨੦॥
+
+When the masaṅds had settled this among them,\
+the whole crowd of them went to Sri Gujri.\
+They bowed their foreheads and sat down near her,\
+folded their hands, and made their plea: (20)
+
+'ਮਾਤਾ ਜੀ! ਸੁਨੀਅਹਿ ਸਭਿ ਬਾਤ। ਸ਼੍ਰੀ ਸਤਿਗੁਰ ਕੋ ਜਥਾ ਬ੍ਰਿਤਾਂਤ।\
+ਸੈਨ ਸਕੇਲਨ ਕਰਿ ਗਨ ਰਾਖੀ। ਰਹੈਂ ਸੁਭਟ ਧਨ ਕੇ ਅਭਿਲਾਖੀ ॥੨੧॥
+
+"Mother Ji, listen to the whole matter,\
+how things are with Sri Satguru.\
+He has gathered an army and keeps it here,\
+and soldiers stay because they want money. (21)
+
+ਇਕ ਤੌ ਖਰਚ ਦੇਗ਼ ਕੋ ਭਾਰੀ। ਅਨਗਨ ਕੋ ਅਹਾਰ ਹੁਇ ਤਯਾਰੀ।\
+ਜਾਮ ਨਿਸਾ ਲਗਿ ਜੋ ਚਲਿ ਆਵੈ। ਸਕਲ ਦੇਗ਼ ਤੇ ਅਚਿ ਤ੍ਰਿਪਤਾਵੈਂ ॥੨੨॥
+
+"First there is the deg,[^6] and its cost is heavy;\
+food is made for more people than can be counted.\
+Whoever comes, up to the first watch of the night,\
+eats from the deg and is filled. (22)
+
+ਪੁਨ ਸੁਭਟਨਿ ਕੌ ਦੇਨਿ ਛਿਮਾਹੀ। ਬਿਨਾ ਲਿਏ ਕੋ ਰਹੈ ਨ ਪਾਹੀ।\
+ਰਾਜ ਦੇਸ਼ ਕੋ ਜਿਸ ਢਿਗ ਹੋਇ। ਇਤਨੋ ਖਰਚ ਨਿਬਾਹੈ ਸੋਇ ॥੨੩॥
+
+"Then the soldiers must be paid every six months;\
+not one of them will stay if he is not paid.\
+A man who rules a country\
+could bear so great an expense. (23)
+
+ਅਪਨੇ ਘਰ ਸਿਖ ਸੰਗਤਿ ਆਵੈ। ਜਥਾ ਸ਼ਕਤਿ ਭੇਟਨ ਅਰਪਾਵੈ।\
+ਕਿਸ ਤੇ ਹੁਕਮ ਨ ਕਰਿ ਕੈ ਲੇਨਾ। ਜਿਸ ਤੇ ਖਰਚ ਸੈਨ ਕੋ ਦੇਨਾ ॥੨੪॥
+
+"But to our house come the Sikhs and the saṅgat,\
+and they offer what they are able to give.\
+We cannot order anyone to pay,\
+and pay the cost of an army with that. (24)
+
+ਤਊ ਜ਼ਿਕਰ ਅਸ ਫਿਕਰ ਨ ਕੋਈ। ਕਰਹਿਂ ਬਿਚਾਰ ਨ, ਆਮਦ ਸੋਈ।\
+ਅਬਿ ਦੁੰਦਭਿ ਕੋ ਕਹਿ ਘਰਿਵਾਯੋ। ਤਯਾਰ ਹੋਤਿ ਹੈ ਸਭਿ ਲਖਿ ਪਾਯੋ ॥੨੫॥
+
+"Yet no one speaks of this, and no one worries.\
+He does not think that the income is only what it is.\
+Now he has ordered a dundabhi to be made;\
+it is nearly ready, and everyone has come to know. (25)
+
+ਇਸ ਤੇ ਹੁਇ ਉਤਪਾਤ ਬਿਸਾਲਾ। ਚਢੇ ਬਜਾਵਨਿ ਕਰਿ ਜਿਸ ਕਾਲਾ।\
+ਭੀਮ ਚੰਦ ਕਹਿਲੂਰੀ ਰਾਜਾ। ਜਿਸ ਕੇ ਸੰਗ ਅਨੇਕ ਸਮਾਜਾ ॥੨੬॥
+
+"Great trouble will come of this\
+the day he rides out and has it beaten.\
+There is Bhim Chand, the raja of Kahlur,\
+who has so many forces with him. (26)
+
+ਦੇਸ਼ ਬਿਸਾਲ ਰਾਜ ਕੋ ਕਰਿਹੀ। ਗਿਰਪਤਿ ਗਨ ਰਹਿਂ ਨਿਤ ਅਨੁਸਰਹੀ।\
+ਦੀਹ ਦਮਾਮੇ ਕੀ ਧੁਨਿ ਸੁਨੈ। ਜਰਹਿ ਨ ਮਨ ਮਹਿਂ ਮਤਸਰ ਗੁਨੈ ॥੨੭॥
+
+"He rules a great country,\
+and the lords of the mountains always do as he says.\
+When he hears the boom of the great drum\
+he will not bear it; envy will fill his mind. (27)
+
+ਅਪਨਿ ਦੇਸ਼ ਮਹਿਂ ਦੁਤਿਯ ਨਗਾਰਾ। ਕਿਮ ਬਾਜਨਿ ਦੇ ਕਰਿ ਹੰਕਾਰਾ।\
+ਬੈਸ ਨਵੀਨ ਗੁਰੂ ਕੀ ਅਹੈ। ਹਟੈ ਨਹੀਂ ਉਰ ਮੈਂ ਹਠ ਗਹੈਂ ॥੨੮॥
+
+"How will a man of such pride allow\
+a second nagārā to sound in his own country?\
+And the Guru is young in years;\
+he will not turn back, for he will dig in his heels. (28)
+
+ਯਾਂ ਤੇ ਜਾਨੀ ਪਰੈ ਖੁਟਾਈ। ਸੈਲਪਤਨਿ ਸੋਂ ਮਚੈ ਲਰਾਈ।\
+ਤਿਸ ਮੈਂ ਅਨਿਕ ਉਪਾਧਿ ਉਠੈ ਹੈਂ। ਬਾਸ ਕਰਨਿ ਭੀ ਸੰਸੈ ਪੈਹੈਂ ॥੨੯॥
+
+"So we can see the evil that is coming:\
+there will be war with the mountain lords.[^7]\
+Countless troubles will rise out of that,\
+and we may not even be able to live here. (29)
+
+ਅਪਨੇ ਪੁੱਤ੍ਰ ਅਬਹਿ ਸਮੁਝਾਵੋ। ਦੁੰਦਭਿ ਬਾਜਹਿ ਨਹੀਂ, ਹਟਾਵੋ।\
+ਬਡੇ ਗੁਰੂ ਖਸ਼ਟਮ ਰਨ ਕੀਨਿ। ਬਾਸ ਸੁਧਾਸਰ ਕੌ ਤਜਿ ਦੀਨ ॥੩੦॥
+
+"Make your son understand now.\
+Stop him, so that the dundabhi is not beaten.\
+The great sixth Guru fought battles,\
+and he had to give up his home at Amritsar. (30)
+
+ਸੰਕਟ ਭਏ ਅਨੇਕ ਪ੍ਰਕਾਰੀ। ਸੁਨੇ ਪਿਖੇ ਤੁਮ ਨੇ ਬਹੁ ਬਾਰੀ।\
+ਦੇਸ਼ ਕਾਲ ਕੀ ਗਯਾਤਾਵਾਨ। ਬਰਜਹੁ ਸਤਿਗੁਰ ਮ੍ਰਿਦੁਲ ਬਖਾਨਿ ॥੩੧॥
+
+"Troubles of so many kinds came upon him;\
+you have heard of them many times, and you have seen them.\
+You understand this land and these times.\
+Speak gently to the Satguru and forbid him. (31)
+
+ਅਪਰ ਬਿਲਾਸ ਕਰਹਿਂ ਮਨ ਭਾਏ। ਪਰਹਿ ਬਿਖੇਰਾ ਦੇਹੁ ਹਟਾਏ।\
+ਸੁਖ ਸੋਂ ਬਾਸਹੁ ਅਪਨੇ ਪੁਰਿ ਮੈਂ। ਨੀਕੀ ਕਰਹੁ ਬਿਚਾਰਨ ਉਰਮੈਂ' ॥੩੨॥
+
+"Let him have whatever other pleasures he likes,\
+but stop him, or there will be conflict.\
+Then you can live in peace in your own city.\
+Think well about this in your heart." (32)
+
+ਸੁਨਤਿ ਮਸੰਦਨ ਕੀ ਅਸ ਬਾਨੀ। ਸ਼੍ਰੀ ਗੁਜਰੀ ਚਿਤ ਚਿੰਤਾ ਠਾਨੀ।\
+-ਆਛੀ ਕਰਹਿਂ, ਨ ਬਨਹਿ ਦਮਾਮਾ। ਵਧਹਿ ਬਿਖੇਰਾ ਸੰਕਟ ਧਾਮਾ- ॥੩੩॥
+
+When Sri Gujri heard the masaṅds speak like this,\
+her heart was filled with worry.\
+*They are right. There should be no drum.*\
+*Conflict will grow, and it is the home of all suffering.* (33)
+
+ਮੋਨ ਠਾਨਿ ਕਰਿ ਕੇਤਿਕ ਸਮੈਂ। ਭਨਯੋਂ ਮਸੰਦਨ ਸੋਂ ਮਨ ਗਮੈਂ।\
+'ਬਰਜੌਂ ਮੈਂ ਸੁਤ ਨਿਕਟ ਹਕਾਰੌਂ। ਖਸ਼ਟਮ ਗੁਰੂ ਪ੍ਰਸੰਗ ਉਚਾਰੋਂ ॥੩੪॥
+
+For some time she sat in silence.\
+Then, with sorrow in her mind, she said to the masaṅds,\
+"I will call my son to me and forbid him.\
+I will tell him the story of the sixth Guru. (34)
+
+ਜਿਤਿਕ ਸਮੀਪੀ ਬੈਠਿਨਿ ਹਾਰੇ। ਸਮਝ ਦੇਹੁੰ ਸਮੁਝਾਇ ਬਿਚਾਰੇ।\
+-ਗਨ ਉਤਸਾਹ ਦੇਨਿ ਕੀ ਗਾਥਾ। ਕਰੋ ਨ ਸਾਹਿਬਜ਼ਾਦੇ ਸਾਥਾ- ॥੩੫॥
+
+"And those who sit close to him,\
+I will think it through and make them understand:\
+'Do not tell stories that fire his courage\
+when you are with the Sahibzada.'[^8] (35)
+
+ਨਿਜ ਭ੍ਰਾਤਾ ਕੋ ਅਬਹਿ ਹਕਾਰੌਂ। ਇਨ ਬਾਤਨਿ ਤੇ ਕਹਿ ਹਟਕਾਰੌਂ।\
+ਗੁਰਨਿ ਭਾਣਜੇ ਤਿਨ ਸਮਝਾਵਹੁਂ। -ਨਹੀਂ ਜੰਗ ਕੇ ਜ਼ਿਕਰ ਚਲਾਵਹੁ ॥੩੬॥
+
+"I will call my brother now\
+and tell him to turn him from these things.\
+I will make the sons of the Guru's sister[^9] understand:\
+'Do not bring up any talk of war. (36)
+
+ਜਾਹੁ ਸ਼ਿਕਾਰ, ਨ ਦੂਰ ਸਿਧਾਵਹੁ। ਚਿਤ ਪਰਚਾਇ ਸਦਨ ਕੋ ਲਯਾਵਹੁ।\
+ਜਯੋਂ ਕਯੋਂ ਕਰਿ ਬਰਜਹੁ ਇਹ ਬਾਤੀ। ਨਾਹਕ ਬਨਹੁੰ ਕਹਾਂ ਉਤਪਾਤੀ ॥੩੭॥
+
+"'Go hunting with him, but do not go far.\
+Keep his mind amused, and bring him home.\
+Hold him back from these things, one way or another.\
+Why should you stir up trouble for nothing? (37)
+
+ਸੁਭਟ ਰਖੇ ਤੌ ਰਾਖਹੁ ਤੈਸੇ। ਖਰਚਨਿ ਕਰਹਿਂ ਆਇ ਧਨ ਜੈਸੇ।\
+ਨਹਿਂ ਰਾਜਨ ਸੋਂ ਪਰੈ ਬਿਗਾਰਾ। ਮਾਲਿਕ ਦੇਸ਼ਨਿ ਕੇ ਦਲ ਭਾਰਾ-' ॥੩੮॥
+
+"'If he has soldiers, let him keep them,\
+and spend as the money comes in.\
+Let there be no falling out with the rajas,\
+for they are masters of countries, and their armies are huge.'" (38)
+
+ਸੁਨਤਿ ਮਾਤ ਤੇ ਭਨਹਿਂ ਮਸੰਦ। 'ਇਮ ਸਮੁਝਾਵਹੁ ਸਤਿਗੁਰ ਨੰਦ।\
+-ਹਮ ਹੈਂ ਪੂਜ ਸਕਲ ਜਗ ਕੇਰੇ। ਸਮਤਾ ਦ੍ਰਿਸ਼ਟਿ ਸਭਿਨਿ ਪਰ ਹੇਰੇ ॥੩੯॥
+
+The masaṅds heard the mother and said,\
+"Make your son, the Satguru, understand this:\
+'We are worshipped by the whole world.\
+We look on everyone with an equal eye. (39)
+
+ਚਹੁਂਦਿਸ਼ਿ ਅਪਨੇ ਸੇਵਕ ਜਾਨੋ। ਨਹਿਂ ਬਿਰੋਧ ਕਿਹ ਸੋਂ ਪਹਿਚਾਨੋਂ।\
+ਸੁਭਟ ਰਾਖਿਬੇ ਸਹਿਤ ਨਗਾਰੇ। ਇਹ ਰਾਜਨਿ ਕੇ ਕਾਜ ਉਦਾਰੇ ॥੪੦॥
+
+"'Know that on all four sides the people are our servants,\
+and that we have no enmity with anyone.\
+To keep soldiers, and war drums with them,\
+is the great business of rajas. (40)
+
+ਮਾਰਨ ਮਰਨ ਕਸ਼ਟ ਬਡ ਪਾਵਨਿ। ਤੁਮਕੋ ਉਚਿਤ ਨ ਏਵ ਕਮਾਵਨਿ-।\
+ਇੱਤਯਾਦਿਕ ਭਾਖਹੁ ਜੇ ਮਾਨਹਿਂ। ਸਭਿਨਿ ਬਰਜ ਹ੍ਵੈ ਕ੍ਵੈ ਨ ਬਖਾਨਹਿ' ॥੪੧॥
+
+"'There is killing in it, and dying, and terrible pain.\
+It is not right for you to do such things.'\
+Say this to him, and more, and he may listen.\
+And forbid everyone, so that no one speaks to him of war." (41)
+
+ਅਸ ਮਸਲਤ ਕਰਿ ਮਾਤ ਸਿਖਾਈ। ਮਸਤਕ ਟੇਕਿ ਉਠੇ ਸਮੁਦਾਈ।\
+ਜੋ ਜਿਸ ਮਿਲਹਿ ਸਮੀਪੀ ਗੁਰ ਕੋ। ਕਰਹਿ ਸਿਖਾਵਨਿ ਆਸ਼ੈ ਉਰ ਕੋ ॥੪੨॥
+
+So they conspired together, and they taught the mother what to say;\
+then they all bowed their foreheads and got up.\
+Whenever one of them met a man who was close to the Guru,\
+he taught him what they wanted in their hearts. (42)
+
+ਨਿਜ ਭ੍ਰਾਤਾ ਗੁਜਰੀ ਬੁਲਵਾਯੋ। 'ਕਰਹੁ ਹਟਾਵਨ' ਸਭਿ ਸਮੁਝਾਯੋ।\
+ਸੁਸਾ ਸੰਗ ਤਿਨ ਭਾਖਿ ਸੁਨਾਈ। 'ਠਟਹਿਂ ਗੁਰੂ, ਕੋ ਸਕਹਿ ਹਟਾਈ ॥੪੩॥
+
+Gujri sent for her own brother.\
+"Make him give this up," she said, and explained it all to him.\
+He gave his sister this answer:\
+"What the Guru decides, who can turn aside? (43)
+
+ਆਸ਼ੈ ਸੁਨਹਿਂ ਤਿਨਹੁਂ ਕੇ ਜਬੈ। ਸਨਮਾਨਤਿ, ਬੋਲਤਿ ਤਿਮ ਸਬੈ।\
+ਸਭਿ ਕੋ ਸੀਖ ਦੇਤਿ ਹੈਂ ਸੋਈ। ਕਹਿ ਨ ਸਕੈ ਢਿਗ ਬਿੱਪ੍ਰੈ ਕੋਈ ॥੪੪॥
+
+"When people hear what he intends,\
+they all honour it, and they speak as he does.\
+It is he who gives counsel to everyone;\
+no one near him can say a word against it. (44)
+
+ਜੇ ਕਰਿ ਤੁਮਤੇ ਬਰਜਯੋ ਜਾਇ। ਤੌ ਕਹੀਅਹਿ ਨੀਕੇ ਸਮੁਝਾਇ।\
+ਅਪਰ ਬਿਖੈ ਕਯਾ ਸ਼ਕਤਿ ਸੁਨਾਵਨਿ। ਜੇ ਕੋ ਕਹੈ ਬਹੁਰ ਪਛੁਤਾਵਨਿ' ॥੪੫॥
+
+"If you are able to forbid him,\
+then speak to him, and explain it well.\
+What power has anyone else to tell him?\
+If anyone speaks, he is sorry for it afterwards." (45)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਦੁੰਦਭਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਚਤੁਰ ਬਿੰਸਤੀ ਅੰਸੂ ॥੨੪॥
 
-*Thus in the Sri Gur Pratap Suraj Granth, in the first Rut, the twenty-fourth ansu, named the telling of the prasaṅg of the "Dundabhi".*
+*Thus ends the twenty-fourth ansu of the first Rut of the Sri Gur Pratap Suraj Granth, named "The Dundabhi".*
 
 ---
 ### Discussion
@@ -89,25 +399,12 @@
 ---
 ### Notes
 
-[^1]: The raja who gave the elephant is Ratan Rai, whose visit to Anandpur and whose gifts fill the three ansu before this one; he took his leave at the end of the last one. The verse itself calls him only the king.
-[^2]: Mukand is a name of the divine, used here of the Guru himself.
-[^3]: The row in which everyone sits down to eat together, without distinction of rank or birth.
-[^4]: The birth-group a man belongs to. The point of the line is that men of all of them became soldiers side by side.
-[^5]: The relish of heroism: the martial mood a poet raises, and the spirit that rises in a fighting man. The word comes back at Rut 1.26, where the drum doubles it in the warriors.
-[^6]: The great kettledrum of a ruling house, carried on horse or elephant and beaten to announce that its lord is on the march. The poet calls it by five names in this ansu, dundabhi, damama, dhaunsa, nishana and nagara, all of them the one drum; this file keeps nagārā where he writes it and renders the others as war drum or great drum. The Guru gives it the name Ranjit Nagara, the drum that conquers in battle, two ansu further on; the title of this chapter uses that name before he has bestowed it.
-[^7]: Nand Chand, the Guru's minister, who carries his orders here and appears again at Rut 3.31.
-[^8]: Bhai Vir Singh's reading is that iron burns away and is reduced when it is heated and worked, so four times the finished weight had to be bought in.
-[^9]: Two circular iron pieces are joined to form something like a great cauldron, and hide is then stretched over the top of it.
-[^10]: The agents the Guru appointed to lead the local saṅgats, gather their offerings and bring them in. Their conduct is the subject of much of Rut 3.
-[^11]: Bhim Chand of Kahlur, the hill state whose seat was Bilaspur, and the nearest of the hill rulers to Anandpur.
-[^12]: Mata Gujri, the Guru's mother. The masaṅds go to her because they cannot say any of this to him.
-[^13]: The petition made standing or seated with folded hands.
-[^14]: The great cooking pot, and so the food cooked in it and given out to everyone who comes.
-[^15]: Bhai Vir Singh gives a second reading of this line: not that the mischief is seen coming, but that, the hillmen's bad faith being known already, war with them follows from this in any case. The narrative takes the first.
-[^16]: Guru Hargobind Sahib Ji, who kept arms and an army and fought battles, and who afterwards left Amritsar for the hills. The masaṅds are holding him up as the warning.
-[^17]: The poet writes Sudhasar, an older name for Amritsar.
-[^18]: Bhai Vir Singh reads this as two things she already knows: the country is the hills, and the hillmen are false; the time is one in which the rule is the Turks'.
-[^19]: The episode, and the telling of it.
-[^20]: Mata Gujri's own word here for her son, that is for Guru Gobind Singh himself.
-[^21]: Kirpal Chand, Mata Gujri's brother and so the Guru's maternal uncle.
-[^22]: Bhai Vir Singh reads these as Sango Shah and the other warriors of that kin. The verse itself names no one.
+[^1]: The raja: Raja Ratan Rai of Assam.
+[^2]: The poet plays on the name: anand (ਅਨੰਦ) means joy.
+[^3]: Nand Chand: the Guru's dīwān, the officer in charge of his affairs.
+[^4]: The two halves: Bhai Vir Singh explains that two round parts of iron are joined to make a bowl like a great cooking pan, and skin is stretched over the top.
+[^5]: Masaṅds: men the Gurus appointed to teach the saṅgats and bring in their offerings.
+[^6]: Deg: the great cooking pot, and so the Guru's free kitchen, open to all.
+[^7]: Bhai Vir Singh gives a second reading: since we know how treacherous the mountain lords are, there will be war with them.
+[^8]: Sahibzada: the master's son; here, the young Guru.
+[^9]: The sons of the Guru's sister: Sango Shah and his brothers, sons of Bibi Viro, the daughter of Guru Hargobind Ji. They were great fighters.
