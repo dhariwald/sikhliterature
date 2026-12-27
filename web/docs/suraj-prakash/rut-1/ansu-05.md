@@ -195,7 +195,7 @@ Lay a beautiful great carpet there. (21)
 ਸੂਰਜਮੁਖੀ ਹਾਥ ਗਹਿ ਥਿਰੋ। ਕੰਚਨ ਦੰਡ ਚਵਰ ਕਰ ਧਰੋ।\
 ਸੁੰਦਰ ਗਾਦੀ ਰਚੀਅਹਿ ਗੁਰ ਕੀ। ਜਥਾ ਰੀਤਿ ਬਰਤੈ ਬਰ ਧੁਰ ਕੀ ॥੨੨॥
 
-"Stand and hold the sūrajmukhī[^17] in your hands,\
+"Stand and hold the sun-standards[^17] in your hands,\
 and hold the chaur[^18] with the golden handle.\
 Make ready the Guru's beautiful gaddi,\
 in the fine way it has been done from the very first. (22)
@@ -227,7 +227,7 @@ and a long string of pearls looked lovely on him. (25)
 ਹੀਰਨਿ ਜਰੇ ਹੇਮ ਕੀ ਮੁਸ਼ਟ। ਪਹਿਰਯੋ ਖੜਗ ਲੋਹ ਬਹੁ ਸੁਸ਼ਟ।\
 ਮੁਕਤਾ ਗੁੱਛੇ ਸੰਗ ਨਿਖੰਗ। ਭਰ ਕਰਿ ਤੀਖਨ ਬ੍ਰਿੰਦ ਖਤੰਗ ॥੨੬॥
 
-He put on a khaṛag, a sword of the finest steel,\
+He put on a sword of the finest steel,\
 with a golden hilt set with diamonds.\
 His quiver was hung with clusters of pearls\
 and filled with many sharp arrows. (26)
@@ -237,8 +237,8 @@ and filled with many sharp arrows. (26)
 
 He hung it from his neck and tied his waist,\
 he who was only in the tenth year of his life.\
-A khanjar, a jamdhar and a bichhūā:[^20]\
-he set them skilfully in his waistband. (27)
+He took daggers, a khanjar, a jamdhar and a bichhūā,[^20]\
+and set them skilfully in his waistband. (27)
 
 ਪਾਨ ਕਮਾਨ ਲਹੌਰੀ ਧਰਿ ਕੈ। ਹੇਰਤਿ ਸਰ ਕਰ ਫੇਰਨਿ ਕਰਿ ਕੈ।\
 ਅਨਿਕ ਬਿਭੂਖਨਿ ਚਾਮੀਕਰ ਕੇ। ਜਥਾ ਜੋਗ ਸਭਿ ਪਹਿਰਨ ਕਰਿ ਕੈ ॥੨੮॥
@@ -339,7 +339,7 @@ and the joy, which is their nectar, grew within them. (39)
 ਗਨ ਦੁੰਦਭਿ ਬਾਜੇ ਸ਼ਦਿਯਾਨੇ। 'ਜੈ ਜੈ ਗੁਰ ਕੀ' ਬਾਕ ਬਖਾਨੇ।\
 ਅਤਿਸ਼ੈ ਮੰਗਲ ਜਾਨਿ ਸੁਜਾਨੇ। ਨਾਨਾ ਅਪਨਿ ਅਕੋਰਨਿ ਆਨੇ ॥੪੦॥
 
-Many dundabhi war drums beat out the music of celebration,\
+Many war drums beat out their rejoicing,\
 and they called aloud, "Jai! Jai to the Guru!"\
 The wise knew it for the greatest of blessings,\
 and they brought their many gifts. (40)
@@ -382,10 +382,10 @@ they came then and arrived at the Damdama. (41)
 [^14]: Ḍoms and Bhaṭṭs: families of singers and of praise-poets, who live by the gifts they are given.
 [^15]: Suraj Mal: a son of Guru Hargobind Ji, so these two are cousins in the Guru's own family.
 [^16]: The poet uses the name the Guru took later. At this time he was called Gobind Rai.
-[^17]: Sūrajmukhī: a great round standard shaped like the sun, carried beside a king.
+[^17]: Sun-standard: sūrajmukhī (ਸੂਰਜਮੁਖੀ), a great round standard shaped like the sun, carried beside a king.
 [^18]: Chaur: the whisk of white hair waved over the Guru.
 [^19]: Mevṛā: a messenger of the Guru's court.
-[^20]: Three daggers. The khanjar is a curved dagger; the jamdhar is a broad dagger for thrusting; the bichhūā is a small one, bent like the sting of a scorpion.
+[^20]: The khanjar is a curved dagger; the jamdhar is a broad dagger for thrusting; the bichhūā is a small one, bent like the sting of a scorpion.
 [^21]: Both his mothers: his mother, Mata Gujri Ji, and his grandmother, Mata Nanaki Ji.
 [^22]: Kabitt: a long four-line verse, often used for praise.
 [^23]: Chakor: a partridge that is said to love the moon and gaze at it all night.

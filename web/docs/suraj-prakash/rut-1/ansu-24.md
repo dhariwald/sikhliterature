@@ -53,7 +53,7 @@ gladly began to live near him. (3)
 ਸਭਿ ਜਾਤਿਨਿ ਕੇ ਬਨਹਿਂ ਸਿਪਾਹੀ। ਵਧਹਿ ਬੀਰ ਰਸ ਬਹੁ ਉਰ ਮਾਂਹੀ ॥੪॥
 
 They took up weapons and practised with them;\
-they shot arrows and guns, and they fought with swords.\
+they shot arrows and muskets, and they fought with swords.\
 Men of every caste became soldiers,\
 and the spirit of heroes grew strong in their hearts. (4)
 
@@ -78,7 +78,7 @@ and gave them strong, spirited horses and had them gallop. (6)
 
 There was no war drum to be seen in the army.\
 Sri Satguru thought about this:\
-*Now we should have a dundabhi made.*\
+*Now we should have a war drum made.*\
 *Let it be beaten, to raise their courage.* (7)
 
 ਰਹਹਿ ਸਦਨ ਗੁਰ ਸਦਾ ਭਵਿੱਖਯ। ਜਹਿਂ ਕਹਿਂ ਰਾਜ ਕਰਹਿਂ ਗਨ ਸਿੱਖਯ।\
@@ -132,7 +132,7 @@ they all began to worry in their hearts:\
 ਅਬਹਿ ਗੁਰੂ ਦੁੰਦਭਿ ਘਰਿਵਾਯਹੁ। ਜਬਿ ਇਸ ਦੇਸ਼ ਵਿਖੈ ਬਜਵਾਯਹੁ।\
 ਭੀਮਚੰਦ ਕਹਿਲੂਰੀ ਰਾਜਾ। ਜਿਹ ਸਮੀਪ ਬਡ ਸੈਨ ਸਮਾਜਾ ॥੧੪॥
 
-*Now the Guru has had a dundabhi made.*\
+*Now the Guru has had a war drum made.*\
 *When he has it beaten in this country,*\
 *there is Bhim Chand, the raja of Kahlur,*\
 *who has a great army with him.* (14)
@@ -222,7 +222,7 @@ and pay the cost of an army with that. (24)
 
 "Yet no one speaks of this, and no one worries.\
 He does not think that the income is only what it is.\
-Now he has ordered a dundabhi to be made;\
+Now he has ordered a war drum to be made;\
 it is nearly ready, and everyone has come to know. (25)
 
 ਇਸ ਤੇ ਹੁਇ ਉਤਪਾਤ ਬਿਸਾਲਾ। ਚਢੇ ਬਜਾਵਨਿ ਕਰਿ ਜਿਸ ਕਾਲਾ।\
@@ -261,7 +261,7 @@ and we may not even be able to live here. (29)
 ਬਡੇ ਗੁਰੂ ਖਸ਼ਟਮ ਰਨ ਕੀਨਿ। ਬਾਸ ਸੁਧਾਸਰ ਕੌ ਤਜਿ ਦੀਨ ॥੩੦॥
 
 "Make your son understand now.\
-Stop him, so that the dundabhi is not beaten.\
+Stop him, so that the war drum is not beaten.\
 The great sixth Guru fought battles,\
 and he had to give up his home at Amritsar. (30)
 
@@ -388,7 +388,7 @@ If anyone speaks, he is sorry for it afterwards." (45)
 ---
 ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਦੁੰਦਭਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਚਤੁਰ ਬਿੰਸਤੀ ਅੰਸੂ ॥੨੪॥
 
-*Thus ends the twenty-fourth ansu of the first Rut of the Sri Gur Pratap Suraj Granth, named "The Dundabhi".*
+*Thus ends the twenty-fourth ansu of the first Rut of the Sri Gur Pratap Suraj Granth, named "The War Drum".*
 
 ---
 ### Discussion

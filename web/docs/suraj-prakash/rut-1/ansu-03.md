@@ -93,7 +93,7 @@ At once they laid the head in the bimān and lifted it, and the whole crowd bowe
 ਪੁੰਜ ਸੁਗੰਧਿਨਿ ਸੀਂਚਤਿ ਹੈਂ ਮਹਿਕਾਰ ਉਠਯੋ ਇਮ ਅੱਗ੍ਰਯ ਚਾਲੇ।\
 ਗਾਵਤਿ ਰਾਗਨਿ ਸ਼੍ਰੀ ਗੁਰ ਬਾਕਨਿ ਬ੍ਰਿੰਦ ਮ੍ਰਿਦੰਗ ਰਬਾਬਨਿ ਨਾਲੇ ॥੮॥
 
-Chaurs[^5] swayed on all four sides, and many costly dushāle shawls were spread over it.\
+Chaurs[^5] swayed on all four sides, and many costly shawls were spread over it.\
 Some sprinkled wonderful rosewater;[^6] great garlands were woven and laid upon it.\
 They showered it with many perfumes, and as the fragrance rose they moved forward,\
 singing the words of Sri Guru in their rāgas, to the sound of many mridangs and rabābs.[^7] (8)
@@ -213,7 +213,7 @@ They came to the sitting place and settled there, and spoke at length of the glo
 ਨਾਂਹਿ ਤ ਬੇਦ ਪੁਰਾਨ ਜਿ ਤੀਰਥ ਦੇਵਨ ਦੇਹੁਰੇ ਰੀਤਿ ਮਿਟਾਵੈ।\
 ਸ਼੍ਰੀ ਗੁਰਦੇਵ ਬਿਨਾ ਹੁਇ ਕੌਨ, ਜੁ ਪ੍ਰਾਨ ਕੋ ਦੇ ਜਗ ਧਰਮ ਟਿਕਾਵੈ ॥੨੦॥
 
-"The lord of Delhi has done a terrible crime. May the fool suffer the pains of dojak.[^15]\
+"The lord of Delhi has done a terrible crime. May the fool suffer the pains of hell.\
 The Guru gave his head and saved what the Hindus stand on, the way of life that has come down from old.\
 If he had not, the Vedas, the Puranas, the tiraths and the temples of the gods would have been wiped out, with all their ways.\
 Who is there but Sri Gurdev who would give his own life to keep dharam standing in the world? (20)
@@ -223,7 +223,7 @@ Who is there but Sri Gurdev who would give his own life to keep dharam standing 
 'ਕਯੋਂ ਕਰਿ ਤੋਹਿ ਕੋ ਪ੍ਰਾਪਤਿ ਭਾ ਕਿਨ ਹੂੰ ਨ ਪਿਖਯੋ, ਨ ਕਹੂੰ ਅਟਕਾਏ?\
 ਰਾਖੇ ਖਰੇ ਗਨ ਹੋਇ ਸੁਚੇਤ, ਅਚੇਤ ਭਏ ਕਿਮ? ਦੇਹੁ ਬਤਾਏ' ॥੨੧॥
 
-"Blessed forever is Guru Tegh Bahadur! He held to courage and showed it to the world."[^16]\
+"Blessed forever is Guru Tegh Bahadur! He held to courage and showed it to the world."[^15]\
 The Guru seated close beside him the Sikh who had brought the head from the city, and asked him,\
 "How did you come to have it? Did no one see you, or stop you anywhere?\
 Many guards had been set there, wide awake. How did they come to miss you? Tell me." (21)
@@ -243,7 +243,7 @@ An uproar broke out among them all. I heard it and went quickly, and no one seiz
 ਸੋ ਪਸ਼ਚਾਤ ਲਗੇ ਸਭਿ ਖੋਜਨਿ, ਹੋਤਿ ਅਚੰਭ, ਨਹੀਂ ਜਬਿ ਪਾਯੋ।\
 -ਲੇ ਗਮਨਯੋਂ ਅਨੁਮਾਨ ਕਰਯੋ ਤਿਨ, ਤੌ ਅਸਵਾਰਨਿ ਬ੍ਰਿੰਦ ਚਢਾਯੋ ॥੨੩॥
 
-"There were many men standing at the gate, but I took courage and ran past them fast.[^17]\
+"There were many men standing at the gate, but I took courage and ran past them fast.[^16]\
 No one stopped me or challenged me; I left the city and went on my way.\
 Afterwards they all began to search, and they were amazed when they could not find it.\
 They guessed that someone had carried it off, and they sent out many horsemen. (23)
@@ -292,7 +292,7 @@ Without a doubt, with one mind, I walked on, just as I had been commanded. (28)
 ਭਏ ਸਹਾਇਕ ਆਪ ਹੀ, ਇਕ ਜਮ ਮੋ ਕਹੁ ਦੀਨਿ ॥੨੯॥
 
 "As the Guru had told me, so I did, and I did not doubt.\
-He himself was my helper; this one honour he gave to me.[^18] (29)
+He himself was my helper; this one honour he gave to me.[^17] (29)
 
 ਪਹੁਂਚਾਯੋ ਤਹਿਂ ਤੇ ਨਿਕਸਿ, ਰਾਖੇ ਖਰੇ ਅਨੇਕ।\
 ਤਿਲਕ ਜਨੇਊ ਹਿੰਦੁ ਕੀ, ਰਾਖੀ ਸਤਿਗੁਰ ਟੇਕ ॥੩੦॥
@@ -334,7 +334,6 @@ Whoever comes from there, ask him closely, and he will tell you." (31)
 [^12]: Tilāñjul: sesame and water offered from cupped hands to the one who has died.
 [^13]: Bhog: the close of a reading of Gurbani.
 [^14]: Tihāval: karah parshad, made of equal parts of flour, sugar and ghee.
-[^15]: Dojak (ਦੋਜ਼ਕ): hell, in the Muslim tradition.
-[^16]: The poet plays on his name: bahādur (ਬਹਾਦਰ) means brave.
-[^17]: Bhai Vir Singh, citing the Twarikh Khalsa, gives his name as Jaita. After taking Amrit he was Bhai Jiwan Singh, and the Guru called him "Ranghreta, the Guru's own son" (ਰੰਘਰੇਟੇ ਗੁਰੂ ਕੇ ਬੇਟੇ).
-[^18]: This one honour: the printed word is jam (ਜਮ), which gives no clear sense here. It is read as jas (ਜਸ), honour or glory. The reading is not certain.
+[^15]: The poet plays on his name: bahādur (ਬਹਾਦਰ) means brave.
+[^16]: Bhai Vir Singh, citing the Twarikh Khalsa, gives his name as Jaita. After taking Amrit he was Bhai Jiwan Singh, and the Guru called him "Ranghreta, the Guru's own son" (ਰੰਘਰੇਟੇ ਗੁਰੂ ਕੇ ਬੇਟੇ).
+[^17]: This one honour: the printed word is jam (ਜਮ), which gives no clear sense here. It is read as jas (ਜਸ), honour or glory. The reading is not certain.
