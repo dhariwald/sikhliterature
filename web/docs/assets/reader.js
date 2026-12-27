@@ -106,6 +106,25 @@
     return GM_FONTS[0];
   }
 
+  /* Page, ink and accent colours chosen together. Every ink has a contrast of at
+     least 10 with its page, every accent at least 4.5. */
+  var THEMES = [
+    { id: 'janamsakhi', name: 'Janamsakhi', bg: '#f7efdc', ink: '#2c2118', accent: '#a12a1c' },
+    { id: 'basanti',    name: 'Basanti',    bg: '#fff5d6', ink: '#33270f', accent: '#a65f00' },
+    { id: 'neem',       name: 'Neem',       bg: '#e8f0e4', ink: '#1f2e22', accent: '#2c6e49' },
+    { id: 'rose',       name: 'Rose',       bg: '#f8e9e6', ink: '#36201f', accent: '#a63a50' },
+    { id: 'sky',        name: 'Sky',        bg: '#e6eef7', ink: '#1b2838', accent: '#2a5fa8' },
+    { id: 'neela',      name: 'Neela',      bg: '#12203b', ink: '#e6e3d8', accent: '#f0a830' },
+    { id: 'charcoal',   name: 'Charcoal',   bg: '#26282b', ink: '#dedcd6', accent: '#e8927c' },
+    { id: 'lamplight',  name: 'Lamplight',  bg: '#241810', ink: '#eadcc6', accent: '#e0a050' },
+    { id: 'forest',     name: 'Forest',     bg: '#12241c', ink: '#dfe6da', accent: '#8fc79a' }
+  ];
+
+  function themeById(id) {
+    for (var i = 0; i < THEMES.length; i++) if (THEMES[i].id === id) return THEMES[i];
+    return null;
+  }
+
   /* -------------------------------------------------------------- settings */
 
   var DEFAULTS = {
@@ -120,7 +139,7 @@
     marks: true,     // long vowels and dots on romanised words (sākhī / sakhi)
     join: 6,         // split view: a chhand averaging this many words a line or
                      // fewer has its lines set two by two (0 = never)
-    accent: '',      // '' = the site's orange, otherwise #rrggbb
+    accent: '',      // '' = the theme's own, otherwise #rrggbb
     pspace: 100,     // space between paragraphs and verses, per cent
     gap: 100,        // space between a verse's Gurmukhi and its English, per cent
     speed: 30,       // auto-scroll, pixels a second
@@ -151,7 +170,7 @@
     align: 'left',
     tint: true,      // light tint behind quotations and question blocks
     center: false,   // centre Gurbani quotations
-    theme: 'auto',   // auto | day | sepia | night | custom
+    theme: 'auto',   // auto | day | sepia | night | custom, or one of THEMES
     bg: '#faf6ec',   // the page colour when theme is custom
     nav: true,
     toc: true,
@@ -186,17 +205,27 @@
     return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2] < 0.18;
   }
 
-  function scheme() { return S.theme === 'night' || (S.theme === 'custom' && isDark(S.bg)) ? 'slate' : 'default'; }
+  function scheme() {
+    var t = themeById(S.theme), page = t ? t.bg : S.theme === 'custom' ? S.bg : null;
+    return S.theme === 'night' || (page && isDark(page)) ? 'slate' : 'default';
+  }
 
   function applyTheme() {
-    var b = document.body;
+    var b = document.body, t = themeById(S.theme), accent = S.accent || (t && t.accent);
+    ['--md-accent-fg-color', '--md-typeset-a-color'].forEach(function (v) {
+      if (accent) b.style.setProperty(v, accent);
+      else b.style.removeProperty(v);
+    });
+    b.classList.toggle('rdr-accented', !!accent);
+    if (t) b.style.setProperty('--reader-ink', t.ink);
+    else b.style.removeProperty('--reader-ink');
     if (S.theme === 'auto') { b.removeAttribute('data-reader-tint'); return; }
     if (S.theme === 'sepia') {
       b.setAttribute('data-md-color-scheme', 'default');
       b.setAttribute('data-reader-tint', 'sepia');
     } else {
-      if (S.theme === 'custom') {
-        b.style.setProperty('--reader-bg', S.bg);
+      if (t || S.theme === 'custom') {
+        b.style.setProperty('--reader-bg', t ? t.bg : S.bg);
         b.setAttribute('data-reader-tint', 'custom');
       } else b.removeAttribute('data-reader-tint');
       b.setAttribute('data-md-color-scheme', scheme());
@@ -208,6 +237,7 @@
     loadFont(f);
     loadFont(g);
     root.style.setProperty('--reader-stack', stack(f, g));
+    root.style.setProperty('--md-text-font', stack(f, g));   /* menus, sidebars, search */
     root.style.setProperty('--reader-gm', (g.ascii ? '' : '"' + g.family + '", ') + '"Noto Serif Gurmukhi", serif');
     root.style.setProperty('--reader-gm-scale', (S.gmscale / 100).toFixed(2));
     root.style.setProperty('--reader-para', (S.pspace / 100).toFixed(2));
@@ -240,10 +270,6 @@
     document.body.classList.toggle('rdr-no-foot', !S.track);
     root.style.setProperty('--rdr-foot', (S.footsize / 100).toFixed(2));
     document.body.classList.toggle('rdr-foot-big', S.footsize > 110);
-    ['--md-accent-fg-color', '--md-typeset-a-color'].forEach(function (v) {
-      if (S.accent) document.body.style.setProperty(v, S.accent);
-      else document.body.style.removeProperty(v);
-    });
     applyTheme();
     document.body.classList.toggle('rdr-no-place', !S.place);
     if (marked) { applyAkhar(g); applyMarks(); applyJoin(); applyWrap(); textChanged(); }
@@ -1704,23 +1730,53 @@
       box.repaint();
       return box;
     }
+    var OWN = 'linear-gradient(135deg, #ff6e42 50%, #a12a1c 50%)';   /* readings, main page */
     function accentPicker() {
-      return circles([['', 'Orange', '#ff6e42'], ['#d99000', 'Basanti'], ['#2f6fde', 'Blue'], ['#3f51b5', 'Indigo'],
-        ['#1f8a5b', 'Green'], ['#b3261e', 'Red'], ['#8a5a2b', 'Brown'], ['#7a7a7a', 'Grey']],
+      return circles([['', 'The theme\u2019s own', OWN], ['#ff6e42', 'Orange'], ['#d99000', 'Basanti'], ['#2f6fde', 'Blue'], ['#3f51b5', 'Indigo'],
+        ['#1f8a5b', 'Green'], ['#a12a1c', 'Madder'], ['#8a5a2b', 'Brown']],
         function () { return S.accent; }, function (c) { S.accent = c; apply(); save(); },
         function () { return '#ff6e42'; });
     }
-    /* Page colours, light to dark. The text turns light on a dark one. */
+    /* The plain themes, then the pairings, then any page colour at all: the text
+       turns light on a dark one. */
+    function setTheme(v) {
+      S.theme = v;
+      if (themeById(v)) S.accent = '';       /* a pairing brings its own */
+      apply(); save();
+      [themeSeg, themeBox, accentBox].forEach(function (n) { n.repaint(); });
+      ownBg.value = S.bg;
+    }
     var themeSeg = seg('theme', [
       ['auto', 'Auto'], ['day', 'Day'], ['sepia', 'Sepia'], ['night', 'Night']
-    ], function () { return S.theme; }, function (v) { S.theme = v; apply(); save(); bgBox.repaint(); });
-    var bgBox = circles([['#faf6ec', 'Cream'], ['#ecdcb9', 'Old paper'], ['#e4efe2', 'Pale green'], ['#e3ecf6', 'Pale blue'],
-      ['#f6e4e1', 'Rose'], ['#2b2b2b', 'Charcoal'], ['#14213a', 'Navy'], ['#2a1c12', 'Dark brown']],
-      function () { return S.theme === 'custom' ? S.bg : null; },
-      function (c) { S.theme = 'custom'; S.bg = c; apply(); save(); themeSeg.repaint(); },
-      function () { return S.bg; });
-    var bgRow = row('Background', '', themeSeg);
-    bgRow.appendChild(bgBox);
+    ], function () { return S.theme; }, setTheme);
+    var themeBox = el('<div class="rdr-themes"></div>');
+    THEMES.forEach(function (t) {
+      var b = el('<button type="button">' + t.name + '</button>');
+      b.dataset.v = t.id;
+      b.style.cssText = 'background:' + t.bg + ';color:' + t.ink + ';--dot:' + t.accent;
+      b.addEventListener('click', function () { setTheme(t.id); });
+      themeBox.appendChild(b);
+    });
+    themeBox.repaint = function () {
+      themeBox.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === S.theme)); });
+    };
+    var accentBox = accentPicker(), paintAccents = accentBox.repaint;
+    accentBox.repaint = function () {
+      var t = themeById(S.theme);
+      paintAccents();
+      accentBox.firstChild.style.background = t ? t.accent : OWN;
+      if (t && !S.accent) accentBox.lastChild.value = t.accent;
+    };
+    accentBox.repaint();
+    var ownBg = el('<input type="color">');
+    ownBg.value = S.bg;
+    ownBg.addEventListener('input', function () { S.bg = ownBg.value; setTheme('custom'); });
+    var ownRow = el('<label class="rdr-ownbg"><span>A page colour of your own</span></label>');
+    ownRow.appendChild(ownBg);
+    var bgRow = row('Theme', '', themeSeg);
+    bgRow.appendChild(themeBox);
+    bgRow.appendChild(ownRow);
+    themeBox.repaint();
 
     /* Gurmukhi and English. One of the two always stays on. */
     function setGurmukhi(v) {
@@ -1910,7 +1966,7 @@
       slideRow('Text size', 'scale', 80, 300, 5, pct),
       picker('Typeface', FONTS, 'font', fontById(S.font).id),
       widthRow, marginRow,
-      row('Accent colour', '', accentPicker())
+      row('Accent colour', '', accentBox)
     ]);
     tab('Gurmukhi', hasGm ? [
       gmSw, enSw, lariSw, assistSw,
@@ -2072,7 +2128,7 @@
       if (now !== want) {
         S.theme = now === 'slate' ? 'night' : 'day';
         applyTheme(); save();
-        panel.querySelectorAll('.rdr-seg, .rdr-accents').forEach(function (n) { if (n.repaint) n.repaint(); });
+        panel.querySelectorAll('.rdr-seg, .rdr-accents, .rdr-themes').forEach(function (n) { if (n.repaint) n.repaint(); });
       }
     }).observe(document.body, { attributes: true, attributeFilter: ['data-md-color-scheme'] });
   }

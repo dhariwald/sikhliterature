@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Noto+Serif+Gurmukhi:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Gurmukhi:wght@400;600&display=swap');
 
 /* ---------------------------------------------------------------------------
    reading.css — the reading surface.
@@ -95,7 +95,6 @@ body[data-reader-tint="custom"] {
 body[data-reader-tint="custom"][data-md-color-scheme="slate"] { --reader-ink: #e8e6e1; }
 body[data-reader-tint="custom"] .md-main,
 body[data-reader-tint="custom"] .md-container { background-color: var(--reader-bg); }
-.rdr-row .rdr-seg + .rdr-accents { margin-top: .6rem; }
 
 /* ---------------------------------------------------------------------------
    2. Chrome that should disappear into the page
@@ -135,7 +134,11 @@ body[data-reader-tint="custom"] .md-container { background-color: var(--reader-b
 .md-footer { background-color: var(--md-default-bg-color); }
 .md-footer-meta { background-color: var(--md-default-bg-color); }
 .md-footer__link { opacity: .8; }
-.md-copyright { color: var(--md-default-fg-color--lighter); }
+/* The theme's footer text is white, for a black footer; ours is the page's colour. */
+.md-footer,
+html .md-footer-meta.md-typeset a { color: var(--md-default-fg-color); }
+.md-footer__direction,
+.md-copyright { color: var(--md-default-fg-color--light); }
 
 /* ---------------------------------------------------------------------------
    3. Collapsible sidebars
@@ -360,7 +363,7 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 10px;
   box-shadow: 0 10px 40px rgba(0,0,0,.30);
-  font-family: var(--md-text-font-family, system-ui, sans-serif);
+  font-family: var(--md-text-font-family);
   font-size: .72rem;
 }
 .rdr-panel[hidden] { display: none; }
@@ -457,7 +460,7 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
   padding: 0 .35em;
   border: 1px solid var(--md-default-fg-color--lighter);
   border-radius: 3px;
-  font: 600 .6rem/1.5 system-ui, sans-serif;
+  font: 600 .6rem/1.5 var(--md-text-font-family);
   color: var(--md-default-fg-color--light);
   vertical-align: 1px;
 }
@@ -503,6 +506,24 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
 .rdr-tab > .rdr-switch + .rdr-row { margin-top: .7rem; }
 .rdr-marks { margin-top: 1.1rem; padding-top: .9rem; border-top: 1px solid var(--md-default-fg-color--lightest); }
 .rdr-tab .rdr-reset { margin-top: 1rem; }
+
+.rdr-themes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .3rem; margin-top: .3rem; }
+.rdr-themes button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  padding: .42rem .2rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+  font: inherit;
+  font-size: .66rem;
+  cursor: pointer;
+}
+.rdr-themes button::before { content: ""; width: .5em; height: .5em; border-radius: 50%; background: var(--dot); }
+.rdr-themes button[aria-pressed="true"] { outline: 2px solid var(--md-accent-fg-color); outline-offset: 1px; font-weight: 600; }
+.rdr-ownbg { display: flex; align-items: center; justify-content: space-between; margin-top: .55rem; font-size: .7rem; cursor: pointer; }
+.rdr-ownbg input { width: 2.2rem; height: 1.5rem; padding: 0; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 4px; background: none; cursor: pointer; }
 
 .rdr-accents { display: flex; align-items: center; gap: .4rem; }
 .rdr-accents button,
@@ -643,7 +664,7 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
   padding: calc(calc(.27 * var(--foot)) + var(--rdr-track) / 2) calc(1 * var(--foot)) calc(calc(.35 * var(--foot)) + env(safe-area-inset-bottom));
   background: var(--md-default-bg-color);
   border-top: 1px solid var(--md-default-fg-color--lightest);
-  font-family: var(--md-text-font-family, system-ui, sans-serif);
+  font-family: var(--md-text-font-family);
   font-size: calc(.7 * var(--foot));
   color: var(--md-default-fg-color--light);
 }
@@ -824,7 +845,7 @@ body.rdr-side { --rail-type: calc(clamp(.74rem, 1.15vw, 1rem) * var(--rail-size)
   right: 0;
   bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + var(--rail-foot));
   width: var(--rail-w);
-  font: var(--rail-type)/1.35 var(--md-text-font-family, system-ui, sans-serif);
+  font: var(--rail-type)/1.35 var(--md-text-font-family);
   color: var(--md-default-fg-color--light);
 }
 body.has-audio .rdr-rail { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + var(--rail-foot) + var(--aud-h)); }
@@ -982,7 +1003,7 @@ body.rdr-side { --rail-foot: 7.2rem; }
   background: var(--md-default-bg-color);
   color: var(--md-default-fg-color);
   box-shadow: 0 10px 40px rgba(0,0,0,.30);
-  font: .8rem/1.4 var(--md-text-font-family, system-ui, sans-serif);
+  font: .8rem/1.4 var(--md-text-font-family);
 }
 
 /* The slide's footnotes, at the foot of the screen; the verse is centred in the
@@ -1206,7 +1227,7 @@ body.reader-no-gm .md-typeset .rdr-gmw { display: none !important; }
   border-top: 1px solid var(--md-default-fg-color--lightest);
   box-shadow: 0 -4px 18px rgba(0,0,0,.08);
   color: var(--md-default-fg-color--light);
-  font-family: var(--md-text-font-family, system-ui, sans-serif);
+  font-family: var(--md-text-font-family);
   font-size: .66rem;
 }
 body[data-reader-tint="sepia"] .aud-bar { background: var(--md-default-bg-color); }
@@ -1239,7 +1260,7 @@ body[data-reader-tint="sepia"] .aud-bar { background: var(--md-default-bg-color)
 }
 .aud-btn:hover { color: var(--md-accent-fg-color); }
 .aud-btn svg { width: 1.3rem; height: 1.3rem; fill: currentColor; overflow: visible; }
-.aud-btn text { font: 700 6.5px/1 system-ui, sans-serif; fill: currentColor; }
+.aud-btn text { font: 700 6.5px/1 var(--md-text-font-family); fill: currentColor; }
 .aud-back svg, .aud-fwd svg { width: 1.45rem; height: 1.45rem; }
 
 .aud-play {
@@ -1333,16 +1354,20 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(2.4
    --------------------------------------------------------------------------- */
 
 /* Gurmukhi title first, the English under it. */
-.md-typeset .idx-gm { font-family: "Noto Serif Gurmukhi", serif; }
+.md-typeset .idx-gm { font-family: var(--reader-gm, "Noto Serif Gurmukhi", serif); }
 .md-typeset h1 .idx-gm,
 .md-typeset h2 .idx-gm,
 .md-typeset h3 .idx-gm { display: block; font-weight: 600; line-height: 1.5; }
+/* A title in English alone stands where the Gurmukhi would. */
+.md-typeset :is(h1, h2, h3) .idx-lead { display: block; font-weight: 600; }
+.idx-cut { display: none; }
 /* The author, or the granth a division belongs to, sits close under the title. */
 .md-typeset h1:has(.idx-en) { margin-bottom: .5rem; }
 .md-typeset h1:has(.idx-en) + p { margin-top: 0; }
 .md-typeset h1 .idx-en { font-size: .72em; font-weight: 500; }
 .md-typeset .idx h2 .idx-gm + .idx-en,
-.md-typeset .idx h3 .idx-gm + .idx-en { font-size: .8em; }
+.md-typeset .idx h3 .idx-gm + .idx-en,
+.md-typeset .idx :is(h2, h3) .idx-cut + .idx-en { font-size: .8em; }
 .md-typeset .idx-done { font-size: .88em; color: var(--md-default-fg-color--light); }
 
 .idx-tools {
@@ -1351,7 +1376,7 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(2.4
   align-items: center;
   gap: .5rem 1.2rem;
   margin: 0 0 1.4rem;
-  font-family: system-ui, sans-serif;
+  font-family: var(--md-text-font-family);
   font-size: .7rem;
   line-height: 1;
   color: var(--md-default-fg-color--light);
@@ -1454,10 +1479,15 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(2.4
 body:has(.idx-home) {
   --home-red: #a12a1c;
   --home-gold: #d79a2b;
-  --home-title: "EB Garamond", "Noto Serif Gurmukhi", Georgia, serif;
+  --home-title: var(--reader-stack);
 }
 [data-md-color-scheme="slate"] body:has(.idx-home),
 body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-gold: #c98f2c; }
+/* With an accent colour, or a theme that brings one, that instead. */
+body.rdr-accented.rdr-accented:has(.idx-home) {
+  --home-red: var(--md-accent-fg-color);
+  --home-gold: color-mix(in srgb, var(--md-accent-fg-color) 55%, var(--md-default-bg-color));
+}
 
 .md-typeset.md-content__inner:has(.idx-home) { max-width: 60rem; text-align: left; }
 
@@ -1476,7 +1506,7 @@ body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-
 .md-typeset .home-top .headerlink { display: none; }
 .md-typeset .home-sub { margin: calc(1.1rem * var(--home-out)) 0 calc(1.5rem * var(--home-out)); }
 .home-sub > span { display: block; }
-.home-gm { color: var(--home-red); font: 600 calc(1.45rem * var(--home-text))/1.5 "Noto Serif Gurmukhi", serif; }
+.home-gm { color: var(--home-red); font: 600 calc(1.45rem * var(--home-text))/1.5 var(--reader-gm, "Noto Serif Gurmukhi", serif); }
 .home-name { margin-top: .15rem; font: 500 calc(1.25rem * var(--home-text))/1.35 var(--home-title); }
 .home-en { font: 500 calc(1.05rem * var(--home-text))/1.4 var(--home-title); color: var(--md-default-fg-color--light); }
 .md-typeset .home-top .idx-jump { margin: 0; font-size: calc(1em * var(--home-text)); }
@@ -1503,12 +1533,14 @@ body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-
 
 .md-typeset .home-pic figcaption a { color: inherit; text-decoration: underline; }
 
-/* Titles in ink rather than link orange: easier to read, and calmer. */
+/* The first line of a title is in the page's colour, in either script; the rest
+   is in ink. */
 .md-typeset .idx-home .idx-band { font-family: var(--home-title); font-weight: 500; font-size: 2em; }
 .md-typeset .idx-home h3 a { color: var(--md-default-fg-color); }
-.md-typeset .idx-home h3 .idx-gm { color: var(--home-red); }
+.md-typeset .idx-home h3 :is(.idx-gm, .idx-lead) { color: var(--home-red); }
+.md-typeset .idx-home h3 .idx-lead { font-family: var(--home-title); }
 .md-typeset .idx-home h3 .idx-en { font-family: var(--home-title); font-weight: 500; }
-.md-typeset .idx-home h3 .idx-gm + .idx-en { font-size: .95em; }
+.md-typeset .idx-home h3 :is(.idx-gm, .idx-cut) + .idx-en { font-size: .95em; }
 .md-typeset .idx-home h3 a:hover .idx-en { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .md-typeset .home-top .idx-jump a { color: var(--home-red); border-color: currentcolor; }
 .md-typeset .home-top .idx-jump a:hover { background: var(--home-red); border-color: var(--home-red); color: var(--md-default-bg-color); }
@@ -1549,9 +1581,9 @@ body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-
   border-radius: 6px;
   background: var(--md-default-fg-color);
   color: var(--md-default-bg-color);
-  font: .72rem/1.4 system-ui, sans-serif;
+  font: .72rem/1.4 var(--md-text-font-family);
 }
-.bm-list { font-family: system-ui, sans-serif; font-size: .7rem; line-height: 1.45; }
+.bm-list { font-family: var(--md-text-font-family); font-size: .7rem; line-height: 1.45; }
 .bm-list > button,
 .bm-row button {
   border: 1px solid var(--md-default-fg-color--lightest);
@@ -1578,7 +1610,7 @@ body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-
 }
 .bm-row button { flex: none; width: 1.7rem; height: 1.7rem; padding: 0; }
 .bm-home { max-width: 42rem; margin: 0 0 1.6rem; }
-.bm-home h2 { margin: 1rem 0 .3rem; font: 600 .74rem/1.4 system-ui, sans-serif; color: var(--md-default-fg-color); }
+.bm-home h2 { margin: 1rem 0 .3rem; font: 600 .74rem/1.4 var(--md-text-font-family); color: var(--md-default-fg-color); }
 @media print { .bm-home, .bm-toast, .md-typeset .bm-on::before { display: none; } }
 
 /* ---------------------------------------------------------------------------
@@ -1614,7 +1646,7 @@ body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-
   background: var(--md-default-bg-color);
   color: var(--md-default-fg-color);
   box-shadow: 0 6px 24px rgba(0,0,0,.25);
-  font: .72rem/1.4 var(--md-text-font-family, system-ui, sans-serif);
+  font: .72rem/1.4 var(--md-text-font-family);
 }
 .nt-row { display: flex; align-items: center; gap: .5rem; }
 .nt-dot { width: 1.5rem; height: 1.5rem; padding: 0; border: 2px solid var(--md-default-bg-color); border-radius: 50%; cursor: pointer; }

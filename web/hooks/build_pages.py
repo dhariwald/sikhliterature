@@ -190,8 +190,13 @@ def _gm_span(gm):
 
 
 def _titled(entry):
-    '''A text's or division's title, Gurmukhi first.'''
-    return _gm_span(entry.get('gm')) + '<span class="idx-en">' + _html.escape(entry['title']) + '</span>'
+    '''A text's or division's title, Gurmukhi first. An English-only title takes the
+    Gurmukhi's place, and what follows its first comma or colon goes under it.'''
+    if entry.get('gm'):
+        return _gm_span(entry['gm']) + '<span class="idx-en">' + _html.escape(entry['title']) + '</span>'
+    lead, cut, rest = re.match(r'([^:,]+)([:,]\s+)?(.*)$', entry['title']).groups()
+    return ('<span class="idx-lead">' + _html.escape(lead) + '</span>' +
+            ('<span class="idx-cut">' + cut + '</span><span class="idx-en">' + _html.escape(rest) + '</span>' if rest else ''))
 
 
 def _unit_name(text, div, n):

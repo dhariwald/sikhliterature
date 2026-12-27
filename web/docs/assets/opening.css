@@ -79,7 +79,7 @@ html.op-on { overflow: hidden; }
   display: flex;
   align-items: center;
   gap: .6rem;
-  font: calc(1.8vh * var(--op-scale)) / 1 system-ui, sans-serif;
+  font: calc(1.8vh * var(--op-scale)) / 1 var(--md-text-font-family);
   color: var(--md-default-fg-color--lighter);
 }
 .op-tune button {
@@ -103,7 +103,7 @@ html.op-on { overflow: hidden; }
   justify-content: center;
   align-items: center;
   gap: 1rem;
-  font: 13px/1 system-ui, sans-serif;
+  font: 13px/1 var(--md-text-font-family);
   color: var(--md-default-fg-color--lighter);
   opacity: .5;
   transition: opacity .2s;
@@ -140,7 +140,7 @@ html.op-on { overflow: hidden; }
   border-radius: 1.2rem;
   background: var(--md-default-bg-color);
   color: var(--md-default-fg-color--light);
-  font: 600 13px/1 system-ui, sans-serif;
+  font: 600 13px/1 var(--md-text-font-family);
   letter-spacing: .02em;
   cursor: pointer;
   opacity: .55;
@@ -148,7 +148,7 @@ html.op-on { overflow: hidden; }
 }
 .op-open:hover, .op-open:focus-visible { opacity: 1; color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
 .op-open kbd {
-  font: 600 11px/1 system-ui, sans-serif;
+  font: 600 11px/1 var(--md-text-font-family);
   padding: .2rem .35rem;
   border: 1px solid currentColor;
   border-radius: 4px;

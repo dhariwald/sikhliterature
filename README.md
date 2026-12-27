@@ -128,7 +128,7 @@ A reading without that list shows its title, and any `##` or `###` headings furt
 ## Adding a Gurmukhi font
 
 Readers pick the Gurmukhi typeface in the **Gurmukhi** tab (Latin text keeps its own
-typeface). Five Google fonts are built in. To add another, unzip it and upload the font file(s) to
+typeface, which is used for the whole site, menus included). Five Google fonts are built in. To add another, unzip it and upload the font file(s) to
 `web/docs/assets/fonts/` (**Add file → Upload files**). `.woff2`, `.woff`, `.ttf` and
 `.otf` all work. The name in the menu comes from the file name
 (`RiyastiNaveen-Regular.ttf` → *Riyasti Naveen*); a file with *Bold* in its name becomes
