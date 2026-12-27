@@ -30,7 +30,7 @@ window.SIKHLIT_NOTES = (function () {
   function article() { return document.querySelector('article.md-content__inner'); }
   function parts() {
     return [].slice.call(article().children).filter(function (e) {
-      return !e.matches('hr, button, audio, script, style, .rdr-next, .footnote, .md-source-file');
+      return !e.matches('hr, button, audio, script, style, .rdr-notes, .rdr-next, .footnote, .md-source-file');
     });
   }
 

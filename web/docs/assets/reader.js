@@ -130,6 +130,7 @@
     perslide: 'verse', // verse | line  -- slideshow, line-by-line layout only
     build: false,    // slideshow, 1 verse per slide: reveal the lines one at a time
     wheel: false,    // slideshow: the mouse wheel changes slide
+    slidenotes: true, // slideshow: a slide's footnotes at its foot
     before: false,   // slideshow: show the slide before, faintly, above this one
     place: true,     // the footer: section before, this section, section after
     track: true,     // the progress bar
@@ -231,7 +232,7 @@
     document.body.classList.toggle('rdr-no-place', !S.place);
     if (marked) { applyAkhar(g); applyMarks(); applyJoin(); applyWrap(); textChanged(); }
     if (bar) paintPlace();
-    if (para) fitOpening();
+    if (para) { fitOpening(); paintNotes(); }
   }
 
   /* Continuous: the Gurmukhi alone, run together as in a manuscript. */
@@ -605,7 +606,7 @@
         el.classList.remove('rdr-unit-on');
       }
       if (tag === 'hr' || el.classList.contains('footnote') || el.classList.contains('md-source-file')) continue;
-      if (!el.textContent.trim()) continue;
+      if (!el.textContent.trim() || el === slideNotes) continue;
       /* The "Notes" heading: its footnotes are not slides, so neither is it. */
       if (/^h[1-6]$/.test(tag) && /^notes?$/i.test(el.textContent.replace(/\W+$/, '').trim())) continue;
       if (flowing() && buf.some(isRunning) && sections.some(function (s) { return s.el === el; })) { units.push(buf); buf = []; }
@@ -918,7 +919,48 @@
 
   function paintReveal() {
     reveal.forEach(function (p, k) { p.classList.toggle('rdr-hidden', k >= step); });
+    /* A note waits for its line, but its place is kept so nothing jumps. */
+    if (slideNotes) [].forEach.call(slideNotes.children, function (n) {
+      n.classList.toggle('rdr-waits', !!n.ref.closest('.rdr-hidden'));
+    });
     paintBar();
+  }
+
+  /* The footnotes of what is on the slide, at its foot. They are set smaller if
+     the slide would not fit the screen otherwise; past that, it scrolls. */
+  var slideNotes = null;
+
+  function paintNotes() {
+    if (slideNotes) { slideNotes.remove(); slideNotes = null; article().classList.remove('rdr-tight'); }
+    if (!para || !S.slidenotes || !units.length || document.body.classList.contains('rdr-opening')) return;
+    var box = el('<aside class="rdr-notes" aria-label="Footnotes on this slide"></aside>'), seen = {};
+    units[at].forEach(function (u) {
+      u.querySelectorAll('a.footnote-ref').forEach(function (a) {
+        var id = (a.getAttribute('href') || '').slice(1), li = document.getElementById(id);
+        if (!li || seen[id] || !a.getClientRects().length) return;   /* not in the layout being shown */
+        seen[id] = true;
+        var n = document.createElement('div'), c = li.cloneNode(true);
+        c.querySelectorAll('.footnote-backref').forEach(function (b) { b.remove(); });
+        c.querySelectorAll('[id]').forEach(function (x) { x.removeAttribute('id'); });
+        n.className = 'rdr-note1';
+        n.innerHTML = '<sup></sup><div></div>';
+        n.firstChild.textContent = a.textContent;
+        while (c.firstChild) n.lastChild.appendChild(c.firstChild);
+        n.ref = a;
+        box.appendChild(n);
+      });
+    });
+    if (!box.firstChild) return;
+    slideNotes = box;
+    article().appendChild(box);
+    var doc = document.documentElement;
+    var base = parseFloat(getComputedStyle(article()).fontSize);
+    article().classList.toggle('rdr-tight', doc.scrollHeight > window.innerHeight + 1);
+    for (var size = 0.72; size >= 0.42; size -= 0.06) {
+      if (size < 0.72 && size * base < 12) break;       /* no smaller than can be read */
+      box.style.fontSize = size.toFixed(2) + 'em';
+      if (doc.scrollHeight <= window.innerHeight + 1) break;
+    }
   }
 
   function paintBar() {
@@ -953,8 +995,9 @@
       });
     }
     step = reveal.length ? (fromEnd ? reveal.length : 1) : 0;
-    paintReveal();
     fitOpening();
+    paintNotes();
+    paintReveal();
     paintPlace();
     window.scrollTo(0, fromEnd && running() ? document.documentElement.scrollHeight : 0);
     /* With the verse before above it, this one still has to be in view. */
@@ -1038,6 +1081,7 @@
         e.classList.remove('rdr-unit-on', 'rdr-unit-first', 'rdr-unit-prev');
       });
       fitOpening();
+      paintNotes();
       if (keep) keep.scrollIntoView({ block: 'center' });
       paintPlace();
     }
@@ -1563,6 +1607,8 @@
         function () { return S.align; }, function (v) { S.align = v; apply(); save(); }))
     ]);
     tab('Slides', canShow ? [
+      document.querySelector('a.footnote-ref') && sw('Footnotes at the foot of the slide',
+        function () { return S.slidenotes; }, function (v) { S.slidenotes = v; save(); if (para) show(at); }),
       hasVerses && perRow, hasVerses && wrapRow,
       hasVerses && beforeSw, wheelSw,
       hasVerses && perNote, note
@@ -1672,7 +1718,7 @@
 
     /* The opening slide is measured, so measure again when the window changes,
        or when its words change size because a typeface has just arrived. */
-    window.addEventListener('resize', function () { if (para) fitOpening(); });
+    window.addEventListener('resize', function () { if (para) { fitOpening(); paintNotes(); paintReveal(); } });
     if (window.ResizeObserver) {
       var ro = new ResizeObserver(function () {
         if (document.body.classList.contains('rdr-opening')) fitOpening();

@@ -788,6 +788,26 @@ body.rdr-para .rdr-track b { transition: width .22s ease; }
   font: .8rem/1.4 var(--md-text-font-family, system-ui, sans-serif);
 }
 
+/* The slide's footnotes, at the foot of the screen; the verse is centred in the
+   room above them. */
+body.rdr-para .md-typeset.md-content__inner::after { order: 1; }
+body.rdr-para .md-typeset.md-content__inner > .rdr-notes {
+  display: block;
+  order: 2;
+  margin-top: 2.2em;
+  padding-top: .9em;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
+}
+/* A full slide gives up its empty margins before its notes shrink. */
+body.rdr-para:not(.rdr-opening) .md-typeset.md-content__inner.rdr-tight { padding-top: 1.2rem; padding-bottom: calc(var(--rdr-bar-h) + .8rem); }
+body.rdr-para .md-typeset.md-content__inner.rdr-tight > .rdr-notes { margin-top: .9em; padding-top: .6em; }
+.rdr-note1 { display: flex; gap: .5em; margin-top: .3em; }
+.rdr-note1 > sup { flex: none; min-width: .9em; margin-top: .35em; font-size: .8em; line-height: 1; font-weight: 600; color: var(--md-accent-fg-color); }
+.md-typeset .rdr-note1 p { margin: 0; }
+.rdr-note1.rdr-waits { visibility: hidden; }
+
 /* The slide before, kept faintly above this one. */
 body.rdr-para .md-typeset.md-content__inner > .rdr-unit-prev { display: block; opacity: .38; margin-bottom: 1.6em; }
 body.rdr-para.rdr-one-line .md-typeset .rdr-pair.rdr-unit-prev { display: block; opacity: .38; margin: 0 0 1em; }

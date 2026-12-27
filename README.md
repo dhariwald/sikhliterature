@@ -92,6 +92,9 @@ one English line; a Gurmukhi line holding two padas is halved at its middle `॥
 that makes the counts match. A verse whose line counts can't be matched simply shows as
 written in both layouts.
 
+A slide shows its footnotes at its foot, set smaller when there is a lot to fit; the switch is
+in the **Slides** tab. Clicking a number still opens a note by itself.
+
 **Wrap long Gurmukhi lines** (the **Slides** tab) does the opposite of the next one: in a
 slideshow, a chhand averaging more words a line than the slider says has its lines broken into
 even parts, after a danda or comma where one is near.
