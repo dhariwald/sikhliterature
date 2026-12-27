@@ -175,7 +175,7 @@ def _font_list(docs_dir):
 
 
 # The Gurmukhi for the names the English uses, for texts that have a `gm:` title.
-_UNIT_GM = {'Ansu': 'ਅੰਸੂ', 'Episode': 'ਸਾਖੀ', 'Sakhi': 'ਸਾਖੀ', 'Chapter': 'ਅਧਿਆਇ', 'Vaar': 'ਵਾਰ',
+_UNIT_GM = {'Savaiya': 'ਸਵੈਯਾ', 'Ansu': 'ਅੰਸੂ', 'Episode': 'ਸਾਖੀ', 'Sakhi': 'ਸਾਖੀ', 'Chapter': 'ਅਧਿਆਇ', 'Vaar': 'ਵਾਰ',
             'Charitar': 'ਚਰਿਤ੍ਰ', 'Avatar': 'ਅਵਤਾਰ', 'Part': 'ਭਾਗ', 'Section': 'ਪ੍ਰਸੰਗ', 'Translation': 'ਅਨੁਵਾਦ'}
 _GURU_GM = {'Sri Guru Nanak Dev Ji': 'ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ',
             'Sri Guru Ram Das Ji': 'ਸ੍ਰੀ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ',

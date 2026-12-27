@@ -74,6 +74,8 @@ texts:
       - {slug: chaubis-avatar, gm: ਚੌਬੀਸ ਅਵਤਾਰ, title: "Chaubis Avatar", from: 0, to: 24, unit: Avatar}
       - {slug: shabad-hazare, gm: ਸ਼ਬਦ ਹਜ਼ਾਰੇ ਪਾਤਿਸਾਹੀ ੧੦, title: "Shabad Hazare Patshahi 10", from: 1, to: 1}
       - {slug: shastar-nam-mala, gm: ਸਸਤ੍ਰ ਨਾਮ ਮਾਲਾ, title: "Shastar Nam Mala", from: 1, to: 5}
+      - {slug: 33-savaiye, gm: ੩੩ ਸਵੈਯੇ, title: "33 Savaiye", from: 1, to: 33, unit: Savaiya}
+      - {slug: zafarnama, gm: ਜ਼ਫ਼ਰਨਾਮਹ, title: "Zafarnama", from: 1, to: 1}
 
   - slug: suraj-prakash
     gm: ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ

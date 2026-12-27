@@ -1,0 +1,75 @@
+# 33 Savaiye, 28 to 30 (੩੩ ਸਵੈਯੇ, ੨੮ ਤੋਂ ੩੦)
+
+## "Take, Take": Yogis, Sannyasis and Masaṅds
+
+>**Before this:** In Suraj Prakash we met Cheto the masaṅd. Here are three savaiye of the Guru on people like him.
+>
+>**Big question:** How can you tell a true teacher from a false one?
+>
+>**Key word:** masaṅd (ਮਸੰਦ), one who gathers the offerings of the Sikhs for the Guru
+>
+>**The savaiye**
+>
+>- **28** Everyone says "Take, take"
+>- **29** What the masaṅds want
+>- **30** The rich and the poor
+>
+>**Key lines:** 28, 30
+
+#### ਸਵਯੇ ॥
+*Savaiye*[^1]
+
+#### ਸ੍ਰੀ ਮੁਖਵਾਕ ਪਾਤਸਾਹੀ ੧੦ ॥
+*The word from the holy lips of Patshahi 10*[^2]
+
+ਸਵੈਯਾ ॥ *Savaiya*
+
+ਜੋ ਜੁਗੀਆਨ ਕੇ ਜਾਇ ਕਹੈ ਸਬ ਜੋਗਨ ਕੋ ਗ੍ਰਿਹ ਮਾਲ ਉਠੈ ਦੈ ॥\
+ਜੋ ਪਰੋ ਭਾਜਿ ਸੰਨ੍ਯਾਸਨ ਕੈ ਕਹੈ ਦਤ ਕੇ ਨਾਮ ਪੈ ਧਾਮ ਲੁਟੈ ਦੈ ॥\
+ਜੋ ਕਰਿ ਕੋਊ ਮਸੰਦਨ ਸੌ ਕਹੈ ਸਰਬ ਦਰਬ ਲੈ ਮੋਹਿ ਅਬੈ ਦੈ ॥\
+ਲੇਉ ਹੀ ਲੇਉ ਕਹੈ ਸਬ ਕੋ ਨਰ ਕੋਊ ਨ ਬ੍ਰਹਮ ਬਤਾਇ ਹਮੈ ਦੈ ॥੨੮॥
+
+If a man goes and speaks to the yogis, (they say,) "Take up all the goods of your house and give them to the yogis."[^3]\
+If he runs off to the sannyasis, they say, "In the name of Datt,[^4] let your house be plundered."\
+If a man goes to the masaṅds,[^5] they say, "Bring all your wealth, and give it to me this very moment."\
+"Take, take" is all that every one of them says. Not one of them tells us of Brahm.[^6] (28)
+
+ਜੋ ਕਰਿ ਸੇਵ ਮਸੰਦਨ ਕੀ ਕਹੈ ਆਨਿ ਪ੍ਰਸਾਦਿ ਸਬੈ ਮੋਹਿ ਦੀਜੈ ॥\
+ਜੋ ਕਛੁ ਮਾਲ ਤਵਾਲਯ ਸੋ ਅਬ ਹੀ ਉਠਿ ਭੇਟ ਹਮਾਰੀ ਹੀ ਕੀਜੈ ॥\
+ਮੇਰੋ ਈ ਧਯਾਨ ਧਰੋ ਨਿਸਿ ਬਾਸੁਰ ਭੂਲ ਕੈ ਅਉਰ ਕੋ ਨਾਮੁ ਨ ਲੀਜੈ ॥\
+ਦੀਨੇ ਕੋ ਨਾਮੁ ਸੁਨੈ ਭਜਿ ਰਾਤਹਿ ਲੀਨੇ ਬਿਨਾ ਨਹਿ ਨੈਕੁ ਪ੍ਰਸੀਜੈ ॥੨੯॥
+
+If a man serves the masaṅds, they say, "Bring all your prashad[^7] and give it to me.\
+Whatever goods there are in your house, get up this moment and make them an offering to me.\
+Fix your mind on me alone, night and day, and never even by mistake take another's name."\
+When they hear the word "give" they run away by night. Unless they take, they are not pleased in the least. (29)
+
+ਆਖਨ ਭੀਤਰਿ ਤੇਲ ਕੌ ਡਾਰ ਸੁ ਲੋਗਨ ਨੀਰੁ ਬਹਾਇ ਦਿਖਾਵੈ ॥\
+ਜੋ ਧਨਵਾਨੁ ਲਖੈ ਨਿਜ ਸੇਵਕ ਤਾਹੀ ਪਰੋਸਿ ਪ੍ਰਸਾਦਿ ਜਿਮਾਵੈ ॥\
+ਜੋ ਧਨ ਹੀਨ ਲਖੈ ਤਿਹ ਦੇਤ ਨ ਮਾਗਨ ਜਾਤ ਮੁਖੋ ਨ ਦਿਖਾਵੈ ॥\
+ਲੂਟਤ ਹੈ ਪਸੁ ਲੋਗਨ ਕੋ ਕਬਹੂੰ ਨ ਪ੍ਰਮੇਸੁਰ ਕੇ ਗੁਨ ਗਾਵੈ ॥੩੦॥
+
+They put oil in their eyes, and make a show to the people of the water flowing down.[^8]\
+When they see that a servant of theirs is rich, they serve out the food and feed him themselves.\
+When they see that he has no wealth they give him nothing, and if he goes to ask they do not show him their faces.\
+These beasts plunder the people,[^9] and never sing the virtues of Parmesar.[^10] (30)
+
+---
+### Discussion
+
+1. The yogis, the sannyasis and the masaṅds all ask for the same thing. What do none of them give? (28)
+2. How do the masaṅds treat a rich servant and a poor one? (30) Where have you seen this in the story of Cheto?
+
+---
+### Notes
+
+[^1]: Savaiye: ਸਵਯੇ, thirty-three verses in the savaiya metre, four long lines to a verse, all ending on one rhyme.
+[^2]: Patshahi 10: the tenth of the Gurus, Guru Gobind Singh.
+[^3]: yogis (ਜੁਗੀਆਨ): ascetics who follow the discipline of yoga; sannyasis (ਸੰਨ੍ਯਾਸਨ): those who have given up home and the world.
+[^4]: Datt (ਦਤ): Dattatreya, whom the sannyasis take as their founder.
+[^5]: masaṅds (ਮਸੰਦਨ): the Guru's agents, who gathered the offerings of the saṅgat in each region. Many grew corrupt, and Guru Gobind Singh removed them.
+[^6]: Brahm (ਬ੍ਰਹਮ): the one Divine present in everything.
+[^7]: prashad (ਪ੍ਰਸਾਦਿ): here the food that is offered. Rattan Singh Jaggi reads it as everything in the house.
+[^8]: water flowing down: the oil makes their eyes run, so that people will think they weep from love of the Divine.
+[^9]: these beasts: Rattan Singh Jaggi takes the word with the people: "they plunder foolish people".
+[^10]: Parmesar (ਪ੍ਰਮੇਸੁਰ): the Supreme Lord.
