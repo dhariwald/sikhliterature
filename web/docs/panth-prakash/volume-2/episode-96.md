@@ -1,18 +1,26 @@
-# Panth Prakash, Episode 96
+# Panth Prakash, Episode 96 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੯੬)
 
-## The Episode of Khanu the Nawab
+## The Episode of Khanu the Nawab (ਸਾਖੀ ਖਾਨੂ ਨਬਾਬ ਕੀ)
 
-### (sir par hovaiṅ jis ke kes, rahaṇ na denoṅ apṇe des: Whoever has kesh upon his head, I shall not let him stay in my land.)
+### Whoever has kesh upon his head, I shall not let him stay in my land (ਸਿਰ ਪਰ ਹੋਵੈਂ ਜਿਸ ਕੇ ਕੇਸ, ਰਹਣ ਨ ਦੇਨੋਂ ਅਪਣੇ ਦੇਸ)
 
->**Questions**
+>**Before this:** Nadir Shah has gone home. Khanu, the nawab of Lahore, has been shamed and wants no Singh left alive.
 >
->**Define (1 line each):** kesh (ਕੇਸ), kumbhal (ਕੁੰਭਲ, a hiding hole), the price on a Singh (ਦੱਸਣ ਵਾਲੇ ਦਸ ਰੁਪਏ ਔ ਮਾਰਨ ਵਾਲਾ ਪਚਾਸ), Harbhagat Niranjania (ਹਰਭਗਤ ਨਿਰੰਜਨੀਓਂ), Taru Singh (ਤਾਰੂ ਸਿੰਘ), Massa Ranghar (ਮੱਸਾ ਰੰਘੜ), the saying about Rama Randhawa (ਰਾਮੇ ਦੇਸ ਨ ਜਾਈਓ ਭਾਈ)
+>**Big question:** What will people do to a neighbour for a reward?
 >
->**Summarize:**
+>**Key word:** kesh (ਕੇਸ), the uncut hair of a Sikh
 >
->1. How the Singhs hid and lived while Khanu hunted them.
->2. What the nawab's written orders offered and commanded.
->3. Who helped hunt the Singhs, and what the poet's own family suffered.
+>**New people:** Harbhagat Niranjania (ਹਰਭਗਤ) of Jandiala, who informs on the Singhs; Massa Ranghar (ਮੱਸਾ ਰੰਘੜ), who holds the Darbar Sahib; Taru Singh (ਤਾਰੂ ਸਿੰਘ), a Singh given up to Lahore
+>
+>**The story**
+>
+>- **1–6** A price on every head
+>- **7–12** Life in the bush
+>- **13–18** The nawab's order
+>- **19–22** The poet's own family
+>- **23–28** The men who helped
+>
+>**Key lines:** 9, 13, 21
 
 ਦੋਹਰਾ *Dohra*
 
@@ -240,7 +248,7 @@ and he did sacrilege and other outrages at the Darbar as well. (26)
 Sahib Rai Sandhu lived in the village of Naushehra;[^21]\
 he seized Singh after Singh, cut them down, and sent their heads to Lahore. (27)
 
-ਚੋਪਈ *Chaupai*
+ਚੌਪਈ *Chaupai*
 
 ਤਾਰੂ ਸਿੰਘ ਪਰ ਚੁਗਲੀ ਲਾਈ ॥ ਤੁਰਕਨ ਕੀ ਉਨ ਫੌਜ ਮੰਗਾਈ ॥\
 ਆਇ ਤੁਰਕਨ ਸੋ ਲਇਓ ਗਹਾਇ ॥ ਲਹੌਰ ਮੱਧ ਸੋ ਦੀਓ ਪੁਚਾਇ ॥੨੮॥
@@ -251,29 +259,32 @@ the Turks came, and he had Taru Singh seized,\
 and had him taken in to Lahore. (28)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 2, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 96.4.*
+### Discussion
+
+1. The Singhs live on leaves and stay "carefree and glad" (8–11). How is this possible?
+2. Rattan Singh's father was cut down and his grandfather given up (21–22). How does this change the way you read his book?
 
 ---
 ### Notes
 
 [^1]: Khanu: the poet's short name for Khan Bahadur, Zakariya Khan, governor of Lahore.
-[^2]: BSS: his land here is the Majha. Nadir had shamed him, calling them faithless men who must now reap what they had done, and the shame drove him on.
-[^3]: BSS: the neighbouring provinces.
-[^4]: hiding holes: ਕੁੰਭਲ, kumbhal. BSS: under the great bushes whose branches bend down to the ground, they cut a hidden way in from one side and dug a pit below to live in.
-[^5]: BSS: they lived at the back of the house, past the courtyard, in the third and last room, and met no one by day. Kulwant Singh reads it as the houses of strangers.
-[^6]: BSS: so strict were they that they would often not add salt at all, even when a Singh had it in his pocket, but ate the meal as it came from the laṅgar; a Singh who took salt out and added it was teased as one given over to taste.
-[^7]: carefree and glad: ਮਸਤ, mast, as though drunk with joy. BSS: on days of hunger they would say the laṅgar is mast, and bear it with patience.
-[^8]: kesh: ਕੇਸ, the uncut hair of a Sikh. BSS: whether a man was killed or simply driven out, no one who kept his hair uncut was to stay.
+[^2]: Baba Santa Singh: his land here is the Majha. Nadir had shamed him, calling them faithless men who must now reap what they had done, and the shame drove him on.
+[^3]: Baba Santa Singh: the neighbouring provinces.
+[^4]: hiding holes: ਕੁੰਭਲ, kumbhal. Baba Santa Singh: under the great bushes whose branches bend down to the ground, they cut a hidden way in from one side and dug a pit below to live in.
+[^5]: Baba Santa Singh: they lived at the back of the house, past the courtyard, in the third and last room, and met no one by day. Kulwant Singh reads it as the houses of strangers.
+[^6]: Baba Santa Singh: so strict were they that they would often not add salt at all, even when a Singh had it in his pocket, but ate the meal as it came from the laṅgar; a Singh who took salt out and added it was teased as one given over to taste.
+[^7]: carefree and glad: ਮਸਤ, mast, as though drunk with joy. Baba Santa Singh: on days of hunger they would say the laṅgar is mast, and bear it with patience.
+[^8]: kesh: ਕੇਸ, the uncut hair of a Sikh. Baba Santa Singh: whether a man was killed or simply driven out, no one who kept his hair uncut was to stay.
 [^9]: khes: ਖੇਸ, a thick handwoven cotton sheet.
 [^10]: Jandiala: Jandiala Guru, near Amritsar.
-[^11]: Niranjania: the line of Bhai Handal at Jandiala, which set up its own gurus; Harbhagat was its head in the poet's day. BSS: he had made himself as a son to Abdali.
-[^12]: BSS: the village is Mirankot; the poet's father is Rai Singh, son of Mehtab Singh of Mirankot, and the army cut off his head.
-[^13]: Majitha: a town near Amritsar. BSS: the poet's grandfather is Bhai Mehtab Singh Bhangu of Mirankot, whom the men of Majitha seized and sent to Lahore.
+[^11]: Niranjania: the line of Bhai Handal at Jandiala, which set up its own gurus; Harbhagat was its head in the poet's day. Baba Santa Singh: he had made himself as a son to Abdali.
+[^12]: Baba Santa Singh: the village is Mirankot; the poet's father is Rai Singh, son of Mehtab Singh of Mirankot, and the army cut off his head.
+[^13]: Majitha: a town near Amritsar. Baba Santa Singh: the poet's grandfather is Bhai Mehtab Singh Bhangu of Mirankot, whom the men of Majitha seized and sent to Lahore.
 [^14]: the wheel: ਚਰਖ, charkh, a wheel set with blades on which men were turned and torn to death.
-[^15]: Taru Singh: Bhai Taru Singh of Poohla, martyred at Lahore in 1745. BSS: brought before the nawab, he was told to take the nawab's faith or have his hair torn out with blows of a shoe; he answered that the nawab's scissors would never cut his kesh, and that he would drive the nawab before him with his own shoe into the court of Dharamraj. The nawab's urine then stopped, and it flowed only when he was struck on the head with Bhai Taru Singh's shoe; so he died, taking blow after blow.
-[^16]: Karma Chhina: of the Chhina clan of Jatts, from the village of Chhina. BSS: a man of great wickedness.
-[^17]: Raja Sansi: a village near Amritsar. BSS: the Singhs of Raja Sansi and the country round cried out to the Khalsa Panth against him.
+[^15]: Taru Singh: Bhai Taru Singh of Poohla, martyred at Lahore in 1745. Baba Santa Singh: brought before the nawab, he was told to take the nawab's faith or have his hair torn out with blows of a shoe; he answered that the nawab's scissors would never cut his kesh, and that he would drive the nawab before him with his own shoe into the court of Dharamraj. The nawab's urine then stopped, and it flowed only when he was struck on the head with Bhai Taru Singh's shoe; so he died, taking blow after blow.
+[^16]: Karma Chhina: of the Chhina clan of Jatts, from the village of Chhina. Baba Santa Singh: a man of great wickedness.
+[^17]: Raja Sansi: a village near Amritsar. Baba Santa Singh: the Singhs of Raja Sansi and the country round cried out to the Khalsa Panth against him.
 [^18]: wild caper berries: ਡੇਲਾ ਬਾਟਾ, ḍelā bāṭā; ḍelā is the fruit of the karīr bush. The sense of bāṭā is uncertain; Kulwant Singh gives wild nuts and berries.
-[^19]: Jodha: as the poet names it; BSS: Jodhpur; Kulwant Singh: Jodh Nagar.
+[^19]: Jodha: as the poet names it; Baba Santa Singh: Jodhpur; Kulwant Singh: Jodh Nagar.
 [^20]: Massa Ranghar: Massa Khan Ranghar of Mandiala, the commander posted at Amritsar, who turned Sri Harimandar Sahib into a place of dancing and drink; Mehtab Singh of Mirankot and Sukha Singh beheaded him there in 1740. Darbar: Sri Harimandar Sahib.
-[^21]: Naushehra: Naushehra Pannuan. BSS: this is the Sahib Rai whose story has already come, who had Bhai Tara Singh of Van martyred (Episode 84).
+[^21]: Naushehra: Naushehra Pannuan. Baba Santa Singh: this is the Sahib Rai whose story has already come, who had Bhai Tara Singh of Van martyred (Episode 84).

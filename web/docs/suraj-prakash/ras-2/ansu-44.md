@@ -1,14 +1,23 @@
-# Ras 2, Ansu 44
+# Ras 2, Ansu 44 (ਰਾਸਿ ੨, ਅੰਸੂ ੪੪)
 
-## Bhai Manjh, Continued
+## Bhai Manjh, Continued (ਭਾਈ ਮੰਞ)
 
->**Questions**
+>**Before this:** Bhai Manjh has lost his wealth and his village. He sells grass, and he has paid twenty-one rupees for a letter from the Guru.
 >
->1. How the wife raised the second 21 rupees?
->2. The Guru's ruling on Manjh's meals?
->3. Why Manjh held the wood above the water?
->4. Manjh's first request of the Guru?
->5. The Guru's command at the end?
+>**Big question:** What is the difference between working for someone and serving them?
+>
+>**The story**
+>
+>- **1–5** A second letter
+>- **6–12** His wife's answer
+>- **13–22** Seva in the langar
+>- **23–28** "Go and find some remedy"
+>- **29–37** The storm
+>- **38–48** At the well
+>- **49–56** "Ask for something more"
+>- **57–60** The way home
+>
+>**Key lines:** 26, 43, 55
 
 ਦੋਹਰਾ *Dohra*
 
@@ -48,7 +57,7 @@ and then show me the Guru's command." (4)
 ਕਹਯੋ ਮੇਵੜੇ 'ਇਮਿ ਸੁਨਿ ਲੇਹੁ। ਪ੍ਰਥਮ ਇਕੀਸ ਰਜਤਪਣ ਦੇਹੁ ॥੫॥
 
 With honour he took him into his house,\
-spread a cot for him and seated him.\
+set out a manjī[^1] for him and seated him.\
 The messenger said, "Listen to this:\
 first give me twenty-one silver rupees. (5)
 
@@ -80,7 +89,7 @@ he has known you for his own and shown you mercy. (8)
 ਟਹਿਲ ਕਰਹੁਂ ਤਿਸ ਕੀ ਚਿਤ ਲਾਇ। ਚਹਿਯਤਿ ਧਨੁ ਤਹਿਂ ਤੇ ਲੈ ਆਇ' ॥੯॥
 
 "I will tell you an easy way:\
-now pledge me somewhere in pawn.[^1]\
+now pledge me somewhere in pawn.[^2]\
 I will serve that house with all my heart;\
 bring the money we need from there." (9)
 
@@ -127,7 +136,7 @@ but had others set him to seva. (14)
 ਦੇਗ ਹੇਤੁ ਸਮਧਾ ਨਿਤਿ ਲਯਾਵੈ। ਭਯੋ ਪ੍ਰਸੰਨ ਗੁਰੂ ਜਿਮ ਭਾਵੈ।\
 ਵਹਿਰ ਜਾਇ ਨਿਤ ਈਂਧਨ ਆਨੈ। ਸ਼ੁਸ਼ਕ ਭਾਰ ਭਾਰੀ ਤਿਸ ਥਾਨੈ ॥੧੫॥
 
-Every day he brought firewood for the degh,[^2]\
+Every day he brought firewood for the degh,[^3]\
 glad to do whatever pleased the Guru.\
 Every day he went out and brought in fuel,\
 heavy loads of dry wood, to that place. (15)
@@ -135,7 +144,7 @@ heavy loads of dry wood, to that place. (15)
 ਗੁਰ ਲੰਗਰ ਮਹਿਂ ਦੇਵਹਿ ਆਨਿ। ਭੋਜਨ ਖਾਇ ਕਰਹਿ ਗੁਜ਼ਰਾਨ।\
 ਪ੍ਰੇਮ ਲਗਨ ਮਹਿਂ ਰਹੈ ਨਿਮਗਨ। ਰਿਦੈ ਬਿਕਾਰ ਕਰੇ ਸਭਿ ਭਗਨ ॥੧੬॥
 
-He brought it to the Guru's laṅgar[^3]\
+He brought it to the Guru's laṅgar[^4]\
 and lived on the food he ate there.\
 He stayed sunk deep in love,\
 and broke every evil in his heart. (16)
@@ -312,7 +321,7 @@ He knew the distress his Sikh was in:\
 ਨੰਗੇ ਪਾਇ ਉਤਾਇਲ ਡਾਲਤਿ। ਹਰਭਰਾਇ ਨਹਿਂ ਵਸਤ੍ਰ ਸੰਭਾਲਤਿ ॥੩੮॥
 
 The Treasure of Mercy rose and went,\
-as he had gone once to free the elephant.[^4]\
+as he had gone once to free the elephant.[^5]\
 He set his bare feet down in haste,\
 and in his hurry did not even gather up his clothes. (38)
 
@@ -384,7 +393,7 @@ he offered up a flower and cried out to you. (46)
 ਲੀਨ ਬਚਾਇ ਡੂਬ ਤੇ ਜਲ ਤੇ। ਬਿਰਦ ਸੰਭਾਰਿ ਸਹਾਇਕ ਬਲ ਤੇ ॥੪੭॥
 
 "You left Lakshmi, and your sandals,\
-left Garuda,[^5] and ran to the elephant;\
+left Garuda,[^6] and ran to the elephant;\
 you saved him from drowning in the water,\
 true to your name as the helper of your own. (47)
 
@@ -394,13 +403,13 @@ true to your name as the helper of your own. (47)
 "You cannot bear your servant's pain,\
 when he comes to your refuge with no strength of his own.\
 You saved the honour of Draupadi,\
-and gave Ambarish freedom from fear.[^6] (48)
+and gave Ambarish freedom from fear.[^7] (48)
 
 ਗੁਨ ਰਾਵਰ ਕੇ ਕੌਨ ਗਿਨਾਵੈ। ਜਿਨ ਕੌ ਸ਼ੇਸ਼ ਸਾਰਦਾ ਗਾਵੈਂ।'\
 'ਮਾਂਗ ਮਾਂਗ ਭੋ ਮੰਞ! ਸੁਜਾਨਾ! ਹਮ ਪ੍ਰਸੰਨ ਲਿਹੁ ਬਾਂਛਤਿ ਦਾਨਾ ॥੪੯॥
 
 "Who can count your virtues, revered one,\
-which Shesh and Sarada[^7] sing?"\
+which Shesh and Sarada[^8] sing?"\
 The Guru said, "Ask, ask, O Manjh! wise one!\
 We are pleased with you; take the gift you long for. (49)
 
@@ -418,7 +427,7 @@ Manjh spoke and made his ardās:\
 "that I may live asking nothing of anyone,\
 and wanting nothing at all but Satnam;\
 and that your lotus feet may shine\
-in my mind, O Liberator."[^8] (51)
+in my mind, O Liberator."[^9] (51)
 
 ਸ਼੍ਰੀ ਅਰਜਨ ਸੁਨਿ ਪੁਨਹਿ ਬਖਾਨਾ। 'ਅਪਰ ਮਾਂਗਿ ਭੋ ਸਿੱਖ ਮਹਾਂਨਾ!'\
 'ਗੁਰ ਜੀ ਦਾਸਨ ਪਰ ਅਸ ਭੀਰ। ਸਭਿ ਨ ਸਕਹਿਂ ਸਹਿ ਹੋਇਂ ਅਧੀਰ' ॥੫੨॥
@@ -458,7 +467,7 @@ so that from now on I may live forever asking nothing." (55)
 Saying this, he bowed at the Guru's feet,\
 his mind drunk with love.\
 Hearing him, Sri Arjan Ji then\
-praised his Sikh greatly.[^9] (56)
+praised his Sikh greatly.[^10] (56)
 
 ਚੌਪਈ *Chaupai*
 
@@ -473,7 +482,7 @@ and run a degh for the Guru's sake. (57)
 ਨੌ ਨਿਧਿ ਸਿੱਧਿ ਅਠ ਰਹਿ ਪਾਈ। ਕਰਹੁ ਸਮਾਜ ਜਿਤਿਕ ਮਨ ਭਾਈ।'\
 ਇਮੁ ਕਹਿ ਚਢਿ ਡੇਰਨ ਕਹੁ ਆਏ। ਸਭਿ ਮਹਿਂ ਸੁਜਸੁ ਭਯੋ ਬਿਦਤਾਏ ॥੫੮॥
 
-"The nine treasures and the eight powers[^10] will stay with you;\
+"The nine treasures and the eight powers[^11] will stay with you;\
 gather as much as your heart desires."\
 Saying this, the Guru mounted and rode back to his camp,\
 and Manjh's good name spread among all. (58)
@@ -483,7 +492,7 @@ and Manjh's good name spread among all. (58)
 
 Manjh went home and gained everything;\
 his wife, his son and his daughter sang the Guru's praises.\
-He cooked grain by many a man,[^11]\
+He cooked grain by many a man,[^12]\
 and fed the needy for the Guru's sake. (59)
 
 ਸਰਬ ਪ੍ਰਵਾਰ ਸੰਗ ਸੁਖ ਪਾਇ। ਭਯੋ ਮੁਕਤਿ ਗੁਰ ਕੇ ਗੁਨ ਗਾਇ।\
@@ -500,15 +509,23 @@ and at the end he reached the highest and most beautiful state. (60)
 *Thus ends the forty-fourth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Bhai Manjh.*
 
 ---
+### Discussion
+
+1. The Guru says that Manjh's food "becomes like a labourer's wage" (19). How does Manjh change what he does? (20–22)
+2. Manjh asks the Guru not to test other Sikhs so hard (52). What is the Guru's answer? (53–54) Do you agree with it?
+
+---
 ### Notes
-[^1]: Bhai Vir Singh: it was a custom then that one with nothing to pawn could pledge his honour, a loved trait, or his labour, and debts were paid down to sons and grandsons; as Narsi Bhagat once pawned the Kedara raag, Manjh's wife went to serve in the lender's house for as long as it took her pay to clear the money.
-[^2]: Degh: the cauldron of the Guru's kitchen; to run a degh is to keep a kitchen open to all.
-[^3]: Laṅgar: the Guru's free kitchen, where all eat together.
-[^4]: The elephant: Gajendra of the Puranas, seized by a crocodile in the water, whom Vishnu ran barefoot to save.
-[^5]: Garuda: the great bird, Vishnu's mount.
-[^6]: Draupadi: the Pandavas' wife, whose honour Krishna saved when they tried to strip her in the court · Ambarish: the devotee king whom Vishnu's discus shielded from the curse of the sage Durvasa.
-[^7]: Shesh: the thousand-headed serpent who sings Vishnu's praise with every tongue · Sarada: Saraswati, the goddess of speech.
-[^8]: Mukand: the giver of liberation.
-[^9]: Bhai Vir Singh: these words of blessing are known throughout the world; he gives them as Sri Mukhvaak: *mañj piārā gurū nūṅ guru mañj piārā, mañj gurū kā bohithā jag laṅghaṇhārā* (Manjh is dear to the Guru and the Guru dear to Manjh; Manjh is the Guru's ship, which carries the world across).
-[^10]: The nine treasures (nau nidh): every kind of riches · the eight powers (ashṭ sidhī): the powers of the adepts.
-[^11]: Man: a weight of about 37 kg.
+
+[^1]: manjī: ਮੰਚ, a light string bed on four legs, used for sitting and for sleeping.
+[^2]: Bhai Vir Singh: it was a custom then that one with nothing to pawn could pledge his honour, a loved trait, or his labour, and debts were paid down to sons and grandsons; as Narsi Bhagat once pawned the Kedara raag, Manjh's wife went to serve in the lender's house for as long as it took her pay to clear the money.
+[^3]: Degh: the cauldron of the Guru's kitchen; to run a degh is to keep a kitchen open to all.
+[^4]: Laṅgar: the Guru's free kitchen, where all eat together.
+[^5]: The elephant: Gajendra of the Puranas, seized by a crocodile in the water, whom Vishnu ran barefoot to save.
+[^6]: Garuda: the great bird, Vishnu's mount.
+[^7]: Draupadi: the Pandavas' wife, whose honour Krishna saved when they tried to strip her in the court. Ambarish: the devotee king whom Vishnu's discus shielded from the curse of the sage Durvasa.
+[^8]: Shesh: the thousand-headed serpent who sings Vishnu's praise with every tongue. Sarada: Saraswati, the goddess of speech.
+[^9]: Mukand: the giver of liberation.
+[^10]: Bhai Vir Singh: these words of blessing are known throughout the world; he gives them as Sri Mukhvaak: *mañj piārā gurū nūṅ guru mañj piārā, mañj gurū kā bohithā jag laṅghaṇhārā* (Manjh is dear to the Guru and the Guru dear to Manjh; Manjh is the Guru's ship, which carries the world across).
+[^11]: The nine treasures (nau nidh): every kind of riches; the eight powers (ashṭ sidhī): the powers of the adepts.
+[^12]: Man: a weight of about 37 kg.

@@ -1,15 +1,26 @@
-
-# Akal Ustat, Selections
+# Akal Ustat, Selections (ਅਕਾਲ ਉਸਤਤਿ)
 
 ## The Praise of the Timeless One
 
->**Questions**
+>**Before this:** Akal Ustat is a long prayer of Guru Gobind Singh Ji in Sri Dasam Granth Sahib; this is a selection from it.
 >
->**Define:** Akal Ustat (ਅਕਾਲ ਉਸਤਤਿ), Ekankar (ਏਕੰਕਾਰ), Ratti (ਰਤੀ), Sri Pati (ਸ੍ਰੀ ਪਤਿ), Mahikhasur Mardan (Killer of Mahikhasur)
+>**Big question:** What do all people have in common?
 >
->**Summarize:**
+>**Key words:** Ekankar (ਏਕੰਕਾਰ), the One who is in everything; rattī (ਰਤੀ), a tiny weight, the least amount; Sripati (ਸ੍ਰੀ ਪਤਿ), the Lord of Sri, that is, of all wealth and splendour
 >
->1. Significance of Sravag Sudh Savaiye 
+>**The story**
+>
+>- **1–2** The One everywhere
+>- **13–16** The One in opposite things
+>- **21–30** Kings, warriors and holy men
+>- **50–70** Hari is here, Hari is there
+>- **85–87** One race
+>- **140–166** Love and light
+>- **201–210** The soul asks its questions
+>- **218–248** The warrior and the protector
+>- **254–271** Every land sings
+>
+>**Key lines:** 21, 29, 85
 
 ### ਤ੍ਵ ਪ੍ਰਸਾਦਿ ਚਉਪਈ ॥ *Tva Prasadi Chaupai*
 
@@ -28,8 +39,6 @@ He dwells in the elephant and the worm alike;\
 he holds king and beggar as one and the same.\
 He is the Being without a second, beyond knowing, never apart from any creature,[^3]\
 the knower within each and every heart. (2)
-
-======
 
 ਕਹੂੰ ਦੇਵਤਾਨ ਕੇ ਦਿਵਾਨ ਮੈ ਬਿਰਾਜਮਾਨ ਕਹੂੰ ਦਾਨਵਾਨ ਕੋ ਗੁਮਾਨ ਮਤ ਦੇਤ ਹੋ ॥\
 ਕਹੂੰ ਇੰਦ੍ਰ ਰਾਜਾ ਕੋ ਮਿਲਤ ਇੰਦ੍ਰ ਪਦਵੀ ਸੀ ਕਹੂੰ ਇੰਦ੍ਰ ਪਦਵੀ ਛਿਪਾਇ ਛੀਨ ਲੇਤ ਹੋ ॥\
@@ -50,8 +59,6 @@ Somewhere you teach the principles of song and music, somewhere you are the trea
 Somewhere you become nectar,[^6] drinking it and giving it to drink; somewhere you are honey and sugarcane juice, somewhere you drink wine.\
 Somewhere you become a great warrior and slay the rebels, somewhere you are like Mahadev[^7] among the gods.\
 Somewhere you are utterly poor, somewhere in the grip of wealth, somewhere skilled in learning; somewhere you are the earth, somewhere the sun. (16)
-
-======
 
 ### ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥ ਸਵੱਯੇ ॥ *Tva Prasadi Savaiye*
 
@@ -155,7 +162,6 @@ one saw Hari in the south, one bowed his head to the west;[^16]\
 one, like a beast, worshipped idols, another ran to worship the dead:\
 the whole world is tangled in false rites, and has not found the secret of Sri Bhagwan. (30)
 
-======
 ### [On religious rites]
 
 ਸਭ ਕਰਮ ਫੋਕਟ ਜਾਨ ॥ ਸਭ ਧਰਮ ਨਿਹਫਲ ਮਾਨ ॥\
@@ -165,8 +171,6 @@ Know every rite to be empty,\
 count every dharam as fruitless;[^17]\
 without the support of the one Name,\
 know every rite for a delusion. (50)
-
-======
 
 ### ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥ ਲਘੁ ਨਿਰਾਜ ਛੰਦ ॥ *Tva Prasadi Laghu Niraj Chhand*
 
@@ -370,8 +374,6 @@ only you, only you,\
 only you, only you,\
 only you, only you.[^23] (70)
 
-======
-
 ### [On Oneness]
 
 ਕੋਊ ਭਇਓ ਮੁੰਡੀਆ ਸੰਨਿਆਸੀ ਕੋਊ ਜੋਗੀ ਭਇਓ ਕੋਊ ਬ੍ਰਹਮਚਾਰੀ ਕੋਊ ਜਤੀ ਅਨੁਮਾਨਬੋ ॥\
@@ -404,8 +406,6 @@ as many specks of dust rise from one dust and fill the air, and the specks of du
 as millions of waves rise from one sea,[^28] and the waves of water are all still called water;\
 so from the form of the universe all things, lifeless and living,[^29] appear; all arise from him, and all shall merge back into him. (87)
 
-======
-
 ### [On Bhagti]
 
 ਬਿਨ ਭਗਤਿ ਸਕਤਿ ਨਹੀ ਪਰਤ ਪਾਨ ॥ ਬਹੁ ਕਰਤ ਹੋਮ ਅਰੁ ਜੱਗ ਦਾਨ ॥\
@@ -415,8 +415,6 @@ Without the strength of devotion, no one can lay hold of him,\
 though many make fire offerings, fire sacrifices and gifts;\
 without the one Name, and a mind absorbed in it alone,\
 every dharam is empty and void. (140)
-
-======
 
 ### [One Light]
 
@@ -583,7 +581,11 @@ his net of karma is spread, unseen.[^41]
 
 *The Praise is complete.*
 
-*Sri Dasam Granth, Akal Ustat, Sri Guru Gobind Singh Ji. Selections for one class: verses 1 to 2, 13, 16, 21 to 30, 50 to 70, 85 to 87, 140, 166, 201 to 210, 218, 243, 248, 254 to 255, 271 and the closing lines. Gurmukhi text as supplied by the teacher (Shabad OS); readings checked against Narain Singh's Sri Dasam Granth Sahib Steek, volume 1, named in full in the notes. Cite as Akal Ustat 85.*
+---
+### Discussion
+
+1. The Guru says that great kings and holy men are "not worth one ratti" without one thing (21–26). What is it, and why does he use such a tiny weight?
+2. "Know the whole race of man as one" (85). If the temple and the mosque are the same, why do people see them as different? (86)
 
 ---
 ### Notes
@@ -595,7 +597,7 @@ his net of karma is spread, unseen.[^41]
 [^5]: ਤ੍ਰਿਗੁਨ, the three gunas: passion, darkness and purity, the qualities that make up all of creation.
 [^6]: ਪਯੂਖ (pīyūkh), the nectar of immortality.
 [^7]: Mahadev, the Great God: Shiva.
-[^8]: ਸ੍ਰਾਵਗ, Shravaks: Jain monks (Narain Singh: Buddhist monks) · Siddhas: yogis of perfected powers · Narain Singh: these ten savaiyas are read while amrit is prepared, and are among the daily banis read at amrit vela.
+[^8]: ਸ੍ਰਾਵਗ, Shravaks: Jain monks (Narain Singh: Buddhist monks); Siddhas: yogis of perfected powers. Narain Singh: these ten savaiyas are read while amrit is prepared, and are among the daily banis read at amrit vela.
 [^9]: Ratti: a jeweller's weight, about 0.12 g, the smallest measure. ਰਤੀ also means love, so the line plays on both: without a ratti of love, they are worth not a ratti.
 [^10]: Sripati (ਸ੍ਰੀ ਪਤਿ), the husband of Sri (Lakshmi): here the Lord, master of all wealth.
 [^11]: Katebs (ਕਤੇਬ): the Semitic scriptures, the Torah, Psalms and Gospel, beside the Quran.
@@ -603,7 +605,7 @@ his net of karma is spread, unseen.[^41]
 [^13]: ਫਨਿੰਦ, lords of the hooded serpents. Narain Singh: Sheshnag.
 [^14]: Svayamvar (ਸੁਅੰਬਰ): the rite in which a princess chooses her husband from the kings and princes gathered for her.
 [^15]: ਬਕ ਧਿਆਨ, the crane's meditation: the crane stands still with its eyes half shut as if lost in meditation, but it is only waiting to snatch a fish.
-[^16]: ਅਵਾਚੀ ਦਿਸਾ, the south · the west: the direction of Mecca, toward which Muslims in India bow in prayer.
+[^16]: ਅਵਾਚੀ ਦਿਸਾ, the south; the west: the direction of Mecca, toward which Muslims in India bow in prayer.
 [^17]: ਧਰਮ, dharam: here every religious path and its duties.
 [^18]: Narain Singh: here in this world, and there in the next.
 [^19]: ਜਿਮੀ, ਜਮਾ: Persian words for the earth and the sky.
@@ -623,9 +625,9 @@ his net of karma is spread, unseen.[^41]
 [^33]: Mahikhasur (Mahishasura), the buffalo-demon slain by Durga. Narain Singh calls the one praised here ਆਦਿ ਸ਼ਕਤੀ, the primal power of the One Akal Purakh.
 [^34]: ਗਨੀਮ, Persian: the enemy, the plunderer.
 [^35]: ਨਗ: mountains, or trees; Narain Singh gives both.
-[^36]: Hinglaj (ਹਿੰਗੁਲਾ): the goddess shrine in the hills of Baluchistan · Ghor and Gardez: in Afghanistan.
-[^37]: ਫਰਾ, most likely France; Firangi: a European · the Quraish: the Prophet Muhammad's tribe of Mecca.
-[^38]: Maghelas: the people of Magh, taken as Magadha (south Bihar) · Dravidians (ਦ੍ਰਿੜਵੈ): the peoples of the south · Telangis: the people of Telangana.
-[^39]: Roh: the Afghan hill country; the Rohilas are its Pathans · the Bangash: a Pathan tribe of Kohat · the Bundelas: the Rajputs of Bundelkhand.
+[^36]: Hinglaj (ਹਿੰਗੁਲਾ): the goddess shrine in the hills of Baluchistan. Ghor and Gardez: in Afghanistan.
+[^37]: ਫਰਾ, most likely France; Firangi: a European; the Quraish: the Prophet Muhammad's tribe of Mecca.
+[^38]: Maghelas: the people of Magh, taken as Magadha (south Bihar); Dravidians (ਦ੍ਰਿੜਵੈ): the peoples of the south. Telangis: the people of Telangana.
+[^39]: Roh: the Afghan hill country; the Rohilas are its Pathans; the Bangash: a Pathan tribe of Kohat; the Bundelas: the Rajputs of Bundelkhand.
 [^40]: Chin and Machin: China, and Mahachin, the lands beyond it to the south-east.
 [^41]: Narain Singh: every creature is caught in the net of karma that the Lord has spread, and no one can see it. Akal Ustat ends here after two lines, with the verse unfinished and unnumbered.

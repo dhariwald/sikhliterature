@@ -1,16 +1,29 @@
-# Chandi di Vaar
+# Chandi di Vaar (ਚੰਡੀ ਦੀ ਵਾਰ)
 
-## The Vaar of Sri Bhagauti Ji
+## The Vaar of Sri Bhagauti Ji (ਵਾਰ ਸ੍ਰੀ ਭਗਉਤੀ ਜੀ ਕੀ)
 
->**Questions**
+>**Before this:** The ardas begins with the first verse of this vaar. Guru Gobind Singh Ji tells an old story of the goddess Durga in the Punjabi of a battle ballad.
 >
->**Define (1 line each):** Bhagauti (ਭਗਉਤੀ), vaar (ਵਾਰ), the opening pauri of the ardās (ਪ੍ਰਿਥਮ ਭਗੌਤੀ ਸਿਮਰਿ ਕੈ), Durga (ਦੁਰਗਾ), Indra (ਇੰਦ੍ਰ), Mahikhasur (ਮਹਿਖਾਸੁਰ), Shumbh and Nishumbh (ਸੁੰਭ ਨਿਸੁੰਭ), the fourteen worlds (ਚਉਦਹ ਲੋਕ), Lochan Dhum (ਲੋਚਨ ਧੂਮ), Chand and Mund (ਚੰਡ ਅਰ ਮੁੰਡ), Sranvat Bij (ਸ੍ਰਣਵਤ ਬੀਜ), Kalika (ਕਾਲਕਾ), the Durga Path (ਦੁਰਗਾ ਪਾਠ)
+>**Big question:** Where does the strength to fight evil come from?
 >
->**Summarize (2–3 sentences each):**
+>**Key words:** Bhagautī (ਭਗਉਤੀ), the sword, and the divine power within it; vār (ਵਾਰ), a ballad of battle; khaṇḍā (ਖੰਡਾ), a sword with two edges
 >
->1. How Mahikhasur took heaven and how Durga killed him.
->2. How Durga destroyed Lochan Dhum, Chand and Mund.
->3. How Sranvat Bij, Nishumbh and Shumbh were killed.
+>**New people:** Durga (ਦੁਰਗਾ), also called Chandi and Bhavani, the goddess who fights for the gods; Indra (ਇੰਦ੍ਰ), the king of the gods; Mahikhasur (ਮਹਿਖਾਸੁਰ), the demon who takes his throne; Shumbh and Nishumbh (ਸੁੰਭ ਨਿਸੁੰਭ), the demon brothers who come after him
+>
+>**The story**
+>
+>- **1–2** The prayer
+>- **3–5** Indra asks for help
+>- **6–20** Durga and Mahikhasur
+>- **21–25** Two brothers
+>- **26–29** Lochan Dhum
+>- **30–32** Chand and Mund
+>- **33–43** Sranvat Bij and Kalika
+>- **44–50** Nishumbh rides out
+>- **51–54** Shumbh
+>- **55** The crown
+>
+>**Key lines:** 1, 2, 53
 
 #### ੴ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹ ॥
 *Ik Oankar. The victory belongs to Vahiguru Ji.*[^1]
@@ -905,7 +918,10 @@ The Durga Path has been made into all these pauris;[^119]\
 whoever sings it will not come into birth again. (55)
 
 ---
-*Sri Dasam Granth, Vaar Sri Bhagauti Ji Ki (Chandi di Vaar), Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 57, which prints no closing colophon. Punjabi notes from the Shiromani Steek, part 1, of Baba Teja Singh Ji Nihang Singh of Mehron (1999), written Steek in the notes; the Punjabi of Rattan Singh Jaggi and the English of Surinder Singh Kohli, from the same database, are named in the notes. Cite as Chandi di Vaar 19.*
+### Discussion
+
+1. Read verse 2. From whom do Durga, Ram and Krishna take their strength? Why does the Guru say this before the story begins?
+2. The poet compares the battle to everyday things: a carpenter's saw, wedding sweets, a cook with a skewer (27, 45, 52). Choose one. Why would you put it in the middle of a battle?
 
 ---
 ### Notes

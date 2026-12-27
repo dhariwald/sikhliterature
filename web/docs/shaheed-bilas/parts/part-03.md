@@ -1,16 +1,27 @@
-# Shaheed Bilas, Sections 20 to 25
+# Shaheed Bilas, Sections 20 to 25 (ਸ਼ਹੀਦ ਬਿਲਾਸ, ੨੦–੨੫)
 
 ## The Last Years and Martyrdom of Bhai Mani Singh
 
->**Questions**
+>**Before this:** Bhai Mani Singh serves at the Harimandir in Amritsar and has brought the divided Khalsa together again.
 >
->*Key Terms: jizya (ਜੇਜੀਆ), Lakhpat Rai (ਲੱਖੂ), Nakhas Chowk (ਨਿਖਾਸ ਚੌਂਕ), Shaheed Bilas (ਸ਼ਹੀਦ ਬਿਲਾਸ)
+>**Big question:** Is it worth dying to keep your word?
 >
->**Summarize:**
+>**Key words:** jizyā (ਜੇਜੀਆ), a tax on those who were not Muslims; shahīd (ਸ਼ਹੀਦ), a martyr, one who dies for the truth
 >
->1. How Mani Singh held the Diwali festival, and how it passed.
->2. The terms agreed in Lahore for Vaisakhi, and how they were broken.
->3. What Mani Singh and his companions said in court, and how they died.
+>**New people:** Khan Bahadur (ਖਾਨ ਬਹਾਦੁਰ), the governor of Lahore; Lakhu (ਲੱਖੂ), or Lakhpat Rai, his wazir
+>
+>**New places:** Nakhas Chowk (ਨਿਖਾਸ ਚੌਂਕ), the horse market of Lahore
+>
+>**The story**
+>
+>- **153–158** Ajit Singh's death
+>- **159–172** The Diwali festival
+>- **173–185** The terms for Vaisakhi
+>- **186–196** Soldiers at the Darbar
+>- **197–204** In the governor's court
+>- **205–207** The poet's own story
+>
+>**Key lines:** 188, 199, 203
 
 ### 20. The Death of Ajit Singh
 
@@ -783,11 +794,16 @@ I began this book, Shaheed Bilas, in Ladwa,\
 and came to Bhadson and brought it to completion, by the Guru's grace. (207)
 
 ---
+
 ਸ਼ਹੀਦ ਬਿਲਾਸ ਪੋਥੀ ਕੀ ਨਕਲ ਭੱਟਅਖਸ਼ਰੀ ਸੇ ਕਾਰਤਕ ਵਦੀ ਏਕਮ ਸਾਲ ੧੯੨੭ ਬਿਕ੍ਰਮੀ ਕੋ ਗੁਰਮੁਖੀ ਮੇਂ ਕੀ । ਨਕਲ ਕਰਨੇ ਵਾਲਾ ਛੱਜੂ ਸਿੰਘ ਭੱਟ, ਭਾਦਸੋਂ ਨਿਵਾਸੀ, ਪਰਗਨਾ ਥਾਨੇਸਰ । ਸਮਾਪਤ ।
 
 *This copy of the book Shaheed Bilas was made from the Bhatakshari[^63] into Gurmukhi on the first day of the dark half of Katak, in the year 1927 Bikrami (1870 CE).[^64] The copyist: Chhajju Singh Bhatt, of Bhadson, in the district of Thanesar. The End.*
 
-*Shaheed Bilas (Bhai Mani Singh), Kavi Seva Singh Bhatt. Gurmukhi text of record from the edition of Giani Garja Singh, Punjabi Sahit Academy, Ludhiana, 1961; the editor's footnotes are not translated. The section divisions are made for class; the poem has none. Cite as Shaheed Bilas 185.*
+---
+### Discussion
+
+1. Bhai Mani Singh stopped the Singhs from coming, twice (170, 188). What did he know, and what did it cost him?
+2. The governor swore on the Quran (176–177). Compare his word with the words of Mani Singh and Gulzar Singh in court (198–200).
 
 ---
 ### Notes

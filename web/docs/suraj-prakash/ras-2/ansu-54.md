@@ -1,14 +1,20 @@
-# Ras 2, Ansu 54
+# Ras 2, Ansu 54 (ਰਾਸਿ ੨, ਅੰਸੂ ੫੪)
 
-## The City of Sri Amritsar Is Founded
+## The City of Sri Amritsar Is Founded (ਰਾਮਦਾਸ ਨਗਰ ਬਸਾਵਨ)
 
->**Questions**
+>**Before this:** The Harmandir is rising in the pool, and Guru Arjan Dev Ji now wants a city around it.
 >
->**Summarize:**
+>**Big question:** What makes people stay in a new place?
 >
->1. How the Harmandir and the bazaar were built.
->2. What people of Lahore said, and the Guru's answer.
->3. The merchants' trouble, and the Guru's daily rule for them.
+>**The story**
+>
+>- **1–6** The walls and the roof
+>- **7–13** A bazaar is opened
+>- **14–24** What the people of Lahore say
+>- **25–32** The empty shops
+>- **33–42** The Guru's rule for the merchants
+>
+>**Key lines:** 18, 34, 38
 
 ਦੋਹਰਾ *Dohra*
 
@@ -353,12 +359,15 @@ which great numbers of Sikhs always keep. (42)
 
 *Thus ends the fifty-fourth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of the founding of the city of Ramdas.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.54.42.*
+---
+### Discussion
+
+1. People laugh that the town will be flooded. How does the Guru use their own picture to answer them? (12–18)
+2. The Guru tells the merchants to start and end each day at the Harmandir (34–37). How would this change the way a person trades?
 
 ---
 ### Notes
+
 [^1]: Wooden frames: the poet's kālbūt; Bhai Vir Singh: the support set beneath an arch while it is built and taken out afterward.
 [^2]: The town of Ramdas: the poet's Ramdaspur, the early name of Amritsar, after Guru Ram Das.
 [^3]: Lakshmi: the goddess of wealth, Vishnu's consort.

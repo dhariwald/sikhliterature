@@ -1,10 +1,26 @@
-# Panth Prakash, Episode 32
+# Panth Prakash, Episode 32 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੨)
 
-## More of the Story of Banda
+## More of the Story of Banda (ਬਾਬੇ ਬੰਦੇ ਦਾ ਹੋਰ ਹਾਲ)
 
-### (...tabai parī bande kī dhāk: ...then the awe of Banda spread)
+### ...Then the awe of Banda spread (...ਤਬੈ ਪਰੀ ਬੰਦੇ ਕੀ ਧਾਕ)
 
-*Dohra* ਦੋਹਰਾ
+>**Before this:** Banda's camp is known for its gold, and robbers have begun to hear of it.
+>
+>**Big question:** What makes people begin to trust a stranger?
+>
+>**New places:** the Bangar (ਬਾਂਗਰ), the dry country west of Delhi
+>
+>**The story**
+>
+>- **1–4** Raiders in the night
+>- **5–12** The village that did not believe
+>- **13–19** The robbers' village
+>- **20–23** The commander of Kaithal
+>- **24–31** The trap
+>
+>**Key lines:** 7, 11, 30
+
+ਦੋਹਰਾ *Dohra*
 
 ਬੰਦੇ ਪੈ ਸੁਨ ਮਾਲ ਬਹੁ ਪਰੀ ਰਾਹਿ ਬਡਿ ਧਾੜ ॥\
 ਸਿੰਘਨ ਨੇ ਫੜ ਸੋ ਲਏ ਕੂਟ ਲੂਟ ਔ ਮਾਰ ॥੧॥
@@ -12,7 +28,7 @@
 Hearing that Banda had great wealth, a large band of raiders fell on him on the road;\
 the Singhs caught them and beat them, plundered them and killed them. (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਜਿਸ ਨਿਸ ਚੋਰ ਧਾੜ ਕੋ ਆਵੈ ॥ ਸੋ ਪਹਿਲੇ ਖਾਲਸੇ ਬੰਦਾ ਬਤਾਵੈ ॥\
 ਰਹੈਂ ਤਯਾਰ ਉਸ ਲੇਵੈਂ ਮਾਰ ॥ ਇਮ ਖਾਲਸੇ ਸੋਂ ਵਧਯੋ ਪਿਆਰ ॥੨॥
@@ -22,7 +38,7 @@ Banda would tell the Khalsa beforehand;\
 the Singhs lay ready and cut them down,\
 and so the love between him and the Khalsa grew. (2)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸੁਣ ਬਾਣੀ ਖੁਸ਼ੀਆਂ ਕਰੈਂ ਸਿੰਘਨ ਕੋ ਹਿਤ ਲਾਇ ॥\
 ਅਬੈ ਬਜੀਦੈ ਮਾਰਹੌਂ ਸਭ ਲੋਕਨ ਦਿਖਲਾਇ ॥੩॥
@@ -30,7 +46,7 @@ and so the love between him and the Khalsa grew. (2)
 Hearing the sacred word, he showered the Singhs with favour and love:\
 "Now I shall kill Bajid,[^1] and let all the people see it." (3)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਅਬ ਬੰਦਾ ਇਮ ਸਿੰਘਨ ਕਹੈ ॥ ਸੱਦੋ ਸਿੰਘ ਜੁ ਪਾਛੇ ਰਹੈ ॥\
 ਆਇ ਕਰੈਂ ਜੋ ਗੁਰ ਕਹਯੋ ਕਾਜ ॥ ਫੇਰ ਲੇਹਿਂ ਸੋਈ ਭੂਮਹਿ ਰਾਜ ॥੪॥
@@ -56,7 +72,7 @@ but they thought, *What can a faqir[^3] do?*\
 Many women and men slipped off into the thickets,\
 and only the Sikhs stood fast with Banda. (6)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਬੰਦੈ ਕੈ ਮੁਖ ਕਹਿਣ ਕੋ ਓਇ ਕਬ ਕਰੈਂ ਪ੍ਰਤੀਤ ॥\
 ਸੋ ਬੰਦੈ ਔਰੇ ਠਟੀ ਮੱਧ ਸੁ ਅਪਨੇ ਚੀਤ ॥੭॥
@@ -64,7 +80,7 @@ and only the Sikhs stood fast with Banda. (6)
 When would they ever trust the words from Banda's mouth?\
 So Banda settled on another plan, inside his own mind. (7)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਪਕੜ ਪੈਂਚ ਬੰਦੈ ਨੇ ਲਏ ॥ ਕੋਠੇ ਕੇ ਮੱਧ ਸਭ ਅੜਏ ॥\
 ਤੌ ਲੌ ਧਾੜ ਪਿੰਡ ਆਇ ਵੜੀ ॥ ਬੰਦੈ ਵਲ ਸਭ ਦੇਖੈ ਖੜੀ ॥੮॥
@@ -106,7 +122,7 @@ and fought the raiders and killed many;\
 the headmen who had been shut away\
 were set free, and they caught a great many. (12)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਕਿਛੁ ਪਕੜ ਕਿਛੁ ਮਰ ਗਏ ਕਿਛੁ ਸ਼ਸਤਰ ਗਏ ਖੁਹਾਇ ॥\
 ਤਬ ਬੰਦੈ ਫਿਰ ਯੌਂ ਕਹਯੋ ਚੜ੍ਹ ਮਾਰੋ ਉਸੈ ਗਿਰਾਇ ॥੧੩॥
@@ -114,7 +130,7 @@ were set free, and they caught a great many. (12)
 Some were caught, some were killed, some fled with their weapons snatched away;\
 then Banda spoke again: "March on their village, strike it and lay it low." (13)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਤਬਹ ਸਿੰਘ ਉਠ ਗੈਲੇ ਗਏ ॥ ਪਿੰਡ ਛੋਡ ਵਹਿ ਅਗੇ ਨਠਏ ॥\
 ਲੁਟੇ ਪਿੰਡ ਉਸ ਡੇਰਾ ਕਯੋ ॥ ਬੰਦੈ ਕੋ ਅਤ ਦਾਬੋ ਭਯੋ ॥੧੪॥
@@ -132,7 +148,7 @@ and showed them mercy once again.\
 Banda said, "Give them back their things as well,\
 but keep the silver and the gold and the metal." (15)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਤਬ ਬੰਦਾ ਕੰਧ ਪੈ ਚੜ੍ਹਯੋ ਲਾਤਨ ਕੂਟੀ ਸੋਇ ॥\
 ਆਵਤ ਘੋੜੇ ਦਿਸਤ ਹੈਂ ਕਿੱਲੇ ਘੜਾਵੈ ਤੋਇ ॥੧੬॥
@@ -140,7 +156,7 @@ but keep the silver and the gold and the metal." (15)
 Then Banda climbed upon a wall and stamped on it with his feet.\
 "Horses are coming; I can see them," he said, and he had tethering pegs shaped. (16)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਤਬ ਬੰਦੇ ਨੇ ਊਚ ਉਚਾਰੀ ॥ ਕਿੱਲੇ ਰੱਸਨ ਕੀ ਕਰੋ ਤਿਆਰੀ ॥\
 ਆਵੈਂ ਘੋੜੇ ਆਪਹਿ ਅਬੀ ॥ ਢੀਲ ਨ ਕਰਨੀ ਫੜ ਲਯਾਯੋ ਤਬੀ ॥੧੭॥
@@ -166,7 +182,7 @@ we ask no more, if you join with us.\
 I shall see that you are given land;\
 come and become Khalsa, you too." (19)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਕੌਣ ਮੰਨੇ ਬਿਨ ਭਾਗਿਓਂ ਭਏ ਫਰਯਾਦੀ ਜਾਇ ॥\
 ਕੈਥਲ ਮੇਂ ਫੁਜਦਾਰ ਥੋ ਲਯਾਏ ਤਿਸੈ ਚੜ੍ਹਾਇ ॥੨੦॥
@@ -174,7 +190,7 @@ come and become Khalsa, you too." (19)
 But who heeds without good fortune? They went and made complaint;\
 there was a commander[^5] at Kaithal,[^6] and they brought him marching out. (20)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਕੈਥਲ ਮੈਂ ਖਤ੍ਰੀ ਫੁਜਦਾਰ ॥ ਕਰਤ ਉਗ੍ਰਾਹੀ ਫੌਜ ਥੋ ਦਾਰ ॥\
 ਫਕੀਰ ਬੰਦੇ ਹਮ ਲੀਨੇ ਮਾਰ ॥ ਐਸੀ ਲੋਕਨ ਕਰੀ ਪੁਕਾਰ ॥੨੧॥
@@ -208,7 +224,7 @@ he made plain to the Singhs.\
 Four hundred horsemen came with the commander,\
 and men of the Bangar came to loot. (24)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਟੋਲਤ ਆਪਹਿ ਤਹਿ ਗਯੋ ਜਹਿ ਬੈਠੋ ਬੰਦਾ ਲੁੱਕ ॥\
 ਲਗਯੋ ਸੁ ਮੰਦਾ ਬੋਲਣੇ ਰਹਯੋ ਬੰਦਾ ਕਰ ਚੁੱਪ ॥੨੫॥
@@ -222,7 +238,7 @@ and began to hurl abuse at him, and Banda kept silent. (25)
 Then Banda saw that all had come in and were caught in the trap,\
 and he gave the Singhs the signal: "Strip them bare." (26)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਉਠੇ ਸਿੰਘ ਬਾਂਗਨ ਲਪਟਾਇ ॥ ਤੁਰੈਂ ਨ ਘੋੜੇ ਰਹੇ ਤੁਰਾਇ ॥\
 ਜੋ ਊਪਰ ਤੇ ਸ਼ਸਤ੍ਰ ਚਲਾਵਨ ॥ ਉਨਕੇ ਸ਼ਸਤ੍ਰ ਨ ਸਿੰਘਨ ਘਾਵਨ ॥੨੭॥
@@ -240,7 +256,7 @@ it landed on their bodies with the pain of a spear.[^10]\
 If they tried to run, they found no way to run;\
 the Singhs brought them down off their horses among the walls. (28)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਫੌਜਦਾਰ ਸੋ ਫੜ ਲਯੋ ਘੋੜਯੋਂ ਲਯੋ ਉਤਾਰ ॥\
 ਜਿਤਨੋ ਮੰਦਾ ਬੋਲਿਓ ਉਤਨੀ ਕਰੀ ਉਸ ਮਾਰ ॥੨੯॥
@@ -248,7 +264,7 @@ the Singhs brought them down off their horses among the walls. (28)
 They seized the commander and pulled him down from his horse,\
 and gave him a blow for every foul word he had spoken. (29)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਮਿਹਰ ਫੇਰ ਉਸ ਬੰਦੈ ਕਈ ॥ ਫਿਰ ਫੁਜਦਾਰੀ ਉਸ ਦੀ ਦਈ ॥\
 ਐਸ ਅਚੰਭੋ ਊਹਾਂ ਭਯੋ ॥ ਉਹੀ ਹਾਥ ਤੇ ਪੈਸਾ ਲਯੋ ॥੩੦॥
@@ -267,7 +283,10 @@ He sent the troops along with that same man,\
 and he went back to gathering the revenue, now for Banda. (31)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 32.4.*
+### Discussion
+
+1. The villagers think, "What can a faqir do?" (6) What changes their minds? (7–12)
+2. Banda gives the commander his post back (30–31). Is this mercy, good sense, or both?
 
 ---
 ### Notes

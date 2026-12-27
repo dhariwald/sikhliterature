@@ -1,16 +1,23 @@
-# Ras 3, Ansu 13
+# Ras 3, Ansu 13 (ਰਾਸਿ ੩, ਅੰਸੂ ੧੩)
 
-## Prithia's False Hopes; Trusting in the Satguru, the Smallpox Turns Back
+## Prithia's False Hopes; Trusting in the Satguru, the Smallpox Turns Back (ਸੀਤਲਾ ਕੋ)
 
->**Questions**
+>**Before this:** The child Hargobind Ji is badly ill with smallpox, and the whole house is afraid.
 >
->**Define (1 line each):** sītalā (ਸੀਤਲਾ, smallpox), the shabad of the smallpox
+>**Big question:** What do you do when there is nothing you can do?
 >
->**Summarize :**
+>**Key word:** sītalā (ਸੀਤਲਾ), smallpox; many people worshipped it as a goddess
 >
->1. What Prithia and Karmo hoped would happen, and why.
->2. Sri Hargobind's illness and Mata Ganga's prayer.
->3. How the boy recovered, the brothers' visits, and the Guru's shabad.
+>**The story**
+>
+>- **1–11** Prithia and Karmo wait
+>- **12–21** Five days of illness
+>- **22–30** The sixth morning
+>- **31–35** Prithia visits
+>- **36–42** The child gets well
+>- **43–47** The Guru's shabad
+>
+>**Key lines:** 20, 34, 35
 
 ਦੋਹਰਾ *Dohra*
 
@@ -433,15 +440,15 @@ Guru Arjan, steadiest of the steadfast, made a shabad: (43)
 > *gauṛī mahalā 5*
 >
 > ਨੇਤ੍ਰ ਪ੍ਰਗਾਸੁ ਕੀਆ ਗੁਰਦੇਵ ॥ ਭਰਮ ਗਏ ਪੂਰਨ ਭਈ ਸੇਵ ॥੧॥ ਰਹਾਉ ॥\
-> *netr pragās kīā gurdev · bharam gae pūran bhaī sev 1 rahāu*\
+> *netr pragās kīā gurdev, bharam gae pūran bhaī sev 1 rahāu*\
 > The divine Guru has opened his eyes; doubt is gone, and my service is complete.
 >
 > ਸੀਤਲਾ ਤੇ ਰਖਿਆ ਬਿਹਾਰੀ ॥ ਪਾਰਬ੍ਰਹਮ ਪ੍ਰਭ ਕਿਰਪਾ ਧਾਰੀ ॥੧॥\
-> *sītalā te rakhiā bihārī · pārbrahm prabh kirpā dhārī 1*\
+> *sītalā te rakhiā bihārī, pārbrahm prabh kirpā dhārī 1*\
 > The Lord has saved him from the smallpox; Parbrahm Prabhu has shown his grace.
 >
 > ਨਾਨਕ ਨਾਮੁ ਜਪੈ ਸੋ ਜੀਵੈ ॥ ਸਾਧਸੰਗਿ ਹਰਿ ਅੰਮ੍ਰਿਤੁ ਪੀਵੈ ॥੨॥੧੦੩॥੧੭੨॥\
-> *nānak nām japai so jīvai · sādhsaṅg hari aṅmrit pīvai 2 103 172*\
+> *nānak nām japai so jīvai, sādhsaṅg hari aṅmrit pīvai 2 103 172*\
 > Nanak: whoever repeats the Name lives; in the company of the holy he drinks the amrit of Hari.
 
 ਦੋਹਰਾ *Dohra*
@@ -470,13 +477,17 @@ Parbrahm, the Kartar,[^12] saved his own servant. (46)
 "Repeating the Name of Sri Guru Nanak, he will live long;\
 by the word of the holy Elder,[^13] his pain is taken away and he drinks amrit." (47)
 ---
+
+---
 ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਤ੍ਰਿਤਿਯ ਰਾਸੇ 'ਸੀਤਲਾ ਕੋ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਤ੍ਰਿਯੋਦਸ਼ਮੋਂ ਅੰਸੂ ॥੧੩॥
 
 *Thus ends the thirteenth ansu of the third Ras of Sri Gur Pratap Suraj Granth, telling the episode of the smallpox.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 3.13.21.*
+---
+### Discussion
+
+1. Many people in those days prayed to the goddess of smallpox. Whom do the Guru and Mata Ganga Ji turn to, and what do they ask? (14–16, 20, 33–34)
+2. Mahadev and Prithia ask the same question about the boy (26, 32). How are the two visits different?
 
 ---
 ### Notes

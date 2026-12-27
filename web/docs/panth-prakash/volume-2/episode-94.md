@@ -1,17 +1,23 @@
-# Panth Prakash, Episode 94
+# Panth Prakash, Episode 94 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੯੪)
 
-## The Episode of Nadir Shah
+## The Episode of Nadir Shah (ਸਾਖੀ ਨਾਦਰ ਸ਼ਾਹ ਕੀ)
 
-### (kābal te ik kuttā maṅgāūṅ: I shall bring a dog from Kabul.)
+### I shall bring a dog from Kabul (ਕਾਬਲ ਤੇ ਇਕ ਕੁੱਤਾ ਮੰਗਾਊਂ...)
 
->**Questions**
+>**Before this:** Bhai Mani Singh has been killed at Lahore, and the hunting of the Singhs goes on.
 >
+>**Big question:** What brings a great empire down?
 >
->**Summarize:**
+>**The story**
 >
->1. How Khan Bahadur persecuted the Singhs, and the judgment of the Court of God.
->2. What Nadir Shah's coming meant for the Singhs.
->3. What Nadir Shah took from Delhi, and how the poet ends.
+>- **1–6** The killing of the Singhs
+>- **7–11** The Court of God
+>- **12–17** Nadir Shah on the road
+>- **18–23** The Guru's word comes true
+>- **24–34** The treasure of Delhi
+>- **35–36** The cost
+>
+>**Key lines:** 10, 17, 36
 
 ਦੋਹਰਾ *Dohra*
 
@@ -305,44 +311,49 @@ whatever wore away, it was through division.\
 I would tell the whole of the rest of it,\
 but my mind holds back, for fear the book would grow too long. (36)
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 2, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 94.4.*
+
+---
+### Discussion
+
+1. The poet says that whatever wore away wore away "through division" (36). Who is divided in this chapter, and who is not?
+2. The Singhs call Nadir a thorn used to draw out a thorn (17). What do they mean, and what happens to the second thorn?
 
 ---
 ### Notes
 
-[^1]: Khan Bahadur: Zakariya Khan, governor of Lahore from 1726 to 1745. BSS: Asmund Khan died in Sammat 1795 and the governorship of Lahore passed to Khan Bahadur, who held it a long time.
+[^1]: Khan Bahadur: Zakariya Khan, governor of Lahore from 1726 to 1745. Baba Santa Singh: Asmund Khan died in Sammat 1795 and the governorship of Lahore passed to Khan Bahadur, who held it a long time.
 [^2]: Mani Singh: Bhai Mani Singh, whose martyrdom is told in Episode 93.
 [^3]: the wheel: ਚਰਖ, charkh, a wheel set with blades on which men were turned and torn to death.
-[^4]: daggers: the poet's ਕਟਾਰੇ, katar. BSS: some were killed by having their throats cut and were left to writhe; many were stabbed in the belly.
+[^4]: daggers: the poet's ਕਟਾਰੇ, katar. Baba Santa Singh: some were killed by having their throats cut and were left to writhe; many were stabbed in the belly.
 [^5]: mallets: ਮੁੰਗਲੀ, mungli, the heavy wooden club used for exercise.
-[^6]: muskets: the poet's ਬੰਦੂਖ, bandūk. BSS: many were buried alive, and many hanged from trees.
-[^7]: tegh: the poet's ਤੇਗ, a broad curved sword. BSS: young Turks practised on the seated rows, to see how many heads one man could strike off in a single breath.
-[^8]: BSS: Bhai Mani Singh's two brothers were martyred with him: Bhup Singh was flayed, and Gulzar Singh had his eyes put out.
-[^9]: Hakikat Rai: a Hindu boy of Sialkot, put to death at Lahore in Zakariya Khan's time. BSS: rewards were set on the Singhs, and many boys were beheaded and brought in as Singhs.
-[^10]: bania: the trading caste, who eat no meat. BSS: a Vaishnav trader who wanted the taste of meat washed stones, cooked them in spices and made a gravy, and took the taste of meat from them.
-[^11]: Muhammad: the Prophet of Islam. BSS: he used to come into the Court of God and ask for what his people needed; now he was told he could come no more.
+[^6]: muskets: the poet's ਬੰਦੂਖ, bandūk. Baba Santa Singh: many were buried alive, and many hanged from trees.
+[^7]: tegh: the poet's ਤੇਗ, a broad curved sword. Baba Santa Singh: young Turks practised on the seated rows, to see how many heads one man could strike off in a single breath.
+[^8]: Baba Santa Singh: Bhai Mani Singh's two brothers were martyred with him: Bhup Singh was flayed, and Gulzar Singh had his eyes put out.
+[^9]: Hakikat Rai: a Hindu boy of Sialkot, put to death at Lahore in Zakariya Khan's time. Baba Santa Singh: rewards were set on the Singhs, and many boys were beheaded and brought in as Singhs.
+[^10]: bania: the trading caste, who eat no meat. Baba Santa Singh: a Vaishnav trader who wanted the taste of meat washed stones, cooked them in spices and made a gravy, and took the taste of meat from them.
+[^11]: Muhammad: the Prophet of Islam. Baba Santa Singh: he used to come into the Court of God and ask for what his people needed; now he was told he could come no more.
 [^12]: people: ਉਮੱਤ, ummat, the community of the Prophet's followers.
 [^13]: twelve centuries: the twelve hundred years of the Islamic calendar, which ended in 1785 CE.
 [^14]: Kartar: the Creator.
-[^15]: Muhammad Shah: the Mughal Patshah at Delhi from 1719 to 1748. BSS: Muhammad Shah Rangila.
+[^15]: Muhammad Shah: the Mughal Patshah at Delhi from 1719 to 1748. Baba Santa Singh: Muhammad Shah Rangila.
 [^16]: Turks: the poet's word for the Muslim rulers and their armies.
-[^17]: Nadir Shah: the ruler of Persia, who invaded India in 1738 to 1739. BSS: the provinces had broken away from Delhi, and men among the Mughals themselves sent word to him that India lay open for the taking.
+[^17]: Nadir Shah: the ruler of Persia, who invaded India in 1738 to 1739. Baba Santa Singh: the provinces had broken away from Delhi, and men among the Mughals themselves sent word to him that India lay open for the taking.
 [^18]: crore: ten million.
-[^19]: BSS: the dog is Nadir Shah, and the Singhs called him nothing else, neither Pathan nor Patshah; ਉਨ, him, is the Afghans of Kabul.
-[^20]: BSS: the army from the south is the Marathas; the one they fight is Ahmad Shah Abdali, who broke them (at Panipat, 1761), at heavy cost to himself.
-[^21]: brown Khalsa: ਭੂਰੋ, bhūro, brown or tawny. BSS: the British, and the two Khalsas brought together are Ranjit Singh and the British. Kulwant Singh reads it as Khalsa troops in rough clothes.
-[^22]: the seven hill lands: ਸਾਤੋ ਧਾਰਨ, the hill states. BSS: the hill rajas who made war on Guru Gobind Singh, brought down by Banda Bahadur with the strength of the Khalsa.
+[^19]: Baba Santa Singh: the dog is Nadir Shah, and the Singhs called him nothing else, neither Pathan nor Patshah; ਉਨ, him, is the Afghans of Kabul.
+[^20]: Baba Santa Singh: the army from the south is the Marathas; the one they fight is Ahmad Shah Abdali, who broke them (at Panipat, 1761), at heavy cost to himself.
+[^21]: brown Khalsa: ਭੂਰੋ, bhūro, brown or tawny. Baba Santa Singh: the British, and the two Khalsas brought together are Ranjit Singh and the British. Kulwant Singh reads it as Khalsa troops in rough clothes.
+[^22]: the seven hill lands: ਸਾਤੋ ਧਾਰਨ, the hill states. Baba Santa Singh: the hill rajas who made war on Guru Gobind Singh, brought down by Banda Bahadur with the strength of the Khalsa.
 [^23]: the twenty-two provinces: the subas of the Mughal empire.
-[^24]: Kapur Singh: Nawab Kapur Singh. BSS: the Khalsa held his word to be true as it held the Guru's.
+[^24]: Kapur Singh: Nawab Kapur Singh. Baba Santa Singh: the Khalsa held his word to be true as it held the Guru's.
 [^25]: padam: a number past counting, in the old reckoning a thousand million million.
 [^26]: Peacock Throne: the poet's ਤਖਤ ਤਊਸੀ, the jewelled throne of the Mughals, made for Shah Jahan.
 [^27]: tola: about 11.7 g.
 [^28]: the Pandavas: the five brothers of the Mahabharata. Tradition takes this diamond for the Koh-i-Noor.
-[^29]: the Shah Nakur: as the poet names it. BSS: flesh cut from it as needed grew back by the next day.
+[^29]: the Shah Nakur: as the poet names it. Baba Santa Singh: flesh cut from it as needed grew back by the next day.
 [^30]: kard: the poet's ਕਰਦ, a knife.
-[^31]: ratti: about 0.12 g. BSS: Guru Har Rai had given a pearl of this kind.
-[^32]: Tansen: the singer at Akbar's court. BSS: the raja of Gwalior had Tansen, and Akbar took these two gifts from the raja in exchange for him. Ain Chain: the rosary's name, perfect ease. BSS: Akbar had the diamond set in his crown, and it threw a rosy light wherever he turned his face.
-[^33]: Jora and Bhora: two horses. BSS: horses that Sher Shah Suri had won, that could leap from fort walls and swim rivers.
-[^34]: Ahmad Shah: Ahmad Shah Abdali (Durrani). BSS: he came with Nadir Shah then, as his slave; later he killed Nadir and became ruler himself.
-[^35]: BSS: Jalandhar, Lahore, Multan, Peshawar and others.
-[^36]: BSS: while Nadir was at prayers, a rumour began among men drunk on bhang that the Patshah meant to seize and kill him; one of Nadir's soldiers carried it to him, and he drew his sword and ordered Delhi put to the sword. The killing stopped only when the wazir came before him with an axe hung at his neck and begged for mercy.
+[^31]: ratti: about 0.12 g. Baba Santa Singh: Guru Har Rai had given a pearl of this kind.
+[^32]: Tansen: the singer at Akbar's court. Baba Santa Singh: the raja of Gwalior had Tansen, and Akbar took these two gifts from the raja in exchange for him. Ain Chain: the rosary's name, perfect ease. Baba Santa Singh: Akbar had the diamond set in his crown, and it threw a rosy light wherever he turned his face.
+[^33]: Jora and Bhora: two horses. Baba Santa Singh: horses that Sher Shah Suri had won, that could leap from fort walls and swim rivers.
+[^34]: Ahmad Shah: Ahmad Shah Abdali (Durrani). Baba Santa Singh: he came with Nadir Shah then, as his slave; later he killed Nadir and became ruler himself.
+[^35]: Baba Santa Singh: Jalandhar, Lahore, Multan, Peshawar and others.
+[^36]: Baba Santa Singh: while Nadir was at prayers, a rumour began among men drunk on bhang that the Patshah meant to seize and kill him; one of Nadir's soldiers carried it to him, and he drew his sword and ordered Delhi put to the sword. The killing stopped only when the wazir came before him with an axe hung at his neck and begged for mercy.

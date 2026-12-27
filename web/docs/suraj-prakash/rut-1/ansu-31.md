@@ -1,14 +1,27 @@
-# Rut 1, Ansu 31
+# Rut 1, Ansu 31 (ਰੁਤ ੧, ਅੰਸੂ ੩੧)
 
-## Bhim Chand's Envoy Comes to Ask for the Elephant
+## Bhim Chand's Envoy Comes to Ask for the Elephant (ਦੂਤ ਆਵਨਿ)
 
->Note:
->Bhim Chand's motive for obtaining the Prasadi elephant? \
->Bhim Chand's plan to obtain the elephant? \
->Bhim Chand's instructions given to his envoy before he went to Anandpur? \
->Treatment of the envoy when they arrived? \
+>**Before this:** Raja Bhim Chand has visited Anandpur and seen the Guru's treasures, above all the elephant Prasadi.
+>
+>**Big question:** What does wanting something do to a person?
+>
+>**Key word:** envoy, a person sent to speak for a ruler
+>
+>**New people:** Fateh Shah (ਫਤੇਸ਼ਾਹ), raja of Srinagar in the hills of Garhwal
+>
+>**The story**
+>
+>- **1–8** The Guru's days at Anandpur
+>- **9–17** Bhim Chand wants the elephant
+>- **18–25** The trick is planned
+>- **26–33** Can the Guru be deceived?
+>- **34–39** The envoy at the gate
+>- **40–44** The Guru's court
+>
+>**Key lines:** 9, 28, 29
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਇਸ ਪ੍ਰਕਾਰ ਸ਼੍ਰੀ ਸਤਿਗੁਰੂ ਕਰਤਿ ਅਨੇਕ ਬਿਲਾਸ।\
 ਕਰੀ ਪ੍ਰਸਾਦੀ ਪਰ ਚਢੈਂ ਮਹਿਦ ਸ਼ਿੰਗਾਰੈਂ ਤਾਸ ॥੧॥
@@ -16,7 +29,7 @@
 In this way Sri Satguru enjoyed many pastimes:\
 he would ride on the elephant Prasadi[^1] and have it decorated with henna. (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਬਨ ਮਹਿਂ ਬਿਚਰਹਿਂ ਪੁਨ ਪੁਰਿ ਆਵਹਿਂ। ਅਨਿਕ ਅਖੇਰ ਘਾਤ ਕਰਿ ਲਯਾਵਹਿਂ।\
 ਜਿਨ ਜੀਵਨ ਕੇ ਪੁੰਨ ਪ੍ਰਕਾਸ਼ੇ। ਸਤਿਗੁਰ ਹਾਥ ਬਨਹਿ ਤਿਨ ਨਾਸ਼ੇ ॥੨॥
@@ -363,15 +376,21 @@ From the corners of eyes full of compassion\
 he looked towards his dear Sikhs. (44)
 
 ---
+ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਦੂਤ ਆਵਨਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਏਕ ਤ੍ਰਿੰਸਤੀ ਅੰਸੂ ॥੩੧॥
+
 *Thus ends the thirty-first chapter of the first Rut of Sri Gur Pratap Suraj Granth, named the account of the prasaṅg[^20] "The Envoy Comes".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Rut 1.31.5.*
+---
+### Discussion
+
+1. Bhim Chand could ask plainly. Why does he choose deceit? (12–17)
+2. The poet calls the envoy a firefly in front of the sun (28–29). What is he saying about cleverness?
 
 ---
 ### Notes
 
 [^1]: The elephant given to the Guru by Raja Ratan Rai of Assam; the name means *blessed*.
-[^2]: Named weapons: tomar a javelin · tīr an arrow · tupak a musket · talwar a curved sword · tabar a battle-axe · tamāṅchā a pistol · tegh a broad sword.
+[^2]: Named weapons: tomar a javelin; tīr an arrow; tupak a musket; talwar a curved sword; tabar a battle-axe; tamāṅchā a pistol; tegh a broad sword.
 [^3]: Bhai Vir Singh thinks the true reading is *the two worlds hang upon a warrior's arms*, a copyist having turned ਦੋਇ, two, into ਹੋਇ; the next lines go on to name the two, this world and the next.
 [^4]: vairāg: detachment from the world.
 [^5]: Raja of Kahlur, whose capital was Bilaspur, the most powerful of the hill rajas near Anandpur.

@@ -1,16 +1,25 @@
-# Charitropakhyan, Charitar 405, verses 366 to 405
+# Charitropakhyan, Charitar 405, verses 366 to 405 (ਚਰਿਤ੍ਰੋਪਖ੍ਯਾਨ, ਚਰਿਤ੍ਰ ੪੦੫)
 
 ## The Last Demon Falls, and the Poet's Supplication
 
->**Questions**
+>**Before this:** This is the end of the last and longest charitar. Mahakal has been fighting an army of demons, and only their king is left.
 >
->**Define (1 line each):** Mahakal (ਮਹਾ ਕਾਲ), Asidhuj (ਅਸਿਧੁਜ), Benti Chaupai (ਬੇਨਤੀ ਚੌਪਈ), malechh (ਮਲੇਛ, barbarian)
+>**Big question:** What should a person ask for?
 >
->**Summarize (2–3 sentences each):**
+>**Key words:** Asidhuj (ਅਸਿਧੁਜ), the One whose banner bears the sword; Chaupai (ਚੌਪਈ), a poem in verses of four short lines; this prayer is recited every day as Benti Chaupai
 >
->1. How the last demon king met his end, and what the poet says he could have done instead.
->2. What the poet asks of Asidhuj for himself, his family and his Sikhs.
->3. When, where and by whose grace the poet says the book was completed.
+>**New people:** Mahakal (ਮਹਾ ਕਾਲ), Great Death, a name of the One
+>
+>**The story**
+>
+>- **366–371** The last demon king
+>- **372–376** The end of the battle
+>- **377–382** The prayer
+>- **383–395** The One who made all
+>- **396–401** Keep me safe
+>- **402–405** The book is finished
+>
+>**Key lines:** 377, 387, 401
 
 ਦੋਹਰਾ ॥ *Dohra*
 
@@ -347,7 +356,11 @@ on the bank of the Satluj, I brought the book to completion.[^35] (405)
 
 *Here ends the four hundred and fifth charitar of the holy Charitropakhyan, a woman's wiles, in the dialogue of the minister and the king. Let it be complete, and let it be blessed. Charitar 405; verse 7558 of the whole. May it increase.*[^36]
 
-*Sri Dasam Granth, Charitropakhyan, Charitar 405, verses 366 to 405, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 66, pages 1385 to 1388. The Punjabi of Rattan Singh Jaggi, from the same database, is named in the notes; the steek of Narain Singh, volume 8, was not read for these verses. Cite as Charitar 405.377.*
+---
+### Discussion
+
+1. The Guru asks for himself, his family and his Sikhs (377–381, 396). What does he ask for first? What would you put first?
+2. "From the ant to the huge elephant, he looks on all with grace" (387). How does this fit with asking for enemies to be struck down? (378–380, 396)
 
 ---
 ### Notes

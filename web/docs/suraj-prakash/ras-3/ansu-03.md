@@ -1,16 +1,23 @@
-# Ras 3, Ansu 3
+# Ras 3, Ansu 3 (ਰਾਸਿ ੩, ਅੰਸੂ ੩)
 
-## Baba Buddha Ji Gives Mata Ganga Ji the Boon
+## Baba Buddha Ji Gives Mata Ganga Ji the Boon (ਭਾਈ ਬੁੱਢੇ ਤੇ ਬਰ ਲੇਨ)
 
->**Questions**
+>**Before this:** Mata Ganga Ji went to Baba Buddha in a great procession and came home without a blessing.
 >
->**Key terms:** the roti of gram and wheat (misse prashade), pīrī and mīrī (ਪੀਰੀ ਅਰੁ ਮੀਰੀ),
+>**Big question:** What can a simple meal carry?
 >
->**Summarize:**
+>**Key word:** pīrī and mīrī (ਪੀਰੀ, ਮੀਰੀ), the power of a holy man and the power of a ruler
 >
->1. The Guru's counsel, and how Mata Ganga went to Baba Buddha.
->2. Baba Buddha's meal, the omens, and his boon.
->3. Mata Ganga's return, and what the Guru said of saints.
+>**The story**
+>
+>- **1–7** The Guru explains the way
+>- **8–12** Mata Ganga Ji walks
+>- **13–15** The meal
+>- **16–20** The boon
+>- **21–27** The way home
+>- **28–33** What a saint can do
+>
+>**Key lines:** 7, 12, 18
 
 ਦੋਹਰਾ *Dohra*
 
@@ -267,7 +274,7 @@ All the household heard the news and rejoiced in their hearts; and just then the
 ਸੇਵ ਬਿਲੋਕਿ ਪ੍ਰਸੰਨ ਭਏ ਅਤਿ ਅਧਿਕ ਅਧਿਕ ਕਹਿ ਬਾਕ ਪ੍ਰਬੀਨ।\
 ਪੀਰੀ ਮੀਰੀ ਬਰਤਹਿ ਦੋਨਹੁਂ ਡੀਲ ਬਿਲੰਦ, ਸਬਲ ਹੁਇ ਪੀਨ ॥੨੬॥
 
-The Satguru sat down on the couch and asked her how it had gone: "What did you do?"\
+The Satguru sat down on the palaṅgh[^19] and asked her how it had gone: "What did you do?"\
 She told the whole story from the beginning: "He has given me the boon of a son who will bear the sword;\
 seeing my service he was greatly pleased, and the wise one spoke on and on:\
 he shall wield both the pīrī and the mīrī, and be tall of build, strong and powerful. (26)
@@ -297,7 +304,7 @@ they move the unmoving and make the moving stand still; their word cannot be wip
 ਬੁੱਢਾ ਸਾਹਿਬ ਤਪ ਕੀ ਮੂਰਤਿ, ਆਤਮ ਗਯਾਨੀ ਗੁਨ ਗਨ ਸਾਰ।\
 ਜਿਹ ਸੇਵੇ ਬਾਂਛਤਿ ਹਇ ਪ੍ਰਾਪਤਿ, ਦੁਖ ਦਾਰਦਿ ਕੇ ਦੁੰਦ ਬਿਦਾਰ' ॥੨੯॥
 
-"No one can find the limit of a saint; gods, men and demons all give up the search;[^19]\
+"No one can find the limit of a saint; gods, men and demons all give up the search;[^20]\
 no one can turn back a saint's hukam; all bow their heads and take it with reverence;\
 Buddha Sahib is austerity in human form, a knower of the self, the best of all virtues;\
 serve him and you win what you long for, and he tears apart the strife of sorrow and poverty." (29)
@@ -335,12 +342,15 @@ bowing at their feet, the poet Santokh Singh tells their praise. (33)
 
 *Thus ends the third ansu of the third Ras of Sri Gur Pratap Suraj Granth, telling the episode of receiving the boon from Bhai Buddha.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 3.3.33.*
+---
+### Discussion
+
+1. List what Mata Ganga Ji does differently this time (5–12). Which change matters most?
+2. What does Baba Buddha say the child will be (17–19)? How is this different from what people expected of a Guru?
 
 ---
 ### Notes
+
 [^1]: Mata Ganga: Guru Arjan's wife.
 [^2]: Prabhu: the Lord.
 [^3]: lakh: a hundred thousand.
@@ -353,10 +363,11 @@ BVS. Cite as Ras 3.3.33.*
 [^10]: darshan: a sight of the Guru.
 [^11]: The poet's khaṛag.
 [^12]: The poet's gādī, the cushioned seat of a holy man, against takht, a king's throne.
-[^13]: pīrī: the authority of the Guru as a holy man · mīrī: the authority of a ruler.
-[^14]: Kaushalya: the mother of Ram · Devaki: the mother of Krishna · Ghanshyam: Krishna, "dark as a rain cloud".
+[^13]: pīrī: the authority of the Guru as a holy man; mīrī: the authority of a ruler.
+[^14]: Kaushalya: the mother of Ram. Devaki: the mother of Krishna. Ghanshyam: Krishna, "dark as a rain cloud".
 [^15]: Asauj runs from mid-September to mid-October. Bhai Vir Singh: 21 Asauj, Sammat 1651.
 [^16]: anaṅd: joy.
 [^17]: Ramdaspur: the early name of Amritsar, after Guru Ram Das.
 [^18]: ardās: a prayer of petition made standing before the Guru.
-[^19]: Bhai Vir Singh: a saint is one in whom the power of Vahiguru works, not someone who only practises austerities or gathers disciples; Bhai Buddha Ji was such a saint. The Guru spent his own spiritual power for others but never for a wish of his own, so he did not give the boon of a son himself; he sent his wife to Bhai Buddha to ask for it as a Sikh, and Bhai Buddha, honouring her as Mother, gave the blessing on the Guru's sign.
+[^19]: palaṅgh: ਪ੍ਰਯੰਕ, a wide, low seat on four legs, used for sitting and for sleeping.
+[^20]: Bhai Vir Singh: a saint is one in whom the power of Vahiguru works, not someone who only practises austerities or gathers disciples; Bhai Buddha Ji was such a saint. The Guru spent his own spiritual power for others but never for a wish of his own, so he did not give the boon of a son himself; he sent his wife to Bhai Buddha to ask for it as a Sikh, and Bhai Buddha, honouring her as Mother, gave the blessing on the Guru's sign.

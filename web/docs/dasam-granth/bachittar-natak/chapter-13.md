@@ -1,13 +1,25 @@
-# Bachittar Natak, Chapter 13
+# Bachittar Natak, Chapter 13 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੧੩)
 
-## The Coming of the Shahzada and the Ahadis
+## The Coming of the Shahzada and the Ahdis (ਸ਼ਾਹਜ਼ਾਦੇ ਵ ਅਹਿਦੀਆ ਗਮਨ ਬਰਨਨੰ)
 
->**Questions**
+>**Before this:** One army after another has failed against the Guru and the hill rajas. Now the Patshah in Delhi is angry.
 >
->1. Whom did Aurangzeb send to Punjab?
->2. Baba's house and Babar's: kings of what?
->3. Name of the first ahadi?
->5. What did the ahadis do to those who fled?
+>**Big question:** Who stays with you when trouble comes?
+>
+>**Key word:** Ahdī (ਅਹਦੀ), a soldier who serves the Patshah directly
+>
+>**New people:** Aurang (ਔਰੰਗ), the Patshah Aurangzeb; Mirza Beg (ਮਿਰਜਾ ਬੇਗ), the first Ahdi he sends
+>
+>**The story**
+>
+>- **1–3** The Shahzada comes
+>- **4–8** Those who turned away
+>- **9–13** The Baba's house and Babar's
+>- **14–16** Those who stayed
+>- **17–23** Four more Ahdis
+>- **24–25** The Friend who protects
+>
+>**Key lines:** 3, 9, 25
 
 #### ਸਹਜਾਦੇ ਕੋ ਆਗਮਨ ਮਦ੍ਰ ਦੇਸ ॥ *The coming of the Shahzada to the Madra country*
 
@@ -218,24 +230,29 @@ He keeps them as the tongue is kept among the teeth, and destroys the wicked and
 
 *Here ends the thirteenth chapter of the holy book Bachittar Natak, called the Account of the Coming of the Shahzada and the Ahdis. All is true, all is blessed. Chapter 13; verses so far, 460.*
 
-*Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 54. Punjabi commentary and notes from the Shiromani Steek of the Dasam Sri Guru Granth Sahib Ji, part 1, published by Baba Teja Singh Ji Nihang Singh of Mehron, 1999, written Steek in the notes; the steek of Narain Singh consulted for meaning. Cite as Bachittar Natak 13.16.*
+---
+### Discussion
+
+1. Some people left the Guru because they were afraid (2–3). What happened to them, and what happened to those who stayed? (4, 16–19)
+2. The house of the Baba holds faith and the house of Babar holds the world (9). What does each of them ask for? What happens to a person who refuses the first? (10)
+
 ---
 ### Notes
 
-[^1]: Aurang, the poet's short form for Aurangzeb · Shahzada, a Patshah's son, here Prince Muazzam, later the Patshah Bahadur Shah (Narain Singh).
-[^2]: The Madra country (ਮੱਦ੍ਰ ਦੇਸ), the old name for the Punjab. Steek: when news of Husaini's death reached Lahore, Dilawar Khan wrote to Delhi of the Guru's growing power and his own losses; Aurangzeb was busy putting down Bijapur in the Deccan, and by royal order Prince Muazzam came to Lahore in Sammat 1752 (1695 CE).
+[^1]: Aurang, the poet's short form for Aurangzeb. Shahzada, a Patshah's son, here Prince Muazzam, later the Patshah Bahadur Shah (Narain Singh).
+[^2]: The Madra country (ਮੱਦ੍ਰ ਦੇਸ), the old name for the Punjab. Shiromani Steek: when news of Husaini's death reached Lahore, Dilawar Khan wrote to Delhi of the Guru's growing power and his own losses; Aurangzeb was busy putting down Bijapur in the Deccan, and by royal order Prince Muazzam came to Lahore in Sammat 1752 (1695 CE).
 [^3]: Kal (ਕਾਲ), the Lord as all-conquering Time.
 [^4]: ਮੂਜੀ, a wretch, a vile person; Narain Singh reads cowards.
 [^5]: ahdi (ਅਹਦੀਆ), an officer of the Patshah's own corps of gentlemen troopers, sent on special errands; Narain Singh: an official.
 [^6]: Narain Singh reads the one who raged at v. 4 and v. 17 as Aurangzeb's son, Bahadur Shah; the verse names Aurang.
-[^7]: the Baba, Guru Nanak, and the Gurus' house after him · Babar, Babur, founder of the Mughal line, and the Patshahs after him. Steek: the prince's chief secretary, Nand Lal, had long heard of the Guru, and told him how Guru Nanak had given Babur his kingdom and how Humayun had come to Guru Angad's court; with that the poison Dilawar Khan had poured into the prince's mind left him, and he stayed at Lahore and sent Mirza Beg.
+[^7]: the Baba, Guru Nanak, and the Gurus' house after him. Babar, Babur, founder of the Mughal line, and the Patshahs after him. Shiromani Steek: the prince's chief secretary, Nand Lal, had long heard of the Guru, and told him how Guru Nanak had given Babur his kingdom and how Humayun had come to Guru Angad's court; with that the poison Dilawar Khan had poured into the prince's mind left him, and he stayed at Lahore and sent Mirza Beg.
 [^8]: barbarians, ਮਲੇਛ *mlechh*.
 [^9]: ਰਿਧ ਸਿਧ, riddhi siddhi, riches and powers.
-[^10]: the eight powers (ਅਸਟ ਸਿਧ), the eight siddhis of the yogis; Steek: it lists eighteen powers in all, among them taking any form, growing great or small at will, hearing and seeing from far off, and entering another body, of which eight can meet every need · the nine treasures (ਨਵੋ ਨਿਧਿ), the nine treasures of Kuber, all wealth.
-[^11]: Narain Singh: Mirza Jafar Beg, a good-hearted officer who, on reaching Anandpur and hearing about the Guru, came to love the Guru's house. Steek: this is why the prince and the ahdis did the Guru no harm, but sought out and punished those who had turned their faces from him.
+[^10]: the eight powers (ਅਸਟ ਸਿਧ), the eight siddhis of the yogis; Shiromani Steek: it lists eighteen powers in all, among them taking any form, growing great or small at will, hearing and seeing from far off, and entering another body, of which eight can meet every need; the nine treasures (ਨਵੋ ਨਿਧਿ), the nine treasures of Kuber, all wealth.
+[^11]: Narain Singh: Mirza Jafar Beg, a good-hearted officer who, on reaching Anandpur and hearing about the Guru, came to love the Guru's house. Shiromani Steek: this is why the prince and the ahdis did the Guru no harm, but sought out and punished those who had turned their faces from him.
 [^12]: pāhul, the rite of initiation; the line mocks them for taking the ahdis' urine as if it were the Guru's pāhul.
 [^13]: Read here as a question; Narain Singh reads that the ahdis asked them who else was with them, and paraded them when they told.
 [^14]: ਕਾਰ ਭੇਟ, offerings collected for the Guru, as the masands went round collecting them.
-[^15]: ਛਿੱਕੇ, a muzzle of netting · ਤੋਬਰਾ, a horse's nosebag; Narain Singh: nosebags of horse dung.
+[^15]: ਛਿੱਕੇ, a muzzle of netting; ਤੋਬਰਾ, a horse's nosebag; Narain Singh: nosebags of horse dung.
 [^16]: malīdā (ਮਲੀਦਾ), a sweet of crumbled bread with ghee and sugar; Narain Singh: churma.
 [^17]: Yama, the god of death.

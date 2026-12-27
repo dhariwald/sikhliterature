@@ -1,10 +1,23 @@
-# Panth Prakash, Episode 45
+# Panth Prakash, Episode 45 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੪੫)
 
-## The Episode of the Men of Salaudi
+## The Episode of the Men of Salaudi (ਸਲੌਦੀ ਵਾਲਿਆਂ ਕਾ ਪ੍ਰਸੰਗ)
 
-### (ālī siṅgh de do putrāṅ dī achānak maut te bande dā var: The sudden death of Ali Singh's two sons, and Banda's boon)
+### The sudden death of Ali Singh's two sons, and Banda's boon (ਆਲੀ ਸਿੰਘ ਦੇ ਦੋ ਪੁਤ੍ਰਾਂ ਦੀ ਅਚਾਨਕ ਮੌਤ ਤੇ ਬੰਦੇ ਦਾ ਵਰ)
 
-### (...'ham ne tumko aur jug dayo': ...'I have given you another pair')
+### ...I have given you another pair (...ਹਮ ਨੇ ਤੁਮਕੋ ਔਰ ਜੁਗ ਦਯੋ)
+
+>**Before this:** Ali Singh of Salaudi, who left the nawab's service for Banda, has become a leader of the Khalsa.
+>
+>**Big question:** How can a father lose his sons and blame no one?
+>
+>**The story**
+>
+>- **1–3** Banda's warning
+>- **4–6** The twenty-second day
+>- **7–8** "Whom should I blame?"
+>- **9** The boon
+>
+>**Key lines:** 5, 7, 8
 
 ਚੌਪਈ *Chaupai*
 
@@ -85,12 +98,15 @@ they too will both be born to you as twins,\
 and their names will be Mahi Singh and Balo Singh."[^4] (9)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 45.4.*
+### Discussion
+
+1. Banda tells Ali Singh to kill the man who fired the shot (7). Why does he refuse? (8)
+2. Could Banda's order have been a test? What in the text makes you think so? (7–9)
 
 ---
 ### Notes
 
-[^1]: Ali Singh of Salaudi: the Singh who left Wazir Khan's service to join Banda (Episode 34). Kulwant Singh: after Wazir Khan's death Banda made him deputy governor of Sirhind, and he was martyred with Banda at Delhi. BSS: he was a commander and jathedar in Banda's army.
+[^1]: Ali Singh of Salaudi: the Singh who left Wazir Khan's service to join Banda (Episode 34). Kulwant Singh: after Wazir Khan's death Banda made him deputy governor of Sirhind, and he was martyred with Banda at Delhi. Baba Santa Singh: he was a commander and jathedar in Banda's army.
 [^2]: musket: the poet's bandūk.
-[^3]: placenta: the poet's avval (aul). BSS: they lay together in their mother's womb, twins, and so the death of one was the death of both.
-[^4]: Balo Singh: as printed; Kulwant Singh writes Ballo. BSS: both sons were born to Ali Singh afterwards, by Banda's blessing.
+[^3]: placenta: the poet's avval (aul). Baba Santa Singh: they lay together in their mother's womb, twins, and so the death of one was the death of both.
+[^4]: Balo Singh: as printed; Kulwant Singh writes Ballo. Baba Santa Singh: both sons were born to Ali Singh afterwards, by Banda's blessing.

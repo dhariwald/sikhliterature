@@ -1,10 +1,18 @@
-# Bachittar Natak, Chapter 7
+# Bachittar Natak, Chapter 7 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੭)
 
-## ਅਥ ਕਬਿ ਜਨਮ ਕਥਨੰ ॥ The Telling of the Poet's Birth
+## The Telling of the Poet's Birth (ਕਬਿ ਜਨਮ ਕਥਨੰ)
 
->**Questions**
+>**Before this:** Akal Purakh has sent the Guru into the world to spread dharam and to strike down evil.
 >
->City where the Guru was born (prakash asthan)?
+>**Big question:** What prepares a child for a great task?
+>
+>**New places:** Patna (ਪਟਨਾ), the city in the east where the Guru was born
+>
+>**The story**
+>
+>- **1** The journey east
+>- **2** The birth
+>- **3** Growing up
 
 #### ਅਥ ਕਬਿ ਜਨਮ ਕਥਨੰ ॥
 
@@ -39,7 +47,11 @@ my father departed for the world of the gods.[^7] (3)
 
 *Here ends the seventh chapter of the holy book Bachittar Natak, called the Telling of the Poet's Birth. Let it be complete, and let it be blessed. Chapter 7; verses so far, 282.*
 
-*Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 54; the closing line divided ਸਮਾਪਤ ਮਸਤੁ ਸੁਭ ਮਸਤੁ (samāptam astu, shubham astu). Punjabi commentary from the steek of Narain Singh. Cite as Bachittar Natak 7.2.*
+---
+### Discussion
+
+1. The Guru tells his whole childhood in three verses. What does he choose to tell, and what does he leave out? Why might he be so brief?
+
 ---
 ### Notes
 

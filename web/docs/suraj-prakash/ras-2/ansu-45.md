@@ -1,11 +1,24 @@
-# Ras 2, Ansu 45
+# Ras 2, Ansu 45 (ਰਾਸਿ ੨, ਅੰਸੂ ੪੫)
 
-## Bhai Bahora
+## Bhai Bahora (ਬਹੋੜੇ ਕੋ)
 
->**Questions**
->2. The Guru's question to Bahora?
->3. Bahora's confession?
->5. The Guru's teaching and command?
+>**Before this:** Guru Arjan Dev Ji has laid out the pool of Amritsar, and now goes to Goindval.
+>
+>**Big question:** Can an ordinary trade be a holy one?
+>
+>**Key word:** dharam (ਧਰਮ) in work, earning without cheating anyone
+>
+>**New people:** Bahora (ਬਹੋੜਾ), a goldsmith
+>
+>**The story**
+>
+>- **1–9** The Guru's morning
+>- **10–15** The Guru's day
+>- **16–25** The goldsmith's confession
+>- **26–34** The Guru's teaching
+>- **35–41** A new way to live
+>
+>**Key lines:** 20, 21, 38
 
 ਦੋਹਰਾ *Dohra*
 
@@ -100,7 +113,7 @@ and the Guru rose only when every one was satisfied. (11)
 ਲੇਟਹਿਂ ਪੁਨ ਪ੍ਰਯੰਕ ਪਰ ਜਾਇ। ਕਿਤਿਕ ਸਮੈ ਸੁਪਤਹਿਂ ਸੁਖ ਪਾਇ।\
 ਢਰੇ ਦਿਵਸੁ ਜਬਿ ਉਠਿਬੋ ਕਰੈਂ। ਸਨੈ ਸਨੈ ਪੁਨ ਸੁਚਿਤਾ ਧਰੈਂ ॥੧੨॥
 
-Then he went and lay down on his couch,\
+Then he went and lay down on his palaṅgh,[^9]\
 and slept in comfort for a while.\
 When the day began to turn he would rise,\
 and gently, gently freshened himself again. (12)
@@ -109,7 +122,7 @@ and gently, gently freshened himself again. (12)
 ਪੁਨ ਕਿਰਤਨ ਕੌ ਵੇਲਾ ਹੋਇ। ਧਰੇ ਪ੍ਰੇਮ ਸੁਨਿਤੇ ਸਭਿ ਕੋਇ ॥੧੩॥
 
 For some time then they heard kathā,\
-settling questions of devotion and the knowledge of Brahm.[^9]\
+settling questions of devotion and the knowledge of Brahm.[^10]\
 Then came the time for kīrtan,\
 and everyone listened with love. (13)
 
@@ -118,13 +131,13 @@ and everyone listened with love. (13)
 
 For a long while he kept the true saṅgat,\
 and wiped away the net of Death from his servants.\
-When three hours of the night had gone he gave his teaching and rose,[^10]\
+When three hours of the night had gone he gave his teaching and rose,[^11]\
 and his blessings fell on the Sikhs in abundance. (14)
 
 ਰਿੱਧਿ ਸਿੱਧਿ ਨੌ ਨਿੱਧਿ ਖਰੀ ਹੈਂ। ਦੇਤਿ ਸੁ ਜਿਸ ਪਰ ਕ੍ਰਿਪਾ ਕਰੀ ਹੈ।\
 ਭਗਤਿ ਪ੍ਰੇਮ ਕੈ ਆਤਮ ਗਯਾਨ। ਪਾਵਹਿਂ, ਅਪੁਨੇ ਬੰਧਨ ਹਾਨ ॥੧੫॥
 
-Riches and powers and the nine treasures[^11] stood waiting before him;\
+Riches and powers and the nine treasures[^12] stood waiting before him;\
 he gave them to whomever he looked on with mercy.\
 Devotion and love, or knowledge of the self,\
 were what they gained, and they broke their own bonds. (15)
@@ -132,7 +145,7 @@ were what they gained, and they broke their own bonds. (15)
 ਨਾਮ ਬਹੋੜਾ ਜਾਤਿ ਸੁਨਾਰ। ਆਨਿ ਪਹੂਚਯੋ ਗੁਰੁ ਦਰਬਾਰ।\
 ਪ੍ਰੇਮ ਸਾਥਿ ਦਰਸ਼ਨ ਕੋ ਕੀਨਾ। ਮਸਤਕ ਪਗ ਪੰਕਜ ਧਰਿ ਦੀਨਾ ॥੧੬॥
 
-A man named Bahora, a Sunar[^12] by caste,\
+A man named Bahora, a Sunar[^13] by caste,\
 came to the Guru's court.\
 He looked on the Guru with love,\
 and laid his forehead on his lotus feet. (16)
@@ -156,7 +169,7 @@ Bahora shrank back, and spoke with his whole body shaking. (18)
 ਹਾਥ ਜੋਰਿ ਅਰਦਾਸ ਬਖਾਨੀ। 'ਸ਼੍ਰੀ ਸਤਿਗੁਰ ਸਭਿ ਘਟ ਕੇ ਜਾਨੀ।\
 ਕਿਰਤਿ ਸੁਨਾਰੋ ਕੀ ਮੈਂ ਕਰਿਹੌਂ। ਕਾਲ ਬਿਤਾਵੌਂ ਉਦਰ ਸੁ ਭਰਿਹੌਂ' ॥੧੯॥
 
-With joined palms he made his ardās:[^13]\
+With joined palms he made his ardās:[^14]\
 "Sri Satguru, knower of every heart,\
 I do the work of a Sunar;\
 so I pass my days and fill my belly." (19)
@@ -165,7 +178,7 @@ so I pass my days and fill my belly." (19)
 ਕਪਟ ਬਿਹੀਨ ਜੀਵਕਾ ਕਰੈ। ਪਰ ਕੀ ਵਸਤੁ ਛੁਪਾਇ ਨ ਧਰੈ ॥੨੦॥
 
 Hearing this the Guru said, "Whatever work a man does,\
-let him carry it through with dharam.[^14]\
+let him carry it through with dharam.[^15]\
 Let him earn his living without deceit,\
 and never hide away what belongs to another. (20)
 
@@ -309,15 +322,15 @@ Give me your command for that now." (37)
 ਮਮ ਹਿਤ ਗ੍ਰਿਹ ਮਹਿਂ ਲੰਗਰ ਕੀਜੈ। ਆਇ ਛੁਧਿਤ ਨਰ ਤਿਨ ਕੋ ਦੀਜੈ ॥੩੮॥
 
 Hearing him, Sri Arjan spoke these words:\
-"Give up the crooked trade of your line.[^15]\
-For my sake, keep a laṅgar[^16] in your home,\
+"Give up the crooked trade of your line.[^16]\
+For my sake, keep a laṅgar[^17] in your home,\
 and feed every hungry man who comes. (38)
 
 ਮਮ ਸਿੱਖੀ ਕੋ ਸਦਾ ਕਮਾਵਹੁ। ਤਹੁ ਤਨ ਤੇ ਹੰਤਾ ਬੁੱਧਿ ਉਠਾਵਹੁ।\
 ਸੁਖ ਦੁਖ ਮਹਿਂ ਮਾਨਹੁਂ ਪ੍ਰਭੁ ਭਾਣਾ। ਰਹਹੁ ਹਰਖ ਜੁਤਿ ਸਦਾ ਨਿਮਾਣਾ' ॥੩੯॥
 
 "Always live out the way I have given my Sikhs,\
-and lift the thought of 'I'[^17] away from your body.\
+and lift the thought of 'I'[^18] away from your body.\
 In joy and in sorrow accept Prabhu's will,\
 and stay always glad and humble." (39)
 
@@ -335,34 +348,38 @@ and a longing for the Guru's feet had taken hold of him. (40)
 ਆਨਿ ਬਿਰਾਜੇ ਸੁਧਾਸਰ, ਚਹਤਿ ਚਿਨਾਵਨ ਤਾਲ ॥੪੧॥
 
 In this way, wherever the Guru went, all who met him were filled with bliss;\
-then he came and took his seat at Amritsar,[^18] wishing to have the pool built up. (41)
+then he came and took his seat at Amritsar,[^19] wishing to have the pool built up. (41)
 
 ---
 ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਬਹੋੜੇ ਕੋ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਪੰਚ ਚੱਤ੍ਵਾਰਿੰਸਤੀ ਅੰਸੂ ॥੪੫॥
 
 *Thus ends the forty-fifth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Bahora.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.45.41.*
+---
+### Discussion
+
+1. Bahora cheated even his mother and father (22). Why does he tell the Guru the truth? (17–25)
+2. What does the Guru ask of a person at work? (20–21) Which part would be hardest today?
 
 ---
 ### Notes
+
 [^1]: Goindwal: Guru Amar Das's town on the Beas.
 [^2]: Rabābī: a player of the rabāb, the stringed instrument of kīrtan.
 [^3]: Asa di Var: Guru Nanak's var in Raag Asa, sung in the saṅgat at dawn.
 [^4]: Vairāg: turning away from the world and its pleasures.
 [^5]: The hour of amrit (amrit kāl): the amrit vela, the last hours of the night before dawn (Bhai Vir Singh).
-[^6]: Tilak: a mark on the forehead · Bhai Vir Singh: this tilak was no sectarian sign; as the first Guru wore a tilak on one of his udasis, such marvels were of the Guru's own pleasure.
+[^6]: Tilak: a mark on the forehead. Bhai Vir Singh: this tilak was no sectarian sign; as the first Guru wore a tilak on one of his udasis, such marvels were of the Guru's own pleasure.
 [^7]: Degh: the cauldron of the Guru's kitchen, and the food cooked in it.
 [^8]: Paṅgat: the row in which all sit on the ground to eat together.
-[^9]: Brahm: the Absolute of the Vedanta.
-[^10]: Bhai Vir Singh: the Guru rose after his teaching when a watch of the night had passed; the same custom holds at Sri Harimandir today, where at that hour a line of Sri Guru Granth Sahib is taken, its sense explained, and Sri Guru Granth Sahib is then carried to rest.
-[^11]: The nine treasures (nau nidh): every kind of riches.
-[^12]: Sunar: the goldsmiths.
-[^13]: Ardās: a prayer or plea made standing with joined palms.
-[^14]: Dharam: what is right; duty.
-[^15]: Bhai Vir Singh: the crooked trade is the thieving habit Bahora said he had from his father and grandfather, not the goldsmith's honest craft, since the Guru has already said any work done with dharam is good.
-[^16]: Laṅgar: the Guru's free kitchen, where all eat together · Bhai Vir Singh: Bahora was now established in the self, so the Guru gave him the higher work of lifting up the world, as he had taken others from their trades and given them manjīs, seats of preaching.
-[^17]: The thought of 'I' (hantā buddhī): ego; Bhai Vir Singh glosses it haumai.
-[^18]: The poet writes Sudhasar, the pool of nectar.
+[^9]: palaṅgh: ਪ੍ਰਯੰਕ, a wide, low seat on four legs, used for sitting and for sleeping.
+[^10]: Brahm: the Absolute of the Vedanta.
+[^11]: Bhai Vir Singh: the Guru rose after his teaching when a watch of the night had passed; the same custom holds at Sri Harimandir today, where at that hour a line of Sri Guru Granth Sahib is taken, its sense explained, and Sri Guru Granth Sahib is then carried to rest.
+[^12]: The nine treasures (nau nidh): every kind of riches.
+[^13]: Sunar: the goldsmiths.
+[^14]: Ardās: a prayer or plea made standing with joined palms.
+[^15]: Dharam: what is right; duty.
+[^16]: Bhai Vir Singh: the crooked trade is the thieving habit Bahora said he had from his father and grandfather, not the goldsmith's honest craft, since the Guru has already said any work done with dharam is good.
+[^17]: Laṅgar: the Guru's free kitchen, where all eat together. Bhai Vir Singh: Bahora was now established in the self, so the Guru gave him the higher work of lifting up the world, as he had taken others from their trades and given them manjīs, seats of preaching.
+[^18]: The thought of 'I' (hantā buddhī): ego; Bhai Vir Singh glosses it haumai.
+[^19]: The poet writes Sudhasar, the pool of nectar.

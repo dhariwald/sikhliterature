@@ -1,17 +1,26 @@
-# Panth Prakash, Episode 87
+# Panth Prakash, Episode 87 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੮੭)
 
-## The Story of the Randhawas of Chumunda and Kairon Nangal
+## The Story of the Randhawas of Chumunda and Kairon Nangal (ਸਾਖੀ ਚੁਮੰਡੇ ਤਥਾ ਕੈਰੋਂ ਨੰਗਲੀਆਂ ਰੰਧਾਵਿਆਂ ਕੀ)
 
-### (randhāvan siṅghan dayyai mravāi: They had the Randhawa Singhs killed.)
+### They had the Randhawa Singhs killed (ਰੰਧਾਵਨ ਸਿੰਘਨ ਦੱਯੈ ਮ੍ਰਵਾਇ)
 
->**Questions**
+>**Before this:** After Tara Singh, the poet turns to other Singhs who died in the same years, so that their names are kept.
 >
->**Vocabulary:** Kalals (ਕਲਾਲ), "hanne hanne patshah" (ਹੰਨੈ ਹੰਨੈ ਹੁਇ ਬਹਿਂ ਪਤਸ਼ਾਹਿ)
+>**Big question:** Why are some betrayals worse than an enemy's attack?
 >
->**Summarize (2–3 sentences each):**
+>**New people:** the Randhawa Singhs (ਰੰਧਾਵੇ) of Kairon Nangal
 >
->1. How the Randhawa Singhs lived and escaped the first raid.
->2. The plot of the Sultanis and Kalals, and their motivation
+>**The story**
+>
+>- **1–2** Why the poet tells it
+>- **3–9** The Randhawas join the Panth
+>- **10–12** "Every saddle shall seat a Patshah"
+>- **13–18** The plot
+>- **19–28** The night of the killing
+>- **29–32** The one who was left
+>
+>**Key lines:** 11, 20, 31
+
 ਦੋਹਰਾ *Dohra*
 
 ਸੁਨੋ ਸਾਖੀ ਔਰ ਸਿੰਘਨ ਕੀ ਜਿਨ ਤੁਰਕਨ ਸਿਰ ਸਿਰ ਲਾਇ ॥\
@@ -281,32 +290,35 @@ Many sons and grandsons were born to him, and they won back their own land too;\
 with the strength of the Khalsa behind them, they took their revenge on their enemies. (32)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 87.4.*
+### Discussion
+
+1. Who gives the Singhs away, and what do they want for it? (13–21)
+2. Sahib Singh "gained more than rule and land" (31). What did he gain?
 
 ---
 ### Notes
 
-[^1]: Turks: the poet's word for the Muslim rulers and their armies · laid their heads on the heads of the Turks: ਸਿਰ ਸਿਰ ਲਾਇ, so that their blood lay on the Turks; Kulwant Singh: they held the Turks guilty of their deaths. BSS reads it as setting their heads against the Turks' heads.
+[^1]: Turks: the poet's word for the Muslim rulers and their armies; laid their heads on the heads of the Turks: ਸਿਰ ਸਿਰ ਲਾਇ, so that their blood lay on the Turks; Kulwant Singh: they held the Turks guilty of their deaths. Baba Santa Singh reads it as setting their heads against the Turks' heads.
 [^2]: sikhī: the way of the Guru's Sikhs.
 [^3]: Randhawa: a Jatt clan of the Majha.
-[^4]: Chumunda: as the poet writes it; BSS: Chamunda, a town of the Majha on the road from Amritsar to Lahore. BSS takes ਬਾਈ ਬਾਸ as that road (Sher Shah Suri's highway); Kulwant Singh, as here, the twenty-two villages.
+[^4]: Chumunda: as the poet writes it; Baba Santa Singh: Chamunda, a town of the Majha on the road from Amritsar to Lahore. Baba Santa Singh takes ਬਾਈ ਬਾਸ as that road (Sher Shah Suri's highway); Kulwant Singh, as here, the twenty-two villages.
 [^5]: Kairon Nangal: a village of the Randhawas; the poet's title calls its people the Kairon Nanglias.
-[^6]: khanda: the double-edged sword · pāhul: the amrit of initiation into the Khalsa, stirred with the khanda (khande kī pāhul).
-[^7]: ਚਿੱਤੈ, the chītā. BSS: a hunting cat smaller than the tiger, which broods and finds no peace when its spring has missed, until it has struck again.
-[^8]: ਹੰਨੈ ਹੰਨੈ, from hannā, a saddle: every horseman of the Khalsa shall be a Patshah. BSS: the Guru's own word for his Khalsa.
-[^9]: ਸਜਾਦੋ; BSS: Sajada; Kulwant Singh: Shahzada.
-[^10]: Sultani: followers of Sakhi Sarvar (BSS).
-[^11]: BSS: Jatts and others commonly called themselves Hindus. In verse 22 the poet counts the Singhs among the Hindus who were handed over.
+[^6]: khanda: the double-edged sword; pāhul: the amrit of initiation into the Khalsa, stirred with the khanda (khande kī pāhul).
+[^7]: ਚਿੱਤੈ, the chītā. Baba Santa Singh: a hunting cat smaller than the tiger, which broods and finds no peace when its spring has missed, until it has struck again.
+[^8]: ਹੰਨੈ ਹੰਨੈ, from hannā, a saddle: every horseman of the Khalsa shall be a Patshah. Baba Santa Singh: the Guru's own word for his Khalsa.
+[^9]: ਸਜਾਦੋ; Baba Santa Singh: Sajada; Kulwant Singh: Shahzada.
+[^10]: Sultani: followers of Sakhi Sarvar (Baba Santa Singh).
+[^11]: Baba Santa Singh: Jatts and others commonly called themselves Hindus. In verse 22 the poet counts the Singhs among the Hindus who were handed over.
 [^12]: Musle: ਮੁਸਲੇ, a scornful word for Muslims.
-[^13]: Kalal: the distillers' caste; BSS: there are Hindu Kalals and Muslim Kalals.
+[^13]: Kalal: the distillers' caste; Baba Santa Singh: there are Hindu Kalals and Muslim Kalals.
 [^14]: The source prints the third line as a row of dots; Kulwant Singh: the couplet is incomplete in the handwritten manuscripts.
-[^15]: ਗਰਭ ਛੇਦ. BSS: they meant to have even the children in the womb killed, so that no heir to the land would ever be born to them.
-[^16]: ਸੇਲੂ, selū. BSS: the Turks kept him to bring them word of the Singhs.
+[^15]: ਗਰਭ ਛੇਦ. Baba Santa Singh: they meant to have even the children in the womb killed, so that no heir to the land would ever be born to them.
+[^16]: ਸੇਲੂ, selū. Baba Santa Singh: the Turks kept him to bring them word of the Singhs.
 [^17]: tegh: ਤੇਗ, the curved sword.
-[^18]: ਟੰਢੁਮੂਲ, ṭaṅḍh mūl, stump and root: a last survivor of the line. BSS: some rare one may have been left; but Vahiguru keeps the root of all, and no one can kill the one his grace rests on.
+[^18]: ਟੰਢੁਮੂਲ, ṭaṅḍh mūl, stump and root: a last survivor of the line. Baba Santa Singh: some rare one may have been left; but Vahiguru keeps the root of all, and no one can kill the one his grace rests on.
 [^19]: Majhail: the Singhs of the Majha, the country between the Beas and the Ravi.
 [^20]: The line ਮੁੜ ਜਾਨੈ ਰਾਜ ਪੰਥ ਪਾਯੋ ਹੋ ਗੁਸੈਲਨ is obscure; ਗੁਸੈਲਨ, the fierce or wrathful ones, is read as the Singhs. Kulwant Singh: in the hope that their defiance would win the Panth its rule.
-[^21]: ਸੂਲ; BSS: the trace, the tidings of it; Kulwant Singh: a hint.
+[^21]: ਸੂਲ; Baba Santa Singh: the trace, the tidings of it; Kulwant Singh: a hint.
 [^22]: ardāsīā: the one who says the ardās, the Sikh prayer of supplication, on behalf of the saṅgat.
-[^23]: The True Darbar: Sri Harimandar Sahib (BSS). BSS: when Sahib Singh came to Amritsar for darshan and told the Khalsa of the martyrdom, the Khalsa honoured him with the seva of the Harimandar.
-[^24]: ਇਜੈ ਬਿਜੈ, read as honour (izzat) and victory; BSS: the station of victory in the Guru's house.
+[^23]: The True Darbar: Sri Harimandar Sahib (Baba Santa Singh). Baba Santa Singh: when Sahib Singh came to Amritsar for darshan and told the Khalsa of the martyrdom, the Khalsa honoured him with the seva of the Harimandar.
+[^24]: ਇਜੈ ਬਿਜੈ, read as honour (izzat) and victory; Baba Santa Singh: the station of victory in the Guru's house.

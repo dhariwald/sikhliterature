@@ -1,12 +1,23 @@
-# Rut 1, Ansu 32
+# Rut 1, Ansu 32 (ਰੁਤ ੧, ਅੰਸੂ ੩੨)
 
-## The Envoy Goes Back
+## The Envoy Goes Back (ਵਕੀਲ ਆਵਨ)
 
-Note
->1 Guru Gobind Singh's reason for refusing to give the elephant\
->2 The alternative offered by the Guru
+>**Before this:** Bhim Chand's envoy has come to Anandpur to get the elephant Prasadi by a trick, and is waiting to be called in.
+>
+>**Big question:** How do you answer someone who is lying to you?
+>
+>**The story**
+>
+>- **1–4** The envoy bows
+>- **5–18** Sweet words
+>- **19–21** Nand Chand replies
+>- **22–31** The envoy asks for the elephant
+>- **32–38** The Guru's answer
+>- **39–40** The road home
+>
+>**Key lines:** 16, 31, 36
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਨੰਦ ਚੰਦ ਕਰ ਬੰਦਿ ਕਹਿ, 'ਭੀਮਚੰਦ ਸੈਲਿੰਦ।\
 ਪਠਯੋ ਸੁ ਅਬਹਿ ਹਕਾਰੀਏ, ਦਰਸਹਿ ਪਦ ਅਰਬਿੰਦ' ॥੧॥
@@ -14,7 +25,7 @@ Note
 Nand Chand[^1], his hands joined, said, "Bhim Chand[^2], the lord of the hills,\
 has sent this man; let him be called in now to see the lotus feet." (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਲੇ ਸ਼੍ਰੀ ਗੁਰ ਤੇ ਹੁਕਮ ਪਠਾਯੋ। ਸੁਨਿ ਵਕੀਲ ਸੋ ਤਤਛਿਨ ਆਯੋ।\
 ਸਭਾ ਮਝਾਰ ਪ੍ਰਵੇਸ਼ਯੋ ਆਈ। ਧਰਿ ਅਕੋਰ ਕੋ ਗ੍ਰੀਵ ਨਿਵਾਈ ॥੨॥
@@ -329,9 +340,15 @@ He went and entered his own town,\
 turning many anxious thoughts over in his heart. (40)
 
 ---
+ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਵਕੀਲ ਆਵਨ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਦੋਇ ਤ੍ਰਿੰਸਤੀ ਅੰਸੂ ॥੩੨॥
+
 *Thus, in Sri Gur Pratap Suraj Granth, the first Rut: the thirty-second ansu, named the description of the prasaṅg[^14] 'The Envoy's Coming'.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Rut 1.32.1.*
+---
+### Discussion
+
+1. The Guru knows that the envoy is lying (31–33). What does he say to him, and what does he leave unsaid? (34–38)
+2. The poet compares the envoy to a peacock, a golden pot and a fruit (16–17). Which picture fits him best, and why?
 
 ---
 ### Notes

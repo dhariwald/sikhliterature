@@ -1,15 +1,22 @@
-# Ras 2, Ansu 53
+# Ras 2, Ansu 53 (ਰਾਸਿ ੨, ਅੰਸੂ ੫੩)
 
-## The Building of the Harmandir; Earth from Santokhsar Laid on the Bed of the Pool
+## The Building of the Harmandir; Earth from Santokhsar Laid on the Bed of the Pool (ਸ੍ਰੀ ਅੰਮ੍ਰਿਤਸਰ)
 
->**Questions**
+>**Before this:** Guru Arjan Dev Ji is ready to build the Harmandir in the middle of the pool.
 >
->**Define (1 line each):** Darshani Deodi (ਦਰਸ਼ਨੀ ਡਿਉਢੀ), Har ki Pauri (ਹਰਿ ਕੀ ਪੌੜੀ), parkarma (ਪਰਕਰਮਾ),
+>**Big question:** What can keep a pool from running dry?
 >
->**Summarize (2–3 sentences each):**
+>**Key word:** Harmandir (ਹਰਿਮੰਦਰ), the house of Hari
 >
->2. Who laid the first brick
->3. Why the pool dried up, and how the Guru made the water stay.
+>**The story**
+>
+>- **1–12** The plan and the ardas
+>- **13–19** The first brick
+>- **20–25** The building
+>- **26–37** The rains fill the pool
+>- **38–47** The earth of Santokhsar
+>
+>**Key lines:** 15, 24, 42
 
 ਦੋਹਰਾ *Dohra*
 
@@ -394,14 +401,17 @@ and bathing there, they destroyed great sins. (47)
 
 *Thus ends the fifty-third ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Sri Amritsar.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.53.47.*
+---
+### Discussion
+
+1. The mason moves the Guru's brick because he thinks he knows better (14–18). When is it right to correct someone's work, and when is it pride?
+2. The Guru says that the pool "is like a man tormented by hunger" and sends for earth from the pool of contentment (42–44). What does this teach about people?
 
 ---
 ### Notes
+
 [^1]: Bhai Vir Singh: the counsel was with Baba Buddha and others.
-[^2]: Bhai Gurdas: the Sikh scholar and poet who wrote out the Guru Granth Sahib for Guru Arjan · Bhai Behlo: a Sikh remembered for his seva in baking the bricks of the pool, of whom it is said *Bhāī Behlo sabh to pahilo* (Bhai Behlo, first of all).
+[^2]: Bhai Gurdas: the Sikh scholar and poet who wrote out the Guru Granth Sahib for Guru Arjan. Bhai Behlo: a Sikh remembered for his seva in baking the bricks of the pool, of whom it is said *Bhāī Behlo sabh to pahilo* (Bhai Behlo, first of all).
 [^3]: Purandar: Indra, king of the gods (Bhai Vir Singh: Vishnu, or Indra).
 [^4]: Kaṛāh prashad: the sweet offering made of flour, ghee and sugar and shared out in the saṅgat; the poet's word is panchāmrit, the five nectars (Bhai Vir Singh: kaṛāh prashad).
 [^5]: Bhai Vir Singh: by directions the poet means the corners; the corners of the temple point to the four quarters, and the doors face between them.
@@ -416,6 +426,6 @@ BVS. Cite as Ras 2.53.47.*
 [^14]: Bhai Vir Singh: the Satgurus did not give curses over every small matter, and to curse their own pool and temple is impossible; the poet, in the manner of the Hindu elders, calls a prophecy of what must come a curse. When the mason lifted the brick, the Satguru foretold that the temple would fall once and be raised again (Ahmad Shah Durrani blew it up in 1762; the Sikhs rebuilt it from 1764).
 [^15]: Bhai Vir Singh: the cost of the bricks for the building was great.
 [^16]: The poet's jog chhem; Bhai Vir Singh: jog is gaining what one lacks, chhem is guarding what one has, that is, every kind of good.
-[^17]: Santokhsar: the pool near Amritsar first dug by Guru Ram Das (Ras 2.34); santokh is contentment, so the earth of Santokhsar brings the hungry pool contentment · Bhai Vir Singh: the hunger and thirst mean that the earth beneath was sandy; there were no canals then and the water lay very deep, so the sandy bed soon drank the water. The earth of Santokhsar was clay, which lets very little water through, so the clay already dug out there was laid in this pool to a good depth, after the sand was taken out, up to the brickwork of the steps, and the water stayed. The pool was filled by the rain and by a stream that ran past Gau Ghat; at last a channel, the Hansli, was brought from the Ravi canal, which still brings Ravi water from the government canal. The Darbar Sahib still holds the Hansli as far as Dumunha, near the village of Tung; it was lined and roofed in Sammat 1986 (1929 CE) through the efforts of Baba Sham Singh and the old saint Gurmukh Singh, and the hand-seva of the city's saṅgats was a glorious sight.
+[^17]: Santokhsar: the pool near Amritsar first dug by Guru Ram Das (Ras 2.34); santokh is contentment, so the earth of Santokhsar brings the hungry pool contentment. Bhai Vir Singh: the hunger and thirst mean that the earth beneath was sandy; there were no canals then and the water lay very deep, so the sandy bed soon drank the water. The earth of Santokhsar was clay, which lets very little water through, so the clay already dug out there was laid in this pool to a good depth, after the sand was taken out, up to the brickwork of the steps, and the water stayed. The pool was filled by the rain and by a stream that ran past Gau Ghat; at last a channel, the Hansli, was brought from the Ravi canal, which still brings Ravi water from the government canal. The Darbar Sahib still holds the Hansli as far as Dumunha, near the village of Tung; it was lined and roofed in Sammat 1986 (1929 CE) through the efforts of Baba Sham Singh and the old saint Gurmukh Singh, and the hand-seva of the city's saṅgats was a glorious sight.
 [^18]: Bhai Vir Singh: the repair of this pool and the seva of its walkway were done anew about Sammat 1980 (1923 CE), through the efforts of Baba Sham Singh and the old saint Gurmukh Singh of Patiala.
 [^19]: Bhai Vir Singh: it was spread over the whole bed, inside the pool from the steps and all round the Harmandir.

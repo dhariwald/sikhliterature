@@ -1,11 +1,23 @@
-# Ras 2, Ansu 39
+# Ras 2, Ansu 39 (ਰਾਸਿ ੨, ਅੰਸੂ ੩੯)
 
-## The Work on the Pool of Amrit Begins
+## The Work on the Pool of Amrit Begins (ਸ਼੍ਰੀ ਅੰਮ੍ਰਿਤਸਰ ਬਿਦਤਨਿ)
 
->**Questions**
->2. Name of the tree, and the pool (sarovar)?
->3. According to Guru Ramdas ji, what is the true pool and its test?
->5. What is achieved by bathing in Santokhsar?
+>**Before this:** Raj Kuir and her husband stand before Guru Arjan Dev Ji. She will not believe that this healthy man is the one she left.
+>
+>**Big question:** What makes water into amrit?
+>
+>**Key word:** santokh (ਸੰਤੋਖ), contentment with whatever comes; Santokhsar is "the pool of contentment"
+>
+>**The story**
+>
+>- **1–7** Guru Amar Das Ji shows the truth
+>- **8–14** The proof of the place
+>- **15–25** At the ber tree
+>- **26–36** The first spade
+>- **37–43** The promise of Santokhsar
+>- **44–47** The poet weighs another telling
+>
+>**Key lines:** 10, 32, 40
 
 ਦੋਹਰਾ *Dohra*
 
@@ -101,7 +113,7 @@ and the doubt of the people of the world is gone. (11)
 >
 > ਸ੍ਰੀ ਮੁਖਵਾਕ:\
 > ਮਹਲਾ ੪ ॥\
-> *srī mukhvāk · mahalā 4*
+> *srī mukhvāk, mahalā 4*
 >
 > ਅੰਮ੍ਰਿਤ ਸਰੁ ਸਤਿਗੁਰੁ ਸਤਿਵਾਦੀ ਜਿਤੁ ਨਾਤੈ ਕਊਆ ਹੰਸੁ ਹੋਹੈ ॥\
 > *amrit sar satigur satvādī jit nātai kaūā hans hohai*\
@@ -401,17 +413,22 @@ putting out the stars of doubt and the darkness of delusion,\
 and opening the Sikhs like lotuses in their multitudes. (47)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਸ਼੍ਰੀ ਅੰਮ੍ਰਿਤਸਰ ਬਿਦਤਨਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਏਕ ਊਨ ਚੱਤ੍ਵਾਰਿੰਸਤੀ ਅੰਸੂ ॥੩੯॥
+
 *Thus ends the thirty-ninth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode "Sri Amritsar Revealed".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.39.47.*
+---
+### Discussion
+
+1. The shabad says that the Satguru is the pool of amrit, and that bathing in it turns a crow into a swan (after 11). How is this larger than the story of the pool?
+2. The poet knows that some Sikhs tell the story differently (44–47). How does he deal with this? What does he say matters most?
 
 ---
 ### Notes
+
 [^1]: ਸੰਕ੍ਰਾਂਤ, sankranti: the day the sun passes into a new sign, the first day of a solar month; Bhai Vir Singh: the sankranti of Vaisakh, Vaisakhi.
 [^2]: Amritsar: the pool of amrit, the nectar of immortality.
-[^3]: Ramdaspur: the city of Ram Das · Ramdas Sar: the pool of Ram Das.
+[^3]: Ramdaspur: the city of Ram Das. Ramdas Sar: the pool of Ram Das.
 [^4]: Bhai Vir Singh: keeping his own knowledge of hearts hidden, the Guru used this happening to bring the place to light.
 [^5]: Bhai Vir Singh: the four lines from "Sri Guru Ram Das had said" to "the test of that place" were not in his manuscripts, except in the margin of one, but are in the printed copy; the Sri Mukhvaak that follows was not found in the manuscripts either.
 [^6]: Ber (ਬਦਰੀ): the jujube tree, a thorny tree with small fruit, common in the Punjab.

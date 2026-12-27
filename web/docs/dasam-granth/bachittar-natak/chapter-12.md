@@ -1,8 +1,21 @@
-# Bachittar Natak, Chapter 12
+# Bachittar Natak, Chapter 12 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੧੨)
 
-## The Battle of Jujhar Singh
+## The Battle of Jujhar Singh (ਜੁਝਾਰ ਸਿੰਘ ਜੁਧ ਬਰਨਨੰ)
 
->**Questions**
+>**Before this:** Husaini has been killed in battle, and his army has scattered.
+>
+>**Big question:** Why remember one man who would not step back?
+>
+>**New people:** Jujhar Singh (ਜੁਝਾਰ ਸਿੰਘ), a Rajput of the Hada clan sent by Dilawar Khan
+>
+>**The story**
+>
+>- **1–2** Dilawar Khan tries again
+>- **3–5** A pillar on the field
+>- **6–9** The fight
+>- **10–12** Jujhar Singh alone
+>
+>**Key lines:** 3, 9, 12
 
 ਚੌਪਈ ॥ *Chaupai*
 
@@ -113,7 +126,12 @@ and at the last went himself to the city of the gods. (12)
 
 *Here ends the twelfth chapter of the holy book Bachittar Natak, called the Account of the Battle of Jujhar Singh. All is true, all is blessed. Chapter 12; verses so far, 435.*
 
-*Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 54. Punjabi commentary and notes from the Shiromani Steek of the Dasam Sri Guru Granth Sahib Ji, part 1, published by Baba Teja Singh Ji Nihang Singh of Mehron, 1999, written Steek in the notes; the steek of Narain Singh consulted for meaning. Cite as Bachittar Natak 12.3.*
+---
+### Discussion
+
+1. "A post sunk in the ground might move, but the Hada would not" (3). What does the Guru admire in Jujhar Singh?
+2. Jujhar Singh was sent by Dilawar Khan, the Guru's enemy. Why do you think the Guru gave him a chapter?
+
 ---
 ### Notes
 

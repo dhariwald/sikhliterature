@@ -1,15 +1,23 @@
-# Charitropakhyan, Charitar 71
+# Charitropakhyan, Charitar 71 (ਚਰਿਤ੍ਰੋਪਖ੍ਯਾਨ, ਚਰਿਤ੍ਰ ੭੧)
 
 ## The Turbans at Kapal Mochan
 
->**Questions**
+>**Before this:** This short tale is told by the Guru himself, from the time he lived at Paonta.
 >
->**Define:** Charitropakhyan (ਚਰਿਤ੍ਰ ਪਖ੍ਯਾਨ), Kapal Mochan (ਮੁਚਨ ਕਪਾਲ), siropa (ਸਿਰਪਾਇ, robe of honour), manmukh (ਮਨਮੁਖ)
+>**Big question:** Is a trick ever fair?
 >
->**Summarize:**
+>**Key words:** siropā (ਸਿਰਪਾਇ), a robe of honour given by the Guru; manmukh (ਮਨਮੁਖ), one who follows their own mind and not the Guru
 >
->1. Why the Guru needed turbans at Kapal Mochan.
->2. The Guru's plan, and what became of the turbans.
+>**New places:** Kapal Mochan (ਕਪਾਲ ਮੋਚਨ), a tirath near the Jamuna
+>
+>**The story**
+>
+>- **1–3** The road to Kapal Mochan
+>- **4–5** No turbans to be found
+>- **6–8** The plan
+>- **9–10** Morning
+>
+>**Key lines:** 4, 6, 9
 
 ਦੋਹਰਾ ॥ *Dohra*
 
@@ -98,7 +106,11 @@ and the fools never grasped the secret of what the Raja[^13] had done. (10)
 
 *Here ends the seventy-first charitar of the holy Charitropakhyan,[^14] a man's trick, in the dialogue of the minister and the king. Let it be complete, and let it be blessed. Charitar 71; verse 1258 of the whole. May it increase.*
 
-*Sri Dasam Granth, Charitropakhyan, Charitar 71, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 66, page 896. Punjabi commentary from the steek of Narain Singh, volume 6; the Punjabi of Rattan Singh Jaggi and the English of Surinder Singh Kohli, from the same database, are named in the notes. Cite as Charitar 71.6.*
+---
+### Discussion
+
+1. Whose turbans were taken, and why were those people chosen? (6–7) What were they doing at a holy place?
+2. Was the Guru's plan fair? Give one reason for and one against.
 
 ---
 ### Notes

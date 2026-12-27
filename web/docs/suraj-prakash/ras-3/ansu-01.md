@@ -1,15 +1,22 @@
-# Ras 3, Ansu 1
+# Ras 3, Ansu 1 (ਰਾਸਿ ੩, ਅੰਸੂ ੧)
 
-## Mangal (The Invocation); the Splendour of the Guru's House
+## Mangal (The Invocation); the Splendour of the Guru's House (ਪ੍ਰਿਥੀਏ ਕੋ)
 
->**Questions**
+>**Before this:** Guru Arjan Dev Ji and Mata Ganga Ji live at Ramdaspur and have no child; his elder brother Prithia still wants the Guruship.
 >
->**Define:** Bhai Ram Kuir (ਭਾਈ ਰਾਮਕੁਇਰ), Mata Ganga (ਗੰਗਾ), Karmo (ਕਰਮੋ), tevar (ਤੇਵਰ)
+>**Big question:** Why does someone else's joy make a person burn?
 >
->**Summarize:**
+>**Key words:** mangal (ਮੰਗਲ), the opening prayer of a book; tevar (ਤੇਵਰ), a set of three garments for a woman
 >
->1. The Sikh's gift, and how Prithia's household viewed it
->2. Karmo's complaint, and Prithia's answer.
+>**The story**
+>
+>- **1–13** The poet bows to the ten Gurus
+>- **14–26** Bhai Ram Kuir's story
+>- **27–35** A Sikh's gift
+>- **36–39** The clothes on the roof
+>- **40–47** Karmo and Prithia
+>
+>**Key lines:** 29, 41, 47
 
 #### ਰਾਸ਼ਿ ਤੀਸਰੀ ਚੱਲੀ
 *The Third Ras Begins*
@@ -450,14 +457,17 @@ Prabhu[^28] turns it all upside down for him: the whole world knows this. (47)
 
 *Thus ends the first ansu of the third Ras of Sri Gur Pratap Suraj Granth, telling the episode of Prithia.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 3.1.47.*
+---
+### Discussion
+
+1. Why do the clothes hurt Karmo so much? What does she really want? (38–42)
+2. The Guru and Prithia both speak to their wives about wealth (35, 43–45). How is the wealth different in each house?
 
 ---
 ### Notes
+
 [^1]: Ik Oaṅkār: the One; the opening of the Mul Mantar.
-[^2]: Saraswati: the goddess of speech and learning, and also a river · Mansarovar: the lake below Kailash. Bhai Vir Singh: the poet makes his mind the lake and the flow of poetry the river; the true and the false may be the stories that are sound and those that are not, or good verse and bad.
+[^2]: Saraswati: the goddess of speech and learning, and also a river. Mansarovar: the lake below Kailash. Bhai Vir Singh: the poet makes his mind the lake and the flow of poetry the river; the true and the false may be the stories that are sound and those that are not, or good verse and bad.
 [^3]: Through verses 2 to 12 each line or couplet takes up the sound that ended the one before, often in a new sense (ਭਰਤਾ maker, ਭਰਤਾ master; ਆਚਰਤਾ, ਚਰਿਤਾ; ਘਟਿ ਕੈ wanes, ਘਟ ਕੈ of the heart). The play cannot be kept in English.
 [^4]: Shesh: the thousand-headed serpent who sings the praise of the Lord with every tongue.
 [^5]: Bhai Vir Singh: to bow with the senses gathered in is to stand with feet together and hands joined, eyes closed, then kneel and lay the head at the feet; the more reverence within, the stiller the senses.
@@ -473,7 +483,7 @@ BVS. Cite as Ras 3.1.47.*
 [^15]: Bhai Ram Kuir, of Baba Buddha's line, later Baba Gurbakhsh Singh, is the narrator of Suraj Prakash; the Singhs are his listeners. The poet also writes the name ਰਾਮਕੌਰ (v. 26).
 [^16]: The poet's rasas, the moods of Indian poetry; shānt ras is the mood of peace.
 [^17]: sikhī: the way of the Guru's Sikhs.
-[^18]: Prithia: the poet's name for Prithi Chand, Guru Ram Das's eldest son · Mahadev: the second son. Guru Arjan was the youngest. Bhai Vir Singh: all of the saṅgat had been given to Guru Arjan; barely enough came to the other two to live on.
+[^18]: Prithia: the poet's name for Prithi Chand, Guru Ram Das's eldest son. Mahadev: the second son. Guru Arjan was the youngest. Bhai Vir Singh: all of the saṅgat had been given to Guru Arjan; barely enough came to the other two to live on.
 [^19]: tevar: a set of three garments for a woman (Bhai Vir Singh).
 [^20]: Mata Ganga: Guru Arjan's wife.
 [^21]: Satnam: the True Name.

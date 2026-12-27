@@ -1,13 +1,20 @@
-# Panth Prakash, Episode 39
+# Panth Prakash, Episode 39 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੯)
 
-## The Episode of the Preparations on Both Sides
+## The Episode of the Preparations on Both Sides (ਪ੍ਰਸੰਗ ਦਊ ਤਰਫ ਕੀ ਤਿਆਰੀ ਕਾ)
 
-### (phaṛhe majhaul su laiṇge...: The Majhails will win the victory)
+### The Majhails will win the victory (ਫੜ੍ਹੇ ਮਝੌਲ ਸੁ ਲੈਣਗੇ...)
 
->**Questions**
+>**Before this:** The Majhail Singhs have beaten the men of Maler and are marching to meet Banda.
 >
->1. Banda's earlier prediction?
->2. Name Banda's 2 aims, in order.
+>**Big question:** How do brothers meet after a hard road?
+>
+>**The story**
+>
+>- **1–3** Two moods
+>- **4–6** The Khalsa joins together
+>- **7–8** The last camps
+>
+>**Key lines:** 1, 4, 6
 
 ਚੌਪਈ *Chaupai*
 
@@ -78,7 +85,10 @@ Then Banda struck his camp and moved on, and pitched it once again further ahead
 and seeing a high mound of earth and stones, he went and sat down upon it, taking his seat there as a holy man does. (8)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 39.4.*
+### Discussion
+
+1. How do Wazir Khan and the Singhs feel about the same battle? (1–3)
+2. Banda wants karah prashad made before the fight (5). What does it do for an army to begin like this?
 
 ---
 ### Notes
@@ -87,6 +97,6 @@ and seeing a high mound of earth and stones, he went and sat down upon it, takin
 [^2]: Majhails: the Singhs of the Majha, the country between the Beas and the Ravi, around Amritsar and Lahore.
 [^3]: men of Maler: the Pathans of Malerkotla (Episode 38).
 [^4]: Fateh: the Khalsa's greeting, Vahiguru ji ka Khalsa, Vahiguru ji ki Fateh (the Khalsa belongs to Vahiguru, the victory belongs to Vahiguru).
-[^5]: kaṛāh prashad: the sacred pudding of flour, ghee and sugar, made and shared after the ardās. BSS: Banda ordered great pans of it made, the ardās offered, and the attack made ready.
+[^5]: kaṛāh prashad: the sacred pudding of flour, ghee and sugar, made and shared after the ardās. Baba Santa Singh: Banda ordered great pans of it made, the ardās offered, and the attack made ready.
 [^6]: Chhat: a small town beside Banur, south of present-day Chandigarh.
 [^7]: Turks: the poet's word for the Muslim rulers and their armies, and for Muslims generally.

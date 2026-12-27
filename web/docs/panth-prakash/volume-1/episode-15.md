@@ -1,14 +1,30 @@
-# Panth Prakash, Episode 15
+# Panth Prakash, Episode 15 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੧੫)
 
-## The Sākhī of the Origin of the Panth of the Khalsa at Sri Kesgarh[^1]
+## The Sākhī of the Origin of the Panth of the Khalsa at Sri Kesgarh (ਕੇਸਗੜ੍ਹ ਸ੍ਰੀ ਖਾਲਸੇ ਕੋ ਪੰਥ ਕੀ ਉਤਪਤੀ ਕੀ ਸਾਖੀ)[^1]
 
-### (amrit saṅskār, pañj bhujaṅgī jo bhae...: the rite of amrit; the five who became bhujaṅgīs...)
+### The rite of amrit; the five who became bhujaṅgīs... (ਅੰਮ੍ਰਿਤ ਸੰਸਕਾਰ - ਪੰਜ ਭੁਜੰਗੀ ਜੋ ਭਏ...)
 
->note:\
->Names of the 5 chosen bhujangis\
->Practices the Guru said to follow, and what to avoid\
+>**Before this:** The Guru has decided to give his Sikhs a new form, a new name and the pahul of the khanda.
+>
+>**Big question:** What does it mean when the Guru kneels to his own Sikhs?
+>
+>**Key words:** bhujaṅgī (ਭੁਜੰਗੀ), a young warrior of the Khalsa; tankhāh (ਤਨਖਾਹ), a penalty laid on a Sikh who breaks the discipline
+>
+>**New people:** the first five: Daya Singh (ਦਯਾ ਸਿੰਘ), Dharam Singh (ਧਰਮ ਸਿੰਘ), Mohkam Singh (ਮੋਹਕਮ ਸਿੰਘ), Sahib Singh (ਸਾਹਿਬ ਸਿੰਘ) and Himmat Singh (ਹਿੰਮਤ ਸਿੰਘ)
+>
+>**New places:** Kesgarh (ਕੇਸਗੜ੍ਹ), the hill at Anandpur where the Khalsa was made
+>
+>**The story**
+>
+>- **1–5** The five are chosen
+>- **6–9** The pahul is prepared
+>- **10–12** The five drink
+>- **13–19** How a Singh should live
+>- **20–22** The Guru asks for the pahul
+>
+>**Key lines:** 12, 20, 21
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਇਤਨੀ ਬਾਤ ਵਿਚਾਰ ਕਰ ਹੁਤੀ ਬਾਤ ਲਈ ਚੀਨ ॥\
 ਸਤਿਗੁਰ ਬਹਿ ਸ੍ਰੀ ਕੇਸਗੜ ਉਦਮ ਸੋਊ ਕੀਨ ॥੧॥
@@ -22,7 +38,7 @@ and the Satguru sat at Sri Kesgarh[^2] and set about that very work. (1)
 He called pandits and great astrologers and had them find a truly good hour,\
 and he picked out five bhujaṅgīs,[^3] one from each of five jātis.[^4] (2)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਪੰਜ ਭੁਜੰਗੀ ਲਏ ਉਠਾਇ ॥ ਚਾਰੈ ਬਰਨ ਇਕ ਕੀਏ ਭਰਾਇ ॥\
 ਪ੍ਰਿਥਮ ਦਯਾ ਸਿੰਘ ਸੋਫਤੀ ਜਾਤ ॥ ਬਸਤ ਲਾਹੌਰ ਹੁਤੇ ਬਖਯਾਤ ॥੩॥
@@ -56,7 +72,7 @@ sweets were brought and put into the water.[^16]\
 He kept a kard[^17] planted in it,\
 and the Satguru held the kard with its edge foremost, in his right hand. (6)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸ੍ਰੀ ਸਤਿਗੁਰ ਸਤਿਨਾਮ ਕਹਿਓ ਕਰਤਾ ਪੁਰਖ ਉਚਾਰ ॥\
 ਅਕਾਲ ਅਕਾਲਹ ਜਾਪ ਕਰ ਤੋਰੀ ਕ੍ਰਿਪਾਨਿ ਸਧਾਰ ॥੭॥
@@ -64,7 +80,7 @@ and the Satguru held the kard with its edge foremost, in his right hand. (6)
 Sri Satguru said "Satnam"[^18] and uttered "Karta Purakh",\
 and repeating "Akal, Akal", he stirred it with the kirpan[^19] held firm. (7)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਪ੍ਰਿਥਮ ਭਗੌਤੀ ਵਾਰ ਜੁ ਪੌੜੀ ॥ ਪੜ੍ਹ ਪ੍ਰਿਥਮੈਂ ਆਪ ਸਤਿਗੁਰ ਜੋੜੀ ॥\
 ਨੌਂ ਪਤਸਾਹੀਅਨ ਲਯੋ ਧਿਆਇ ॥ ਅਬ ਦਸਮਨ ਪਰ ਹੋਈਂ ਸਹਾਇ ॥੮॥
@@ -82,7 +98,7 @@ which Sri Satguru had fashioned with his own blessed mouth;\
 and the sacred verse of Chandi,[^23] full of fierce fire,\
 that too he set into the pāhul. (9)
 
-*Tribhangi Chhand* ਤ੍ਰਿਭੰਗੀ ਛੰਦ
+ਤ੍ਰਿਭੰਗੀ ਛੰਦ *Tribhangi Chhand*
 
 > *Sri Dasam Granth, Bachittar Natak, chapter 1, verse 2.*
 >
@@ -102,7 +118,7 @@ that too he set into the pāhul. (9)
 > *jai jai jag kāraṇ srisi ubāraṇ, mam pratipāraṇ jai tegaṅ*\
 > Hail, hail, cause of the world, saviour of creation, my sustainer: hail to the Sword.
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਪ੍ਰਿਥਮ ਅੰਚਰੀ ਭਰੀ ਸ੍ਰੀ ਸਤਿਗੁਰ ਉਨ ਲਲਕਾਰ ॥\
 ਸਨਮੁਖ ਨੇਤ੍ਰ ਰਖਵਾਇ ਕਰ ਦਈ ਮੱਧ ਮੈਂ ਡਾਰ ॥੧੦॥
@@ -110,7 +126,7 @@ that too he set into the pāhul. (9)
 First Sri Satguru filled his cupped hands and called out to them;\
 he had them keep their eyes on him and threw it into their eyes. (10)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਅਕਾਲ ਅਕਾਲ ਕਰ ਜਾਪ ਜਪਾਈ ॥ ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ ਗੁਰ ਫਤ੍ਹੇ ਬੁਲਾਈ ॥\
 ਪੁਨ ਪੰਜ ਪੰਜ ਸੀਸ ਅੰਚਰੀ ਪਾਇ ॥ ਪੰਚ ਪੰਚ ਪੰਚਨ ਦਈ ਛਕਾਇ ॥੧੧॥
@@ -144,7 +160,7 @@ have kaṛāh[^31] made and feed it to the Khalsa.\
 Wear the kachhehra[^32] and tie a turban on your head,\
 and hold fast to the word of the Guru Granth." (14)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਯੌ ਕਹਿਕੈ ਸ੍ਰੀ ਸਤਿਗੁਰੁ ਗਲ ਤੇਗੋ ਦੀਨੋ ਪਾਇ ॥\
 ਕਰਦ ਚਕਰ ਸਿਰ ਪਰ ਧਰੇਂ ਮੁਖੋਂ ਅਕਾਲ ਜਪਾਇ ॥੧੫॥
@@ -152,7 +168,7 @@ and hold fast to the word of the Guru Granth." (14)
 Having said this, Sri Satguru hung a tegh at each one's neck;\
 they set kard and chakkar[^33] on their heads and repeated "Akal" aloud. (15)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਔਰ ਕਹੀ ਗੁਰਬਾਣੀ ਪੜ੍ਹਾਯੋ ॥ ਜਪੁ ਜਾਪ ਦੋਇ ਵੇਲੇ ਜਪਾਯੋ ॥\
 ਔ ਅਨੰਦ ਰਹਿਰਾਸ ਜਪੱਯੋ ॥ ਚੰਡੀ ਬਾਣੀ ਖੜੇ ਪੜੱਯੋ ॥੧੬॥
@@ -186,7 +202,7 @@ and keep your mind on the Guru's feet.\
 And anyone else who takes a false road,\
 be sure to lay a tankhāh[^39] on him." (19)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਕਰੀ ਜੁ ਸਤਿਗੁਰ ਪ੍ਰਿਥਮ ਬਿਧ ਸੋਈ ਪੁਨ ਬਿਧ ਕੀਨ ॥\
 ਪੰਜ ਭੁਜੰਗੀ ਜੋ ਭਏ ਗੁਰ ਉਨਤੇ ਪਾਹੁਲ ਲੀਨ ॥੨੦॥
@@ -194,7 +210,7 @@ be sure to lay a tankhāh[^39] on him." (19)
 The rite the Satguru had first performed, that same rite was performed again:\
 from the five who had become bhujaṅgīs, the Guru took the pāhul. (20)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਵਹੀ ਵਰਤਾਰੋ ਭੁਜੰਗਨ ਵਰਤਾਯੋ ॥ ਆਪਸ ਗੁਰ ਚੇਲਾ ਕਹਿਵਾਯੋ ॥\
 ਯਹੀ ਆਦ ਹੁਤ ਆਯੋ ਵਰਤਾਰਾ ॥ ਜਿਮ ਨਾਨਕ ਗੁਰ ਅੰਗਦ ਧਾਰਾ ॥੨੧॥
@@ -213,10 +229,14 @@ In the year 1752 (1695 CE),\
 on a Wednesday in Vaisakh,[^41] the Panth came into being. (22)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 15.1.*
+### Discussion
+
+1. The five come from five different jatis and drink from one bowl (3–5, 12). What did this change?
+2. The Guru becomes "both Guru and disciple" (21). Why does he ask his own Sikhs for the pahul?
 
 ---
 ### Notes
+
 [^1]: sākhī: an account of an event.
 [^2]: Kesgarh: the fort at Anandpur where the Khalsa was created.
 [^3]: bhujaṅgī: literally the young of a snake; the poet's name for the Guru's first initiated Singhs.
@@ -229,14 +249,14 @@ on a Wednesday in Vaisakh,[^41] the Panth came into being. (22)
 [^10]: Namdev: the Bhagat of Maharashtra, of the Chhimba jāti, whose hymns are in the Guru Granth Sahib; tradition makes Mohkam Singh a Chhimba too.
 [^11]: Nai: the barber jāti.
 [^12]: Sain: the Bhagat, a barber, whose hymn is in the Guru Granth Sahib; Baba Santa Singh Akali places his home at Bidar.
-[^13]: Jhinwar: the water-carrier jāti. · Baba Santa Singh Akali's reading is that Himmat Singh was an avatar of the hunter whose arrow killed Krishna.
+[^13]: Jhinwar: the water-carrier jāti. Baba Santa Singh Akali's reading is that Himmat Singh was an avatar of the hunter whose arrow killed Krishna.
 [^14]: pāhul: the initiation drink, the poet's word for amrit.
 [^15]: khanda: the double-edged sword.
 [^16]: Tradition has Mata Sahib Devan bring the patāse, sugar drops, and put them in.
-[^17]: kard: a knife or short blade. · Baba Santa Singh Akali rejects as idle talk the story that goats were tied in the tent and killed in place of the five.
-[^18]: Satnam: the True Name. · Karta Purakh: the Creator Being. · Akal: the Timeless One.
+[^17]: kard: a knife or short blade. Baba Santa Singh Akali rejects as idle talk the story that goats were tied in the tent and killed in place of the five.
+[^18]: Satnam: the True Name. Karta Purakh: the Creator Being. Akal: the Timeless One.
 [^19]: kirpan: the sword of the Khalsa.
-[^20]: The Var of Bhagauti: Guru Gobind Singh's ballad also called Chandi di Var; its first pauri, which calls on Bhagauti, the sword as divine power, and then the nine Gurus, opens the Sikh ardās. · Baba Santa Singh Akali's reading is that the Guru composed it at this moment.
+[^20]: The Var of Bhagauti: Guru Gobind Singh's ballad also called Chandi di Var; its first pauri, which calls on Bhagauti, the sword as divine power, and then the nine Gurus, opens the Sikh ardās. Baba Santa Singh Akali's reading is that the Guru composed it at this moment.
 [^21]: The nine Patshahis: the nine Gurus before Guru Gobind Singh.
 [^22]: savaiya: a verse metre; the rite today recites ten savaiyas of Guru Gobind Singh.
 [^23]: Chandi: the goddess Durga; the verses in praise of her battles are by Guru Gobind Singh.
@@ -245,13 +265,13 @@ on a Wednesday in Vaisakh,[^41] the Panth came into being. (22)
 [^26]: sunehria: a large metal bowl.
 [^27]: ashrama: the four stages of a Brahmanical life, student, householder, forest dweller and renouncer.
 [^28]: tilak: the mark on the forehead.
-[^29]: Minas: the followers of Prithi Chand, elder brother of Guru Arjan, and his line. · masaṅd: the Guru's collectors of offerings, removed by Guru Gobind Singh.
+[^29]: Minas: the followers of Prithi Chand, elder brother of Guru Arjan, and his line. masaṅd: the Guru's collectors of offerings, removed by Guru Gobind Singh.
 [^30]: Ramraias: the followers of Ram Rai, elder son of Guru Har Rai, put out of the Sikh fold for altering Gurbani before Aurangzeb.
 [^31]: kaṛāh: the sweet of flour, ghee and sugar offered and shared in the saṅgat.
 [^32]: kachhehra: the short breeches of the Khalsa.
 [^33]: chakkar: a steel throwing quoit, worn on the turban.
-[^34]: Japu: Guru Nanak's Japji. · Jap: Guru Gobind Singh's Jap Sahib.
-[^35]: Anand: Guru Amar Das's Anand Sahib. · Rahiras: the evening prayer.
+[^34]: Japu: Guru Nanak's Japji. Jap: Guru Gobind Singh's Jap Sahib.
+[^35]: Anand: Guru Amar Das's Anand Sahib. Rahiras: the evening prayer.
 [^36]: sudha: nectar.
 [^37]: jhatka: an animal killed with a single stroke.
 [^38]: The shraddh and other rites for the dead of the family.

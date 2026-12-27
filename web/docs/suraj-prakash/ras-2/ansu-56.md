@@ -1,15 +1,22 @@
-# Ras 2, Ansu 56
+# Ras 2, Ansu 56 (ਰਾਸਿ ੨, ਅੰਸੂ ੫੬)
 
-## The Glory of Sri Amritsar; the Guru's Gifts to the Sikhs
+## The Glory of Sri Amritsar; the Guru's Gifts to the Sikhs (ਸ੍ਰੀ ਅੰਮ੍ਰਿਤਸਰ ਮਹਾਤਮ)
 
->**Questions**
+>**Before this:** The pool is dug and the Harmandir is almost finished.
 >
->**Define (1 line each):** jīvan mukt (ਜੀਵਨ ਮੁਕਤਿ), athsath tirath (ਅਠਿਸਠਿ ਤੀਰਥ), 
+>**Big question:** What do you give to people who want nothing?
 >
->**Summarize (2–3 sentences each):**
+>**The story**
 >
->1. The gifts the Guru gave the Sikhs who served,
->2. The two festivals of Amritsar
+>- **1–14** The Harmandir is finished
+>- **15–19** The Guru stands inside
+>- **20–27** "Ask a boon"
+>- **28–39** Behlo's blanket
+>- **40–50** Powers, and how to hold them
+>- **51–63** The two festivals
+>- **64–68** A question for Baba Buddha
+>
+>**Key lines:** 23, 47, 48
 
 ਦੋਹਰਾ *Dohra*
 
@@ -564,12 +571,15 @@ hear, all of you, how I came to know it." (68)
 
 *Thus ends the fifty-sixth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of the glory of Sri Amritsar.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.56.68.*
+---
+### Discussion
+
+1. The Guru says, "Ask a boon." What do Bhagtu and the others answer? (22–24) What would most people answer?
+2. The Sikhs have great powers and must not use them for show (44–48). Why does the Guru take the power away from those who do?
 
 ---
 ### Notes
+
 [^1]: anaṅd: joy.
 [^2]: The poet's darshanī paur, the gate from which the Harmandir is first seen; the Darshani Deori.
 [^3]: sarovar (ਸਰ, ਤਾਲ): the sacred pool. The poet's Sudhasar, the sarovar of nectar, is the sarovar of Amritsar.

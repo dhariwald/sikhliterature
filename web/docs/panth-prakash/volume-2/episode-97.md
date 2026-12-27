@@ -1,16 +1,27 @@
-# Panth Prakash, Episode 97
+# Panth Prakash, Episode 97 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੯੭)
 
-## The Episode of Mehtab Singh and Sukha Singh
+## The Episode of Mehtab Singh and Sukha Singh (ਮਤਾਬ ਸਿੰਘ ਸੁੱਖਾ ਸਿੰਘ ਕੀ ਸਾਖੀ)
 
-### (masse ko im sīs utāryo...: This is how he took off Massa's head...)
+### This is how he took off Massa's head... (ਮੱਸੇ ਕੋ ਇਮ ਸੀਸ ਉਤਾਰਯੋ...)
 
->**Questions**
+>**Before this:** Massa Ranghar has taken over the Darbar Sahib, and most Singhs have fled far away.
 >
->**Summarize:**
+>**Big question:** What does a true word from a friend do?
 >
->1. How the news from Punjab stirred Mehtab Singh to act.
->2. How Mehtab Singh and Sukha Singh killed Massa Ranghar.
->3. How Natha Khehra saved Rai Singh, and what it cost him.
+>**New people:** Mehtab Singh (ਮਤਾਬ ਸਿੰਘ) of Mirankot, the poet's grandfather; Sukha Singh (ਸੁੱਖਾ ਸਿੰਘ) of Mari Kamboki, a carpenter; Natha Khehra (ਨੱਥਾ ਖਹਿਰਾ), headman of Mirankot; Rai Singh (ਰਾਇ ਸਿੰਘ), Mehtab Singh's small son, the poet's father
+>
+>**The story**
+>
+>- **1–10** The country turns on the Singhs
+>- **11–23** News in Jaipur
+>- **24–34** The ride to Amritsar
+>- **35–42** In the Harimandar
+>- **43–56** The nawab wants revenge
+>- **57–72** Natha and the child
+>- **73–88** Natha's stand
+>- **89–98** The child in the thorns
+>
+>**Key lines:** 18, 26, 63
 
 ਦੋਹਰਾ *Dohra*
 
@@ -833,71 +844,74 @@ So this sākhī[^63] came to pass,\
 and by the Guru's grace it is complete. (98)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 2, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 97.4.*
+### Discussion
+
+1. The Singh turns Mehtab Singh's words back on him (17–23). Why does this hurt more than the news about Massa?
+2. Natha Khehra could hand over a child who is not his (60–72). Why does he not? How is his courage like Mehtab Singh's, and how is it different?
 
 ---
 ### Notes
 
-[^1]: BSS: Bhai Mehtab Singh Bhangu of Mirankot, the poet's grandfather; the poet's father was his son Rai Singh, the child of this episode.
+[^1]: Baba Santa Singh: Bhai Mehtab Singh Bhangu of Mirankot, the poet's grandfather; the poet's father was his son Rai Singh, the child of this episode.
 [^2]: dharam: ਧਰਮ, faith; as duty, what is right.
 [^3]: Khan Bahadur: Zakariya Khan, governor of Lahore; the poet also calls him Khanu.
-[^4]: the headmen of the country: ਮੁਲਖੱਯਨ, mulkhaiye, the men of the country. BSS: he called in the panches of all the villages round about and laid his plan with them.
-[^5]: BSS: so that the people would not hold together and all deny knowing anything, he flattered some with robes of honour and told them to bring word of any Singh who came to them.
+[^4]: the headmen of the country: ਮੁਲਖੱਯਨ, mulkhaiye, the men of the country. Baba Santa Singh: he called in the panches of all the villages round about and laid his plan with them.
+[^5]: Baba Santa Singh: so that the people would not hold together and all deny knowing anything, he flattered some with robes of honour and told them to bring word of any Singh who came to them.
 [^6]: Turks: the poet's word for the Muslim rulers and their armies.
-[^7]: gold coins: ਮੁਰਕ, read as mohar (BSS).
-[^8]: BSS reads it as the Turks driving the Singhs even out of the wilds near the villages.
-[^9]: the Jangal: the dry Malwa country. BSS: our Malwa, about Jaito and Kot Kapura.
-[^10]: grandfather: the source prints ਪਰ ਪਿਤਾ, read as parpitā, father's father (BSS, Kulwant Singh).
+[^7]: gold coins: ਮੁਰਕ, read as mohar (Baba Santa Singh).
+[^8]: Baba Santa Singh reads it as the Turks driving the Singhs even out of the wilds near the villages.
+[^9]: the Jangal: the dry Malwa country. Baba Santa Singh: our Malwa, about Jaito and Kot Kapura.
+[^10]: grandfather: the source prints ਪਰ ਪਿਤਾ, read as parpitā, father's father (Baba Santa Singh, Kulwant Singh).
 [^11]: Jaipur: the poet's Jai Nagar, in Rajasthan.
 [^12]: the snake and the musk rat: ਸਰਪ ਚਕੂੰਧਰ. In the old saying a snake that seizes a musk rat suffers whether it spits it out or swallows it.
 [^13]: the Harimandar: Sri Harimandar Sahib at Amritsar; the poet's ਹਰਿ ਮੰਦਰ, and ਮੰਦਰ, the Mandar, in the next verse.
-[^14]: dancing girl: ਕੰਚਨੀ, kanchanī. BSS: he had a dancing girl dance before him as he sat on a bed set out in Sri Harimandar Sahib.
+[^14]: dancing girl: ਕੰਚਨੀ, kanchanī. Baba Santa Singh: he had a dancing girl dance before him as he sat on a bed set out in Sri Harimandar Sahib.
 [^15]: Ranghar: the Muslim Rajputs.
-[^16]: Mandiali: Mandiala, near Tarn Taran (BSS). Massa Khan Ranghar of Mandiala was the commander posted at Amritsar; he was killed in 1740.
-[^17]: the Nām: the Name of Vahiguru. BSS reads the line as everyone then chanting the Khalsa's own name, Khalsa, Khalsa, while the Singhs repeated Vahiguru with every breath.
-[^18]: Akal: Akal Purakh, the Timeless One. BSS: when the time of martyrdom came, they cried the jaikārā of Sri Akal and mounted the wheels.
+[^16]: Mandiali: Mandiala, near Tarn Taran (Baba Santa Singh). Massa Khan Ranghar of Mandiala was the commander posted at Amritsar; he was killed in 1740.
+[^17]: the Nām: the Name of Vahiguru. Baba Santa Singh reads the line as everyone then chanting the Khalsa's own name, Khalsa, Khalsa, while the Singhs repeated Vahiguru with every breath.
+[^18]: Akal: Akal Purakh, the Timeless One. Baba Santa Singh: when the time of martyrdom came, they cried the jaikārā of Sri Akal and mounted the wheels.
 [^19]: Tarkhan: the caste of carpenters.
-[^20]: Mari Kamboki: the poet's ਮਾੜੀ ਕੰਬੋ, a village (BSS: Mari Kamboki).
+[^20]: Mari Kamboki: the poet's ਮਾੜੀ ਕੰਬੋ, a village (Baba Santa Singh: Mari Kamboki).
 [^21]: Fateh: the Khalsa greeting, Vahiguru ji ka Khalsa, Vahiguru ji ki Fateh.
 [^22]: pāhul: the Khalsa's amrit, stirred with the khanda, the double-edged sword.
-[^23]: sindhaura: ਸਿਧੌਰਾ, the coconut smeared with vermilion and wrapped in red cloth that a widow takes in her hand when she goes to burn as a sati on her husband's pyre (BSS).
-[^24]: BSS: they would pass as village headmen come to pay the government's land revenue.
+[^23]: sindhaura: ਸਿਧੌਰਾ, the coconut smeared with vermilion and wrapped in red cloth that a widow takes in her hand when she goes to burn as a sati on her husband's pyre (Baba Santa Singh).
+[^24]: Baba Santa Singh: they would pass as village headmen come to pay the government's land revenue.
 [^25]: Bhadon: the month of mid-August to mid-September.
 [^26]: Raag Sarang, Raag Malhar: the rāgs of the summer noon and of the rains.
-[^27]: the Darshani gate: ਦ੍ਰਵਾਜੇ ਦ੍ਰਸ਼ਨੀ, the gateway on the causeway to Sri Harimandar Sahib (BSS: the Darshani Deorhi).
+[^27]: the Darshani gate: ਦ੍ਰਵਾਜੇ ਦ੍ਰਸ਼ਨੀ, the gateway on the causeway to Sri Harimandar Sahib (Baba Santa Singh: the Darshani Deorhi).
 [^28]: spears: ਬਰਛੇ, barchhe; ਬਰਛੀ, barchhī, in verse 77.
 [^29]: swords: ਤਲਵਾਰ, talwar; ਸ਼ਮਸ਼ੇਰ, shamsher, in verses 86 and 93.
 [^30]: ਗਾਜੈ read as the thunder of the rains; it may be the din of the music itself. Kulwant Singh: some of the guards were taken up with the music.
 [^31]: mridang: ਮਿਰਦੰਗ, a barrel drum played at both ends.
-[^32]: Sirohi blade: ਸਿਰੋਹੀ, a sword from Sirohi in Rajputana, famed for its steel. The verse does not name the striker; BSS names Mehtab Singh, and says Sukha Singh threw a purse under Massa's bed, and as Massa bent to look at it, Mehtab Singh struck.
-[^33]: BSS: the dancing girl's jewellery, and Massa's own necklace, gold chain, armlets, belt and rings, which Bhai Sukha Singh stripped off and put in his bag.
-[^34]: BSS: they hung Massa's head on a spear, spurred their horses and rode into the bush.
+[^32]: Sirohi blade: ਸਿਰੋਹੀ, a sword from Sirohi in Rajputana, famed for its steel. The verse does not name the striker; Baba Santa Singh names Mehtab Singh, and says Sukha Singh threw a purse under Massa's bed, and as Massa bent to look at it, Mehtab Singh struck.
+[^33]: Baba Santa Singh: the dancing girl's jewellery, and Massa's own necklace, gold chain, armlets, belt and rings, which Bhai Sukha Singh stripped off and put in his bag.
+[^34]: Baba Santa Singh: they hung Massa's head on a spear, spurred their horses and rode into the bush.
 [^35]: commander: ਫੁਜਦਾਰ, faujdar.
 [^36]: jaikārā: the cry of Jai, Jai, victory.
-[^37]: BSS: he would ruin those who had taken it on themselves to finish off the Singhs.
+[^37]: Baba Santa Singh: he would ruin those who had taken it on themselves to finish off the Singhs.
 [^38]: Harbhagat Niranjania: head of the Niranjania line of Bhai Handal at Jandiala, which set up its own gurus.
 [^39]: Karma Chhina: of the Chhina clan of Jatts, from the village of Chhina.
 [^40]: Randhawa: a Jatt clan.
-[^41]: the town of Jodha: as the poet names it. BSS: Dharam Das of Jodhpur; Kulwant Singh: Dharam Das of Jodh Nagar.
-[^42]: Majitha: a town near Amritsar. BSS: the house later known as the Majithia sardars, who also held estates.
+[^41]: the town of Jodha: as the poet names it. Baba Santa Singh: Dharam Das of Jodhpur; Kulwant Singh: Dharam Das of Jodh Nagar.
+[^42]: Majitha: a town near Amritsar. Baba Santa Singh: the house later known as the Majithia sardars, who also held estates.
 [^43]: Bhangu: a Jatt clan, the poet's own.
 [^44]: Mirankot: the poet's village, near Amritsar.
 [^45]: kos: about 3 km.
-[^46]: Mir Kambar Ali: BSS reads Sukambar Ali, and says the Patshah gave him Mirankot as an estate, taking him for his pir.
+[^46]: Mir Kambar Ali: Baba Santa Singh reads Sukambar Ali, and says the Patshah gave him Mirankot as an estate, taking him for his pir.
 [^47]: Sayyid: a man of the Prophet's line.
-[^48]: Khehra: a Jatt clan. BSS: Natha was the sarpanch of Mirankot.
-[^49]: Kamboki: Mari Kamboki (BSS).
-[^50]: Chuhra: the caste of sweepers. BSS: a Mazhabi who worked in the house.
-[^51]: in the blazing heat: ਟੀਟ, uncertain. BSS: in the burning noon they crossed an open ground beyond the village's grazing land and went on into the fields.
+[^48]: Khehra: a Jatt clan. Baba Santa Singh: Natha was the sarpanch of Mirankot.
+[^49]: Kamboki: Mari Kamboki (Baba Santa Singh).
+[^50]: Chuhra: the caste of sweepers. Baba Santa Singh: a Mazhabi who worked in the house.
+[^51]: in the blazing heat: ਟੀਟ, uncertain. Baba Santa Singh: in the burning noon they crossed an open ground beyond the village's grazing land and went on into the fields.
 [^52]: muskets: ਬੰਦੂਕ, bandūk.
 [^53]: Jatts: the farming caste of the Punjab; here Natha and his men.
 [^54]: spear and lance: ਬਰਛੀ, barchhī; ਸੇਲ, sel.
-[^55]: the doorkeeper: ਬਰਵਾਲਾ, barvālā (BSS: the darbān of verse 66).
+[^55]: the doorkeeper: ਬਰਵਾਲਾ, barvālā (Baba Santa Singh: the darbān of verse 66).
 [^56]: arrows: ਤੀਰ, tīr; ਕਾਨੀ, kānī, a reed shaft, in verse 81. bow: ਕਮਾਨ, kamān.
 [^57]: Ram Tirath: the tīrath west of Amritsar where tradition places the ashram of Valmiki.
 [^58]: ਤਿਨ ਪਗ ਕੋ ਝਾਗ read as trampled under their feet, uncertain; Kulwant Singh: crushed by Natha's feet.
 [^59]: Kamboj: a farming caste of the Punjab, known for growing vegetables.
 [^60]: the gardener woman: ਮਾਲਣ, mālaṇ, the Kamboj woman of the last verse.
-[^61]: aunt: ਤਾਈ, tāī, the wife of his father's elder brother. BSS: she lived at Rudiala, and the woman, hearing of it, took the child there.
-[^62]: Mochi: the shoemakers' caste. BSS: the family knew the child for their own and called a Mochi, a man who stitched shoes, to stitch up the wounds of the neck, shoulder and head.
+[^61]: aunt: ਤਾਈ, tāī, the wife of his father's elder brother. Baba Santa Singh: she lived at Rudiala, and the woman, hearing of it, took the child there.
+[^62]: Mochi: the shoemakers' caste. Baba Santa Singh: the family knew the child for their own and called a Mochi, a man who stitched shoes, to stitch up the wounds of the neck, shoulder and head.
 [^63]: sākhī: ਸਾਖੀ, a story of the Gurus and the Sikhs.

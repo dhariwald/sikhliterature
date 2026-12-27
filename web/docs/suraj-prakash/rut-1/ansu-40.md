@@ -1,14 +1,25 @@
-# Rut 1, Ansu 40
+# Rut 1, Ansu 40 (ਰੁਤ ੧, ਅੰਸੂ ੪੦)
 
-## Kesari Chand and Pamma Disgraced
+## Kesari Chand and Pamma Disgraced (ਸੰਗ੍ਰਾਮ)
 
->Note
-> 1. The Guru's initial response
-> 2. Kesari Chand's insult
-> 3. Nand Chand's request and the Guru's response
-> 4. Mother's request and Guru's reply
+>**Before this:** Pamma has offered four thousand rupees if the Guru lends his treasures for the wedding.
+>
+>**Big question:** When should you stop trying to please a bully?
+>
+>**Key word:** bania (ਬਨੀਆ), a merchant; someone who thinks in terms of buying and selling
+>
+>**The story**
+>
+>- **1–4** The insult
+>- **5–10** They are thrown out
+>- **11–13** The camp leaves
+>- **14–17** The masands go to Mata Gujri Ji
+>- **18–20** A mother's fear
+>- **21–26** The Guru's answer
+>
+>**Key lines:** 10, 22, 24
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 -ਵਸਤੁਨਿ ਕੋ ਭਾਰਾ ਹਮਹਿਂ, ਦੇਨਿ ਕਹਯੋ ਮਤਿਮੰਦ।\
 ਬਿਵਹਾਰੀ ਜਿਮ ਬਨਿਕ ਹ੍ਵੈ, ਜਾਨਹਿਂ ਤਿਨਹੁਂ ਮਨਿੰਦ- ॥੧॥
@@ -16,7 +27,7 @@
 *He tells us, this fool, he will pay rent to take the goods;[^1]*\
 *he takes us for businessmen, for banias (merchants) in trade.* (1)
 
-*Savaiya Chhand* ਸ੍ਵੈਯਾ ਛੰਦ
+ਸ੍ਵੈਯਾ ਛੰਦ *Savaiya Chhand*
 
 ਫਰਕੇ ਅਧਰ ਦ੍ਰਿਗਨਿ ਤੇ ਤਰਜੇ 'ਕਹਾਂ ਕਹਯੋ ਇਹ, ਰੇ ਮਤਿ ਮੰਦ!\
 ਚਤਰ ਹਜ਼ਾਰ ਦੇਹਿ ਇਹ ਕੈਸੋ, ਤੁਮ ਕਯਾ ਹਮ ਕੋ ਲਖਯੋ ਬਿਲੰਦ।\
@@ -258,7 +269,7 @@ He had them set up high in a clean and fitting place, and burned fine fragrant i
 He anointed them with richly scented sandalwood paste, and offered flowers of many colours.\
 He strung great garlands and offered them, and worshipped them with joy in many ways. (25)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਕਰਿ ਤਯਾਰੀ ਸੰਗ੍ਰਾਮ ਕੀ, ਦੇਂ ਸੁਭਟਨ ਉਤਸਾਹਿ।\
 ਕਥਾ ਅਨੰਦਪੁਰਿ ਕੇ ਬਿਖੈ, ਇਮ ਹੋਈ, ਬਲਮਾਂਹਿ! ॥੨੬॥
@@ -267,9 +278,15 @@ He made ready for battle, and filled his warriors with spirit.\
 So the story went in Anandpur, my beloved![^19] (26)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਸੰਗ੍ਰਾਮ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਚਤਵਾਰਿੰਸਤੀ ਅੰਸੂ ॥੪੦॥
+
 *Here ends the fortieth ansu, called the episode of "The Battle", in the first Rut of Sri Gur Pratap Suraj Granth.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Rut 1.40.12.*
+---
+### Discussion
+
+1. Nand Chand wants to take the men's gold (8–9). Why does the Guru refuse? (10)
+2. The Guru says, "We shall not strike first, nor turn back" (24). What does each half of the sentence rule out?
 
 ---
 ### Notes

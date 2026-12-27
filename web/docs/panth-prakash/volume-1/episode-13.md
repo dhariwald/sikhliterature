@@ -1,51 +1,121 @@
-# Panth Prakash, Episode 13
+# Panth Prakash, Episode 13 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੧੩)
 
-**Questions:** 1. What was Murray's question, and Rattan Singh's reply?
+## The Story of the Tenth Patshah (ਸਾਖੀ ਦਸਮੇ ਪਾਤਸ਼ਾਹਿ ਕੀ ਲਿਖਯਤੇ)
 
-## The sakhi of the tenth Patshah is written
-### (sikh ubāran dushat saṅghāran: to save the Sikhs and destroy the wicked)
+### ...To save the Sikhs and destroy the wicked (...ਸਿੱਖ ਉਬਾਰਨ ਦੁਸ਼ਟ ਸੰਘਾਰਨ)
 
-**[1-2]** After that the enmity of the Turks toward the
-tenth Patshah[^1] grew. The hill chiefs, the rajas of the Shivalik states around Anandpur, carried
-tales against him, and a spark went out from it and spread into a blaze. The qazis (judges of Islamic
-law) and the Mughals schooled the Turks and made them forget the undertakings Babur had given.[^2]
-*When did the Hindus ever give Hind away? Our own prophets gave it to us.* So they made the thing up out
-of their own mouths.
+>**Before this:** Rattan Singh has reached the time of the Tenth Guru in the story he is telling Captain Murray.
+>
+>**Big question:** Why would a father give up his own sons for his people?
+>
+>**The story**
+>
+>- **1–3** Hostility grows
+>- **4–5** Murray's first question
+>- **6–8** Whose guilt?
+>- **9–10** The Guru's gift to his Sikhs
+>
+>**Key lines:** 3, 8, 9
 
-**[3]** Guru Gobind Singh heard it, and anger rose in him, and he made the Panth to destroy the
-Turks. He gave all four of his sons to be killed, and threw away his own line for the Panth.
+ਦੋਹਰਾ *Dohra*
 
-**[4-5]** Then Murray[^3] asked me why the Guru had not kept the two of them together, his line and
-his house. Where a man's own line goes on, I answered him, his love does not grow so much toward the
-other. Dattatreya and Gorakh the Siddh (ancient sages) kept a panth and kept no seed of their own.
-Muhammad too let his line go, and it was the higher house that he kept and made greater.
+ਫਿਰ ਦਸਮੇ ਪਾਤਿਸ਼ਾਹ ਸੋਂ ਵਧਿਓ ਤੁਰਕਨ ਵੈਰ ॥\
+ਚੁਗਲੀ ਖਾਈ ਪਹਾੜੀਅਨ ਗਯੋ ਚੰਗਿਆੜੋ ਫੈਲ ॥੧॥
 
-**[6-7]** Murray said, why then do you lay the blame on the Turks, when the Satguru worked it so by
-his own understanding? The answer I gave him was this: they took the blood of the Sahibzade upon
-their own heads. The Guru meant to grind the Turks down, and it was for that reason that the blame
-came to rest on them. It was for that reason that he framed the Panth: to save the Sikhs and destroy
-the wicked.
+Then the hostility of the Turks[^1] toward the Tenth Patshah[^2] grew;\
+the hillmen[^3] carried tales, and the spark spread. (1)
 
-**[8-9]** The Guru laid his own body too to the Turks' account, wanting his Panth to grow. It is
-either the panth or the line; even Ram and Krishan could not do both. Sri Ram and Krishan kept their
-own sons and gave them the kingdom for love of them. Sri Satguru gave to his Sikhs, and by that a
-greater way came about.
+ਚੌਪਈ *Chaupai*
 
-**[10]** While a man's own line is close beside him, his love for another's does not grow. Where
-grass, the earth's own child, is coming up, no grain comes up in that field.
+ਕਾਜੀ ਮੁਗਲਨ ਤੁਰਕ ਸਿਖਾਏ ॥ ਕਰਾਰ ਬਾਬਰ ਕੈ ਦਏ ਭੁਲਾਏ ॥\
+ਹਿੰਦੁਨ ਹਿੰਦ ਕਬ ਦਈ ਕਹਾਵੈਂ ॥ ਦਈ ਪਿਕੰਬਰਨ ਆਪ ਬਨਾਵੈਂ ॥੨॥
+
+The qazis schooled the Mughal Turks\
+and made them forget Babur's compacts.[^4]\
+"When did the Hindus ever give us Hind?" they said,\
+and made it up that the prophets had given it. (2)
+
+ਗੁਰ ਗੋਬਿੰਦ ਸਿੰਘ ਸੁਨ ਗੁੱਸਾ ਆਯਾ ॥ ਤੁਰਕ ਨਾਸ਼ ਹਿਤ ਪੰਥ ਬਣਾਯਾ ॥\
+ਪੁੱਤਰ ਚਾਰੋ ਦਏ ਅਖਾਈ ॥ ਪੰਥ ਲਈ ਨਿਜ ਅੰਸ ਗਵਾਈ ॥੩॥
+
+Guru Gobind Singh heard it, and anger rose in him;\
+he made the Panth to destroy the Turks.\
+He gave all four of his sons to be slain;\
+for the Panth he lost his own blood. (3)
+
+ਦੋਹਰਾ *Dohra*
+
+ਤਬ ਮਾਲੀ ਹਮ ਪੁਛਯੋ ਕਿਮ ਅੰਸ ਬੰਸ ਨ ਰਾਖਯੋ ਦੋਇ ॥\
+ਅੰਸ ਹੋਤ ਫਿਰ ਬੰਸ ਪਰ ਉਤਨੋ ਹੇਤ ਨ ਹੋਇ ॥੪॥
+
+Then Murray[^5] asked me, "Why did he not keep both, his own blood and his line?"[^6]\
+I said, "Where a man has his own blood, his love for the line is not so great. (4)
+
+ਚੌਪਈ *Chaupai*
+
+ਦੱਤਾ ਤ੍ਰੈ ਔ ਗੋਰਖ ਸਿੱਧ ॥ ਪੰਥ ਰਖਾ ਉਨ ਰਖੀ ਨ ਬਿੰਦ ॥\
+ਮੁਹੰਮਦ ਨੇ ਵੀ ਅੰਸ ਗੁਆਈ ॥ ਉੱਤਮ ਬੰਸ ਉਨ ਰਖਯੋ ਬਧਾਈ ॥੫॥
+
+"Dattatreya[^7] and Gorakh the adept\
+kept a path, and kept no seed.\
+Muhammad too lost his own blood,[^8]\
+and made a noble line increase." (5)
+
+ਮਰੀ ਕਹੀ ਕਿਮ ਤੁਰਕ ਦਿਹੋ ਦੋਸ਼ ॥ ਇਮ ਕਰ ਕਰੀ ਸੁ ਸਤਿਗੁਰ ਹੋਸ ॥\
+ਸੋ ਹਮ ਮਾਲੀ ਉੱਤਰ ਦਯੋ ॥ ਖੂਨ ਸਜ਼ਾਦਨ ਕੋ ਸਿਰ ਲਯੋ ॥੬॥
+
+Murray said, "Why do you blame the Turks,\
+when this is how the Satguru himself had planned it?"\
+So I gave Murray my answer:\
+"They took the blood of the Sahibzadas[^9] upon their heads. (6)
+
+ਤੁਰਕਨ ਕੌ ਗੁਰ ਚਾਹਤ ਗਾਰਨ ॥ ਲਯੋ ਦੋਸ਼ ਸਿਰ ਉਨ ਇਤ ਕਾਰਨ ॥\
+ਰਚਨਾ ਰਚੀ ਪੰਥ ਇਤ ਕਾਰਨ ॥ ਸਿੱਖ ਉਬਾਰਨ ਦੁਸ਼ਟ ਸੰਘਾਰਨ ॥੭॥
+
+"The Guru meant to wear the Turks away;\
+for this cause they took the guilt upon their heads.\
+For this cause he fashioned the Panth:\
+to save the Sikhs and destroy the wicked. (7)
+
+ਦੇਹ ਆਪ ਹੀ ਤੁਰਕ ਸਿਰ ਲਾਈ ॥ ਚਾਹਤ ਅਪਨੋ ਪੰਥ ਵਧਾਈ ॥\
+ਅਕੇ ਪੰਥ ਕੈ ਅੰਸ ਹੀ ਹੋਇ ॥ ਰਾਮ ਕਿਸਨ ਭੀ ਕਰੇ ਨ ਦੋਇ ॥੮॥
+
+"He himself laid his own body upon the Turks' heads,\
+wishing to make his Panth grow.\
+It is the Panth or one's own blood, one or the other;\
+Ram and Krishna[^10] too did not keep both. (8)
+
+ਦੋਹਰਾ *Dohra*
+
+ਸ੍ਰੀ ਰਾਮ ਕ੍ਰਿਸਨ ਸੁਤ ਨਿਜ ਰਖੇ ਦਯੋ ਰਾਜ ਤਿਨ ਪ੍ਰੀਤ ॥\
+ਸ੍ਰੀ ਸਤਿਗੁਰ ਸਿੱਖਨ ਦਯੋ ॥ ਅਧਿਕ ਭਈ ਯੌਂ ਰੀਤ ॥੯॥
+
+"Sri Ram and Krishna kept their own sons, and gave them the kingdom out of love;\
+the Sri Satguru gave it to his Sikhs, and so his custom was the greater. (9)
+
+ਅਪਨੇ ਅੰਸਹਿ ਹੋਤਿ ਢਿਗੈ ਪਰ ਅੰਸਹਿ ਬਢਤਿ ਨ ਹੇਤ ॥\
+ਭੂਮ ਪੁਤ੍ਰ ਜਿਹ ਘਾਸ ਹ੍ਵੈ ਨਹਿਂ ਹੁਇ ਅੰਨ ਤਿਹ ਖੇਤ ॥੧੦॥
+
+"When one's own blood is close at hand, love for the blood of others does not grow;\
+where grass, the earth's own son,[^11] springs up, no grain grows in that field." (10)
 
 ---
-*Thus in the Sri Gur Panth Prakash, the thirteenth sakhi, the telling of the tenth Patshah.*
+### Discussion
 
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the
-Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of
-Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba
-Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the
-notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 13.4.*
+1. Ram and Krishna left their kingdoms to their sons. What did the Guru do, and why does the poet call it greater? (8–9)
+2. Murray says that the Guru planned it, so the Turks are not to blame (6). How does Rattan Singh answer? Are you convinced?
 
 ---
 ### Notes
 
-[^1]: Patshah is the holder of supreme rule, a word the text uses of the Gurus and of the Mughals alike. The tenth Patshah is Guru Gobind Singh.
-[^2]: The undertakings are those of episode 9 of this granth, where Guru Nanak tells Babur that the Lodhis will fall for their oppression and the Mughals rise in their place, and warns him that Mughal rule will last only so long as it is not itself oppressive.
-[^3]: Captain David Murray, the English officer at Ludhiana at whose asking Bhangu told this whole granth; episode 2 tells how that came about. The poet writes the name both as Mari and as Mali.
+[^1]: Turks: the poet's word for the Muslim rulers and their armies, here the Mughals.
+[^2]: the Tenth Patshah: Guru Gobind Singh, the tenth Guru.
+[^3]: the hillmen: the hill rajas. Baba Santa Singh Akali's account: they carried tales to Aurangzeb that the Guru was gathering the Sikhs and would take Delhi and Lahore.
+[^4]: Babur's compacts: his promises to Guru Nanak's house (Episode 9), in Baba Santa Singh's words that the Mughals were its disciples and would never raise the sword against it. The Hindus of the next line are Guru Nanak and his house, from whom, in the poet's telling, Babur had the rule of Hind.
+[^5]: Murray: Captain William Murray, the English officer at whose request the poet told this history. The poet writes the name as Mālī and Marī.
+[^6]: his own blood and his line: his sons, and the Panth that carries his line on (Baba Santa Singh).
+[^7]: Dattatreya and Gorakh: Dattatreya, whose followers are the sannyasis, and Gorakh (Gorakhnath), whose followers are the yogis; both founded orders and kept no family (Baba Santa Singh); adept: the poet's sidh, a yogi of perfected powers.
+[^8]: Muhammad's sons all died in childhood.
+[^9]: Sahibzadas: the Guru's four sons.
+[^10]: Ram and Krishna: Sri Ram Chandra of the Ramayana and Krishna of the Mahabharata, both honoured as incarnations of Vishnu.
+[^11]: the earth's own son: the grass, which the earth feeds before any crop sown in it (Baba Santa Singh).

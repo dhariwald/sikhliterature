@@ -1,11 +1,26 @@
-# Ras 2, Ansu 46
+# Ras 2, Ansu 46 (ਰਾਸਿ ੨, ਅੰਸੂ ੪੬)
 
-## Bhai Bahilo
+## Bhai Bahilo (ਭਾਈ ਬਹਿਲੋ)
 
->**Questions**
->1. Bahilo's reply to the hukamnama?
->2. Why Bahilo belonged to the Guru's house?
->3. What Bahilo asked the Guru for?
+>**Before this:** Sikhs are coming from every side to work on the pool of Amritsar.
+>
+>**Big question:** Why do people follow what everyone else follows?
+>
+>**Key word:** Sultānī (ਸੁਲਤਾਨੀ), a follower of the pir Sakhi Sarvar, also called the Sultan
+>
+>**New people:** Bhai Bahilo (ਬਹਿਲੋ), a leader of the Sultanis
+>
+>**New places:** Phaphre (ਫਫਰੇ), Bahilo's village
+>
+>**The story**
+>
+>- **1–11** Seva at the pool
+>- **12–22** The Guru settles the town
+>- **23–30** Bahilo's first answer
+>- **31–37** The Guru sends again
+>- **38–41** Bahilo asks for a sign
+>
+>**Key lines:** 28, 32, 38
 
 ਦੋਹਰਾ *Dohra*
 
@@ -344,21 +359,24 @@ He has grown humble, and he spoke in pleading words." (41)
 
 *Thus ends the forty-sixth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Bhai Bahilo.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.46.41.*
+---
+### Discussion
+
+1. What would Bahilo lose if he went to the Guru? (27–29)
+2. The Guru says that people "walk like sheep" (32). What does he mean? Where do we do this today?
 
 ---
 ### Notes
+
 [^1]: Degh: the cauldron of the Guru's kitchen, and the food cooked in it.
 [^2]: The far western country (ਲੰਮੇ ਦੇਸ਼, the Lamma): the lands west of the Punjab.
-[^3]: Dhanni, Gheb, Pothohar: tracts of the north-west Punjab, about the Salt Range and Rawalpindi · Takht Hazara: a town of the western Punjab · Chhachh: the plain by the Indus near Attock; Hazara: the hill country north of it.
+[^3]: Dhanni, Gheb, Pothohar: tracts of the north-west Punjab, about the Salt Range and Rawalpindi. Takht Hazara: a town of the western Punjab. Chhachh: the plain by the Indus near Attock; Hazara: the hill country north of it.
 [^4]: Balkh, Bukhara: cities of Central Asia, beyond the Hindu Kush.
 [^5]: Phaphre: Phaphre Bhai Ke, in the Malwa (Bhai Vir Singh).
 [^6]: Jatt: the farming caste of the Punjab.
 [^7]: The Sheikh: Sakhi Sarvar (Bhai Vir Singh), the pir whose devotees carry the crooked staff.
 [^8]: Nigaha: the shrine of Sakhi Sarvar, in the hills west of Dera Ghazi Khan.
 [^9]: Sultani: a follower of Sakhi Sarvar, the Sultan.
-[^10]: Bharai: the drummers who serve Sakhi Sarvar's shrine and lead his pilgrims; Bhai Vir Singh: the drum-beater, a disciple of Nigaha · the leather bag (ਖਲਰਾ): a bag of hide.
+[^10]: Bharai: the drummers who serve Sakhi Sarvar's shrine and lead his pilgrims; Bhai Vir Singh: the drum-beater, a disciple of Nigaha; the leather bag (ਖਲਰਾ): a bag of hide.
 [^11]: The Sultan: Sakhi Sarvar.
 [^12]: Turk: the poet's word for Muslims; here Sakhi Sarvar.

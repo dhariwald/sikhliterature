@@ -1,14 +1,25 @@
-# Ras 2, Ansu 48
+# Ras 2, Ansu 48 (ਰਾਸਿ ੨, ਅੰਸੂ ੪੮)
 
-## "Buddhu da aava kacha" (Buddhu's Aava is raw): Bhai Lakkhu
+## "Buddhu da aava kacha" (Buddhu's Aava is raw): Bhai Lakkhu (ਬੁੱਧੂ)
 
->**Questions**
+>**Before this:** Sikhs of many trades are coming to Guru Arjan Dev Ji; this one makes bricks in Lahore.
 >
->1. How Buddhu paid for the aava?
->2. Buddhu's request of the Guru?
->3. Why Lakkhu cursed the aava?
->4. Whose words the Guru cannot undo?
->5. How the raw bricks were sold?
+>**Big question:** Whose word is stronger: the Guru's, or a hungry Sikh's?
+>
+>**Key word:** āvā (ਆਵਾ), a great stack of clay bricks fired like one huge oven; the poet calls it pajāvā (ਪਜਾਵਾ)
+>
+>**New people:** Bhai Buddhu (ਬੁੱਧੂ), a brick maker of Lahore; Bhai Lakkhu (ਲੱਖੂ), a Sikh who comes late to the feast
+>
+>**The story**
+>
+>- **1–7** Bricks on borrowed money
+>- **8–18** The Guru's blessing
+>- **19–27** The guest at the door
+>- **28–38** Buddhu goes back to the Guru
+>- **39–45** The Guru's answer
+>- **46–52** The rains
+>
+>**Key lines:** 24, 40, 41
 
 ਦੋਹਰਾ *Dohra*
 
@@ -433,12 +444,15 @@ all the Sikhs thought on it and saw it was so. (52)
 
 *Thus ends the forty-eighth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Buddhu.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.48.52.*
+---
+### Discussion
+
+1. The Guru says, "What I have said, a Sikh may turn aside, but who can wipe out what they say?" (40). Why would the Guru let his own word go unfulfilled?
+2. Buddhu fed the whole sangat and sent away one man (19–27). Why does that one man matter so much? (41–43)
 
 ---
 ### Notes
+
 [^1]: Kulal (ਕੁਲਾਲ): the potters' caste; Bhai Vir Singh: Ghumiar.
 [^2]: Lahore: the poet's Lavpur.
 [^3]: Amritsar: the poet's Ramdaspur, the city of Guru Ram Das.
@@ -454,6 +468,6 @@ BVS. Cite as Ras 2.48.52.*
 [^13]: Amritsar: the poet's Sudhasar, the pool of nectar.
 [^14]: Unlooked-for guest (ਅਤਿਥਿ, atithi): Bhai Vir Singh: one whose coming has no set time.
 [^15]: Bhai Vir Singh calls this the Satguru's wondrous way with his own.
-[^16]: Vasudev: Krishna (the poet's Basdev) · Bhishma: the elder of the Kauravas. In the Mahabharata war Krishna had vowed to bear no weapon; Bhishma vowed to make him take one up, and Krishna broke his vow to keep his devotee's.
+[^16]: Vasudev: Krishna (the poet's Basdev); Bhishma: the elder of the Kauravas. In the Mahabharata war Krishna had vowed to bear no weapon; Bhishma vowed to make him take one up, and Krishna broke his vow to keep his devotee's.
 [^17]: Prabhu: the Lord.
 [^18]: Bhai Vir Singh: the poet gives stories of this kind only as illustrations.

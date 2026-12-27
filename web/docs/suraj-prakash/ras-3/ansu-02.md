@@ -1,15 +1,22 @@
-# Ras 3, Ansu 2
+# Ras 3, Ansu 2 (ਰਾਸਿ ੩, ਅੰਸੂ ੨)
 
-## Mata Ji Asks for a Son, and the Guru's Command
+## Mata Ji Asks for a Son, and the Guru's Command (ਬੁੱਢੇ ਨਿਕਟ ਗਮਨ)
 
->**Questions**
+>**Before this:** Prithia has told Karmo that Guru Arjan Dev Ji will die without a son, and his maid has heard it.
 >
->**Key terms:**  bīṛh (ਬੀੜ), guru kian nu bhajar (ਗੁਰੂ ਕਿਆਂ ਨੂੰ ਭਾਜੜਾਂ), 
->**Summarize:**
+>**Big question:** How should you go to someone when you want their blessing?
 >
->1. What Mata Ganga Ji asked for
->2. Her first visit to Baba Buddha, and his answer.
->3. The teaching Guru told her
+>**Key word:** bīṛ (ਬੀੜ), the grassland where Baba Buddha Ji looks after the Guru's cattle
+>
+>**The story**
+>
+>- **1–12** The two maids
+>- **13–17** Mata Ganga Ji asks for a son
+>- **18–23** The road to Baba Buddha
+>- **24–27** Baba Buddha's answer
+>- **28–32** The Guru's teaching
+>
+>**Key lines:** 19, 26, 31
 
 ਦੋਹਰਾ *Dohra*
 
@@ -104,7 +111,7 @@ so, turning these thoughts over and over, she passed night and day, and good foo
 'ਕਰਬੋ ਗ੍ਰਿਹਸਤ ਸੁਠ ਸਦਨ ਸਮਾਨ ਜਾਨੋ, ਉਪਜੈ ਸਪੂਤ ਇਹ ਦੀਪਕ ਕੀ ਭਾਂਤਿ ਹੈ।\
 ਨਾਂਹਿ ਤ ਅੰਧੇਰ ਹੋਤਿ, ਦੁਖ ਕੋ ਉਦੋਤ ਨਿਤ, ਲੋਕ ਪਰਲੋਕ ਮੈਂ ਨ ਸ਼ੋਭਾ ਉਪਜਾਤਿ ਹੈ ॥੧੪॥
 
-In time the Satguru came to his house and sat upon his beautiful couch, his mind at peace;\
+In time the Satguru came to his house and sat upon his beautiful palaṅgh,[^5] his mind at peace;\
 Ganga saw him and rose, came close with joined hands, and standing there made her plea for a son:\
 "Know that the life of a householder is like a fine house, and a good son born to it is its lamp;\
 without one it is dark, sorrow rises in it day after day, and no honour comes of it in this world or the next. (14)
@@ -146,7 +153,7 @@ Then she fell silent and could speak no more; her eyes filled with water and let
 
 Then the Satguru looked at her with great mercy and said, "If you have set your heart so strongly on having a son,\
 go and see the one who stays out guarding the grass and never comes home; he has the power to give boons;\
-his name is Sahib Buddha,[^5] a house of every great virtue, whose lovely knowledge is a lion, and attachment and the rest are deer before it;\
+his name is Sahib Buddha,[^6] a house of every great virtue, whose lovely knowledge is a lion, and attachment and the rest are deer before it;\
 please him, take his boon and be blessed; and make your plea in humble words, putting all grandness aside. (18)
 
 ਸਭਿ ਹੀ ਗੁਰੂ ਕੇ ਪਾਇ ਸੇਵਤਿ ਬਿਤਾਇ ਬੈਸ, ਗ੍ਰਾਮ ਗੁਰੂ ਧਾਮ ਕੋ ਸੰਭਾਰੈ ਕਾਰ ਤਿਨ ਕੀ।\
@@ -154,7 +161,7 @@ please him, take his boon and be blessed; and make your plea in humble words, pu
 ਪੁਰਵੈ ਮਨੋਰਥ ਪ੍ਰਸੰਨ ਹੋਹਿ ਜਾ ਹੀ ਪਰ, ਬਾਂਛਤਿ ਕੋ ਦੇਹਿ, ਲਾਜ ਰਾਖ ਹੈ ਸ਼ਰੱਨ ਕੀ।\
 ਚਿਤ ਮੇ ਅਚਲ ਹੈ, ਬਿਸਾਲ ਧੀ ਪ੍ਰਬਲ ਹੈ, ਟਹਿਲ ਤਾ ਸਫਲ ਹੈ ਅਟੱਲਤਾ ਬਚਨ ਕੀ' ॥੧੯॥
 
-"He has spent his whole life serving at the feet of every Guru,[^6] and he looks after the work of the Guru's village and house;\
+"He has spent his whole life serving at the feet of every Guru,[^7] and he looks after the work of the Guru's village and house;\
 he is mighty in power; on whatever brow he lays his hand, every sorrow lifts and all the cares of the mind are gone;\
 whoever he is pleased with, he fulfils their wishes and gives them what they long for; he keeps the honour of those who come to his refuge;\
 he is steady of mind, great and strong in understanding; service to him bears fruit, and his word never fails." (19)
@@ -176,8 +183,8 @@ a deep sound rose like the low thunder of a cloud, and all of them talked of gre
 ਜੋਰ ਭਰੇ ਵਾਹਨ ਖੁਲੇ ਹੈ ਬਹੁ ਦਿਨ ਖਰੇਂ ਚੰਚਲ ਚਲਾਕੀ ਕਰੈਂ ਦੇਤਿ ਉਤਸਾਹ ਕੋ।\
 ਬ੍ਰਿੱਧ ਕੋ ਸਥਾਨ ਨੇਰੇ ਰਹਯੋ ਤਬਿ ਪ੍ਰੇਰੇ ਪੰਥ, ਭਾਜੇ ਘੰਟ ਬਾਜੇ ਛਬਿ ਛਾਜੇ ਸ਼ੁਭ ਬਾਹ ਕੋ ॥੨੧॥
 
-The maids and the Sikh women rode in covered carts,[^7] and a crowd of people went with them along the road;\
-they took fried delicacies,[^8] sweet and rich and bright in colour, for him to eat and for the road;\
+The maids and the Sikh women rode in covered carts,[^8] and a crowd of people went with them along the road;\
+they took fried delicacies,[^9] sweet and rich and bright in colour, for him to eat and for the road;\
 the strong beasts, let out after standing many days, pranced and frisked and filled everyone with spirit;\
 when Baba Buddha's place was near they drove them hard along the road; they ran, their bells rang, and the fine beasts looked splendid. (21)
 
@@ -198,7 +205,7 @@ someone was with the Elder, and the Elder asked him, "Who is this coming? Every 
 
 The man looked and knew them, and told Baba Buddha, "The Guru's household are coming this way,\
 with a crowd of men, and chariots with horses yoked; this noise is the carts racing at full strength."\
-The Elder heard his words and said to him again, "Who from Ramdaspur[^9] is making such a din?\
+The Elder heard his words and said to him again, "Who from Ramdaspur[^10] is making such a din?\
 Throwing everything into a stampede, bringing crowds of men along, where are they going, raising this fearful noise?" (23)
 
 ਐਸੇ ਕਹਿ ਦੇਖਨ ਲਗੇ ਹੈਂ ਪੁਨ ਤਾਂਹੀ ਓਰ ਇਤਨੇ ਮੈਂ ਨੇਰੇ ਆਇ ਤਯਾਗ ਸਭਿ ਯਾਨ ਕੋ।\
@@ -227,9 +234,9 @@ be merciful, give the boon and fulfil her; the Mother sits here begging, and bow
 ਕੋਸ ਹੋਹਿਂ ਸੈਂਕਰੇ ਅਰਾਧੇ ਜਨ ਭੈ ਧਰੇ, ਸਹਾਇ ਜਾਇ ਕੈ ਕਰੈਂ, ਬਿਦਾਰੈਂ ਰਿਪੁ ਬਾਮ ਕੋ' ॥੨੬॥
 
 Baba Buddha heard and answered: "Where would I have a son to give? I cut grass for the Guru's house;\
-I keep watch over the grassland;[^10] where would I get such power? I am a servant for ever, doing the Guru's good work;\
+I keep watch over the grassland;[^11] where would I get such power? I am a servant for ever, doing the Guru's good work;\
 the Guru himself is perfect and fulfils every wish; thousands of servants beg from him and take his Name;\
-if his servants, hundreds of kos[^11] away, call on him in their fear, he goes to their aid and tears apart the crooked foe." (26)
+if his servants, hundreds of kos[^12] away, call on him in their fear, he goes to their aid and tears apart the crooked foe." (26)
 
 ਮੌਨ ਪੁਨ ਧਾਰੀ ਸੁਨਿ ਗੰਗਾ ਯੌ ਨਿਰਾਸੁ ਭਈ, ਮਨ ਮੈਂ ਉਦਾਸ ਬਹੁ ਸੰਕਟ ਕੋ ਪਾਇ ਕੈ।\
 ਦਾਸੀ ਦਾਸ ਬ੍ਰਿੰਦ ਜਾਨ ਸਗਰੇ ਬਿਮਨ ਭਏ, ਬੋਲਤਿ ਨ ਬੈਨ ਦੀਨੋ ਹਰਖ ਮਿਟਾਇ ਕੈ।\
@@ -256,8 +263,8 @@ Her eyes filling with tears, drawing long, heavy breaths, she told him the whole
 ਐਸੀ ਬਿੱਪਰੀਤ ਭਈ ਚਿੰਤਾ ਬਡ ਚੀਤ ਭਈ, ਆਈ ਭਯ ਭੀਤ ਭਈ ਆਪਨੇ ਅਵਾਸ ਕੋ।\
 ਕਲਪ ਤਰੂ ਪੈ ਜਿਮ ਜਾਇ ਕੋ ਜਤਨ ਕਰਿ, ਪਾਇ ਨ ਪਦਾਰਥ ਗਵਾਇ ਬਿਤ ਪਾਸ ਕੋ' ॥੨੯॥
 
-"Listen, Prabhu! At your bidding I went there, bowed, and made my ardās[^12] before him;\
-a son was far from it; he gave me harm instead, the great curse: 'A stampede shall fall on the city and trouble shall break out.'[^13]\
+"Listen, Prabhu! At your bidding I went there, bowed, and made my ardās[^13] before him;\
+a son was far from it; he gave me harm instead, the great curse: 'A stampede shall fall on the city and trouble shall break out.'[^14]\
 It all turned against me; great worry filled my heart, and I came home stricken with fear;\
 it was as if someone had worked hard to reach the wishing-tree and, far from winning anything, had lost the wealth he had." (29)
 
@@ -268,7 +275,7 @@ it was as if someone had worked hard to reach the wishing-tree and, far from win
 
 The Guru asked about her journey: "With what company did you go, in what spirit, and what offering did you give when you got there?"\
 Ganga answered, "I went riding in a chariot, with many carts and a crowd of people;\
-I set sweet, rich prashad[^14] before him, and my maid told him what I wished;\
+I set sweet, rich prashad[^15] before him, and my maid told him what I wished;\
 he put me off, spoke a curse, left everyone stunned, and struck fear into us all." (30)
 
 ਸ੍ਵੈਯਾ ਛੰਦ *Savaiya Chhand*
@@ -280,7 +287,7 @@ he put me off, spoke a curse, left everyone stunned, and struck fear into us all
 
 Sri Guru Arjan heard her, and then gave her good counsel at length:\
 "When you go near men who are perfect, give no thought at all to show;\
-be humble, put away hankār,[^15] and make your plea in your own words;\
+be humble, put away hankār,[^16] and make your plea in your own words;\
 never make a show of yourself; become like the dust, and speak." (31)
 
 ਦੋਹਰਾ *Dohra*
@@ -296,24 +303,28 @@ He gave this good counsel and more; Ganga heard it and was full of regret:\
 
 *Thus ends the second ansu of the third Ras of Sri Gur Pratap Suraj Granth, telling the episode of the journey to Buddha.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 3.2.32.*
+---
+### Discussion
+
+1. Mata Ganga Ji brings a fine gift, and Baba Buddha turns her away. What had he seen before she spoke? (20–26)
+2. The Guru can give a son himself, and still sends her to a Sikh (17–19). Why?
 
 ---
 ### Notes
+
 [^1]: Prithia: the poet's name for Prithi Chand, Guru Ram Das's eldest son and Guru Arjan's elder brother.
 [^2]: Bhai Vir Singh: the episode of the curse is not in the Mahima Prakash.
 [^3]: Prabhu: the Lord.
 [^4]: Mata Ganga: Guru Arjan's wife.
-[^5]: Sahib Buddha: Baba Buddha Ji, who had seen Guru Nanak and served every Guru after him.
-[^6]: Bhai Vir Singh: all five Gurus.
-[^7]: The poet's bahil, a covered carriage drawn by oxen.
-[^8]: The poet's pakvān, food fried in ghee, such as pūrīs and kachaurīs (Bhai Vir Singh).
-[^9]: Ramdaspur: the early name of Amritsar, after Guru Ram Das.
-[^10]: The poet's bīṛ: a grassland kept for grazing the Guru's animals. Gurdwara Bir Baba Buddha Sahib now stands there.
-[^11]: kos: about 3 km.
-[^12]: ardās: a prayer of petition made standing before the Guru.
-[^13]: Bhai Vir Singh: the harm is the curse. Mata Ganga takes the Elder's word "stampede" (v. 24) as a curse that a stampede will fall on the city.
-[^14]: prashad: food offered and then shared as a blessing.
-[^15]: hankār: pride.
+[^5]: palaṅgh: ਪ੍ਰਯੰਕ, a wide, low seat on four legs, used for sitting and for sleeping.
+[^6]: Sahib Buddha: Baba Buddha Ji, who had seen Guru Nanak and served every Guru after him.
+[^7]: Bhai Vir Singh: all five Gurus.
+[^8]: The poet's bahil, a covered carriage drawn by oxen.
+[^9]: The poet's pakvān, food fried in ghee, such as pūrīs and kachaurīs (Bhai Vir Singh).
+[^10]: Ramdaspur: the early name of Amritsar, after Guru Ram Das.
+[^11]: The poet's bīṛ: a grassland kept for grazing the Guru's animals. Gurdwara Bir Baba Buddha Sahib now stands there.
+[^12]: kos: about 3 km.
+[^13]: ardās: a prayer of petition made standing before the Guru.
+[^14]: Bhai Vir Singh: the harm is the curse. Mata Ganga takes the Elder's word "stampede" (v. 24) as a curse that a stampede will fall on the city.
+[^15]: prashad: food offered and then shared as a blessing.
+[^16]: hankār: pride.

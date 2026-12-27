@@ -1,8 +1,22 @@
-# Bachittar Natak, Chapter 5
+# Bachittar Natak, Chapter 5 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੫)
 
-## ਪਾਤਸ਼ਾਹੀ ਬਰਨਨੰ The Account of the Patshahi
+## The Account of the Patshahi (ਪਾਤਸ਼ਾਹੀ ਬਰਨਨੰ)
 
->What reason is given for the sacrifice of Guru Tegh Bahadur?
+>**Before this:** The Guru has told how the Bedis, the family of Guru Nanak Dev Ji, once ruled a land and gave it to the Sodhis.
+>
+>**Big question:** How can one person live in many bodies?
+>
+>**Key word:** sākā (ਸਾਕਾ), a great deed that is remembered, often a giving of one's life
+>
+>**The story**
+>
+>- **1–3** The Bedis lose their land
+>- **4–6** Nanak Rai appears
+>- **7–10** One lamp lit from another
+>- **11–12** From Guru to Guru
+>- **13–16** What Guru Tegh Bahadur did
+>
+>**Key lines:** 7, 9, 13
 
 ਨਰਾਜ ਛੰਦ ॥ *Naraj Chhand*
 
@@ -143,7 +157,12 @@ all the world cried, "Alas, alas, alas," and the world of the gods, "Victory, vi
 
 *Here ends the fifth chapter of the holy book Bachittar Natak, called the Account of the Patshahis. Let it be complete, and let it be blessed. Chapter 5; verses so far, 215.*
 
-*Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 54; the closing line divided ਸਮਾਪਤ ਮਸਤੁ ਸੁਭ ਮਸਤੁ (samāptam astu, shubham astu). Punjabi commentary from the steek of Narain Singh. Cite as Bachittar Natak 5.13.*
+---
+### Discussion
+
+1. What does "one lamp is lit from another" (7) tell you about the Gurus? Why do some people miss it? (9–10)
+2. Why did Guru Tegh Bahadur Ji give his head, and why would he not show a miracle instead? (13–14)
+
 ---
 ### Notes
 

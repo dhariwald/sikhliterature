@@ -1,97 +1,417 @@
-# Panth Prakash, Episode 2
-## Now the telling of the second sakhi is written
-### (jim utpati bhaī khālse: how the Khalsa came into being)
+# Panth Prakash, Episode 2 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੨)
 
-When the Patshah spoke to them in this way, that no one had ever given these people a country, that they were subjects of his who had turned rebel while Nadir and Ahmad Shah were coming down on the land,[^1] the English wrote it down just as he said it: no one gave the Singhs a country, the Singhs hold no parwana, and no Patshah ever made them a grant.[^2] As the Shah told it, so it went into the book. They had their orders and they set it down in haste, that the Singhs held no parwana and that no Patshah had granted them anything.[^3] How long can rebel subjects be left alone? The country would be taken off them. And when the English had written it down so, the wicked Mughal was filled with delight.[^4]
+## Now the Second Story Is Told (ਅਬ ਦੁਤੀਯੋ ਸਾਖੀ ਕੋ ਪ੍ਰਸੰਗ ਲਿਖਯਤੇ)
 
-Why should a Turk not rejoice, and why should he hold back from a crooked word? Between Turks and Hindus stood the enmity of dīn and mazhab, and it went for the throat.[^5]
+### How the Khalsa Came to Be (ਜਿਮ ਉਤਪਤਿ ਭਈ ਖਾਲਸੇ)
 
-Several years passed in this way. Then Ranjit Singh began to harry the chiefs who held the small states east of the river, and they brought the English in and seated them at Ludhiana.[^6] In Sammat 1864 Bikrami (1807 CE) the English put Ranjit Singh's army back across the Satluj.[^7] Terms were settled and accepted, that they would not so much as look across the Satluj to the other side. They gave the chiefs their assurance, and wrote their country down as protected.[^8]
+>**Before this:** The Patshah of Delhi has told the English that no one gave the Singhs their country.
+>
+>**Big question:** Where does the right to rule come from?
+>
+>**Key word:** Sachā Shāh (ਸਾਚੇ ਸ਼ਾਹ), the True King
+>
+>**New people:** Captain Murray (ਮਰੀ), the officer who writes down the Sikhs' history; Butay Shah (ਬੂਟੇ ਸ਼ਾਹ), the maulvi who works for him
+>
+>**New places:** Ludhiana (ਲੁਧਿਆਣਾ), where the English have their post
+>
+>**The story**
+>
+>- **1–5** A story put on paper
+>- **6–8** The treaty of the Satluj
+>- **9–22** The general wants the truth
+>- **23–28** Rattan Singh meets Murray
+>- **29–32** True and false
+>- **33–39** The True King
+>- **40–43** How Guru Nanak Dev Ji was sent
+>
+>**Key lines:** 15, 34, 36
 
-General Ochterlony kept the matter in his mind. He came to Ludhiana, and once he had come among the Singhs he began asking about it.[^9] The thought turned over in the general's mind of that account the Patshah had had written down. Under him was Captain Murray, a man who knew a great many people in the country.[^10] The general sent for him, sat him down beside him, and explained it all to him thoroughly: have the origin of the Singhs written out, and how the Khalsa first came by a country.[^11]
+ਦੋਹਰਾ *Dohra*
 
-"See whether it stands as the lord of Delhi told it, or whether the Mughals have worked some mischief into it. There is no agreement at all between Hindu and Turk, and when was a Musalman ever going to tell the truth?[^12] How did Jats overthrow the Shah's governors? How did a Shah come to be beaten by his own subjects? The Mughals held twenty two provinces, and many islands in the sea besides.[^13] All Hind was in the hands of the Chughtais. What outrage was it that destroyed them? The subjects are goats and the ruler a lion; the ruler is a hawk and the subjects quail.[^14]
+ਜਬ ਪਾਤਿਸਾਹੈ ਇਮ ਕਹਯੋ ਇਨ ਦਯੋ ਰਾਜ ਕਿਨ ਨਾਹਿ ॥\
+ਰੱਯਤ ਆਕੀ ਹਮ ਭਈ ਆਏ ਨਾਦਰ ਅਹਿਮਦ ਸਾਹਿ ॥੧॥
 
-"How did goats kill lions, how did quail kill hawks, and how did subjects kill their rulers? Nothing but a miracle does work of that kind.[^15] Either there is some power and strength in these people, or they are the panth of someone mighty. Write out the whole truth of them, and then we shall come to the bottom of it."[^16]
+So the Patshah spoke: "No one gave these men a kingdom;\
+our subjects turned rebel against us when Nadir and Ahmad Shah came." (1)
 
-Murray told the general to write it as the Shah of Delhi had told it, and to send it so to the King in London.[^17]
+ਚੌਪਈ *Chaupai*
 
-The English general was a man of great learning, and he would not accept what Murray said. If the Patshah's account should turn out false, it would make a liar of him and of everything he sent.[^18] So he turned a second thought over, being old and very watchful: between the Singhs and the Patshahs the general saw a sharīkā.[^19]
+ਤਬ ਅੰਗਰੇਜ਼ਨ ਤਿਯੋ ਹੀ ਲਿਖ ਲਯੋ ॥ ਸਿੰਘਨ ਰਾਜ ਨ ਕਿਨਹੂੰ ਦਯੋ ॥\
+ਨਹੀਂ ਪਰਵਾਨੋ ਸਿੰਘਾਂ ਪਾਹਿ ॥ ਨਹੀਂ ਬਖਸ ਕਿਨ ਕਰੀ ਪਾਤਿਸਾਹਿ ॥੨॥
 
-"If what the Shah said is true, all those people will bear witness to it. If the Shah has spoken a lie, then sift the true from the false.[^20] Or let some old writing be found; that way my mind will be satisfied. Send that writing to London, and let there not be one sesame seed of falsehood in it.[^21]
+Then the English wrote it down just so:\
+"No one gave the Singhs a kingdom.\
+The Singhs hold no written order,[^1]\
+and no Patshah made them any grant." (2)
 
-"Have it written down in every particular, how the Singhs took possession of a country, and in what years. All the world has heard the quarrel of the Khalsa and knows the account of it."[^22]
+ਜਿਮ ਸ਼ਾਹਿ ਕਹਯੋ ਤਿਮ ਲਿਖਯੋ ਕਿਤਾਬ ॥ ਹੁਕਮ ਪਾਇ ਯੌ ਧਰੀ ਸ਼ਿਤਾਬ ॥\
+ਜੌ ਨਹਿਂ ਪਰਵਾਨੋ ਸਿੰਘਨ ਪਾਹਿ ॥ ਔ ਨਹਿਂ ਬਖਸ਼ਯੋ ਕਿਨ ਪਤਿਸਾਹਿ ॥੩॥
 
-Murray took the order and set to work. He sent for Maulvi Butay Shah and commanded him to write the book, and to write out the origin of the Singhs.[^23] "Write me only what is true, and mix no falsehood into it. This goes to the King in London, and it will be published in the other continents as well."[^24] With warnings of this kind he made it plain to Butay Shah: write the truth of the Khalsa, and how the Singhs grew and increased.[^25]
+As the Shah told it, so they wrote it in a book,\
+and under orders they set it down in haste:\
+that the Singhs held no written order,\
+and no Patshah had made them any grant. (3)
 
-I had gone to that court myself, and hearing this I grew troubled. This maulvi is a Musalman; when was he going to speak the Sikhs' praise?[^26] I talked it over with Murray and brought him round, and he showed me what the man had written. When I had read it I spoke out, that he had not told the whole of the Khalsa's matter.[^27]
+ਰੱਯਤ ਆਕੀ ਕਬ ਰਹਨੇ ਪਾਇ ॥ ਲਈਅਗੁ ਇਨ ਤੈ ਮੁਲਖ ਛਿਨਾਇ ॥\
+ਜਬੈ ਅੰਗਰੇਜ਼ਨ ਇਮ ਲਿਖ ਧਰਯੋ ॥ ਦੁਸ਼ਟ ਮੁਗ਼ਲ ਤਬ ਖੁਸ਼ੀਅਨ ਭਰਯੋ ॥੪॥
 
-So Murray became a friend of mine, and he called me to him and said, "Have it written down as the Khalsa came into being."[^28]
+*How long can rebel subjects be let be?\
+We shall take the country from them.*\
+When the English had written it down so,\
+the wicked Mughal was filled with joy. (4)
 
-Then I said, "Listen, Captain Murray. You are putting your trust in a Musalman. Between Turks and Hindus there has been enmity from the beginning, and they keep a quarrel going, striking and striking back.[^29] Turks speak crooked of Hindus, and Hindus go on abusing Turks." Then Captain Murray answered, "We English are shrewd men and knowing.[^30] We weigh the true and the false well, as a swan separates milk from water. Have the truth written for us and have no misgiving; if it is false we shall not write it down.[^31] Wherever we English go into another land, we write out the whole account of that place and carry it back with us, and whatever is true and of note we send to our King in London."[^32]
+ਦੋਹਰਾ *Dohra*
 
-Then Murray said to me, "Tell me just this much. How did the Singhs come by a country, and which king gave it to them?"[^33]
+ਤੁਰਕ ਨ ਖੁਸ਼ੀਆ ਕਿਮ ਕਰੈਂ ਕਿਮ ਕਹੈਂ ਨ ਖੋਟੀ ਬਾਤ ॥\
+ਤੁਰਕਨ ਔ ਹਿੰਦੂਅਨ ਹੁਤੋ ਦੀਨ ਮਜ਼੍ਹਬ ਕੋ ਘਾਤ ॥੫॥
 
-I answered him so: "The true Shah gave the Singhs their Patshahi." Murray said, "And who is this true Shah?" We said, "Shah Nanak is he."[^34] Murray said, "Nanak was a faqir. What did he know of the management of a kingdom?" We said, "He is the Shah of Shahs, the true Patshah of dīn and of dunī.[^35]
+How could the Turks not rejoice, how could they not speak false?\
+Between Turks and Hindus there was a deadly feud of faith and religion. (5)
 
-"Many a Shah he made a faqir, and many a faqir he made a pir, and he himself stayed beyond all caring. So Nanak became the Shah of Shahs.[^36] Whoever touched Shah Nanak's feet, so much power came into them that sparrows killed hawks at their bidding and goats tore lions apart.[^37]
+ਚੌਪਈ *Chaupai*
 
-"Men who had a hundred thousand horse at their heels and cannon by the thousand, who sat upon thrones and held Patshahi: his servants brought them to ruin.[^38] His servants take a nugdā of bhang and take the Nām, and fling it at a man's head, and he is left with no power to stand, and is destroyed on the spot."[^39]
+ਕਈ ਬਰਸ ਇਮ ਬੀਤਤ ਭਏ ॥ ਰਣਜੀਤ ਸਿੰਘ ਮੁਲਖੱਯੈ ਸੰਤਏ ॥\
+ਉਇ ਅੰਗਰੇਜ਼ਨ ਕੋ ਲੈ ਆਏ ॥ ਲੁਦਿਹਾਣੈ ਸੋਊ ਆਣ ਬਹਾਏ ॥੬॥
 
-Then Murray spoke to me with affection: "Tell me by what way Guru Nanak ji came by his Shahi." I told it to him as I tell it to you now, saints and friends and brothers. God called him near and made it plain to him with his own mouth. "I have made you a raja on my own behalf; whose strength can come near it?" He pressed him to his own body as he said it. "Go, and go now. Let your name be called Nanak, and go and take birth in the Bedi lineage. Keep whoever comes into your refuge, and crush the wicked down."[^40]
+Many years went by like this.\
+Ranjit Singh harassed the Malwa chiefs;[^2]\
+they brought in the English,\
+and settled them at Ludhiana.[^3] (6)
 
-Murray said, "Tell me the whole occasion of it, how God sent him that kingship." The answer I gave him, hear it now, you discerning saints.[^41]
+ਦੋਹਰਾ *Dohra*
 
-In Kaliyuga a great strife had fallen. Unrighteousness grew and dharam weakened. Kings were caught in the greed of māyā, and rulers had thrown their own dharam down a well.[^42] Those who had founded panths and come into the world, their panths too had slipped away from them. The love of māyā had cheated them all: they lost their dharam, and wanted nothing but to fill their own lineage.[^43]
+ਸਾਲ ਅਠਾਰਾਂ ਸੈ ਬਿਤੇ ਅਧਿਕ ਚੌਸਟੇ ਸੋਇ ॥\
+ਦਯੋ ਸੁ ਪਾਰ ਉਤਾਰ ਤਿਨ ਰਣਜੀਤ ਸਿੰਘ ਦਲ ਜੋਇ ॥੭॥
+
+When the years had run to Sammat 1864 (1807 CE),[^4]\
+they turned Ranjit Singh's army back and put it across the river. (7)
+
+ਸੋਰਠਾ *Sortha*
+
+ਲੀਨੀ ਈਨ ਠਹਿਰਾਇ ਸਤਦ੍ਰਵ ਪਾਰ ਨ ਹਮ ਲਖੈਂ ॥\
+ਮੁਲਖੱਯਨ ਦਿਲਾਸੈ ਲਾਇ ਮੁਲਖ ਮਫੂਜਾ ਲਿਖ ਦਯੋ ॥੮॥
+
+They took his pledge and fixed it: "We shall not look across the Satluj";[^5]\
+and comforting the Malwa chiefs, they wrote their country down as protected. (8)
+
+ਦੋਹਰਾ *Dohra*
+
+ਸੋਉ ਬਾਤ ਉਨ ਚਿਤ ਰਖੀ ਲੂਣੀ ਅਖਤ੍ਰ ਜਰਨੈਲ ॥\
+ਲੁਦਿਹਾਣੈ ਆਇ ਪੁੱਛੀ ਜਬ ਭਯੋ ਸਿੰਘਨ ਸਯੋਂ ਮੇਲ ॥੯॥
+
+That matter stayed in the mind of General Ochterlony;[^6]\
+coming to Ludhiana, he asked about it when he met with the Singhs. (9)
+
+ਚੌਪਈ *Chaupai*
+
+ਜਬ ਜਰਨੈਲ ਸੋਚ ਚਿਤ ਆਈ ॥ ਹੁਤੀ ਜੁ ਬਾਤ ਪਾਤਿਸ਼ਾਹ ਲਿਖਾਈ ॥\
+ਜ੍ਰਨੈਲ ਅਗੇ ਥੋ ਮਾਲੀ ਕਪਤਾਨ ॥ ਜਿਹ ਜਾਨਤ ਹੈ ਬਹੁਤ ਜਹਾਨ ॥੧੦॥
+
+When the general turned it over in his mind,\
+the account the Patshah had had written,\
+there was under the general a Captain Murray,[^7]\
+a man known to a great many people. (10)
+
+ਤਿਸਕੋ ਕਹਯੋ ਜ੍ਰਨੈਲ ਬੁਲਾਇ ॥ ਸਮਝਾਇ ਖੂਬ ਉਸ ਪਾਸ ਬਹਾਇ ॥\
+ਸਿੰਘਨ ਕੀ ਉਤਪਤੀ ਲਿਖਾਯੋ ॥ ਜਿਮ ਕਰ ਖਾਲਸੋ ਰਾਜ ਆਦ ਪਾਯੋ ॥੧੧॥
+
+The general called him and spoke,\
+seating him close and explaining it all:\
+"Have the origin of the Singhs written down,\
+how the Khalsa first won its kingdom. (11)
+
+ਜਿਮ ਕਹੀ ਦਿੱਲੀਪਤਿ ਤਿਮ ਹੈ ਸਾਤਿ ॥ ਕੈ ਕੁਛ ਲਗਾਯੋ ਮੁਗ਼ਲਨ ਘਾਤ ॥\
+ਹਿੰਦੂ ਤੁਰਕਨ ਮੇਲ ਕੁਛ ਨਾਹਿ ॥ ਮੁਸਲਮਾਨ ਕਦ ਸੱਚ ਕਹਾਇਂ ॥੧੨॥
+
+"Is it true, as the lord of Delhi told it,\
+or have the Mughals played some trick?\
+Between Hindu and Turk there is no fellowship;\
+when would a Muslim tell the truth? (12)
+
+ਕਿਮ ਕਰ ਜੱਟਨ ਸ਼ਾਹਿ ਸੂਬੇ ਮਾਰੇ ॥ ਸ਼ਾਹਿ ਰੱਯਤ ਤੇ ਕਿਮ ਕਰ ਹਾਰੇ ॥\
+ਬਾਈ ਸੂਬੇ ਮੁਗ਼ਲਨ ਪਾਹਿ ॥ ਕਈ ਜ਼ਜ਼ੀਰੈ ਸਾਮੁੰਦ੍ਰ ਮਾਹਿ ॥੧੩॥
+
+"How did Jatts[^8] kill Shahs and governors?\
+How were Shahs beaten by their subjects?\
+The Mughals held twenty-two provinces,\
+and many islands out in the sea. (13)
+
+ਸਾਰੀ ਹਿੰਦ ਥੀ ਚੁਗੱਤਿਨਿ ਪਾਸ ॥ ਕੌਣ ਗ਼ਜ਼ਬ ਕਰ ਏ ਭਏ ਨਾਸ ॥\
+ਰੱਯਤ ਛੇਲੀ ਸਮ ਹਾਕਮ ਸ਼ੇਰ ॥ ਹਾਕਮ ਬਾਜ਼ ਔ ਰਯਤ ਬਟੇਰ ॥੧੪॥
+
+"All Hind was held by the Chaghatai;[^9]\
+what wrath fell to destroy them?\
+Subjects are goats and rulers lions;\
+rulers are hawks and subjects quails. (14)
+
+ਦੋਹਰਾ *Dohra*
+
+ਛੇਲੀਅਨ ਮਾਰੇ ਸ਼ੇਰ ਕਿਮ ਕਿਮ ਬਟੇਰਨ ਮਾਰੇ ਬਾਜ਼ ॥\
+ਔ ਹਾਕਮ ਮਾਰੇ ਰੱਯਤੈਂ ਯਹ ਕਰਮਾਤਹਿ ਕਾਜ ॥੧੫॥
+
+"How did goats kill lions," he said, "how did quails kill hawks,\
+and subjects kill their rulers? This is the work of a miracle. (15)
+
+ਹੈ ਇਨ ਮੈਂ ਕਿਛੁ ਸ਼ਕਤ ਬਲ ਕੈ ਕਿਸ ਡਾਢੇ ਪੰਥ ॥\
+ਲਿਖੋ ਹਕੀਕਤ ਇਨ ਸਭੋ ਤੌ ਯਹ ਪਈਏ ਅੰਤ ॥੧੬॥
+
+"Is there some power, some strength in them, or are they of some mighty Panth?\
+Write down the whole truth of them; then we shall get to the bottom of it." (16)
+
+ਜਰਨੈਲ ਕੋ ਮਾਲੀ ਕਹੀ ਜਿਮ ਕਹੀ ਦਿਲੀ ਕੇ ਸ਼ਾਹਿ ॥\
+ਤੈਸੇ ਲਿਖਿ ਪਠਾਈਐ ਪਹਿ ਲੰਦਨ ਪਾਤਿਸ਼ਾਹਿ ॥੧੭॥
+
+Murray said to the general, "As the Shah of Delhi told it,\
+so let it be written down and sent to the King in London." (17)
+
+ਚੌਪਈ *Chaupai*
+
+ਜ੍ਰਨੈਲ ਅੰਗਰੇਜ਼ ਥੋ ਬਡੋ ਗਿਆਨੀ ॥ ਕਹਾ ਮਰੀ ਸੋਊ ਉਸੈਨ ਮਾਨੀ ॥\
+ਕਹਯੋ ਕੂੜ ਜੁ ਹੁਇ ਪਾਤਿਸ਼ਾਹਿ ॥ ਦੇਇ ਬਾਤ ਮੋਹਿ ਕੂੜਿ ਕਰਾਹਿ ॥੧੮॥
+
+The English general was a man of great wisdom;\
+what Murray said, he would not accept.\
+*If what the Patshah said is false,\
+his word will make a liar of me.* (18)
+
+ਦੂਸਰ ਬਾਤ ਤਿਨ ਲਈ ਬਿਚਾਰ ॥ ਹੁਤੋ ਬਿਰਧ ਔ ਬਡ ਖਬ੍ਰਦਾਰ ॥\
+ਸਿੰਘਨ ਔ ਪਾਤਸ਼ਾਹਨ ਮਾਹਿ ॥ ਲਖਯੋ ਸ਼ਰੀਕੋ ਜਰਨੈਲ ਵਾਹਿ ॥੧੯॥
+
+He weighed a second matter too,\
+for he was old and very well informed:\
+between the Singhs and the Patshahs\
+the general saw a rivalry.[^10] (19)
+
+ਕਹੀ ਬਾਤ ਜਉ ਸ਼ਾਹਿ ਸਚ ਹੋਗ ॥ ਭਰੈ ਸ਼ਾਹਿਦੀ ਸਭ ਉਸ ਲੋਗ ॥\
+ਜੋਊ ਸ਼ਾਹਿ ਹੈ ਝੂਠ ਉਚਾਰਾ ॥ ਸਚ ਝੂਠ ਕਰ ਲੇਹੁ ਨਿਆਰਾ ॥੨੦॥
+
+"If what the Shah has said is true,\
+all the people will bear witness to it;\
+but if the Shah has told a lie,\
+sort out the true from the false. (20)
+
+ਅਕੈ ਲਿਖਤ ਕੋਊ ਪੁਰਾਤਨ ਲੱਭਯੈ ॥ ਇਮ ਕਰ ਹਮਰੋ ਮਨ ਪਤਿਅੱਯੈ ॥\
+ਲਿਖਤ ਭੇਜੀਐ ਲੰਦਨ ਸੋਊ ॥ ਯਾ ਮੈਂ ਝੂਠ ਨ ਇਕ ਤਿਲ ਹੋਊ ॥੨੧॥
+
+"Or let some old writing be found;\
+that way our minds will be satisfied.\
+Then send that writing to London,\
+with not a sesame seed of falsehood in it. (21)
+
+ਦੋਹਰਾ *Dohra*
+
+ਰਾਜ ਮਲਯੋ ਸਿੰਘਨ ਜਿਮ ਸਭ ਭਾਂਤਿ ਲਿਖਾਓ ਸਾਲ ॥\
+ਸੁਨ ਝੇੜੋ ਸਭ ਖਾਲਸੈ ਜਾਨਯੋ ਜੱਗ ਹਵਾਲ ॥੨੨॥
+
+"How the Singhs seized their kingdom, have it all written, every year of it;\
+hear the whole quarrel of the Khalsa, whose story the world has come to know." (22)
+
+ਚੌਪਈ *Chaupai*
+
+ਮਰੀ ਹੁਕਮ ਲੈ ਉੱਦਮ ਕੀਯੋ ॥ ਬੂਟੈ ਸ਼ਾਹਿ ਮੌਲਵੀ ਸਦ ਲੀਯੋ ॥\
+ਲਿਖਨ ਕਤਾਬ ਉਸੈ ਫੁਰਮਾਯੋ ॥ ਸਿੰਘਨ ਕੀ ਉਤਪਤੀ ਲਿਖਾਯੋ ॥੨੩॥
+
+Murray took the order and set to work;\
+he sent for Butay Shah[^11] the maulvi,\
+and commanded him to write a book\
+setting down the origin of the Singhs. (23)
+
+ਜਿਮ ਹੁਇ ਸੱਚ ਸੋਊ ਮੈਂ ਲਿਖੈਯੋ ॥ ਯਾ ਮੈਂ ਝੂਠ ਨ ਕਛੁ ਰਲੈਯੋ ॥\
+ਯਹਿ ਜਾਵਗ ਸ਼ਾਹ ਲੰਦਨ ਪਾਸ ॥ ਔਰ ਦੀਪਨ ਮੈਂ ਹੋਗ ਪ੍ਰਕਾਸ਼ ॥੨੪॥
+
+"Write it just as the truth is,\
+and mix no lie at all into it.\
+This will go to the King in London,\
+and be made known in the other continents." (24)
+
+ਦੋਹਰਾ *Dohra*
+
+ਐਸੀ ਐਸ ਤਗੀਦ ਕਰ ਬੂਟੇ ਸ਼ਾਹ ਸਮਝਾਇ ॥\
+ਲਿਖਯੋ ਹਕੀਕਤ ਖਾਲਸੈ ਜਿਮ ਸਿੰਘਨ ਭਯੋ ਵਧਾਇ ॥੨੫॥
+
+With strict charges like these he made Butay Shah understand,\
+and he wrote the truth of the Khalsa, how the Singhs had grown. (25)
+
+ਚੌਪਈ *Chaupai*
+
+ਉਸੀ ਕਚਹਿਰੀ ਹਮ ਥੇ ਗਏ ॥ ਸੁਨ ਯਹ ਬਾਤ ਸੁ ਚਿੰਤਤ ਭਏ ॥\
+ਯਹਿ ਮੌਲਵੀ ਹੈ ਮੁਸਲਮਾਨ ॥ ਕਬ ਸਿੱਖਨ ਜਸ ਕਰੈ ਬਖਾਨ ॥੨੬॥
+
+I had gone to that same court,\
+and hearing this, I grew anxious:\
+*This maulvi is a Muslim;\
+when would he tell the glory of the Sikhs?* (26)
+
+ਕਰ ਗੋਸ਼ਟ ਹਮ ਮਰੀ ਸਮਝਾਯੋ ॥ ਉਸ ਕਾ ਲਿਖਿਆ ਹਮਹਿ ਦਿਖਾਯੋ ॥\
+ਉਸਕੋ ਦੇਖ ਹਮ ਬਾਤ ਉਚਾਰੀ ॥ ਇਨ ਗਲ ਖਾਲਸੈ ਕਹੀ ਨ ਸਾਰੀ ॥੨੭॥
+
+I held a talk with Murray and made him understand,\
+and he showed me what the maulvi had written.\
+Seeing it, I spoke out:\
+"In this the Khalsa's story is not told in full." (27)
+
+ਦੋਹਰਾ *Dohra*
+
+ਸੋ ਮਰੀ ਹਮਾਰੋ ਮਿਤ ਭਯੋ ਮੁਹਿ ਫਿਰ ਕਹਯੋ ਬੁਲਵਾਇ ॥\
+ਜਿਮ ਉਤਪਤਿ ਭਈ ਖਾਲਸੇ ਤਿਮ ਤੁਮ ਦੇਹੁ ਲਿਖਾਇ ॥੨੮॥
+
+So Murray became my friend, and he sent for me again and said,\
+"As the Khalsa came to be, so you must have it written for me." (28)
+
+ਚੌਪਈ *Chaupai*
+
+ਤੌ ਮੈਂ ਕਹੀ ਸੁਨ ਮਰੀ ਕਪਤਾਨ ॥ ਤੁਮ ਪਤੀਜਤ ਹੋਹਿ ਮੁਸਲਮਾਨ ॥\
+ਤੁਰਕਨ ਹਿੰਦੂਅਨ ਬੈਰ ਹੈ ਆਦ ॥ ਖਹਾ ਖਹੀ ਕਰ ਰੱਖੈਂ ਬਾਦ ॥੨੯॥
+
+Then I said, "Hear me, Captain Murray:\
+you put your trust in a Muslim.\
+Between Turks and Hindus there has been hostility from the first;\
+they keep their quarrel up, clashing again and again. (29)
+
+ਹਿੰਦੂਅਨ ਕੀ ਤੁਰਕ ਖੋਟੀ ਕਹੈਂ ॥ ਹਿੰਦੂ ਤੁਰਕਨ ਨਿੰਦਤ ਰਹੈਂ ॥\
+ਤਬ ਮਾਲੀ ਕਪਤਾਨ ਬਖਾਨੀ ॥ ਹਮ ਅੰਗਰੇਜ਼ ਹੈਂ ਚਤੁਰ ਗਿਆਨੀ ॥੩੦॥
+
+"The Turks speak ill of Hindus,\
+and the Hindus keep slandering the Turks."\
+Then Captain Murray said,\
+"We English are shrewd and wise. (30)
+
+ਸਾਚ ਝੂਠ ਹਮ ਖੂਬ ਬਿਚਾਰੈ ॥ ਦੂਧ ਨੀਰ ਜਿਮ ਹੰਸ ਨਿਆਰੈ ॥\
+ਬਿਸ਼ਕ ਲਿਖਾਵੋ ਸਚ ਹਮ ਪਾਹਿ ॥ ਝੂਠ ਹੋਇ ਹਮ ਲਿਖੈਂ ਨ ਵਾਹਿ ॥੩੧॥
+
+"True and false we weigh with care,\
+as the swan[^12] parts milk from water.\
+Have the truth written for us, without a doubt;\
+if it is false, we shall not write it there. (31)
+
+ਅੰਗਰੇਜ਼ ਲੋਕ ਜੋ ਪਰਭੂਮ ਜਾਵਤ ॥ ਤਿਸੈ ਹਵਾਲ ਸਭੀ ਲਿਖ ਲਯਾਵਤ ॥\
+ਜੁਊ ਹੋਤ ਹੈ ਸਾਚ ਸਭ ਖਾਸ ॥ ਸੁਊ ਪੁਜਾਇਤ ਪਤਿ ਲੰਦਨ ਪਾਸ ॥੩੨॥
+
+"When the English go into a foreign land,\
+they write down its whole account and bring it back,\
+and whatever is true, all of it, exactly,\
+they deliver to the King in London." (32)
+
+ਦੋਹਰਾ *Dohra*
+
+ਤੌ ਮਾਲੀ ਨੈ ਹਮ ਕਹਯੋ ਇਤਨੀ ਬਾਤ ਬਤਾਹੁ ॥\
+ਸਿੰਘਨ ਪਾਯੋ ਰਾਜ ਕਿਮ ਔ ਦੀਨੋ ਕਿਨ ਪਤਿਸ਼ਾਹੁ ॥੩੩॥
+
+Then Murray said to me, "Tell me only this much:\
+how did the Singhs win their kingdom, and which Patshah gave it?" (33)
+
+ਚੌਪਈ *Chaupai*
+
+ਤਿਸੈ ਬਾਤ ਮੈਂ ਐਸੇ ਕਹੀ ॥ "ਸਿੰਘਨ ਪਤਿਸ਼ਾਹੀ ਸਾਹਿ ਸੱਚੈ ਦਈ" ॥\
+ਮਰੀ ਕਹਯੋ ਸ਼ਾਹ ਸੱਚੋ ਕੋਇ ॥ ਅਸਾਂ ਕਹਯੋ "ਸ਼ਾਹ ਨਾਨਕ ਜੋਇ" ॥੩੪॥
+
+To him I spoke like this:\
+"The True Shah gave the Singhs their Patshahi."\
+Murray said, "Who is the True Shah?"\
+I said, "Shah Nanak,[^13] it is he." (34)
+
+ਮਰੀ ਕਹਯੋ ਭਯੋ ਨਾਨਕ ਫਕੀਰ ॥ ਉਨ ਸ਼ਾਹੀ ਕੀ ਕਿਆ ਤਤਬੀਰ ॥\
+ਹਮੈ ਕਹਯੋ ਵਹਿ ਸ਼ਾਹਿਨ ਕੋ ਸ਼ਾਹ ॥ ਦੀਨ ਦੁਨੀ ਸੱਚੋ ਪਤਿਸ਼ਾਹਿ ॥੩੫॥
+
+Murray said, "Nanak was a faqir;[^14]\
+what had he to do with kingship?"\
+I said, "He is the Shah of Shahs,\
+the true Patshah of faith and of the world. (35)
+
+ਕਈ ਸ਼ਾਹ ਤਿਨ ਕੀਯੇ ਫ਼ਕੀਰ ॥ ਕਈ ਫ਼ਕੀਰ ਕਰ ਦੀਨੇ ਪੀਰ ॥\
+ਰਹਯੋ ਆਪ ਹੁਇ ਬੇਪਰਵਾਹ ॥ ਯੌਂ ਨਾਨਕ ਭਯੋ ਸ਼ਾਹਿਨ ਸ਼ਾਹਿ ॥੩੬॥
+
+"Many Shahs he made faqirs,\
+and many faqirs he made pirs;\
+he himself stayed free of care:\
+so Nanak became the Shah of Shahs. (36)
+
+ਜਿਨ ਸ਼ਾਹ ਨਾਨਕ ਚਰਨ ਪ੍ਰਸਾਏ ॥ ਤਿਨ ਮੈਂ ਸ਼ਕਤਿ ਇਤੀ ਭਈ ਆਏ ॥\
+ਚਿੜੀਅਨ ਤੇ ਉਨ ਬਾਜ ਕੁਹਾਏ ॥ ਛੇਲਨ ਕੋਲੋਂ ਸ਼ੇਰ ਤੁੜਾਏ ॥੩੭॥
+
+"Those who took the water from Shah Nanak's feet[^15]\
+came to have such power in them\
+that they had hawks killed by sparrows,\
+and lions torn apart by goats. (37)
+
+ਦੋਹਰਾ *Dohra*
+
+ਜਿਨ ਕੈ ਘੋੜੈ ਗੈਲ ਲੱਖ ਤੋਪਨ ਕਈ ਹਜ਼ਾਰ ॥\
+ਤਖਤ ਪਤਿਸਾਹੀ ਬਹਿ ਕਰਤ ਤਿਨ ਦਾਸਨ ਦੀਨੇ ਗਾਰ ॥੩੮॥
+
+"Men who rode with a hundred thousand horse behind them, and many thousand guns,\
+who sat on the thrones of Patshahi: his servants have ground them down. (38)
+
+ਭਾਂਗ ਨੁਗਦ ਲੈ ਨਾਮ ਸਿਰ ਡਾਰੈਂ ਜਾਂਕੇ ਦਾਸ ॥\
+ਰਹੈ ਨ ਅੜਨੈ ਜੋਗ ਵਹੁ ਤੁਰਤ ਹੋਇ ਤਿਸ ਨਾਸੁ ॥੩੯॥
+
+"His servants take a pellet[^16] of bhang, speak a man's name, and cast it at his head,\
+and that man is left unfit to stand: at once he is destroyed." (39)
+
+ਕਬਿਤ *Kabitt*
+
+ਬਤੀਸਾ : ਮਰੀ ਨੇ ਪਿਆਰੇ ਬਚ ਹਮ ਸਿਉਂ ਉਚਾਰੇ ਤਬ ॥ ਨਾਨਕ ਜੀ ਪਾਈ ਜਿਮ ਸ਼ਾਹੀ ਕਹੋ ਸੋਊ ਢਬ ॥\
+ਹਮ ਉਸੈ ਯੌਂ ਸੁਨਾਈ ਸੁਨੋਂ ਸੰਤ ਮਿੱਤ ਭਾਈ ॥ ਜਨਕੇ ਬੁਲਾਇ ਸਮਝਾਇ ਕਹਿ ਨਿਜ ਰਬ ॥\
+ਰਾਜਾ ਕਰ ਰਹਯੋ ਮੋਰ ਉਹੈ ਕਿਮ ਪੁਜੇ ਜੋਰ ॥ ਅੰਗ ਸੌਂ ਲਗਾਇ ਕਹੀ ਜਾਵੀਐ ਜ਼ਰੂਰ ਅਬ ॥\
+ਨਾਨਕ ਕਹਾਵੋ ਨਾਮ ਬੇਦੀ ਕੁਲ ਪਾਵੋ ਜਾਇ ॥ ਰਾਖੋ ਜੋਊ ਆਵੈ ਸਰਨ ਦੁਸ਼ਟਨ ਕੋ ਗਾਰੋ ਦਬ ॥੪੦॥
+
+Then Murray spoke kind words to me: "Tell me how Nanak Ji won his kingship, the manner of it."\
+I told it to him so, and hear it, saints, friends and brothers: his own Lord called Janak,[^17] instructed him and said,\
+"You have ruled as my raja; what force could reach you?" Then, clasping him close, he said, "Now you must surely go.\
+Be called Nanak by name, and go and be born in the Bedi[^18] line; protect whoever comes to your refuge, and crush the wicked down." (40)
+
+ਚੌਪਈ *Chaupai*
+
+ਮਰੀ ਕਹਯੋੋ ਹਮ ਸੁਨਾਵੋ ਸੁਬੱਬਾ ॥ ਜਨਕਿ ਰਾਜ ਕਿਮ ਭੇਜਯੋ ਥੋ ਰੱਬਾ ॥\
+ਜਿਮ ਉਸਕੋ ਹਮ ਉੱਤਰ ਦੀਨੋ ॥ ਤਿਮੈ ਸੁਨੋ ਤੁਮ ਸੰਤ ਪ੍ਰਬੀਨੋ ॥੪੧॥
+
+Murray said, "Tell me the occasion:\
+how had God sent Raja Janak forth?"\
+Just as I gave him my answer,\
+so hear it now, you wise saints. (41)
+
+ਕਲਯੁਗ ਮੈਂ ਬਡ ਪਰ ਗਯੋ ਦੁੰਦ ॥ ਵਧਯੋ ਕੁਧਰਮ ਧਰਮ ਭਯੋ ਮੰਦ ॥\
+ਲਾਲਚ ਲਾਗੇ ਮਾਇਆ ਭੂਪ ॥ ਰਾਜਨ ਪਾਏ ਨਿਜ ਧ੍ਰਮ ਕੂਪ ॥੪੨॥
+
+In the Kaliyuga[^19] great strife had fallen;\
+wrong had grown, and right grown weak.\
+The rajas were caught by greed for wealth,\
+and threw their own duty down a well. (42)
+
+ਪੰਥ ਧਾਰੀ ਬੀ ਜੇ ਜਗ ਅਏ ॥ ਪੰਥ ਬਿਚਲ ਭੀ ਤਿਨ ਕੇ ਗਏ ॥\
+ਮਾਇਆ ਮੋਹ ਸਭਨ ਕੋ ਛਰਯੋ ॥ ਧਰਮ ਹਾਰ ਨਿਜ ਕੁਲ ਚਹਿਂ ਭਰਯੋ ॥੪੩॥
+
+Even those who founded paths[^20] and came into the world,\
+their paths too had gone astray.\
+Love of wealth had deceived them all;\
+losing what was right, each sought to fill his own house. (43)
 
 ---
-*Thus in the Sri Gur Panth Prakash, the second sakhi, the telling of how the Khalsa came into being.*
+### Discussion
 
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the notes; abbreviated them KS and BSS. Cite as Panth Prakash 2.14.*
+1. "How did goats kill lions, how did quails kill hawks?" (15) What does the general find so hard to explain?
+2. Murray asks which Patshah gave the Singhs their kingdom. Why does Rattan Singh's answer surprise him? (33–36)
 
 ---
 ### Notes
 
-[^1]: Patshah: a king, a sovereign. Bhangu uses it both of the Mughal ruler at Delhi and, as Sikh usage does, of the Gurus. · Nadir Shah came out of Persia and sacked Delhi in 1739. Ahmad Shah Abdali invaded Punjab eight times between 1747 and 1767, and destroyed Harmandir Sahib in 1761.
-[^2]: parwana: a written order or warrant; here the written authority by which a Patshah makes a country over to a subject. It is the only ground on which the English would recognise a claim.
-[^3]: Shah: the same word as Patshah, short.
-[^4]:
-[^5]: Turk is Bhangu's word for a Muslim, whatever his origin, and not for a native of Turkey. · dīn and mazhab: faith and creed, the pair of Persian words in which the quarrel of religions was conducted in the courts of the time. The accent on dīn is there only to keep it apart from the English word.
-[^6]: The chiefs are the Sikh houses east of the Satluj, outside Ranjit Singh's country: Patiala, Nabha, Jind, Kaithal and their neighbours, the Phulkian states. Ranjit Singh's forces crossed into their territory often enough that they feared for their rule, and they asked the English for protection against him. Baba Santa Singh Akali's reading is that the fault was Ranjit Singh's from beginning to end: these were Sikhs of his own Panth and subjects of no one, and because he meant to take their country by force rather than leave them to rule it, the English came in at a door he had opened himself.
-[^7]: Kulwant Singh's reading is that there was no fighting at all: Ranjit Singh made a few excursions south of the Satluj, brought the Phulkian rajas to terms, took their tribute and went home, and the crossings stopped after the treaty of 1809.
-[^8]: The settlement is the treaty of 1809, which made the Satluj the boundary between the English and Ranjit Singh's country and put the states east of it under English protection.
-[^9]: The poet writes the name as Loni Akhtar. Kulwant Singh: "Sir David Ochterlony, An American by descent, who was a commander of the British forces in Bengal. His forces under the overall command of Lord Lake defeated the Maratha Army under the command of Jaswant Rao Holkar and captured Delhi in 1804. Later on, he was the British representative at Delhi dealing with the British relations with the Sikh State of Maharaja Ranjit Singh."
-[^10]: The poet writes the name in two forms, Mari and Mali. Kulwant Singh: "Captain Murray: An official of the East India company or the Britishers posted as a political agent and a subordinate of Sir Ochterlony at Ludhiana. He got the history of the Sikhs recorded from Butay Shah Maulvi and Rattan Singh Bhangoo."
-[^11]:
-[^12]:
-[^13]: Jats are the land-owning peasantry, the largest community in Punjab, and they made up the bulk of the Khalsa misls and later of Ranjit Singh's army.
-[^14]: The Chughtais are the Mughals, named for Chaghatai, the son of Genghis Khan, from whose line Babur came. · Baba Santa Singh Akali answers the general's question here with a tradition of Guru Gobind Singh: when the news of the younger Sahibzade reached him he was sitting cutting at a clump of grass, and he cut its root through and said that he had now cut the root of the Mughals, and that they would never grow green again.
-[^15]:
-[^16]: panth: a way, and so a following or an order founded by a teacher; in Sikh use, the Khalsa Panth.
-[^17]:
-[^18]:
-[^19]: sharīkā: the rivalry between kinsmen who share a single inheritance, the ordinary Punjabi word for a feud between co-heirs. It is kept here because no English word carries the kinship and the enmity at once, and it is the relation Bhangu says the general saw.
-[^20]:
-[^21]:
-[^22]:
-[^23]: maulvi: a Muslim scholar of religion and law. · Kulwant Singh: "Maulvi Butay Shah alias Ghulam-Muhayy-ud-Din, a Muslim scribe and an official in Captain Murray's office whose services were summoned by David Murray to write history of the Sikhs." In Baba Santa Singh Akali's account he was a learned man, and lived at Ludhiana.
-[^24]:
-[^25]:
-[^26]:
-[^27]:
-[^28]:
-[^29]:
-[^30]:
-[^31]: The swan of Indic tradition can take the milk out of a mixture of milk and water and leave the water behind.
-[^32]:
-[^33]:
-[^34]: Patshahi: the kingship itself, the thing a Patshah holds.
-[^35]: faqir: a religious mendicant, one who has given the world up. · dunī: the world, as against dīn; the two together are the whole of what a Patshah holds.
-[^36]: pir: a Muslim spiritual master, the head of an order. · Baba Santa Singh Akali sets beside this line the words of Gurbani, *nānak pātisāhī pātisāhu* (Nanak, the Patshah of Patshahis), which close the twenty fifth pauri of Japji Sahib.
-[^37]:
-[^38]:
-[^39]: nugdā: a pellet of bhang, ground and rolled in the hand to be swallowed. · bhang: a preparation of cannabis. · Nām: the divine Name. · Baba Santa Singh Akali reads the line as a boast about the servants rather than the master: a Singh flings the pellet as another man fires a cannonball, and the men who do nothing grander than scour the vessels of the degh in the Guru's langar have power enough that no cannon is wanted.
-[^40]: Kulwant Singh: "Bedi Kul or Bedi Dynasty: The House of Bedis, a Caste name among the Kashtriyas inhabiting in this region. Guru Nanak was born in a Bedi family at Rai Bhoi ki Talwandi in District Sheikhupura now in Pakistan."
-[^41]:
-[^42]: Kaliyuga: the last and worst of the four ages of Indic time, and the age the world is now in. · dharam: righteous duty, the settled order of right conduct. · māyā: worldly illusion, and the wealth and power that carry it.
-[^43]: Baba Santa Singh Akali names the founders of the earlier panths as Ramanand, Dattatreya, Gorakh and Machhindra, on the authority of the Sarbloh Granth. Kulwant Singh reads the line as pointing to the ascetic orders of Gorakh Nath and his followers, in the time before Guru Nanak.
+[^1]: The poet's parwāna: a written order under a ruler's seal, granting rights or land.
+[^2]: The poet's mulkhaiye, the men of the country: the Sikh chiefs south of the Satluj (Patiala, Nabha, Jind and the rest), outside Ranjit Singh's rule.
+[^3]: The English placed a garrison at Ludhiana in 1809.
+[^4]: Sammat 1864 ran from spring 1807 to spring 1808, the years of Ranjit Singh's expeditions south of the Satluj. No battle was fought; the Treaty of Amritsar of 1809 made the Satluj the line between him and the English.
+[^5]: The poet's Satadrav, the Satluj.
+[^6]: David Ochterlony, later Sir David, the English commander who set up the post at Ludhiana. The poet writes the name as Lūṇī Akhtar.
+[^7]: Captain William Murray, the English political agent for the Sikh chiefs south of the Satluj, who had histories of the Sikhs written for him. The poet writes the name as Mālī and Marī.
+[^8]: Jatt: the landholding farming people of the Punjab, the bulk of the Khalsa's fighting men.
+[^9]: The poet's chugattā, the Chaghatai: the Mughal Patshahs' line, descended from Chaghatai Khan.
+[^10]: The poet's sharīkā: rivalry, properly the rivalry among kin over an inheritance.
+[^11]: Butay Shah, the name by which Ghulam Muhiyuddin was known, who wrote a Persian history of the Punjab for Captain Murray.
+[^12]: The swan (hans) is said to part milk from water, as the wise part truth from falsehood.
+[^13]: Shah Nanak: Guru Nanak, as Muslims of the Punjab named him; the True Shah is the Sikhs' sachchā pātshāh, the True Patshah.
+[^14]: faqir: a holy beggar, a dervish; pir: a Muslim spiritual master.
+[^15]: Charan pāhul, initiation by the water that had washed the Guru's feet, given by the Gurus before the Khalsa's khande kī pāhul.
+[^16]: The poet's nugdā: a pellet or lump. This is Baba Santa Singh Akali's reading: a servant of the Guru throws a pellet of bhang at a man, naming him, and it strikes like a cannonball. Kulwant Singh reads the Singhs as charging headlong, drunk on bhang and the Name.
+[^17]: Janak, the royal sage, raja of Videha, father of Sita. The tradition the poet follows makes Guru Nanak Raja Janak in an earlier birth. Baba Santa Singh Akali reads these lines of Guru Nanak himself.
+[^18]: Bedi: Guru Nanak's clan among the Khatris.
+[^19]: Kaliyuga: the fourth and darkest age of the world.
+[^20]: The poet's panth dhārī, founders of paths: Baba Santa Singh Akali names Ramanand, Dattatreya, Gorakh and Machhindra.

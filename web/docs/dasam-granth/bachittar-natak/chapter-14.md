@@ -1,10 +1,21 @@
-# Bachittar Natak, Chapter 14
+# Bachittar Natak, Chapter 14 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੧੪)
 
-## The Prayer to Sarab Kal
+## The Prayer to Sarab Kal (ਸਰਬ ਕਾਲ ਕੀ ਬੇਨਤੀ ਬਰਨਨੰ)
 
->**Questions**
-
->**Define, and understand their relation to the Guru: Sarab Kal (ਸਰਬਕਾਲ), Kalika (ਕਾਲਿਕਾ),
+>**Before this:** The Shahzada and the Ahdis have come and gone, and those who stayed with the Guru were kept safe.
+>
+>**Big question:** Where does a poet's memory come from?
+>
+>**Key words:** Sarab Kal (ਸਰਬਕਾਲ), the Lord of all time; Mansa (ਮਨਸਾ), thought or will, here spoken of as a mother
+>
+>**The story**
+>
+>- **1–2** The One who saved the saints
+>- **3–5** A father, a mother and a teacher
+>- **6–8** Memory returns
+>- **9–11** The next book
+>
+>**Key lines:** 5, 8, 9
 
 ਚੌਪਈ ॥ *Chaupai*
 
@@ -101,15 +112,20 @@ and now I wish to sing its praise again. (11)
 
 *Here ends the fourteenth chapter of the holy book Bachittar Natak, called the Account of the Prayer to Sarab Kal. All is true, all is blessed. Chapter 14; verses so far, 471.*
 
-Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 54. Punjabi commentary and notes from the Shiromani Steek of the Dasam Sri Guru Granth Sahib Ji, part 1, published by Baba Teja Singh Ji Nihang Singh of Mehron, 1999, written Steek in the notes; the steek of Narain Singh consulted for meaning. Cite as Bachittar Natak 14.5.
+---
+### Discussion
+
+1. Who are the father, the mother and the guru in verse 5? What does it mean to call your own mind a guru?
+2. "I go about with my head high, as king over all" (9). Is this pride? Read the rest of verses 8–9 before you answer.
+
 ---
 ### Notes
 
 [^1]: Sarab Kal (ਸਰਬ ਕਾਲ), Kal over all: the Lord as all-conquering Time, the death of all, the name the Bachittar Natak gives the Supreme Being; Narain Singh reads Vahiguru.
-[^2]: Kalika (ਕਾਲਿਕਾ), the goddess Kali. Steek: Prabhu has no body or form; he is pure Name and power, the god of gods and the death of death, and that power is the mother. Narain Singh: the great power of Akal Purakh.
+[^2]: Kalika (ਕਾਲਿਕਾ), the goddess Kali. Shiromani Steek: Prabhu has no body or form; he is pure Name and power, the god of gods and the death of death, and that power is the mother. Narain Singh: the great power of Akal Purakh.
 [^3]: Mansa (ਮਨਸਾ), intention, the will of the mind. Narain Singh reads the pure mind as the guru and good understanding as the mother.
-[^4]: Steek: when the will runs after things it becomes a bond, but when it turns to thoughts of mercy, it sets the mind straight as a guru does. The Steek cites Gurbani to the same effect: hope and desire bind the self-willed, while for the one who follows the Guru they become a way to awakening.
-[^5]: Steek: this shows that Guru Gobind Singh saw past, present and future, and knew earlier and later births.
+[^4]: Shiromani Steek: when the will runs after things it becomes a bond, but when it turns to thoughts of mercy, it sets the mind straight as a guru does. The Shiromani Steek cites Gurbani to the same effect: hope and desire bind the self-willed, while for the one who follows the Guru they become a way to awakening.
+[^5]: Shiromani Steek: this shows that Guru Gobind Singh saw past, present and future, and knew earlier and later births.
 [^6]: The Iron (ਲੋਹ), the Lord in the form of iron and the sword, as in the name Sarab Loh; Narain Singh reads the Lord of light.
 [^7]: Narain Singh: by your mercy I have become so fearless that I go about unafraid, as king over all.
 [^8]: Satyuga, the first and truest of the four ages.

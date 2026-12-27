@@ -1,14 +1,23 @@
-# Rut 2, Ansu 48
+# Rut 2, Ansu 48 (ਰੁਤ ੨, ਅੰਸੂ ੪੮)
 
-## Sangatia Singh Comes to Make Peace Between Gopal and Husaini
+## Sangatia Singh Comes to Make Peace Between Gopal and Husaini (ਗੁਪਾਲ ਹੁਸੈਨੀ)
 
->**Questions**
+>**Before this:** Husain Khan, once a slave of Dilawar Khan, is marching towards Anandpur and taking money from every hill raja on the way.
 >
->2. The Guru's prediction for the enemy?
->3. Husain's demand of Gopal?
->4. How did Gopal get away?
->5. What did Husain do to Guler?
->6. Whom did Gopal ask for help?
+>**Big question:** What happens when a proud man is never told no?
+>
+>**New people:** Raja Gopal (ਗੁਪਾਲ) of Guler, a hill raja; Bhai Sangatia Singh (ਸੰਗਤੀਆ ਸਿੰਘ), a warrior of the Guru
+>
+>**The story**
+>
+>- **1–5** Husain's plan
+>- **6–10** "Send him some wealth"
+>- **11–17** The Guru's answer
+>- **18–30** Raja Gopal comes to make terms
+>- **31–38** The price goes up
+>- **39–48** Gopal asks the Guru for help
+>
+>**Key lines:** 14, 25, 34
 
 ਦੋਹਰਾ *Dohra*
 
@@ -401,7 +410,11 @@ Then Sangatia Singh went to where Gopal, the hill raja, was.[^16] (48)
 
 *Thus ends the forty-eighth ansu of Sri Gur Pratap Suraj Granth, in the second Rut, named the episode of "Gopal and Husaini".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Rut 2.48.1.*
+---
+### Discussion
+
+1. Everyone tells the Guru to pay and send Husain away (7–10). What does he do instead? (11–16)
+2. The other rajas pay, and Gopal refuses (31–34). Why does Husain's anger turn on him and away from Anandpur?
 
 ---
 ### Notes

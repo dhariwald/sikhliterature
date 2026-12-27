@@ -1,9 +1,25 @@
-# Bachittar Natak, Chapter 11
+# Bachittar Natak, Chapter 11 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੧੧)
 
-## The Battle with Husaini
+## The Battle with Husaini (ਹੁਸੈਨੀ ਬਧ)
 
->**Questions**
-
+>**Before this:** The son of Dilawar Khan marched on Anandpur by night and ran away without a fight.
+>
+>**Big question:** What does pride do to a person who has power?
+>
+>**New people:** Husaini (ਹੁਸੈਨੀ), a slave of the Khan who is given an army; Raja Gopal (ਗੋਪਾਲ) of Guler, who cannot pay him; Sangatia Singh (ਸਿੰਘ ਸੰਗਤੀਆ), whom the Guru sends to make peace
+>
+>**The story**
+>
+>- **1–3** Husaini sets out
+>- **4–9** The men of Guler come to meet him
+>- **10–15** The siege and the talks
+>- **16–29** The battle begins
+>- **30–44** Hero against hero
+>- **45–52** Husaini on the field
+>- **53–66** The last fighters
+>- **67–69** The field is cleared
+>
+>**Key lines:** 7, 51, 69
 
 #### ਹੁਸੈਨੀ ਜੁੱਧ ਕਥਨੰ ॥ *The account of the battle with Husaini*
 
@@ -646,32 +662,37 @@ and made the cloud of iron rain somewhere else.[^43] (69)
 
 *Here ends the eleventh chapter of the holy book Bachittar Natak, called the Account of the Slaying of Husaini, and the Slaying of Kirpal, Himmat and Sangatia. All is true, all is blessed. Chapter 11; verses so far, 423.*
 
-*Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Sri Dasam Granth, section 54. Punjabi commentary and notes from the Shiromani Steek of the Dasam Sri Guru Granth Sahib Ji, part 1, published by Baba Teja Singh Ji Nihang Singh of Mehron, 1999, written Steek in the notes; the steek of Narain Singh consulted for meaning. Cite as Bachittar Natak 11.33.*
+---
+### Discussion
+
+1. The poet says that Husaini is like sand burning hot in the sun (7). What does he mean? How does this pride lead to the battle? (8–12)
+2. The battle was fought far from Anandpur. How does the Guru explain that? (5, 69)
+
 ---
 ### Notes
 
-[^1]: The Khanzada, Dilawar Khan's son Rustam Khan. Steek: back in Lahore, his father was angry with him but could do nothing now, and said that any bought slave would have done better.
-[^2]: Steek: Husaini, a slave (ghulam) of Dilawar Khan, came forward and offered to collect the tribute from the hill rajas; he set out with 2,000 armed men, spreading terror and plunder, and by threats and dealing drew Bhim Chand, Kirpal Chand and other rajas to his side. Narain Singh: Dilawar Khan gave Ghulam Husaini Khan a thousand Pathans; when Bhim Chand of Kahlur and Kirpal Chand of Kangra came to him with tribute, he grew bold and planned to plunder Anandpur, and the Guru came to hear of it.
+[^1]: The Khanzada, Dilawar Khan's son Rustam Khan. Shiromani Steek: back in Lahore, his father was angry with him but could do nothing now, and said that any bought slave would have done better.
+[^2]: Shiromani Steek: Husaini, a slave (ghulam) of Dilawar Khan, came forward and offered to collect the tribute from the hill rajas; he set out with 2,000 armed men, spreading terror and plunder, and by threats and dealing drew Bhim Chand, Kirpal Chand and other rajas to his side. Narain Singh: Dilawar Khan gave Ghulam Husaini Khan a thousand Pathans; when Bhim Chand of Kahlur and Kirpal Chand of Kangra came to him with tribute, he grew bold and planned to plunder Anandpur, and the Guru came to hear of it.
 [^3]: ਅਵਾਨੰ is unclear; read here, with Narain Singh, as the homes of the hill people.
 [^4]: The raja of Dadhwal, Madhukar Shah (Narain Singh).
 [^5]: The Dun, the valley country at the foot of the hills.
 [^6]: Kal (ਕਾਲ), the Lord as all-conquering Time, the name the Bachittar Natak gives the Supreme Being; the commentators read Akal Purakh.
 [^7]: The Guleria is Gopal (Gopal Chand), raja of Guler; Ram Singh came with him (Narain Singh).
 [^8]: The Kahluria is Bhim Chand of Kahlur; the Katoch is Kirpal Chand of Kangra (Narain Singh).
-[^9]: Steek: Gopal brought 4,000 rupees; Husaini said the rest was still owing and he would take it all at once, and both sides grew bitter. Gopal changed his course and said he would take the 4,000 back with him and bring ten thousand from home. Narain Singh: the Katoch put it into Husaini's head to demand four years' tribute, ten thousand rupees; Gopal, seeing through it, went back to his fort and held it against him.
+[^9]: Shiromani Steek: Gopal brought 4,000 rupees; Husaini said the rest was still owing and he would take it all at once, and both sides grew bitter. Gopal changed his course and said he would take the 4,000 back with him and bring ten thousand from home. Narain Singh: the Katoch put it into Husaini's head to demand four years' tribute, ten thousand rupees; Gopal, seeing through it, went back to his fort and held it against him.
 [^10]: ਪਹਿਰ *pahir*, a watch of three hours: fifteen watches is nearly two days.
 [^11]: Sangatia Singh, one of the Guru's men; Sangat Rai at v. 57. Narain Singh: Gopal sent his envoy to the Guru for help, and the Guru sent Sangatia Singh, Darso and other fighters. The rajas swore an oath by dharam to Sangatia that Gopal would be safe, he trusted it and brought Gopal in, and they then planned to seize him by treachery.
 [^12]: dharam, ਧਰਮ: what is right, faith and duty in one word; here the oath sworn on it.
-[^13]: Steek: after seeing the battle of Bhangani, Gopal Chand had drawn very close to the Guru and leaned on him, so the other rajas bore him a grudge, and he cared for none of them. Steek (essay): it tells a long story of Gopal's court: Husaini's envoy Pandit Keshav Das and Gopal's minister Haridas urged him to buy safety by giving his daughter, the princess Savitri, to the Muslims, as Rajputs then did; Savitri and her brother Pratap Chand would not have it, saying the Guru of the plumes at Anandpur stood behind them and victory was sure, and Pratap Chand took command of the army.
+[^13]: Shiromani Steek: after seeing the battle of Bhangani, Gopal Chand had drawn very close to the Guru and leaned on him, so the other rajas bore him a grudge, and he cared for none of them. Shiromani Steek (essay): it tells a long story of Gopal's court: Husaini's envoy Pandit Keshav Das and Gopal's minister Haridas urged him to buy safety by giving his daughter, the princess Savitri, to the Muslims, as Rajputs then did; Savitri and her brother Pratap Chand would not have it, saying the Guru of the plumes at Anandpur stood behind them and victory was sure, and Pratap Chand took command of the army.
 [^14]: Himmat, with Kimmat (v. 32), on Husaini's side.
-[^15]: ਤੱਬਲ, kettledrums · ਦੁੰਦਭਿ, the great war drums.
+[^15]: ਤੱਬਲ, kettledrums; ਦੁੰਦਭਿ, the great war drums.
 [^16]: ਨਿਹੰਗ, here the fearless ones, fighters who care nothing for their lives.
-[^17]: ਕੈਬਰ, an arrow · ਸੈਹਥੀ, a spear · ਛੌਹੀ (Narain Singh: ਛਵੀ), a long-handled blade.
-[^18]: malangs, wandering Muslim ascetics given to bhang · ਜਟਾਧਾਰ, ascetics with matted hair.
-[^19]: ਕਮਾਨ *kamān*, bow · ਖਤੰਗ *khataṅg* (v. 26), arrow.
+[^17]: ਕੈਬਰ, an arrow; ਸੈਹਥੀ, a spear; ਛੌਹੀ (Narain Singh: ਛਵੀ), a long-handled blade.
+[^18]: malangs, wandering Muslim ascetics given to bhang; ਜਟਾਧਾਰ, ascetics with matted hair.
+[^19]: ਕਮਾਨ *kamān*, bow; ਖਤੰਗ *khataṅg* (v. 26), arrow.
 [^20]: Kirpal Chand.
 [^21]: ਕਥੀਰ, bards; Narain Singh: the bhatts singing ballads of war.
-[^22]: ਗੁਰਜ *gurj*, mace · ਕੱਤੀ *kattī*, a dagger.
+[^22]: ਗੁਰਜ *gurj*, mace; ਕੱਤੀ *kattī*, a dagger.
 [^23]: Kshatriya, ਛਤ੍ਰੀ, the order of warriors.
 [^24]: ਤਾਜੀ *tājī*, Arab horses.
 [^25]: Jalal Khan, on Husaini's side (Narain Singh).
@@ -680,14 +701,14 @@ and made the cloud of iron rain somewhere else.[^43] (69)
 [^28]: houris, ਹੂਰ, the maidens of paradise, who in the old poetry come to wed the warriors who fall.
 [^29]: Read with Narain Singh as the fighters of both sides; ਖੇਤ ਪਾਲ may also be the guardian spirits of the field.
 [^30]: ਮਸਾਣ, the spirits that haunt the cremation ground.
-[^31]: dakinis (ਡਾਕਨਿ), female spirits that feed on the slain · Chamundis (ਚਾਵਡਿ), the female spirits in the train of the goddess Chamunda; Narain Singh reads witches.
+[^31]: dakinis (ਡਾਕਨਿ), female spirits that feed on the slain. Chamundis (ਚਾਵਡਿ), the female spirits in the train of the goddess Chamunda; Narain Singh reads witches.
 [^32]: ਬਰੱਛੀ *barachhī*, ਸੈਥੀ, spear.
 [^33]: ਨਫੀਰ *nafīr*, a shrill war pipe.
-[^34]: Steek: the heroes roar with their arms raised high.
-[^35]: vetalas (ਬੈਤਾਲ), the spirits that haunt cremation grounds and enter corpses · ਭੂਤ ਪ੍ਰੇਤ, ghosts and demons · yoginis (ਜੋਗਣੀ), the female attendants of the goddess.
-[^36]: Rudra, Shiva, roused from his trance · Brahma · the adepts (ਸਿੱਧ) · Kinnars, Yakshas and Vidyadharas, beings of the heavens · apsaras (ਅੱਛਰਾ), the dancers of Indra's heaven · ਚਾਰਣ, the bards of the gods.
-[^37]: ਬਗਾ, herons, for the white-robed horsemen · ਬਿਉਤ, cutting cloth to shape; Narain Singh: as a tailor cuts cloth.
-[^38]: ਅਸਤ੍ਰ *astra*, a weapon that is thrown or shot, as against ਸਸਤ੍ਰ, a weapon held in the hand · ਭਿਸਤ, bihisht, paradise.
+[^34]: Shiromani Steek: the heroes roar with their arms raised high.
+[^35]: vetalas (ਬੈਤਾਲ), the spirits that haunt cremation grounds and enter corpses; ਭੂਤ ਪ੍ਰੇਤ, ghosts and demons; yoginis (ਜੋਗਣੀ), the female attendants of the goddess.
+[^36]: Rudra, Shiva, roused from his trance. Brahma; the adepts (ਸਿੱਧ); Kinnars, Yakshas and Vidyadharas, beings of the heavens; apsaras (ਅੱਛਰਾ), the dancers of Indra's heaven; ਚਾਰਣ, the bards of the gods.
+[^37]: ਬਗਾ, herons, for the white-robed horsemen; ਬਿਉਤ, cutting cloth to shape; Narain Singh: as a tailor cuts cloth.
+[^38]: ਅਸਤ੍ਰ *astra*, a weapon that is thrown or shot, as against ਸਸਤ੍ਰ, a weapon held in the hand; ਭਿਸਤ, bihisht, paradise.
 [^39]: ਪਖਰੀਯਾ, horsemen whose horses wear armour (ਪਾਖਰ).
 [^40]: The Chandel, Ghazi Chand (Narain Singh: on Gopal's side).
 [^41]: Narain Singh: Darso was one of the men the Guru sent with Sangatia; seeing Sangatia fall, he fought and was martyred too.

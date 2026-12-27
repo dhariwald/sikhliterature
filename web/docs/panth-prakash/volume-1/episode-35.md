@@ -1,8 +1,23 @@
-# Panth Prakash, Episode 35
+# Panth Prakash, Episode 35 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੫)
 
-## The Episode of the Town of Samana
+## The Episode of the Town of Samana (ਪ੍ਰਸੰਗ ਸ਼ਹਿਰ ਸਮਾਣੋ ਕਾ)
 
-### ('bajīrai kīyo ġazab jo'...: 'The outrage Wazira did'...)
+### The outrage Wazira did... (ਬਜੀਰੈ ਕੀਯੋ ਗਜ਼ਬ ਜੋ...)
+
+>**Before this:** The Singhs of the Malwa have joined Banda, and he is ready to strike his first town.
+>
+>**Big question:** Who is guilty when a ruler does wrong?
+>
+>**New places:** Samana (ਸਮਾਣਾ), a town whose men helped to kill the Sahibzadas
+>
+>**The story**
+>
+>- **1–4** Samana falls
+>- **5–7** The spies
+>- **8–10** Fear in Sirhind
+>- **11–12** The Sikhs of Sirhind
+>
+>**Key lines:** 7, 10, 12
 
 ਦੋਹਰਾ *Dohra*
 
@@ -109,19 +124,22 @@ Now all that wealth of ours will be plundered and lost for nothing,\
 and it will take our lives along with it when it goes." (12)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 35.4.*
+### Discussion
+
+1. The people of Sirhind say, "What that one man did has come down upon all our heads" (10). Is this just?
+2. What do the Sikhs of Sirhind regret? (11–12) What could they have done?
 
 ---
 ### Notes
 
 [^1]: Samana: a rich Mughal town south-west of where Patiala now stands. The source numbers this episode's verses 20 to 31, running on from Episode 34; the English counts them 1 to 12.
-[^2]: Fateh Singh: the leader of the Malwa jatha (Episode 34); fateh means victory, and the line plays on his name. BSS: he fought at the front, cleared the field and drove the Turks off.
-[^3]: commander: the poet's fujdār (faujdar). BSS: Banda put the whole army in his charge and made him its general; Kulwant Singh reads him as made governor of Samana.
+[^2]: Fateh Singh: the leader of the Malwa jatha (Episode 34); fateh means victory, and the line plays on his name. Baba Santa Singh: he fought at the front, cleared the field and drove the Turks off.
+[^3]: commander: the poet's fujdār (faujdar). Baba Santa Singh: Banda put the whole army in his charge and made him its general; Kulwant Singh reads him as made governor of Samana.
 [^4]: Turks: the poet's word for the Muslim rulers and their people.
-[^5]: bodī: the tuft of hair a Hindu leaves uncut on the crown of the head. BSS: Muslims kept no bodī, so a man without one was taken for a Turk. Kulwant Singh reads the line the other way round.
+[^5]: bodī: the tuft of hair a Hindu leaves uncut on the crown of the head. Baba Santa Singh: Muslims kept no bodī, so a man without one was taken for a Turk. Kulwant Singh reads the line the other way round.
 [^6]: Wazira: the poet's scornful short form (also Bajira) for Wazir Khan, the nawab of Sirhind, who had the Guru's two younger sons put to death.
-[^7]: palanquins: covered litters carried on men's shoulders, ridden only by the great. BSS: twenty-two palanquins went out of Samana, for twenty-two commanders and nawabs lived there, and all of them had shared in Wazira's crime.
-[^8]: BSS: the Singhs who had lacked arms, clothes and horses came away with gold and silver and good horses, enough to go home and repay the loans they had taken at twice and four times over (Episode 33).
-[^9]: BSS gives the letter as a challenge: eat and drink while you can, call whoever you want to your aid, the Khalsa is coming to settle the account of the Sahibzadas.
+[^7]: palanquins: covered litters carried on men's shoulders, ridden only by the great. Baba Santa Singh: twenty-two palanquins went out of Samana, for twenty-two commanders and nawabs lived there, and all of them had shared in Wazira's crime.
+[^8]: Baba Santa Singh: the Singhs who had lacked arms, clothes and horses came away with gold and silver and good horses, enough to go home and repay the loans they had taken at twice and four times over (Episode 33).
+[^9]: Baba Santa Singh gives the letter as a challenge: eat and drink while you can, call whoever you want to your aid, the Khalsa is coming to settle the account of the Sahibzadas.
 [^10]: the river: the tradition is that the Guru, hearing of his sons' death, said Sirhind would be pulled down and its bricks thrown into the river. Kulwant Singh names the river as the Satluj.
-[^11]: masaṅd: one of the Guru's agents, who gathered the Sikhs' offerings in a district. Sulakhan was masaṅd of the Sikhs of Sirhind (Kulwant Singh: of Chanarthal, near Sirhind). BSS: there were about three thousand Sikh households in Sirhind, and they all slept; not one of them spoke up in the court.
+[^11]: masaṅd: one of the Guru's agents, who gathered the Sikhs' offerings in a district. Sulakhan was masaṅd of the Sikhs of Sirhind (Kulwant Singh: of Chanarthal, near Sirhind). Baba Santa Singh: there were about three thousand Sikh households in Sirhind, and they all slept; not one of them spoke up in the court.

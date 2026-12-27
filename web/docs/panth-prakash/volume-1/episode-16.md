@@ -1,15 +1,30 @@
-# Panth Prakash, Episode 16
+# Panth Prakash, Episode 16 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੧੬)
 
-## The Sākhī of the Spreading of the Khalsa Panth[^1]
+## The Sākhī of the Spreading of the Khalsa Panth (ਖਾਲਸਾ ਪੰਥ ਪਸਰਨ ਕੀ ਸਾਖੀ)[^1]
 
-### (im khālsai panth bhayo utpann...: so the Khalsa Panth came into being...)
+### So the Khalsa Panth came into being... (ਇਮ ਖਾਲਸੈ ਪੰਥ ਭਯੋ ਉਤਪੰਨ...)
 
->1 Authorities/powers given to the 5 Singhs\
->2 Offer of the Guru to the Singhs, and what did the Singhs ask for?\
->3 What problems began to develop as the Panth grew?\
->4 How did conflict develop between the Singhs and the Sultanis?\
+>**Before this:** The Guru has made the first five Singhs and taken the pahul from their hands.
+>
+>**Big question:** What happens when power is given to ordinary people?
+>
+>**Key words:** mukhtiyār (ਮੁਖਤਿਆਰ), one who can act with full power for another; nazrānā (ਨਜਰਾਨਾ), money taken from villages by those who protect or rule them
+>
+>**New people:** the Sultanis (ਸੁਲਤਾਨੀ), followers of the pir Sakhi Sarvar
+>
+>**The story**
+>
+>- **1–8** The five act for the Guru
+>- **9–13** Training
+>- **14–24** "We want Punjab"
+>- **25–33** The Nihangs and the villages
+>- **34–39** The quarrel with the Sultanis
+>- **40–49** The quarrel with the Turks
+>- **50–56** The Panth keeps growing
+>
+>**Key lines:** 4, 15, 54
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਉਸੀ ਦਿਵਸ ਤੈ ਖਾਲਸੇ ਲਗਯੋ ਪਸਾਰੋ ਹੋਨ ॥\
 ਪੰਜ ਪਚਾਸਨ ਸੈਂਕੜਨ ਰਲ ਨਿਤ ਸਿੰਘ ਖਲੋਨ ॥੧॥
@@ -17,7 +32,7 @@
 From that very day the Khalsa began to spread:\
 by fives, by fifties, by hundreds, Singhs came together and stood ready every day. (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਯੌ ਸਤਿਗੁਰ ਕੰਮ ਸਭ ਖਾਲਸੈ ਦੀਯੋ ॥ ਮੁਖਤਯਾਰ ਖਾਲਸਾ ਸਭ ਥਾਂ ਕੀਯੋ ॥\
 ਦੱਖਣ ਪੂਰਬ ਉੱਤਰ ਵਾਇ ॥ ਪੱਛਮ ਮਧ ਭੀ ਦਏ ਘਲਾਇ ॥੨॥
@@ -27,7 +42,7 @@ and made the Khalsa mukhtiyar (an agent with full powers)[^2] in every place.\
 To the south, the east and the north,\
 and to the west and the middle too, he sent them out. (2)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਅੰਮ੍ਰਿਤਸਰ ਪਟਣੈ ਵਿਖੈ ਜਹਿਂ ਜਹਿਂ ਗੁਰ ਨਿਜ ਠੌਰ ॥\
 ਭੁਜੰਗੀ ਭੇਜੇ ਮੁਖਤਯਾਰ ਕਰ ਦਿਲਾਸਨ ਸਯੋਂ ਕਰ ਗੌਰ ॥੩॥
@@ -35,7 +50,7 @@ and to the west and the middle too, he sent them out. (2)
 To Amritsar, to Patna, to every place that was the Guru's own,\
 he sent bhujaṅgīs[^3] as mukhtiyars, taking care to give them heart. (3)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਦਈ ਪ੍ਰਵਾਨਗੀ ਸਭ ਗੁਰ ਠੌਰ ॥ ਖੰਡੈ ਪਾਹੁਲ ਮਿਲੈ ਖੁਦ ਤੌਰ ॥\
 ਜਹਿਂ ਜਹਿਂ ਪੰਜ ਭੁਜੰਗੀ ਹੋਇ ॥ ਗੁਰਦ੍ਵਾਰੈ ਤੁਲ ਮੰਨ ਲਯੋ ਸੋਇ ॥੪॥
@@ -69,7 +84,7 @@ now go and kill the Turks.\
 There is power now in the pāhul of the khanda:\
 the Turks will run, and the Panth will stand unshaken." (7)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸਤਿਗੁਰ ਕੀਨੇ ਬਚਨ ਜੋ ਸੋ ਲਏ ਮਝੈਲਨ ਮੰਨ ॥\
 ਔਰਨ ਭੀ ਜਿਨ ਕਿਨ ਮੰਨੇ ਭਏ ਭਾਗ ਉਨ ਧੰਨ ॥੮॥
@@ -77,7 +92,7 @@ the Turks will run, and the Panth will stand unshaken." (7)
 The words the Satguru spoke, the Majhails[^7] accepted,\
 and of the others too, whoever accepted them, blessed was their fortune. (8)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਇਮ ਖਾਲਸੇ ਪੰਥ ਭਯੋ ਉਤਪੰਨ ॥ ਦੇਖ ਸਤਿਗੁਰ ਬਹੁ ਹੋਇ ਪ੍ਰਸੰਨ ॥\
 ਸਤਿਗੁਰ ਖਾਲਸੇ ਸ਼ਸਤ੍ਰ ਫੜਾਵੈਂ ॥ ਭਾਂਤੈ ਭਾਂਤ ਪੁਸ਼ਾਕ ਪਹਿਰਾਵੈਂ ॥੯॥
@@ -90,9 +105,9 @@ and dressed them in clothes of every kind. (9)
 ਮਧ ਸਤਿਗੁਰ ਬਹੈਂ ਮੰਜੀ ਡਹਾਇ ॥ ਚੁਫੇਰੇ ਖੜੈਂ ਸਿੰਘ ਸ਼ਸਤ੍ਰ ਲਗਾਇ ॥\
 ਜਿਮ ਗੋਪਨ ਮਧ ਕਾਨ੍ਹ ਬਿਰਾਜੈ ॥ ਤਿਮ ਸਤਿਗੁਰ ਸਿੰਘਨ ਮਧ ਛਾਜੈ ॥੧੦॥
 
-The Satguru would sit in the middle on a cot set out for him,\
+The Satguru would sit in the middle on a manjī[^8] set out for him,\
 with the Singhs standing all around, bearing arms.\
-As Krishna[^8] sits resplendent among the Gopis (cowherd girls),\
+As Krishna[^9] sits resplendent among the Gopis (cowherd girls),\
 so the Satguru shone among the Singhs. (10)
 
 ਕਵੈਦ ਕਰਾਵੈਂ ਸਿੰਘਨ ਦੁੜਾਇ ॥ ਕਿਤੈ ਚੁਫੇਰ ਦੇਖੈਂ ਖੜਵਾਇ ॥\
@@ -106,20 +121,20 @@ some he would raise, and some he would send running. (11)
 ਕਿਸੈ ਫੜਾਵੈਂ ਮੋਟੇ ਸੋਟੇ ॥ ਕਰੈਂ ਕੁਵਾਇਦ ਦੁਇ ਦੁਇ ਜੋਟੇ ॥\
 ਵਾਹਣ ਮਧ ਸਤਿਗੁਰ ਜਾ ਖੜੈਂ ॥ ਚਕ ਚਕ ਢੀਮਨ ਸੋ ਸਿੰਘ ਲੜੈਂ ॥੧੨॥
 
-To some he would hand thick sotas,[^9]\
+To some he would hand thick sotas,[^10]\
 and they would drill in pairs, two and two.\
 The Satguru would go and stand in a ploughed field,\
 and the Singhs would pick up clods and fight with them. (12)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸੌਂਚੀ ਖੇਡਹਿਂ ਸਿੰਘ ਜਿਮ ਜੜੈਂ ਅੜੈਂ ਸੁ ਘੁਲਾਹਿਂ ॥\
 ਸਤਿਗੁਰ ਦੇਖ ਖ਼ੁਸ਼ੀਆਂ ਕਰੈਂ ਦੇ ਮੁਲਕ ਜਗੀਰੈਂ ਲਾਇ ॥੧੩॥
 
-The Singhs played sauṅchī,[^10] locking and holding fast, and wrestled;\
+The Singhs played sauṅchī,[^11] locking and holding fast, and wrestled;\
 seeing it, the Satguru was delighted and granted them lands and jagirs. (13)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਸਤਿਗੁਰ ਕਹਯੋ ਮੁਖੋਂ ਮੰਗਹੁ ਜਗੀਰਾਂ ॥ ਮਿਲਗ ਮੁਲਕ ਤੁਮਕੋ ਸੋਊ ਬੀਰਾਂ ॥\
 ਜਹਿਂ ਜਹਿਂ ਤੁਮਰੋ ਮਨ ਪਤੀਆਇ ॥ ਸੋਊ ਸੋਊ ਤੁਮ ਦੈਯਗੁ ਲਾਇ ॥੧੪॥
@@ -132,7 +147,7 @@ that very place I will grant you." (14)
 ਸੁਨਤ ਬਚਨ ਗਿਰ ਨੇਰੇ ਪਏ ॥ ਚਹੈਂ ਪੰਜਾਬ ਅਬ ਹਮ ਮਲ ਲਏ ॥\
 ਸਤਿਗੁਰ ਕਹਯੋ ਮੰਗੋ ਦੇਸ ਭਲ ਦਖਣ ॥ ਮੰਗੋ ਪਹਾੜ ਔ ਪੂਰਬ ਪੱਛਮ ॥੧੫॥
 
-Hearing his words, their aim fell close to home:[^11]\
+Hearing his words, their aim fell close to home:[^12]\
 "We want Punjab; let us take hold of it now."\
 The Satguru said, "Ask for a good country, the south;\
 ask for the hills, and the east and the west." (15)
@@ -150,7 +165,7 @@ and so they would fight among themselves and come to ruin. (16)
 
 The Satguru said, "Ask for jagirs in plenty;\
 take as much as you want and fence it in."\
-But the Singhs were much consumed by sharīkā,[^12]\
+But the Singhs were much consumed by sharīkā,[^13]\
 and they said, "We will take our revenge, and rightly." (17)
 
 ਅਪਨੇ ਅਪਨੇ ਘਰ ਕੇ ਨੇਰੇ ॥ ਚਹੈਂ ਮੁਲਕ ਹਮ ਸੋ ਲੇਂ ਘੇਰੇ ॥\
@@ -161,7 +176,7 @@ that is the land we want, and we will fence it in."\
 They were born of poor folk,\
 and so they made no great claim. (18)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸ਼ਰੀਕੋ ਸ਼ਰੀਕੀ ਢਿਗ ਢਿਗੈ ਮੰਗੈਂ ਪੰਜਾਬਹ ਪਾਸ ॥\
 ਸਤਿਗੁਰ ਦੇਇਂ ਵਿਲਾਯਤਾਂ ਵਹਿ ਕਰੈਂ ਨ ਉਨਕੀ ਖਾਹਸ਼ ॥੧੯॥
@@ -169,7 +184,7 @@ and so they made no great claim. (18)
 Rival beside rival, each close to the next, they asked for land around Punjab;\
 the Satguru would have given them whole realms, but they had no wish for them. (19)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਸ੍ਰੀ ਸਤਿਗੁਰ ਉਨਕੋ ਕਹਿ ਦਯੋ ॥ ਤੁਮ ਝਗੜ ਝਗੜ ਪੰਜਾਬ ਰਹਯੋ ॥\
 ਤੈ ਜੈ ਸਿੰਘ ਗੈਲੋ ਭਯੀ ਆਈ, ਤਿਸਕੋ ਔਰ ਵਲਾਇਤ ਬਤਾਈ ॥੨੦॥
@@ -179,15 +194,15 @@ Sri Satguru told them:\
 Then to the Singh who came along after them,\
 he pointed out other realms. (20)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਗੁਰ ਬਿਲਾਸ ਮਧ ਬਹੁ ਲਿਖੀ ਸੋ ਹਮ ਸੂਚ ਲਿਖਾਇ ॥\
 ਜੋ ਸੋਚੀ ਸ੍ਰੀ ਸੁਖ ਸਿੰਘੈ ਸੋ ਮੈਂ ਕਹੂੰ ਪ੍ਰਗਟਾਇ ॥੨੧॥
 
-Much of this is written in the Gur Bilas;[^13] I have set down only an outline;\
+Much of this is written in the Gur Bilas;[^14] I have set down only an outline;\
 what Sri Sukha Singh held back from saying, that I bring into the open. (21)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਜਿਸ ਕਉ ਹੁਇ ਸਭ ਸੁਨਨੈ ਲੋਰ ॥ ਸੋ ਲੇਵੈ ਗੁਰਬਿਲਾਸਹਿ ਟੋਰ ॥\
 ਜਿਮ ਜਿਮ ਪਹਾੜੀਅਨ ਕਰੀ ਲੜਾਈ ॥ ਤਿਮ ਸਿਰ ਉਨੈਂ ਬੁਰਯਾਈ ਆਈ ॥੨੨॥
@@ -213,7 +228,7 @@ as far as my understanding reaches.\
 And now the story has come to the Singhs:\
 listen, dear brothers who follow the Guru. (24)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਤੌ ਸਤਿਗੁਰ ਆਗਯਾ ਦਈ ਮਝੈਲਨ ਕੋ ਸਮਝਾਇ ॥\
 ਪ੍ਰਿਥਮ ਵਧਾਯੋ ਖਾਲਸੈ ਫਿਰ ਦਈਓ ਦੰਗੋ ਮਚਾਇ ॥੨੫॥
@@ -221,15 +236,15 @@ listen, dear brothers who follow the Guru. (24)
 Then the Satguru gave his command, instructing the Majhails:\
 "First make the Khalsa grow, then stir up danga (conflict)." (25)
 
-**Nihang Singhs[^14]** ਨਿਹੰਗ ਸਿੰਘ
+**Nihang Singhs[^15]** ਨਿਹੰਗ ਸਿੰਘ
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਪ੍ਰਿਥਮ ਭੁਜੰਗੀ ਵਲ ਮਾਝੇ ਘਲਾਏ ॥ ਦੈ ਦੈ ਪਾਹੁਲ ਗੁਰ ਚਕ ਬਹਾਏ ॥\
 ਯੌ ਭੁਜੰਗ ਨਿਹੰਗਨ ਕੌ ਪੰਥ ਬਹੁ ਭਯੋ ॥ ਹਥ ਸੋਟੈਂ ਗਲ ਖੰਡੇ ਪਯੋ ॥੨੬॥
 
-First he sent the bhujaṅgīs toward Majha,[^15]\
-and giving pāhul again and again, they settled Amritsar.[^16]\
+First he sent the bhujaṅgīs toward Majha,[^16]\
+and giving pāhul again and again, they settled Amritsar.[^17]\
 So the Panth of bhujaṅgs and Nihangs grew great,\
 with sotas in their hands and khandas hung at their necks. (26)
 
@@ -237,7 +252,7 @@ with sotas in their hands and khandas hung at their necks. (26)
 ਭੁਜੰਗੀਅਨ ਨਿਉਤੇ ਭੁਜੰਗੀ ਖੁਲਾਹਿਂ ॥ ਔਰਨ ਸੋ ਨਹਿਂ ਮੇਲ ਮਿਲਾਹਿਂ ॥੨੭॥
 
 Some roamed about, some stayed at gurdwaras;\
-some built dharamsals and some built bungas.[^17]\
+some built dharamsals and some built bungas.[^18]\
 Bhujaṅgīs invited bhujaṅgīs and fed them,\
 and would not mix or sit to eat with others. (27)
 
@@ -257,7 +272,7 @@ Open the door, O Sikhni (Sikh woman), and don't hold back!"\
 Being a Sikhni, she would do as he said,\
 and bring out as much as he wanted. (29)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਇਮ ਹੀ ਸਿਖ ਨਿਤ ਜਾ ਖੜੈਂ ਸਿੰਘਨ ਘਰ ਪੁਛ ਟੋਲ ॥\
 ਦੌੜ ਦੌੜ ਸਿਖਨੀ ਦਿਵੈਂ ਸਿੰਘਨ ਕੋ ਕਰ ਬੋਲ ॥੩੦॥
@@ -265,7 +280,7 @@ and bring out as much as he wanted. (29)
 In this way Sikhs would go every day and stand at Singhs' houses, asking and searching them out,\
 and at a word the Sikhnis would run and give to the Singhs. (30)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਬਹੁਤ ਪੰਥ ਕਾ ਵਾਧਾ ਭਯੋ ॥ ਬਹੁਤ ਖਰਚ ਤਬ ਉਨਕੋ ਚਹਯੋ ॥\
 ਜੋ ਸਿੰਘਨ ਗ੍ਰੀਬਨ ਹੁਇ ਘਰ ਨਾਹੀਂ ॥ ਸੋ ਔਰਨ ਲੇਂ ਘਰੋਂ ਉਠਾਹੀਂ ॥੩੧॥
@@ -286,7 +301,7 @@ fighting broke out in many places because of it. (32)
 ਬਹੁਤ ਹੁਤੇ ਤਬ ਲੋਕ ਸੁਲਤਾਨੀ ॥ ਰਖਤ ਸਿੰਘਨ ਸੋਂ ਬਹੁ ਦੰਗਖਾਨੀ ॥\
 ਉਨ ਮਧ ਹੁਤੋ ਸਿੰਘਨ ਘਰ ਕੋਈ ॥ ਚਾਹੈ ਸਿੰਘਨ ਕੋ ਕਢਯੋ ਸੋਈ ॥੩੩॥
 
-There were many Sultanis[^18] in those days,\
+There were many Sultanis[^19] in those days,\
 who kept up much strife with the Singhs.\
 If there was some Singh household among them,\
 they wanted that Singh driven out. (33)
@@ -299,7 +314,7 @@ and this way they trouble us greatly."\
 The enmity of the Sultanis and the Singhs grew,\
 and fighting broke out between the Singhs and the Sultanis. (34)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਗੁਰ ਸਿੰਘਨ ਘਰ ਥੀ ਕਮੀ ਔ ਸੁਲਤਾਨੀਯਨ ਢੇਰ ॥\
 ਵੜਨ ਨ ਦੇਵੈਂ ਖਾਲਸੈ ਕਿਤ ਵੜੈਂ ਅਵੇਰ ਸਵੇਰ ॥੩੫॥
@@ -307,14 +322,14 @@ and fighting broke out between the Singhs and the Sultanis. (34)
 The Guru's Singhs had little at home, and the Sultanis had plenty;\
 they would not let the Khalsa in, so the Singhs got in where they could, late at night or early in the morning. (35)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਥੋੜਨ ਸਿੰਘਨ ਵੜਨ ਨ ਦੇਇਂ ॥ ਤੌ ਉਨ ਕੋ ਸਿੰਘਨ ਬਾਹਰ ਘਲੇਇਂ ॥\
 ਜਬ ਬਡ ਜਥਾ ਭੁਜੰਗੀਯਨ ਕੀਯੋ ॥ ਦਸ ਬੀਸਨ ਰਲ ਡੇਰਾ ਥੀਯੋ ॥੩੬॥
 
 Where a few Singhs were refused entry,\
 they sent those Singhs off outside.\
-When the bhujaṅgīs formed a large jatha,[^19]\
+When the bhujaṅgīs formed a large jatha,[^20]\
 ten or twenty together made a camp. (36)
 
 ਜਾਇ ਡੇਰਾ ਢਿਗ ਗ੍ਰਾਮੀ ਲਾਵੈਂ ॥ ਜੋ ਉਨ ਕੋ ਕੋਈ ਘਨਾ ਸਤਾਵੈ ॥\
@@ -331,7 +346,7 @@ and went and laid waste his wells and fields. (37)
 This was the way the Khalsa took up,\
 and a good many days passed like this.\
 And the Panth grew much larger,\
-and the Singhs fixed nazrānās[^20] to be taken. (38)
+and the Singhs fixed nazrānās[^21] to be taken. (38)
 
 ਦਿਨੋ ਦਿਨ ਪੰਥ ਬਧਤੋ ਜਾਇ ॥ ਖਾਣ ਪਹਰਨ ਕੀ ਥੁੜ ਭਈ ਆਇ ॥\
 ਤੌ ਪੰਥ ਨੇ ਇਮ ਮਤੋ ਮਤਾਯੋ ॥ ਚਹੀਯੈ ਪਿੰਡਨ ਪਰ ਨਜ਼ਰਾਨੋ ਲਾਯੋ ॥੩੯॥
@@ -343,7 +358,7 @@ nazrānā must be laid on the villages. (39)
 
 **The Enmity of the Singhs and the Turks** ਸਿੰਘਾਂ ਦਾ ਤੇ ਤੁਰਕਾਂ ਦਾ ਵੈਰ
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਲੋਕ ਨਜ਼ਰਾਨੋ ਨਹਿਂ ਦੇਹੈਂ ਸਿੰਘ ਲੇਵੈਂ ਦੰਗੋ ਮਚਾਇ ॥\
 ਤੁਰਕਨ ਪਹਿ ਤਿਨ ਜਾਇਕੈ ਦਈ ਫਰਯਾਦ ਸੁਨਾਇ ॥੪੦॥
@@ -351,7 +366,7 @@ nazrānā must be laid on the villages. (39)
 When people would not give nazrānā, the Singhs would take it by stirring up danga,\
 and so the people went to the Turks and laid their complaint before them. (40)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਤੌ ਚੜ੍ਹ ਫੌਜ ਤੁਰਕਨ ਕੀ ਆਈ ॥ ਉਨ ਸਿੰਘਨ ਬਹੁ ਲਯੋ ਫੜਾਈ ॥\
 ਫੜ ਫੜ ਦੀਨੈ ਲਹੌਰ ਘਲਾਇ ॥ ਤੁਰਕ ਨਵਾਬ ਸੁ ਦਏ ਮਰਵਾਇ ॥੪੧॥
@@ -385,7 +400,7 @@ calling themselves Hindus, false and worthless.\
 They would point out Singhs and have them seized,\
 and the Singhs would search out their houses and kill them. (44)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਜੋ ਸਿੰਘ ਕਾਬੂ ਉਨ ਆਵੈ ਸੋਇ ਓਇ ਦੇਵੈਂ ਮਾਰ ॥\
 ਸਿੰਘਨ ਔ ਸੁਲਤਾਨੀਅਨ ਵਧ ਗਈ ਇਮ ਬਡ ਰਾਰ ॥੪੫॥
@@ -393,7 +408,7 @@ and the Singhs would search out their houses and kill them. (44)
 Any Singh who fell into their hands, they would kill,\
 and so a great feud grew between the Singhs and the Sultanis. (45)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਥੋਰਨ ਜਟ ਸਿੰਘ ਕਾਬੂ ਨ ਆਵੈਂ ॥ ਸੋ ਬਹੁਤ ਤੁਰਕਨ ਚਾੜ੍ਹ ਲਿਆਵੈਂ ॥\
 ਤੌ ਸਿੰਘ ਜਾਇ ਝਾੜੀਂ ਰਲ ਬਹੈਂ ॥ ਆਗੈ ਪੀਛੈ ਫੜ ਤੁਰਕਨ ਖੋਹਿ ਖਹੈਂ ॥੪੬॥
@@ -427,15 +442,15 @@ they had him killed at once and in haste.\
 Even so the Singhs did not hold back from becoming Singhs;\
 the Majhails had no fear of dying. (49)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਰਹਤ ਖੂਬ ਬੁਧ ਖੂਬ ਲਖ ਬਾਣੀ ਖੂਬ ਪੜ੍ਹਾਇ ॥\
 ਸੁਲਤਾਨੀ ਦਿਵਾਨੀ ਛੋਡ ਆਇ ਸਤਿਗੁਰ ਪੰਥ ਰਲਵਾਹਿ ॥੫੦॥
 
 Seeing that their rehat (discipline) was excellent, their understanding excellent, and the Bani (sacred verse) they recited excellent,\
-men left service under rulers and in the revenue office, and came and joined the Satguru's Panth.[^21] (50)
+men left service under rulers and in the revenue office, and came and joined the Satguru's Panth.[^22] (50)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਦਿਨੇ ਰਾਤ ਪੰਥ ਵਧਤੋ ਆਵਤ ॥ ਘਰ ਤੇ ਲਯਾ ਕਈ ਸਿੰਘਨ ਖਲਾਵਤ ॥\
 ਕਿਸੈ ਪੁਤ੍ਰ ਪੋਤ੍ਰੈ ਕੋਈ ਆਪ ॥ ਰਲੈ ਖਾਲਸੈ ਲਖ ਬਡ ਪਰਤਾਪ ॥੫੧॥
@@ -461,7 +476,7 @@ who could find no place to live anywhere,\
 such a man would come into the Khalsa Panth,\
 and would grieve over nothing at all. (53)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਇਸੀ ਤੌਰ ਨਿਤ ਖਾਲਸੋ ਜਨਮੋ ਜਨਮ ਵਧਾਇ ॥\
 ਸੋ ਪੰਥ ਸਾਗਰ ਜਿਮ ਅਚਲ ਕੋ ਇਸ ਸਕੈ ਸੁਕਾਇ ॥੫੪॥
@@ -469,7 +484,7 @@ and would grieve over nothing at all. (53)
 In this way the Khalsa was born every day, birth upon birth, and grew;\
 that Panth is unshakeable like the ocean: who could dry it up? (54)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਪੰਥ ਥੋੜ੍ਹੇ ਔ ਥੌੜ੍ਹੇ ਅਸਬਾਬੂ ॥ ਇਸ ਕਰ ਪੰਥਹੁ ਪੁਜੈ ਨ ਕਾਬੂ ॥\
 ਸਰਬ ਦੇਸ਼ ਤੁਰਕਨ ਕੇ ਪਾਸ ॥ ਬਹੁਤੋ ਔ ਬਹੁਤੀ ਫੌਜ ਖਾਸ ॥੫੫॥
@@ -488,10 +503,14 @@ Joined with the Sultanis, the Turks brought ruin,\
 and the Singhs left their homes and went into the thickets. (56)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 16.1.*
+### Discussion
+
+1. The Guru offers the Singhs whole countries, and they ask for land near home (14–20). What does the poet think of their answer?
+2. People kept joining although Singhs were being killed (49–54). What did they find in the Khalsa?
 
 ---
 ### Notes
+
 [^1]: sākhī: an account of an event.
 [^2]: mukhtiyar: an agent with full powers.
 [^3]: bhujaṅgī, bhujaṅg: literally the young of a snake; the poet's name for the initiated Singhs of the Guru.
@@ -499,17 +518,18 @@ and the Singhs left their homes and went into the thickets. (56)
 [^5]: khanda: the double-edged sword.
 [^6]: ardās: the standing prayer of petition.
 [^7]: Majhails: the people of the Majha.
-[^8]: Kanh: Krishna, who in the Puranic story dances among the gopis, the cowherd girls of Braj.
-[^9]: sota: a heavy staff.
-[^10]: sauṅchī: a village contest of strength, in which one strong man tries to break free from a team holding him.
-[^11]: Their aim fell close to home: the Braj says they fell near, that is, they asked for little.
-[^12]: sharīkā: rivalry among kin over land and standing.
-[^13]: Gur Bilas: Gur Bilas Patshahi 10, the verse life of Guru Gobind Singh by Bhai Sukha Singh, granthi at Kesgarh; the poet writes the name as Sukh Singh.
-[^14]: Nihang: literally fearless; the name of the armed Singhs of the Guru, dressed in blue.
-[^15]: Majha: the country between the Beas and the Ravi, around Amritsar and Lahore.
-[^16]: The poet writes Gur Chakk.
-[^17]: bunga: a fortified hostel.
-[^18]: Sultanis: the followers of Sakhi Sarwar Sultan, a Muslim saint whose shrine drew many Punjabi Hindus; Baba Santa Singh Akali calls them worshippers of Guga and of spirits and graves.
-[^19]: jatha: an armed band.
-[^20]: nazrānā: tribute.
-[^21]: The Braj is sultānī divānī, service of a ruler and of the diwan's office, as Kulwant Singh reads it; Baba Santa Singh Akali takes it as the Sultanis leaving their mad ways.
+[^8]: manjī: ਮੰਜੀ, a light string bed on four legs, used for sitting and for sleeping.
+[^9]: Kanh: Krishna, who in the Puranic story dances among the gopis, the cowherd girls of Braj.
+[^10]: sota: a heavy staff.
+[^11]: sauṅchī: a village contest of strength, in which one strong man tries to break free from a team holding him.
+[^12]: Their aim fell close to home: the Braj says they fell near, that is, they asked for little.
+[^13]: sharīkā: rivalry among kin over land and standing.
+[^14]: Gur Bilas: Gur Bilas Patshahi 10, the verse life of Guru Gobind Singh by Bhai Sukha Singh, granthi at Kesgarh; the poet writes the name as Sukh Singh.
+[^15]: Nihang: literally fearless; the name of the armed Singhs of the Guru, dressed in blue.
+[^16]: Majha: the country between the Beas and the Ravi, around Amritsar and Lahore.
+[^17]: The poet writes Gur Chakk.
+[^18]: bunga: a fortified hostel.
+[^19]: Sultanis: the followers of Sakhi Sarwar Sultan, a Muslim saint whose shrine drew many Punjabi Hindus; Baba Santa Singh Akali calls them worshippers of Guga and of spirits and graves.
+[^20]: jatha: an armed band.
+[^21]: nazrānā: tribute.
+[^22]: The Braj is sultānī divānī, service of a ruler and of the diwan's office, as Kulwant Singh reads it; Baba Santa Singh Akali takes it as the Sultanis leaving their mad ways.

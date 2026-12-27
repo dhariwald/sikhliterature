@@ -1,18 +1,28 @@
+# Panth Prakash, Episode 84 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੮੪)
 
-# Panth Prakash, Episode 84
+## Episode About Tara Singh: The Sikh Martyr (ਸਾਖੀ ਤਾਰਾ ਸਿੰਘ ਸ਼ਹੀਦ ਕੀ)
 
-## Episode About Tara Singh: The Sikh Martyr
+### How can we desist from fighting, as fighting is systemic in our Being (ਦੰਗਿਓਂ ਹਮ ਕਿਮ ਟਰੈਂ ਦੰਗੋ ਹਮਰੀ ਜਾਤ)
 
-### (daṅgioṅ ham kim ṭaraiṅ daṅgo hamrī jāt: How can we desist from fighting, as fighting is systemic in our Being)
-
->**Questions**
->**Define:** Tara Singh of Van (ਤਾਰਾ ਸਿੰਘ ਵਾਂ), bunga (ਬੁੰਗਾ), Baghel Singh (ਬਘੇਲ ਸਿੰਘ), 
+>**Before this:** Banda Singh Bahadur is dead, and the governor at Lahore is hunting the Singhs again.
 >
->**Summarize (2–3 sentences each):**
+>**Big question:** Is it brave or foolish to stay when you could leave?
 >
->1. How the quarrel with Sahib Rai began.
->2. Tara Singh's choice after the first fight, and who stayed with him
-
+>**Key word:** buṅgā (ਬੁੰਗਾ), a small fort or lodge of the Singhs
+>
+>**New people:** Bhai Tara Singh (ਤਾਰਾ ਸਿੰਘ) of Van; Sahib Rai (ਸਾਹਿਬ ਰਾਇ), chaudhari of Naushehra; Baghel Singh (ਬਘੇਲ ਸਿੰਘ), a Dhillon Singh
+>
+>**The story**
+>
+>- **1–11** Who Tara Singh was
+>- **12–18** The horses in the fields
+>- **19–22** Refuge at the bunga
+>- **23–29** Patti sends a force
+>- **30–41** Baghel Singh alone
+>- **42–50** Stay or go
+>- **51–59** The twenty-two
+>
+>**Key lines:** 14, 22, 45
 
 ਦੋਹਰਾ *Dohra*
 
@@ -538,39 +548,45 @@ Lest the invading Mughal force should return incognito,\
 They must launch an attack on (the waiting) Singhs[^31]. (59)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text and English translation from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, translated by Kulwant Singh. Words in square brackets are the poet's, kept where this site normally keeps them. Baba Santa Singh Akali's Prachin Panth Prakash Steek, part 1, is BSS in the notes. Cite as Panth Prakash 84.4.*
+*English translation by Kulwant Singh (Institute of Sikh Studies).*
+
+---
+### Discussion
+
+1. The quarrel begins with two horses in a field (13–15). How does it become a war? Who could have stopped it?
+2. Tara Singh tells his men that whoever wants to leave should leave (45–49). Why does he give them the choice?
 
 ---
 ### Notes
 
-[^1]: Bain-Dal: the poet writes ਬਾਂਇ ਡਲ, and later ਬਾਂਇ alone (Kulwant Singh's 'Wan'). BSS: the village of Dal Van in the Amritsar district.
-[^2]: Buttar: a Jatt clan; so also the Pannu, Dhillon, Sandhu, Gill, Jill, Sekhon and Bajwa of this episode. BSS: most of the village were Buttar Jatts, though other clans lived there too.
-[^3]: ਨੀਲ ਬਸਤ੍ਰ. BSS: blue is the dress the Guru gave in the rahit and that the Akali Panth was given at its founding; the nishan sahib at the Panth's camps is blue for the same reason, the mark and uniform of the Panth.
-[^4]: sati: a widow who burns herself on her husband's pyre. BSS: as a sati carries out the word she has given, so Tara Singh kept his.
+[^1]: Bain-Dal: the poet writes ਬਾਂਇ ਡਲ, and later ਬਾਂਇ alone (Kulwant Singh's 'Wan'). Baba Santa Singh: the village of Dal Van in the Amritsar district.
+[^2]: Buttar: a Jatt clan; so also the Pannu, Dhillon, Sandhu, Gill, Jill, Sekhon and Bajwa of this episode. Baba Santa Singh: most of the village were Buttar Jatts, though other clans lived there too.
+[^3]: ਨੀਲ ਬਸਤ੍ਰ. Baba Santa Singh: blue is the dress the Guru gave in the rahit and that the Akali Panth was given at its founding; the nishan sahib at the Panth's camps is blue for the same reason, the mark and uniform of the Panth.
+[^4]: sati: a widow who burns herself on her husband's pyre. Baba Santa Singh: as a sati carries out the word she has given, so Tara Singh kept his.
 [^5]: ਤੁਰਕ, Turks: the poet's word for the Muslim rulers and their armies. Kulwant Singh writes Mughals throughout.
-[^6]: jagīr: an estate. BSS: the Turks had given it to him, telling him to live at ease there, farm, keep buffaloes and let the saṅgat come and go.
-[^7]: bunga: a fortified house of the Singhs. BSS: he had built it on open, bare ground.
-[^8]: Naushehra Pannuan, named for its Pannu Jatts, on the road from Harike Pattan to Amritsar (BSS). BSS: Sahib Rai was chaudhari for the Mughals.
-[^9]: BSS: Bhusa lies near Khurmanian in the Majha. He gives the saying that devotees live in the Malwa and thieves in the Majha, and says these two Singhs were skilled at theft.
+[^6]: jagīr: an estate. Baba Santa Singh: the Turks had given it to him, telling him to live at ease there, farm, keep buffaloes and let the saṅgat come and go.
+[^7]: bunga: a fortified house of the Singhs. Baba Santa Singh: he had built it on open, bare ground.
+[^8]: Naushehra Pannuan, named for its Pannu Jatts, on the road from Harike Pattan to Amritsar (Baba Santa Singh). Baba Santa Singh: Sahib Rai was chaudhari for the Mughals.
+[^9]: Baba Santa Singh: Bhusa lies near Khurmanian in the Majha. He gives the saying that devotees live in the Malwa and thieves in the Majha, and says these two Singhs were skilled at theft.
 [^10]: the Jangal: the dry country of the Malwa.
 [^11]: laṅgar: the Guru's free kitchen, here kept at Tara Singh's bunga.
-[^12]: ਸੇਲੂ. BSS: men who follow footprints, trackers.
-[^13]: Patti: a town of the Majha, south of Amritsar, seat of the Mughal ruler of the district. BSS calls him the darogha.
-[^14]: BSS: a false charge; Sahib Rai claimed that Tara Singh took the revenue by force so that the Turks would get none.
-[^15]: ਪੰਝੀ is twenty-five (BSS: eighty foot soldiers and twenty-five horsemen).
-[^16]: The printed text reads ਪਹਿ ਫੁਟਤੀ, before daybreak; BSS reads ਫੁਰਤੀ, with speed, coming through the night.
+[^12]: ਸੇਲੂ. Baba Santa Singh: men who follow footprints, trackers.
+[^13]: Patti: a town of the Majha, south of Amritsar, seat of the Mughal ruler of the district. Baba Santa Singh calls him the darogha.
+[^14]: Baba Santa Singh: a false charge; Sahib Rai claimed that Tara Singh took the revenue by force so that the Turks would get none.
+[^15]: ਪੰਝੀ is twenty-five (Baba Santa Singh: eighty foot soldiers and twenty-five horsemen).
+[^16]: The printed text reads ਪਹਿ ਫੁਟਤੀ, before daybreak; Baba Santa Singh reads ਫੁਰਤੀ, with speed, coming through the night.
 [^17]: ardās: the Sikh prayer of supplication, said standing at the end of the prayers.
-[^18]: BSS: another brother of the commander died, and another nephew.
-[^19]: BSS: Kambo ki Mari; there the commander took up his dead before turning toward Lahore.
-[^20]: Khan Bahadur: the title of Zakariya Khan, governor of Lahore from 1726 to 1745. BSS: the Singhs called him Khanu.
-[^21]: BSS gives the saying: he is Khalsa who rides a horse; he is Khalsa who fights every day.
-[^22]: bhujaṅgī: a young Singh warrior (literally a young serpent). BSS: the fighting Singhs, the Tatt Khalsa.
-[^23]: ਕੱਚੇ, unripe; ਪੱਕੇ, ripe. BSS: the raw ones had newly joined and were still learning the Sikh way.
-[^24]: sunehria: the great bowl. BSS: those who took amrit together from one bowl were called sunahirie, brothers of the bowl.
-[^25]: ਬ੍ਰਹਮਣ ਸ਼ਾਹੀ ਝਲੀਯੋ ਥਾਇ may instead be a place name, Brahmanshahi Jhalli; v. 50 calls the two brothers Buttars. BSS is unreadable here.
-[^26]: Tarkhan: the carpenters' caste. · edict: ਚਿੱਠਾ, a letter; BSS: Tara Singh's hukamnama.
-[^27]: ਕਰਬਾਠਾਂ ਕੇ ਕਰ ਬਾਠ, obscure. · dressed as martyrs: ਠਾਠ, full array; BSS: armed and dressed.
+[^18]: Baba Santa Singh: another brother of the commander died, and another nephew.
+[^19]: Baba Santa Singh: Kambo ki Mari; there the commander took up his dead before turning toward Lahore.
+[^20]: Khan Bahadur: the title of Zakariya Khan, governor of Lahore from 1726 to 1745. Baba Santa Singh: the Singhs called him Khanu.
+[^21]: Baba Santa Singh gives the saying: he is Khalsa who rides a horse; he is Khalsa who fights every day.
+[^22]: bhujaṅgī: a young Singh warrior (literally a young serpent). Baba Santa Singh: the fighting Singhs, the Tatt Khalsa.
+[^23]: ਕੱਚੇ, unripe; ਪੱਕੇ, ripe. Baba Santa Singh: the raw ones had newly joined and were still learning the Sikh way.
+[^24]: sunehria: the great bowl. Baba Santa Singh: those who took amrit together from one bowl were called sunahirie, brothers of the bowl.
+[^25]: ਬ੍ਰਹਮਣ ਸ਼ਾਹੀ ਝਲੀਯੋ ਥਾਇ may instead be a place name, Brahmanshahi Jhalli; v. 50 calls the two brothers Buttars. Baba Santa Singh is unreadable here.
+[^26]: Tarkhan: the carpenters' caste. edict: ਚਿੱਠਾ, a letter; Baba Santa Singh: Tara Singh's hukamnama.
+[^27]: ਕਰਬਾਠਾਂ ਕੇ ਕਰ ਬਾਠ, obscure. dressed as martyrs: ਠਾਠ, full array; Baba Santa Singh: armed and dressed.
 [^28]: jhatka: killing an animal with one stroke, the Sikh way of taking meat. ਛੇਲਾ is a goat.
-[^29]: BSS: they stretched the skin over a pot with its neck broken off.
-[^30]: ṭamak: a small kettle drum; ਦਰਾ, the drumstick. BSS: the drum was small, so it sounded like a ṭamak; beating a drum was the sign of one in revolt.
-[^31]: BSS: the drum was beaten so that the Turks would not turn back but would surely come against them.
+[^29]: Baba Santa Singh: they stretched the skin over a pot with its neck broken off.
+[^30]: ṭamak: a small kettle drum; ਦਰਾ, the drumstick. Baba Santa Singh: the drum was small, so it sounded like a ṭamak; beating a drum was the sign of one in revolt.
+[^31]: Baba Santa Singh: the drum was beaten so that the Turks would not turn back but would surely come against them.

@@ -1,14 +1,26 @@
-# Ras 2, Ansu 37
+# Ras 2, Ansu 37 (ਰਾਸਿ ੨, ਅੰਸੂ ੩੭)
 
-## The Episode of the Cripple
+## The Episode of the Cripple (ਪਿੰਗਲ)
 
->**Questions**
+>**Before this:** The yogi of Santokhsar has left his body. The poet now turns to how the pool of Amritsar was found.
 >
->1. Raj Kuir's belief about who feeds all
->2. Her father's punishment
->3. How she carried her husband
->4. What her husband saw
->5. What happened to his body
+>**Big question:** Whose fortune do we live on?
+>
+>**Key word:** pativrata (ਪਤਿਬ੍ਰਤ), a wife who keeps faith with her husband through everything
+>
+>**New people:** Raj Kuir (ਰਾਜ ਕੁਇਰ), the youngest daughter of the raja of Patti; her husband (ਪਿੰਗਲ), sick with leprosy
+>
+>**New places:** Patti (ਪੱਟੀ), a town in the Majha
+>
+>**The story**
+>
+>- **1–8** The girl who loved satsang
+>- **9–21** "Whose fortune do you live on?"
+>- **22–27** The raja's anger
+>- **28–36** The husband in the basket
+>- **37–43** The crow at the pool
+>
+>**Key lines:** 6, 10, 21
 
 ਦੋਹਰਾ *Dohra*
 
@@ -72,7 +84,7 @@ I now write it down in this place. (7)
 >
 > ਸ੍ਰੀ ਮੁਖਵਾਕ:\
 > ਸਲੋਕ ਮਃ ੧ ॥\
-> *srī mukhvāk · salok mahalā 1*
+> *srī mukhvāk, salok mahalā 1*
 >
 > ਪੁਰਖਾਂ ਬਿਰਖਾਂ ਤੀਰਥਾਂ ਤਟਾਂ ਮੇਘਾਂ ਖੇਤਾਂਹ ॥\
 > *purkhāṅ birkhāṅ tīrthāṅ taṭāṅ meghāṅ khetāṅh*\
@@ -401,11 +413,15 @@ The disease fled from every limb,\
 and his skin became the colour of gold, a joy to see. (43)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਪਿੰਗਲ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਸਪਤ ਤ੍ਰਿੰਸਤੀ ਅੰਸੂ ॥੩੭॥
+
 *Thus ends the thirty-seventh ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the Episode of the Cripple.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.37.43.*
+---
+### Discussion
+
+1. Her sisters say that their father feeds them, and Raj Kuir says that God feeds everyone (10–16). Why does this make a raja so angry? (17–23)
+2. Raj Kuir is given to a sick man as a punishment. How does she turn it into something else? (24–32)
 
 ---
 ### Notes

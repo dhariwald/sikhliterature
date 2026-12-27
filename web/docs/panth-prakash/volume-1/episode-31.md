@@ -1,13 +1,25 @@
-# Panth Prakash, Episode 31
+# Panth Prakash, Episode 31 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੧)
 
-## Banda's Faith
+## Banda's Faith (ਬੰਦੇ ਦਾ ਨਿਸਚਾ)
 
-### (...jau māṅgai tis soū divāvai: ...whatever a man asked, he had it given him)
+### ...Whatever a man asked, he had it given him (...ਜੌ ਮਾਂਗੈ ਤਿਸ ਸੋਊ ਦਿਵਾਵੈ)
 
->note:\
->1. Banda's test, and its result
+>**Before this:** Banda has left the Guru and is marching north with the Singhs.
+>
+>**Big question:** Does faith need proof?
+>
+>**Key word:** dasvandh (ਦਸਵੰਧ), a tenth of one's earnings, given in the Guru's name
+>
+>**The story**
+>
+>- **1–4** The test
+>- **5–7** Bani in the camp
+>- **8–10** Whatever a man asked
+>- **11–13** Gold for everyone
+>
+>**Key lines:** 2, 4, 13
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਤੌ ਚਿਤ ਬੰਦੈ ਇਮ ਅਈ ਅਬ ਲੀਜੈ ਬਚਨ ਪ੍ਰਤੋਇ ॥\
 ਸਦ ਸਿੰਘਨ ਦਿਵਾਨ ਲਗਾਇ ਕੈ ਬਿੱਚੈ ਆਪ ਖਲੋਇ ॥੧॥
@@ -15,7 +27,7 @@
 Then it came into Banda's mind to put the Guru's word to the test.\
 He called the Singhs, gathered them in assembly, and stood among them himself. (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਸਤਿਗੁਰ ਬਚਨ ਅਬ ਲੱਯੈ ਪਰਤਾਈ ॥ ਸਿੱਖ ਪੰਜ ਤਿਨ ਲਏ ਬੁਲਾਈ ॥\
 ਹਾਥ ਜੋੜ ਵਿਚ ਆਪ ਖਲੋਯੋ ॥ ਸ੍ਰਬਤ੍ਰ ਖਾਲਸੋ ਇਕ ਮਨ ਹੋਯੋ ॥੨॥
@@ -49,7 +61,7 @@ and have Akal Ustat and Chandi di Var[^4] recited;\
 he had them chant "Akal,[^5] Akal,"\
 and sang with his own lips, always, "Vahiguru,[^6] Vahiguru." (5)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਬੰਦਾ ਪੰਜਾਬਹਿ ਕੋ ਚੜ੍ਹਯੋ ਲਯੋ ਖਾਲਸੋ ਸਾਥ ॥\
 ਲੈਨ ਬੈਰ ਗੁਰ ਸੁਤਨ ਸੁਨ ਆ ਟੇਕੈਂ ਸਿਖ ਮਾਥ ॥੬॥
@@ -57,7 +69,7 @@ and sang with his own lips, always, "Vahiguru,[^6] Vahiguru." (5)
 Banda marched for Punjab, and took the Khalsa with him;\
 Sikhs who heard he went to avenge the Guru's sons[^7] came and bowed their heads. (6)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਜਹਿਂ ਬੰਦਾ ਆਨ ਪਲਕ ਖਲੋਵੈ ॥ ਰਿਧਿ ਆਨ ਉਹਾਂ ਸਿੱਖਨ ਢੋਵੈ ॥\
 ਜੋਊ ਬੀਰ ਬੰਦੈ ਥੇ ਪਾਸ ॥ ਆਵੈਂ ਸਿੱਖਨ ਸੁਨ ਅਰਦਾਸ ॥੭॥
@@ -107,7 +119,7 @@ he took a gold coin from his pocket and dropped it in;\
 and any Chuhra[^13] who brought in firewood,\
 to him too he gave a gold coin from his pocket. (12)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਖਾਲੀ ਕਿਸੇ ਸੁ ਨਹਿ ਛਡੇ ਮੋਹਰੁ ਸੁ ਦਏ ਫੜਾਇ ॥\
 ਜੋ ਆਵੈ ਔ ਸਜੂਦ ਹੁਇ ਤਿਹ ਸੰਗ ਲਏ ਚੜ੍ਹਾਇ ॥੧੩॥
@@ -116,7 +128,10 @@ He let no one go away empty-handed, but pressed a gold coin into his hand;\
 and whoever came armed and ready,[^14] he took along with him on the march. (13)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 31.4.*
+### Discussion
+
+1. Banda tests the Guru's word by asking five Sikhs to make ardas (1–4). Is this doubt or faith?
+2. Banda gives gold coins to potters, oil sellers and sweepers (11–13). What does this do for them, and for him?
 
 ---
 ### Notes

@@ -1,13 +1,24 @@
-# Ras 2, Ansu 40
+# Ras 2, Ansu 40 (ਰਾਸਿ ੨, ਅੰਸੂ ੪੦)
 
-## The Listeners Ask for the Stories of the Famous Sikhs of Old
+## The Listeners Ask for the Stories of the Famous Sikhs of Old (ਸ਼੍ਰੀ ਅੰਮ੍ਰਿਤਸਰ)
 
->**Questions**
+>**Before this:** Guru Arjan Dev Ji has begun to dig the pool of Amritsar with his own hands.
 >
->1. 2 Places where the 5th Guru sat to supervise the work
->2. Where Baba Buddha worked?
->3. Name at least 5 Sikhs
->4. What was Kavi Santokh Singh asked?
+>**Big question:** Why do people leave home to carry earth for the Guru?
+>
+>**Key word:** hukamnāmā (ਹੁਕਮਨਾਮਾ), a written command from the Guru
+>
+>**New people:** Bhai Bhagtu (ਭਗਤੂ), Bhai Manjh (ਮੰਞ) and Pirana (ਪਿਰਾਣਾ), Sikhs who worked on the pool
+>
+>**The story**
+>
+>- **1–7** The Guru sits by the work
+>- **8–17** The call goes out
+>- **18–24** The names of the Sikhs
+>- **25–32** How long each one stayed
+>- **33–41** The listeners ask for more
+>
+>**Key lines:** 6, 15, 35
 
 ਦੋਹਰਾ *Dohra*
 
@@ -338,18 +349,23 @@ Then I shall tell of other Sikhs,\
 as I have heard them and taken them to heart." (41)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯੇ ਰਾਸੇ 'ਸ਼੍ਰੀ ਅੰਮ੍ਰਿਤਸਰ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਚੱਤ੍ਵਾਤ੍ਰਿੰਸਤੀ ਅੰਸੂ ॥੪੦॥
+
 *Thus ends the fortieth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Sri Amritsar.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.40.41.*
+---
+### Discussion
+
+1. People come wanting many things: sons, wealth, health, the Name (13–16). Does it matter why someone comes to do seva?
+2. Why does the poet stop to write down so many names? (18–24, 33–39)
 
 ---
 ### Notes
+
 [^1]: ਸਦਾਬਰਤ, sadāvrat: food given freely to all at all times (Bhai Vir Singh: the langar).
 [^2]: Bhai Vir Singh gives two readings: that the Guru walked there on foot, or that he went along marking the line.
-[^3]: Bhai Vir Singh: this platform stood between the Athsath Tirath and Dukh Bhanjani. In the Akali movement it was knocked down to make a ramp, though the turret with the flag was left standing; the saṅgat was so angry that in Nanakshahi 459 to 460 (about 1928 CE) the ramp was filled in, Thara Sahib built again, and a marble Manji Sahib raised where the flag stands · Dukh Bhanjani: the ber tree at the edge of the pool which marks the spot of the healing.
-[^4]: Darshani Darwaza: the gateway to the causeway leading to the Harimandar · Bhai Vir Singh: this ber is called the Lachi Ber, and there is a gurdwara at the spot.
+[^3]: Bhai Vir Singh: this platform stood between the Athsath Tirath and Dukh Bhanjani. In the Akali movement it was knocked down to make a ramp, though the turret with the flag was left standing; the saṅgat was so angry that in Nanakshahi 459 to 460 (about 1928 CE) the ramp was filled in, Thara Sahib built again, and a marble Manji Sahib raised where the flag stands. Dukh Bhanjani: the ber tree at the edge of the pool which marks the spot of the healing.
+[^4]: Darshani Darwaza: the gateway to the causeway leading to the Harimandar. Bhai Vir Singh: this ber is called the Lachi Ber, and there is a gurdwara at the spot.
 [^5]: Satnam: the True Name, the Name of Akal Purakh.
 [^6]: Bhai Vir Singh: the tree there is still called Bhai Buddha Ji's Ber; it stands in front of the steps of the clock tower.
 [^7]: Masand: the Guru's agent in a district, who led its saṅgat and brought its offerings to the Guru.

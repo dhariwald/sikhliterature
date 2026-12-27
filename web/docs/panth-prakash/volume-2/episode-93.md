@@ -1,17 +1,26 @@
-# Panth Prakash, Episode 93
+# Panth Prakash, Episode 93 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੯੩)
 
-## The Episode of the Martyrdom of Bhai Mani Singh Ji
+## The Episode of the Martyrdom of Bhai Mani Singh Ji (ਸਾਖੀ ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ ਕੀ ਸ਼ਹੀਦੀ ਪਾਈ)
 
-### (band band suṭāyo kapp: he had himself cut apart, joint by joint.)
+### He had himself cut apart, joint by joint (..ਬੰਦ ਬੰਦ ਸੁਟਾਯੋ ਕੱਪ)
 
->**Questions**
+>**Before this:** The Khalsa has returned to Amritsar for its festivals, with the Turks always near.
 >
+>**Big question:** What does it mean to keep your sikhi whole?
 >
->**Summarize:**
+>**New people:** Diwan Lakhu, a minister of the nawab
 >
->1. Who Bhai Mani Singh was
->2. How the Diwali festival at Amritsar ended in his arrest.
->3. Bhai Mani Singh's martyrdom at Lahore.
+>**The story**
+>
+>- **1–9** Who Bhai Mani Singh was
+>- **10–18** The word of the sangat
+>- **19–33** The Diwali festival
+>- **34–42** Before the nawab
+>- **43–53** Joint from joint
+>- **54–59** A death that bears fruit
+>- **60–62** The Bhatt's poem
+>
+>**Key lines:** 13, 16, 41
 
 ਦੋਹਰਾ *Dohra*
 
@@ -563,58 +572,63 @@ from the Nikhas Chowk of Lahore he went on his way with his war drum[^49] beatin
 The other Singhs who had been seized with Mani Singh\
 were put on the wheel[^50] and killed in the Nikhas Chowk of Lahore. (62)
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 2, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 93.4.*
+
+---
+### Discussion
+
+1. The people of Lahore bring the money, and Mani Singh turns it down (35–38). Why?
+2. The sangat gave Mani Singh a hard word, and later made ardas for him (11–18). What does this story say about the sangat and the Guru? (13)
 
 ---
 ### Notes
 
-[^1]: Bhai Mani Singh: a Sikh of Guru Gobind Singh's court and a scholar, later granthi of Sri Harimandar Sahib at Amritsar. BSS: the Guru used to call him Mania.
+[^1]: Bhai Mani Singh: a Sikh of Guru Gobind Singh's court and a scholar, later granthi of Sri Harimandar Sahib at Amritsar. Baba Santa Singh: the Guru used to call him Mania.
 [^2]: sikhī: the way of the Guru's Sikhs; to keep it whole (sābat) is to keep the faith and its discipline unbroken to the end.
-[^3]: martyrdom: shahīdī. BSS: he became the chief and leader of the shahīds.
+[^3]: martyrdom: shahīdī. Baba Santa Singh: he became the chief and leader of the shahīds.
 [^4]: bhagti: devotion.
-[^5]: BSS: when the Guru had eaten, Mani Singh would eat what remained on the plate, the Guru's leavings, taken as a blessing.
-[^6]: tankhāh: a penance set by the Khalsa for a breach of its discipline. BSS: he would call such men before the Akal Takht.
-[^7]: BSS: as Sikhs once came to Baba Buddha in the time of the first Gurus, after the Tenth Patshah the Khalsa came to Bhai Mani Singh to learn the Sikh life; he taught them to read and write and showed them all its practices.
+[^5]: Baba Santa Singh: when the Guru had eaten, Mani Singh would eat what remained on the plate, the Guru's leavings, taken as a blessing.
+[^6]: tankhāh: a penance set by the Khalsa for a breach of its discipline. Baba Santa Singh: he would call such men before the Akal Takht.
+[^7]: Baba Santa Singh: as Sikhs once came to Baba Buddha in the time of the first Gurus, after the Tenth Patshah the Khalsa came to Bhai Mani Singh to learn the Sikh life; he taught them to read and write and showed them all its practices.
 [^8]: varnas: the four orders of Hindu society (Brahmin, Kshatriya, Vaishya and Sudra).
 [^9]: sākhī: a story told of the Gurus or the Sikhs.
-[^10]: the Mata: Mata Sundari, wife of Guru Gobind Singh, who lived in Delhi after the Guru's death. BSS: she sent him when Banda had turned against the Khalsa.
-[^11]: BSS: the offerings made at Sri Harimandar Sahib were to be put into the laṅgar, the Guru's free kitchen.
-[^12]: Patna: the birthplace of Guru Gobind Singh, where the Guru's family had its house. BSS: before, the offerings went into the Guru's treasury.
-[^13]: BSS: from the Guru's own lips in Sri Dasam Granth; if charity is to be given, give it to the Khalsa Panth.
-[^14]: Akal Bunga: the Akal Takht, facing Sri Harimandar Sahib. BSS: the Guru ordered that the Khalsa Panth would sit there and give justice.
-[^15]: the bound Granth: the poet's ਬੀੜ, bīṛ, a bound volume of Guru Granth Sahib; ਹਲਾਇ, unsettled or shifted. BSS: he made separate pothīs of chosen bāṇīs (the Panj Granthi, the twenty-two vars, the bāṇī of the Bhagats) for those learning to be granthis; he also bound the Adi Granth and the Dasam Granth into one volume, so that doubters would have nothing to question.
+[^10]: the Mata: Mata Sundari, wife of Guru Gobind Singh, who lived in Delhi after the Guru's death. Baba Santa Singh: she sent him when Banda had turned against the Khalsa.
+[^11]: Baba Santa Singh: the offerings made at Sri Harimandar Sahib were to be put into the laṅgar, the Guru's free kitchen.
+[^12]: Patna: the birthplace of Guru Gobind Singh, where the Guru's family had its house. Baba Santa Singh: before, the offerings went into the Guru's treasury.
+[^13]: Baba Santa Singh: from the Guru's own lips in Sri Dasam Granth; if charity is to be given, give it to the Khalsa Panth.
+[^14]: Akal Bunga: the Akal Takht, facing Sri Harimandar Sahib. Baba Santa Singh: the Guru ordered that the Khalsa Panth would sit there and give justice.
+[^15]: the bound Granth: the poet's ਬੀੜ, bīṛ, a bound volume of Guru Granth Sahib; ਹਲਾਇ, unsettled or shifted. Baba Santa Singh: he made separate pothīs of chosen bāṇīs (the Panj Granthi, the twenty-two vars, the bāṇī of the Bhagats) for those learning to be granthis; he also bound the Adi Granth and the Dasam Granth into one volume, so that doubters would have nothing to question.
 [^16]: The curse turns on ਬੰਦ, band, which means both a section of a book and a joint of the body.
 [^17]: Turks: the poet's word for the Muslim rulers and their armies.
-[^18]: BSS: this follows the hukamnama, under which an ardās made by five Sikhs gains whatever boon is asked.
+[^18]: Baba Santa Singh: this follows the hukamnama, under which an ardās made by five Sikhs gains whatever boon is asked.
 [^19]: ardās: the standing prayer of the Khalsa.
 [^20]: Diwali: the poet's ਦੁਆਲੀ, the festival of lamps, kept as a great gathering at Amritsar.
-[^21]: festival: ਮੇਲਾ, melā, a festival gathering. BSS: the government took a fee for keeping order, sent word to every post that the saṅgat was not to be molested on the road, and saw it safely home.
-[^22]: collector: ਦਰੋਗਾ, dāroghā, an official in charge. BSS: a police officer.
+[^21]: festival: ਮੇਲਾ, melā, a festival gathering. Baba Santa Singh: the government took a fee for keeping order, sent word to every post that the saṅgat was not to be molested on the road, and saw it safely home.
+[^22]: collector: ਦਰੋਗਾ, dāroghā, an official in charge. Baba Santa Singh: a police officer.
 [^23]: the nawab: Zakariya Khan, governor of Lahore, called Khan Bahadur in the next episode.
-[^24]: Lakhu: Lakhpat Rai, a Hindu Khatri, diwan (minister) at Lahore; the Singhs called him Lakhu (BSS). BSS: he told the nawab the Singhs would loot the city or kill one of the leading men on their way home.
+[^24]: Lakhu: Lakhpat Rai, a Hindu Khatri, diwan (minister) at Lahore; the Singhs called him Lakhu (Baba Santa Singh). Baba Santa Singh: he told the nawab the Singhs would loot the city or kill one of the leading men on their way home.
 [^25]: Ram Tirath: a place of Hindu pilgrimage a few kilometres west of Amritsar.
-[^26]: ਸਿੰਘ is both a lion and a Singh. BSS: two Patshahs cannot rule in one place, nor two maddened lions or elephants live in one forest.
-[^27]: BSS: among them Bhai Bhup Singh, Gulzar Singh, and Mohkam Singh, son of the chaudhari of the place.
+[^26]: ਸਿੰਘ is both a lion and a Singh. Baba Santa Singh: two Patshahs cannot rule in one place, nor two maddened lions or elephants live in one forest.
+[^27]: Baba Santa Singh: among them Bhai Bhup Singh, Gulzar Singh, and Mohkam Singh, son of the chaudhari of the place.
 [^28]: mufti: the scholar of Islamic law who gives a fatwa, a formal ruling.
-[^29]: Chandal: the caste set apart for executions and the burning ground; here the executioners. BSS: butchers.
-[^30]: Nikhas Chowk: a square in Lahore, the horse market (BSS), where crowds could gather to watch.
-[^31]: Sayyid: a man of the line of the Prophet Muhammad. BSS: a Sayyid soldier, who saw Bhai Mani Singh reciting Gurbani as he was cut.
-[^32]: Dhandli: an adept (sidh) of legend. BSS: the people troubled his disciple, and the disciple's word against them sank a city with eighteen towns; the Sayyid feared that one word from Bhai Mani Singh would leave not a single Muslim.
+[^29]: Chandal: the caste set apart for executions and the burning ground; here the executioners. Baba Santa Singh: butchers.
+[^30]: Nikhas Chowk: a square in Lahore, the horse market (Baba Santa Singh), where crowds could gather to watch.
+[^31]: Sayyid: a man of the line of the Prophet Muhammad. Baba Santa Singh: a Sayyid soldier, who saw Bhai Mani Singh reciting Gurbani as he was cut.
+[^32]: Dhandli: an adept (sidh) of legend. Baba Santa Singh: the people troubled his disciple, and the disciple's word against them sank a city with eighteen towns; the Sayyid feared that one word from Bhai Mani Singh would leave not a single Muslim.
 [^33]: tegh: the poet's ਤੇਗ, a broad curved sword.
 [^34]: bāṇī: sacred verse; here Gurbani.
 [^35]: Sukhmani: Guru Arjan's bāṇī in Raag Gauri. The line is ਨਹ ਕਿਛੁ ਜਨਮੈ ਨਹ ਕਿਛੁ ਮਰੈ, Ang 281, which goes on: Prabhu himself plays out his own play.
 [^36]: Kabir: Bhagat Kabir, whose verses are in Guru Granth Sahib. The source prints ਪਰਮਾਨੰਦ for the Granth's ਪਰਮਾਨੰਦੁ.
-[^37]: Mansur: Mansur al-Hallaj, the Sufi put to death at Baghdad in 922 for saying "I am the Truth". BSS: both his hands were laid down and cut off with one stroke, and the whole world spoke of it.
-[^38]: the Sage of the Stake: the poet's ਸੂਲੀ ਰਿਖ. BSS: a sage who, by his power, kept his body alive though a stake was run through it. Probably the sage Mandavya of the Mahabharata, who lived on after being impaled.
+[^37]: Mansur: Mansur al-Hallaj, the Sufi put to death at Baghdad in 922 for saying "I am the Truth". Baba Santa Singh: both his hands were laid down and cut off with one stroke, and the whole world spoke of it.
+[^38]: the Sage of the Stake: the poet's ਸੂਲੀ ਰਿਖ. Baba Santa Singh: a sage who, by his power, kept his body alive though a stake was run through it. Probably the sage Mandavya of the Mahabharata, who lived on after being impaled.
 [^39]: shahīd: martyr.
-[^40]: the Sahibzadas: the four sons of Guru Gobind Singh, all martyred. BSS: in the Court of God he became the keeper of their main gate.
+[^40]: the Sahibzadas: the four sons of Guru Gobind Singh, all martyred. Baba Santa Singh: in the Court of God he became the keeper of their main gate.
 [^41]: great stand: ਸਾਕਾ, sākā, a deed of martyrdom the Panth remembers.
 [^42]: Diwali falls in Kattak (October to November). Many historians date the martyrdom to 1734 (Sammat 1791).
-[^43]: BSS: the poet's father, Rai Singh, son of Mehtab Singh and grandson through his mother of Sham Singh of the Karorasinghia misl, saw the martyrdom with his own eyes and told it to his son.
+[^43]: Baba Santa Singh: the poet's father, Rai Singh, son of Mehtab Singh and grandson through his mother of Sham Singh of the Karorasinghia misl, saw the martyrdom with his own eyes and told it to his son.
 [^44]: Bhatt: the caste of bards who sang the praises of heroes and patrons.
 [^45]: The source starts its verse numbers again at ॥੧॥ under this title; the English numbering runs on, 60 to 62.
 [^46]: bhagat: devotee.
 [^47]: sword: the poet's ਖੜਗ, khaṛag.
-[^48]: ਚੌਰੰਗ, on every side, all round. BSS: the Turks of the four friends (the four caliphs), struck down by the sword of knowledge.
-[^49]: war drum: the poet's ਨਿਸ਼ਾਨ. BSS: as he went, the shahīd Singhs came for him, singing, and he went with them to the Court of God.
+[^48]: ਚੌਰੰਗ, on every side, all round. Baba Santa Singh: the Turks of the four friends (the four caliphs), struck down by the sword of knowledge.
+[^49]: war drum: the poet's ਨਿਸ਼ਾਨ. Baba Santa Singh: as he went, the shahīd Singhs came for him, singing, and he went with them to the Court of God.
 [^50]: the wheel: ਚਰਖ, charkh, a wheel set with blades on which men were turned and torn to death.

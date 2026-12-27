@@ -1,13 +1,26 @@
-# Panth Prakash, Episode 42
+# Panth Prakash, Episode 42 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੪੨)
 
-## The Episode of the Ramraias and the Bhujangis
+## The Episode of the Ramraias and the Bhujangis (ਰਾਮ ਰਈਅਨ ਔ ਭੁਜੰਗੀਅਨ ਕੀ ਸਾਖੀ)
 
-### (rāmraīāṅ dī ghuṛāṇī vikhe sudhāī: The Ramraias are punished at Ghudani)
+### The Ramraias are punished at Ghudani (ਰਾਮਰਈਆਂ ਦੀ ਘੁੜਾਣੀ ਵਿਖੇ ਸੁਧਾਈ)
 
->**Questions**
+>**Before this:** Sirhind is in the hands of the Khalsa, and people are bringing their complaints to Banda.
 >
->1. Bulaka Singh's complaint?
->2. Banda's response?
+>**Big question:** Which insult should a person let go, and which should they answer?
+>
+>**Key word:** Rāmrāīā (ਰਾਮਰਈਆ), a follower of Ram Rai, the son Guru Har Rai Ji turned away
+>
+>**New people:** Bulaka Singh (ਬੁਲਾਕਾ ਸਿੰਘ), a Singh who sings shabads
+>
+>**New places:** Ghudani (ਘੁੜਾਣੀ), a village near Payal
+>
+>**The story**
+>
+>- **1–2** Bulaka Singh stands up
+>- **3–6** What happened at Ghudani
+>- **7–8** Banda's order
+>
+>**Key lines:** 4, 5, 7
 
 ਦੋਹਰਾ *Dohra*
 
@@ -76,7 +89,10 @@ Taking over the post at Payal, Bulaka Singh had the masands seized and dragged i
 some of them were beaten, all of them were plundered of everything, and they were driven out of their village. (8)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 42.4.*
+### Discussion
+
+1. Bulaka Singh says that he has forgotten the beating, but not the insult to the Guru (3–5). Why does he divide them in this way?
+2. Banda gives Bulaka Singh power over the men who hurt him (7–8). Is this justice?
 
 ---
 ### Notes
@@ -86,7 +102,7 @@ some of them were beaten, all of them were plundered of everything, and they wer
 [^3]: Khatris: the trading and writing caste to which the Gurus belonged.
 [^4]: masands: the agents who once collected the offerings of the Sikhs for the Gurus; Guru Gobind Singh did away with them.
 [^5]: Ramraias: the followers of Ram Rai, the elder son of Guru Har Rai, whom his father cast out; his seat was at Dehradun. The Bhujangis of the title are the young Singhs of the Khalsa.
-[^6]: a sitting of shabad singing: the poet's shabad chauṅkī, a session of kīrtan. BSS: he held it at the hour before dawn.
+[^6]: a sitting of shabad singing: the poet's shabad chauṅkī, a session of kīrtan. Baba Santa Singh: he held it at the hour before dawn.
 [^7]: two-stringed lute: the poet's dutārā.
-[^8]: Jatts: the great farming caste of the Punjab. BSS: the masands were Khatris, and would not accept Guru Gobind Singh as Guru at all.
-[^9]: post: the poet's ṭhāṇā, a post of armed men that held the country and kept order. BSS: Banda gave Bulaka Singh the command of the post at Payal, under which Ghudani fell. Kulwant Singh: Banda sent written orders to the officer at Payal.
+[^8]: Jatts: the great farming caste of the Punjab. Baba Santa Singh: the masands were Khatris, and would not accept Guru Gobind Singh as Guru at all.
+[^9]: post: the poet's ṭhāṇā, a post of armed men that held the country and kept order. Baba Santa Singh: Banda gave Bulaka Singh the command of the post at Payal, under which Ghudani fell. Kulwant Singh: Banda sent written orders to the officer at Payal.

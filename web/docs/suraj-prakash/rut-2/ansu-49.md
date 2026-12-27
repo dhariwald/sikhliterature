@@ -1,12 +1,24 @@
-# Rut 2, Ansu 49
+# Rut 2, Ansu 49 (ਰੁਤ ੨, ਅੰਸੂ ੪੯)
 
-## Husaini Slain and Gupal's Victory; the Birth of Jujhar Singh
+## Husaini Slain and Gupal's Victory; the Birth of Jujhar Singh (ਸ਼੍ਰੀ ਜੁਝਾਰ ਸਿੰਘ ਜਨਮ)
 
->**Questions**
+>**Before this:** Sangatia Singh has gone to bring Raja Gopal to Husain's camp, on a promise of safety.
 >
->2. Kripal's plan for Gupal?
->3. Name the 3 slain leaders on Husain's side.
-
+>**Big question:** What is a promise worth?
+>
+>**New people:** Sahibzada Jujhar Singh (ਜੁਝਾਰ ਸਿੰਘ), the Guru's third son
+>
+>**The story**
+>
+>- **1–6** The Guru's name as surety
+>- **7–9** The trap
+>- **10–17** The battle
+>- **18–20** The enemy that never arrived
+>- **21–26** Gopal thanks the Guru
+>- **27–34** A birth at Anandpur
+>- **35–41** The three brothers
+>
+>**Key lines:** 3, 19, 35
 
 ਦੋਹਰਾ *Dohra*
 
@@ -343,7 +355,11 @@ played with them and fed them. (41)
 
 *Thus ends the forty-ninth ansu of Sri Gur Pratap Suraj Granth, in the second Rut, named the episode of "The Birth of Sri Jujhar Singh".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Rut 2.49.1.*
+---
+### Discussion
+
+1. Sangatia Singh gives the Guru as surety (3), and Kripal swears on dharam (20). What happens to each promise?
+2. The Guru names his son after the battle (35). What does the name Jujhar mean, and what does it look forward to? (39–40)
 
 ---
 ### Notes
@@ -363,7 +379,7 @@ played with them and fed them. (41)
 [^13]: Magh: mid-January to mid-February. The day is the first (ekam) of the latter fortnight; on the reckoning that opens the month with the dark fortnight, that is the bright one (sudi). The verse gives no year.
 [^14]: Sri Jito: Mata Jito, the Guru's wife.
 [^15]: The poet's word is shādiyāna.
-[^16]: hijras (ਹੀਜ): the community of eunuchs who come to sing and dance at a birth to bless the child · the drum and cymbals: ਢੋਲਕ ਟਲਕਾ, the dholak, a hand drum, and ṭalkā, read here as small cymbals.
+[^16]: hijras (ਹੀਜ): the community of eunuchs who come to sing and dance at a birth to bless the child; the drum and cymbals: ਢੋਲਕ ਟਲਕਾ, the dholak, a hand drum, and ṭalkā, read here as small cymbals.
 [^17]: Jujhar: one who fights to the death. Bhai Vir Singh holds that the name Jujhar fits a son born after the battle of Nadaun, and that this son, born when the danger was turned aside by the strength (zor) of Asidhuj, fits the name Zorawar; see his note at Rut 2.44 verse 38 on the order and birth dates of the Sahibzadas. In the poet's account Zorawar Singh is already born, so Jujhar Singh is the third son; the usual tradition makes Jujhar Singh the second son and Zorawar Singh the third.
 [^18]: The poet's word is gotā, gold or silver lace.
 [^19]: Bhai Vir Singh: three kinds of fire, explained at the next chapter's verse 39.

@@ -1,10 +1,25 @@
-# Panth Prakash, Episode 26
+# Panth Prakash, Episode 26 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੨੬)
 
-## The Story of the March to the South
+## The Story of the March to the South (ਦੱਖਣ ਕੋ ਤੁਰਨੇ ਕੀ ਸਾਖੀ)
 
-### (payo Naurang dojak rāhi: Naurang has taken the road to hell)
+### Naurang has taken the road to hell (...ਪਯੋ ਨੌਰੰਗ ਦੋਜਕ ਰਾਹਿ)
 
-*Dohra* ਦੋਹਰਾ
+>**Before this:** The Guru is staying at Talwandi in the Jangal country, with Dalla as his host.
+>
+>**Big question:** Who stays when the road gets hard?
+>
+>**New people:** Mohan, Bhagtu, Bahlo and Rupa, the four families of the Jangal that stay with the Guru
+>
+>**The story**
+>
+>- **1–3** News from the south
+>- **4–7** A cruel word
+>- **8–11** Some turn back
+>- **12** Four families stay
+>
+>**Key lines:** 7, 9, 12
+
+ਦੋਹਰਾ *Dohra*
 
 ਸਤਿਗੁਰ ਤਲਵੰਡੀ ਖੜੇ ਧਯਾਨ ਸੁ ਕੇਤ ਲਗਾਇ ॥\
 ਆਇ ਦਖਣੋਂ ਇਕ ਸਿਖ ਕਹੀ ਪਯੋ ਨੌਰੰਗ ਦੋਜਕ ਰਾਹਿ ॥੧॥
@@ -12,7 +27,7 @@
 The Satguru stood at Talwandi,[^1] his mind fixed on something far away;\
 a Sikh came up from the south and said, "Naurang[^2] has taken the road to hell." (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਸੁਨ ਸਤਿਗੁਰ ਯੌ ਬਚਨ ਉਚਾਰੇ ॥ ਉਸ ਲੜਾਇ ਸੁਤ ਦਯੈ ਮਾਰੇ ॥\
 ਅਬ ਦੱਖਣ ਕੀ ਕਰੀਐ ਚੜ੍ਹਾਈ ॥ ਇਮ ਸਿੰਘਨ ਗੁਰ ਉਚਰ ਸੁਨਾਈ ॥੨॥
@@ -22,7 +37,7 @@ Hearing it, the Satguru spoke these words:\
 Now let us march upon the south."\
 So the Guru spoke, and made it known to the Singhs. (2)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸਤਿਗੁਰ ਆਖਯੋ ਡੱਲ ਸਿੰਘਾ ਚਲ ਤੂੰ ਹਮਰੈ ਨਾਲ ॥\
 ਤੁਮ ਕੋ ਦਿੱਲੀ ਪਤ ਕਰੋਂ ਔ ਪਤਿ ਦਿੱਲੀ ਗਾਲ ॥੩॥
@@ -30,7 +45,7 @@ So the Guru spoke, and made it known to the Singhs. (2)
 The Satguru said, "Dall Singh,[^4] come with us;\
 I shall make you lord of Delhi, and destroy the lord of Delhi." (3)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਢਿਗ ਡੱਲੈ ਥੋ ਖੜੋ ਲਘੁ ਭ੍ਰਾਤ ॥ ਕਹੀ ਡੱਲੈ ਵਲ ਮੋੜ ਮੁਖ ਬਾਤ ॥\
 ਦੇਉਗ ਪਤਸ਼ਾਹੀ ਤੁਧ ਭੀ ਐਸੀ ॥ ਨਿਜ ਪੁੱਤ੍ਰਨ ਕੌ ਦੀਨੀ ਜੈਸੀ ॥੪॥
@@ -64,7 +79,7 @@ our sons, the Sikhs, stand here on their feet."\
 No sooner were the words spoken than Dalla's son was dead,\
 and then the Guru struck camp and marched. (7)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਨੌ ਮਹੀਨੇ ਤੇ ਨੌ ਦਿਨੈ ਤਲਵੰਡੀ ਰਖੈ ਮੁਕਾਮ ॥\
 ਡੇਰਾ ਤੋਰਾ ਰੁਖ ਦਖਣ ਛੱਡ ਤੁਰਕਨ ਬਡ ਥਾਮ ॥੮॥
@@ -72,7 +87,7 @@ and then the Guru struck camp and marched. (7)
 Nine months and nine days he kept his camp at Talwandi;\
 then he struck camp and set his face to the south, leaving the great holdings of the Turks. (8)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਡੱਲਾ ਗੁਰ ਤੇ ਬੇਮੁਖ ਭਯੋ ॥ ਦੋਇ ਤਿੰਨ ਡੇਰਨ ਤੁਰਤ ਮੁੜ ਪਯੋ ॥\
 ਔਰ ਜੰਗਲੀ ਕਿਛ ਸੰਗ ਤੁਰੇ ॥ ਬੇਈਮਾਨ ਹੁਇ ਵਹੁ ਭੀ ਮੁੜੇ ॥੯॥
@@ -88,7 +103,7 @@ they broke faith, and they too turned back. (9)
 There was Kaul, a Sodhi of Kotha;[^10]\
 he heard it said, "Our son has gone along with them,"\
 and he sent his diwans running after them;\
-they picked the boy up, bed and all, and carried him back. (10)
+they picked the boy up, palaṅgh[^11] and all, and carried him back. (10)
 
 ਜਬ ਸਤਿਗੁਰ ਸੋਢੀ ਬੁਲਵਾਯੋ ॥ ਲੋਕਨ ਡੇਰਾ ਖਾਲੀ ਬਤਾਯੋ ॥\
 ਇਸ ਤੌਰ ਬਹੁ ਲੋਕ ਨਠ ਆਏ ॥ ਤੌ ਨਠ ਜੰਗਲੀ ਗੁਰੈ ਤਕਾਏ ॥੧੧॥
@@ -102,12 +117,15 @@ and the Guru watched the men of the Jangal run. (11)
 ਗਏ ਸਤਿਗੁਰੂ ਸੰਗ ਬਹੁ ਦੂਰ ॥ ਸੋ ਹਟੇ ਖੁਸ਼ੀ ਲੈ ਮੁਖੋਂ ਹਜੂਰ ॥੧੨॥
 
 Four households stayed on with the Guru:\
-Mohan's, Bhagtu's, Bahlo's, and those of Rupa.[^11]\
+Mohan's, Bhagtu's, Bahlo's, and those of Rupa.[^12]\
 They went a long way with the Satguru,\
 and turned back only with his blessing from his own lips. (12)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 26.4.*
+### Discussion
+
+1. The Guru answers the insult with "our sons, the Sikhs, stand here on their feet" (7). What does he mean?
+2. The poet names the people who left and the people who stayed. Why does he want us to remember both? (9–12)
 
 ---
 ### Notes
@@ -120,6 +138,7 @@ and turned back only with his blessing from his own lips. (12)
 [^6]: prohat. Baba Santa Singh Akali's reading is that he came of a Brahmin family that had served the Guru's house since Guru Nanak and had become Sikhs; Kulwant Singh calls him the Guru's Brahmin cook.
 [^7]: Jatt: the landholding farming caste of the Punjab, to which Dalla and his people belonged.
 [^8]: The Jangal: the dry, sandy country of the Malwa around Bathinda and Talwandi Sabo.
-[^9]: Baba Santa Singh Akali's reading is that Dalla went only as far as Jhanda Sahib, where he was set on watch with a khanda (the double-edged sword), and at midnight leaned it against the leg of the Guru's bed and went home to Damdama.
-[^10]: Kotha Guru, a village near Talwandi Sabo. Sodhi: the Khatri clan of the Gurus from Guru Ram Das on. Baba Santa Singh Akali's reading is that Kaul held an estate there, and that his son, Abhai Ram, was carried off asleep on his bed by night.
-[^11]: The poet's Rupe wār, those of Rupa: either the village of Bhai Rupa near Talwandi Sabo or the household of Bhai Rupa. Baba Santa Singh Akali reads the four as the households of Mohan, Bhagtu, Bahlo and Bhai Rupa.
+[^9]: Baba Santa Singh Akali's reading is that Dalla went only as far as Jhanda Sahib, where he was set on watch with a khanda (the double-edged sword), and at midnight leaned it against the leg of the Guru's palaṅgh and went home to Damdama.
+[^10]: Kotha Guru, a village near Talwandi Sabo. Sodhi: the Khatri clan of the Gurus from Guru Ram Das on. Baba Santa Singh Akali's reading is that Kaul held an estate there, and that his son, Abhai Ram, was carried off asleep on his palaṅgh by night.
+[^11]: palaṅgh: ਪਲੰਘ, a wide, low seat on four legs, used for sitting and for sleeping.
+[^12]: The poet's Rupe wār, those of Rupa: either the village of Bhai Rupa near Talwandi Sabo or the household of Bhai Rupa. Baba Santa Singh Akali reads the four as the households of Mohan, Bhagtu, Bahlo and Bhai Rupa.

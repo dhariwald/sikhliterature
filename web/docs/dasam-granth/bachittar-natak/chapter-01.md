@@ -1,15 +1,25 @@
-# Bachittar Natak, Chapter 1
+# Bachittar Natak, Chapter 1 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੧)
 
-## ਸ੍ਰੀ ਕਾਲ ਜੀ ਕੀ ਉਸਤਤਿ ॥ The Praise of Sri Kal Ji
+## The Praise of Sri Kal Ji (ਸ੍ਰੀ ਕਾਲ ਜੀ ਕੀ ਉਸਤਤਿ)
 
->**Questions**
+>**Before this:** Guru Gobind Singh Ji begins the story of his own life with a prayer.
 >
->**Define:** Kal (ਕਾਲ), Sri Kharagh (ਸ੍ਰੀ ਖੜਗ)
+>**Big question:** Is there anything that time cannot take?
 >
->**Summarize**
+>**Key words:** Kal (ਕਾਲ), Time and Death; here a name of the One who rules both; khaṛag (ਖੜਗ), a sword
 >
->1. What Kal does to gods, avatars, prophets and kings.
->2. What the Guru says is useless, and what alone saves.
+>**The story**
+>
+>- **1–2** The poet bows to the Sword
+>- **3–17** The One without form
+>- **18–23** The terrible form
+>- **24–30** Kal makes and unmakes
+>- **31–60** The splendour of Kal
+>- **61–78** Kings, avatars and prophets
+>- **79–91** The Guru bows
+>- **92–101** Where to find shelter
+>
+>**Key lines:** 28, 92, 100
 
 #### ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥
 *The Lord is One, attained by the grace of the True Guru*
@@ -1032,11 +1042,16 @@ yet, Kal who are the Sword, without prayer I could not please you, Prabhu, in th
 
 *Here ends the first chapter of the holy book Bachittar Natak, the Praise of Sri Kal Ji. Let it be complete, and let it be blessed. Chapter 1; the running count of verses is not given.*
 
-*Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 54; the closing line divided ਸੰਪੂਰਨ ਸੁਭ ਮਸਤੁ (sampūrṇa, shubham astu). Punjabi commentary from the steek of Narain Singh. Cite as Bachittar Natak 1.2.*
+---
+### Discussion
+
+1. What happens in the end to the kings, the avatars and the prophets? (26–30, 65–75) Why does the Guru name so many?
+2. The Guru lists many things that people do to please the One (61–63, 97–100). What does he say is missing from them?
+
 ---
 ### Notes
 
-[^1]: Bachittar Natak (ਬਚਿਤ੍ਰ ਨਾਟਕ), the Wondrous Drama · ਤ੍ਵ ਪ੍ਰਸਾਦਿ (tva prasādi), by your grace, in the headings of verses 1, 31 and 53.
+[^1]: Bachittar Natak (ਬਚਿਤ੍ਰ ਨਾਟਕ), the Wondrous Drama; ਤ੍ਵ ਪ੍ਰਸਾਦਿ (tva prasādi), by your grace, in the headings of verses 1, 31 and 53.
 [^2]: The holy Sword (ਸ੍ਰੀ ਖੜਗ, Sri Kharag): the Lord as the sword, to whom the book is offered. Narain Singh turns to Prabhu in the second line: help me, so that this book is completed.
 [^3]: Kal (ਕਾਲ): Time and Death, the all-conquering Lord; the Bachittar Natak's name for Akal Purakh. Sri and Ji are the poem's own honorifics; Kal Ju at verse 26 is the same.
 [^4]: Sword (ਖਗ, khag; ਅਸਿ, asi, in line 4). Narain Singh takes the whole verse as addressed to Sri Bhagauti, the sword as the divine power.
@@ -1048,7 +1063,7 @@ yet, Kal who are the Sword, without prayer I could not please you, Prabhu, in th
 [^10]: ਕਾਮੁਕੀ: a woman full of desire; Narain Singh: Rati, wife of Kama, the god of love.
 [^11]: ਨ ਦਾਯਾ ਨ ਦਾਯੰ: Narain Singh: no nurse to dandle him, and no child of his to dandle.
 [^12]: ਦੀਨ (dīn) is both faith and humble; Narain Singh reads the greatest in faith among the faithful. It may also be read the humblest of the humble.
-[^13]: Bow (ਚਾਪ, chāp; ਧਨੁਰ, dhanur, at verse 37; ਕਮਾਣ, kamāṇ, at verse 47) · sword (ਕ੍ਰਿਪਾਣ, kripāṇ; ਖੱਗ, khagg, at verse 37).
+[^13]: Bow (ਚਾਪ, chāp; ਧਨੁਰ, dhanur, at verse 37; ਕਮਾਣ, kamāṇ, at verse 47); sword (ਕ੍ਰਿਪਾਣ, kripāṇ; ਖੱਗ, khagg, at verse 37).
 [^14]: Little drum (ਡਉਰੂ, ḍaurū): the small hourglass drum that Shiva plays.
 [^15]: ਹਾਹਾ ਹੂਹੂ: Narain Singh reads it as laughter. Haha and Huhu are also the names of two Gandharvas, the singers of heaven.
 [^16]: Dissolution (ਪ੍ਰਲੈ, pralaya): the end of a world age, when all things are destroyed.
@@ -1058,10 +1073,10 @@ yet, Kal who are the Sword, without prayer I could not please you, Prabhu, in th
 [^20]: The Puranas (ਪੁਰਾਣ): the old Hindu books of the gods, the kings and the ages of the world.
 [^21]: The writing on the forehead (ਲੇਖ ਮਾਥੰ): each creature's fate. Narain Singh: the iron pen of his hukam.
 [^22]: Mahadin (ਮਹਾਦੀਨ), as printed; Narain Singh: Muhammad.
-[^23]: Saints (ਅਉਲੀਆ, auliyā): the friends of God of the Muslims · prophets (ਅੰਬੀਆ, ambiyā).
+[^23]: Saints (ਅਉਲੀਆ, auliyā): the friends of God of the Muslims; prophets (ਅੰਬੀਆ, ambiyā).
 [^24]: Great pirs (ਗੌਸ, ghaus): the highest rank of Muslim saints.
 [^25]: Mandhata: a king of the Puranas, lord of the whole earth.
-[^26]: Mace (ਗਦਾ, gadā) · noose (ਪਾਸ, pāsh), the snare of the lord of death; Narain Singh: a spear.
+[^26]: Mace (ਗਦਾ, gadā); noose (ਪਾਸ, pāsh), the snare of the lord of death; Narain Singh: a spear.
 [^27]: War drums (ਨਿਸਾਨ, nisān).
 [^28]: Madhu: a demon of the Puranas, slain by Vishnu with his brother Kaitabh (verse 64). Narain Singh: a garland of the heads of demons like Madhu hangs at his neck.
 [^29]: Canopied kings (ਛਤ੍ਰਧਾਰੀ): rulers entitled to the royal canopy.
@@ -1073,37 +1088,37 @@ yet, Kal who are the Sword, without prayer I could not please you, Prabhu, in th
 [^35]: The fourteen worlds (ਚੌਦਹੂੰ ਲੋਕ): the seven worlds above and seven below of the Puranas. Narain Singh: the chakra of his hukam.
 [^36]: Bhadon (ਭਾਦਵ), the month of the late rains, August to September.
 [^37]: Savan (ਸਾਵਣ), the first month of the rains, July to August.
-[^38]: Yantras (ਜੰਤ੍ਰ), charms drawn or written · mantras (ਮੰਤ੍ਰ), spoken spells · tantras (ਤੰਤ੍ਰ, verse 62), rites of power.
+[^38]: Yantras (ਜੰਤ੍ਰ), charms drawn or written; mantras (ਮੰਤ੍ਰ), spoken spells; tantras (ਤੰਤ੍ਰ, verse 62), rites of power.
 [^39]: ਬਿਚਾਰੇ: read as the poor wretches. Narain Singh prints ਬਿਦਾਰੇ, tore apart, but glosses: they went on reasoning to the end.
 [^40]: Celibates (ਬ੍ਰਹਮਚਾਰੀ, brahmachārī). Shutting the nostrils is the holding of the breath in yoga.
 [^41]: The Nath yogis split the ear to wear their great earrings.
 [^42]: Dharam (ਧਰਮ), duty and the right way; the word stays dharam wherever it appears.
 [^43]: Shumbh, Nishumbh and Shronit Bij (Raktabij): demons of the Puranas slain by Chandi, whose story Guru Gobind Singh tells in Chandi Charitra and Chandi di Var.
 [^44]: Narain Singh: the ruts of the chariot wheels became the seas that part the seven continents (ਸਾਤ ਦੀਪ) of the Puranas.
-[^45]: Bhim, the strongest of the Pandavas · Bharath (ਭਰਥ), the king Bharat, after whom India is named.
+[^45]: Bhim, the strongest of the Pandavas. Bharath (ਭਰਥ), the king Bharat, after whom India is named.
 [^46]: Fire sacrifices (ਜੱਗ, yagya).
 [^47]: Buddhas (ਬੋਧ): Narain Singh: the Buddha avatars.
-[^48]: Narsingh, the man-lion · Bavan, the Brahmin dwarf (Vamana) · the great Fish (Matsya): avatars of Vishnu.
+[^48]: Narsingh, the man-lion. Bavan, the Brahmin dwarf (Vamana); the great Fish (Matsya): avatars of Vishnu.
 [^49]: Guardians of the worlds (ਲੋਕ ਪਾਲ, lokpāl): the gods who guard the quarters of the world.
 [^50]: ਅਨੰਤ ਥਾਟ ਤੇ ਥਪੈ: uncertain; Narain Singh: he finds countless means for his own good.
 [^51]: ਇੰਦ੍ਰ ਬਿੰਦ੍ਰੰ: read as Indra and the like; Narain Singh: Indra and Barindra.
 [^52]: ਨਾਥ ਨਾਥੇ: he has put the nose rope on the masters, as on oxen (Narain Singh).
 [^53]: Narain Singh: Vishnu, whose power works in this world.
-[^54]: Gandharvas (ਗੰਧ੍ਰਬ), the singers of heaven · Yakshas (ਜੱਛ), the spirits who guard treasure · serpents (ਭੁਜੰਗ), the nagas.
+[^54]: Gandharvas (ਗੰਧ੍ਰਬ), the singers of heaven. Yakshas (ਜੱਛ), the spirits who guard treasure; serpents (ਭੁਜੰਗ), the nagas.
 [^55]: Akal (ਅਕਾਲ), the Timeless, beyond Kal: the same word as in Akal Purakh.
-[^56]: Khanda (ਖੰਡਾ), the double-edged broadsword · kirpan (ਕ੍ਰਿਪਾਣ) · dagger (ਕਟਾਰ, kaṭār). Narain Singh lists them as the sword, khanda, kirpan and dagger the Lord holds.
+[^56]: Khanda (ਖੰਡਾ), the double-edged broadsword; kirpan (ਕ੍ਰਿਪਾਣ); dagger (ਕਟਾਰ, kaṭār). Narain Singh lists them as the sword, khanda, kirpan and dagger the Lord holds.
 [^57]: Musket (ਤੁਫੰਗ, tufang).
 [^58]: Spear (ਸੈਹਥੀ, saihathī).
-[^59]: Straight sword (ਧੋਪ, dhop) · gauntlet sword (ਪੱਟ, paṭṭā), the blade fixed to an armoured glove. Narain Singh: the straight, narrow sword.
-[^60]: Weapons (ਸਸਤ੍ਰ, shastar), held in the hand · missiles (ਅਸਤ੍ਰ, astar), thrown or shot.
+[^59]: Straight sword (ਧੋਪ, dhop); gauntlet sword (ਪੱਟ, paṭṭā), the blade fixed to an armoured glove. Narain Singh: the straight, narrow sword.
+[^60]: Weapons (ਸਸਤ੍ਰ, shastar), held in the hand; missiles (ਅਸਤ੍ਰ, astar), thrown or shot.
 [^61]: Meru, the golden mountain at the centre of the world in the Puranas.
 [^62]: Kaliyuga (ਕਲ), the dark age, the last of the four ages.
 [^63]: Dhumar Lochan, Chand, Mund, Mahikh (Mahishasur), Chamar, Chichhar and Raktichhar: the demons Chandi slew, as the Chandi stories tell.
 [^64]: Mur and Agh (Aghasur): demons slain by Krishna. Narain Singh takes line 1 as the demons the Lord crushed by the million.
 [^65]: Ravan, Mahiravan, Ghatkan (Kumbhakarna), Baridnad (Meghnad), Akampan, Kumbh and Akumbh: the demon warriors of the Ramayana.
 [^66]: Shambhu, Shiva, set up as the lingam for worship.
-[^67]: Tapasya (ਤਪਸਾ), austerity · cowrie (ਕੌਡੀ, kauḍī), the shell once used as the smallest coin.
+[^67]: Tapasya (ਤਪਸਾ), austerity; cowrie (ਕੌਡੀ, kauḍī), the shell once used as the smallest coin.
 [^68]: A copper (ਕਸੀਰਾ, kasīrā), a tiny copper coin; Narain Singh: a damṛī.
 [^69]: Stones (ਪਾਹਨ): Narain Singh: the stone images of the temples.
 [^70]: ਲਾਂਡ ਕਟਾਏ: circumcision, the Muslim rite (Narain Singh).
-[^71]: Sarasuti (ਸਾਰਸੁਤੀ), Saraswati, goddess of speech and learning · Ganesh, who wrote down the Mahabharata as it was spoken.
+[^71]: Sarasuti (ਸਾਰਸੁਤੀ), Saraswati, goddess of speech and learning. Ganesh, who wrote down the Mahabharata as it was spoken.

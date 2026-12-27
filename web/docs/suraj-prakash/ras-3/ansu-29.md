@@ -1,16 +1,22 @@
-# Ras 3, Ansu 29
+# Ras 3, Ansu 29 (ਰਾਸਿ ੩, ਅੰਸੂ ੨੯)
 
-## The Brahmin Becomes a Sikh; the Merchants of the Town Make a Request
+## The Brahmin Becomes a Sikh; the Merchants of the Town Make a Request (ਬਿੱਪ੍ਰ)
 
->**Questions**
+>**Before this:** Guru Arjan Dev Ji has told a Brahmin what the true Thakur is. The Brahmin has one argument left.
 >
->**Define:** bhākhā (ਭਾਖਾ, the common tongue),
+>**Big question:** Does God need a special language?
 >
->**Summarize:**
+>**Key word:** bhākhā (ਭਾਖਾ), the common tongue that people speak at home
 >
->1. The Brahmin's case for Sanskrit, and the Guru's answer.
->2. How the Brahmin became a Sikh.
->3. The merchants' complaint and what the Guru told them to do.
+>**The story**
+>
+>- **1–3** The Brahmin defends Sanskrit
+>- **4–18** What the common tongue can do
+>- **19–35** The well and the rain
+>- **36–48** The Brahmin's answer
+>- **49–61** The merchants ask for help
+>
+>**Key lines:** 5, 26, 30
 
 ਦੋਹਰਾ *Dohra*
 
@@ -423,9 +429,11 @@ trade began to move, wealth piled up, and they came to great comfort.[^23] (61)
 
 *Thus ends the twenty-ninth ansu of the third Ras of Sri Gur Pratap Suraj Granth, telling the episode of the Brahmin.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 3.29.15.*
+---
+### Discussion
+
+1. How is Sanskrit like water from a well, and the Guru's bani like rain? (26–35)
+2. The Guru says that a good teaching is good in any language, and a bad one is bad in any language (18–19). Why does he add this?
 
 ---
 ### Notes

@@ -1,13 +1,23 @@
-# Ras 2, Ansu 33
+# Ras 2, Ansu 33 (ਰਾਸਿ ੨, ਅੰਸੂ ੩੩)
 
-## The Dream Made Real, and the Raja's Faith in the Satguru
+## The Dream Made Real, and the Raja's Faith in the Satguru (ਨ੍ਰਿਪਤਿ)
 
->1. Who does the raja meet?
->2. What does Guru Arjan tell the raja about his dream?
->3. How did the Satguru help the raja?
->4. What does the raja ask from the Guru, and what does he offer?
+>**Before this:** The raja of Mandi dreamed that he lived and died as a Chandal. Now, out hunting, he is resting alone under a tree.
+>
+>**Big question:** How can the Guru help without wiping out what is written?
+>
+>**The story**
+>
+>- **1–14** The family under the tree
+>- **15–23** The Guru settles the quarrel
+>- **24–36** The raja asks about his dream
+>- **37–43** The Guru explains
+>- **44–51** The raja becomes a Sikh
+>- **52–60** Wealth for the pool
+>
+>**Key lines:** 38, 41, 49
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਕਿਤਿਕ ਕਾਲ ਮਹਿਪਾਲ ਕੌ, ਬੈਠਯੋ ਬਿਤਯੋ ਸੁ ਥਾਨ।\
 ਤਿਸ ਚਂਡਾਲ ਕੌ ਪੁਤ੍ਰ ਇਕ, ਨ੍ਰਿਪ ਕੋ ਦੇਖਯੋ ਆਨਿ ॥੧॥
@@ -15,7 +25,7 @@
 The raja had sat there some while\
 when the son of a Chandal[^1] came and saw him. (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਦੂਰ ਖਰੋ ਹੇਰਤਿ ਲਲਚਾਵੈ। ਕਰਤਿ ਤ੍ਰਾਸ, ਪਰ ਨਿਕਟ ਨ ਆਵੈ।\
 -ਇਹ ਤੋ ਪਿਤਾ ਹਮਾਰੋ ਅਹੈ। ਜੋ ਮਰਿ ਗਯੋ ਸੁ ਛਲ ਹੀ ਲਹੈ- ॥੨॥
@@ -490,16 +500,22 @@ Now hear the story of what came next,\
 as the poet Santokh Singh has finely told it. (60)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਨ੍ਰਿਪਤਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਤੀਨਤ੍ਰਿੰਸਤੀ ਅੰਸੂ ॥੩੩॥
+
 *Thus ends the thirty-third ansu of the second Ras of Sri Gur Pratap Suraj Granth, named "The Episode of the Raja".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935. Cite as Ras 2.33.1.*
+---
+### Discussion
+
+1. Awake, the raja shouts, "You are low; I will not touch you" (14). Then he bows to Kalyana, whom he once sent to prison (49). What has changed in him?
+2. The Guru says the raja took a birth and "lived it out in a single night" (39–41). How does this answer the raja's doubt?
 
 ---
 ### Notes
 
-[^1]: The raja is the raja of Mandi · Chandal: the caste the old order held lowest of all, charged with the burning grounds and with executions · that Chandal is the one the raja had been in his dream (Bhai Vir Singh).
+[^1]: The raja is the raja of Mandi. Chandal: the caste the old order held lowest of all, charged with the burning grounds and with executions; that Chandal is the one the raja had been in his dream (Bhai Vir Singh).
 [^2]: Prabhu: the Lord.
 [^3]: The poet's word is charaṇāmrit. This was charan pāhul, the initiation of the Gurus' time: the Sikh drank water in which the Guru's feet had been washed.
 [^4]: Bhai Kalyana: the Sikh who brought the raja to the Guru (Ras 2.30 to 2.32).
 [^5]: Amritsar: here the pool itself, the pool of nectar, which gave the city its name.
-[^6]: Baba Buddha: the elder Sikh from Guru Nanak's time, who installed each Guru · Bhai Gurdas: poet of the Vars and scribe of the Granth, kin to Sri Arjan through his mother.
+[^6]: Baba Buddha: the elder Sikh from Guru Nanak's time, who installed each Guru. Bhai Gurdas: poet of the Vars and scribe of the Granth, kin to Sri Arjan through his mother.

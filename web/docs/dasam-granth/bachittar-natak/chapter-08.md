@@ -1,12 +1,26 @@
-# Bachittar Natak, Chapter 8
+# Bachittar Natak, Chapter 8 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੮)
 
-## The Battle of Bhangani
+## The Battle of Bhangani (ਭੰਗਾਣੀ ਜੁੱਧ ਬਰਨਨੰ)
 
->**Questions**
+>**Before this:** The Guru was born in Patna and brought to Punjab, and his father has departed for the world of the gods.
 >
->1. Who killed Najabat Khan?
->2. Hari Chand's 3 arrows struck what?
->3. Where did the Guru go after the victory?
+>**Big question:** How should we speak of an enemy who fights well?
+>
+>**New people:** Raja Fateh Shah (ਫਤੇਸਾਹ), who marches against the Guru; Shah Sangram (ਸਾਹ ਸੰਗ੍ਰਾਮ), the name the Guru gives his cousin Sango Shah; Hari Chand (ਹਰੀ ਚੰਦ), a raja who fights on the other side
+>
+>**New places:** Paonta (ਪਾਂਵਟਾ), a town on the bank of the Jamuna
+>
+>**The story**
+>
+>- **1–3** Life at Paonta
+>- **4–11** The Guru's heroes
+>- **12–18** Hari Chand's arrows
+>- **19–23** Shah Sangram's last fight
+>- **24–28** The Guru takes up his bow
+>- **29–34** Three arrows
+>- **35–38** A new village
+>
+>**Key lines:** 21, 29, 34
 
 #### ਅਥ ਰਾਜ ਸਾਜ ਕਥਨੰ ॥ *Now the account of taking up rule*
 
@@ -375,58 +389,63 @@ and they gave up their lives like dogs. (38)
 
 *Here ends the eighth chapter of the holy book Bachittar Natak, called the Account of the Battle of Bhangani. All is true, all is blessed. Chapter 8; verses so far, 320.*
 
-*Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, pages 60 to 63. Punjabi commentary and notes from the Shiromani Steek of the Dasam Sri Guru Granth Sahib Ji, part 1, published by Baba Teja Singh Ji Nihang Singh of Mehron, 1999, written Steek in the notes; the steek of Narain Singh, and the Punjabi of Rattan Singh Jaggi and English of Surinder Singh Kohli in the Shabad OS database, consulted for meaning. Cite as Bachittar Natak 8.22.*
+---
+### Discussion
+
+1. Hari Chand fights for the other side. How does the Guru describe him? (12, 21, 27) What does this show about the Guru?
+2. "The victory was mine, by the grace of Kal" (34). Who does the Guru say won the battle? Look also at verses 29–30.
+
 ---
 ### Notes
 
 [^1]: dharam, ਧਰਮ: what is right, faith and duty in one word; ਸੁਆਮਿ ਧਰਮ (vv. 21, 28) is the dharam a fighting man owes his master.
-[^2]: ਰੋਝ *rojh*, the nilgai or blue bull, the largest antelope of India · ਝੰਖਾਰਾ *jhaṅkhārā*, the barasingha or swamp deer.
-[^3]: Steek: Sri Dasmesh Ji took his seat on the Guru's throne in Sammat 1733 (1676 CE), and the move from Anandpur came in Sammat 1743, in September and October 1686 CE.
+[^2]: ਰੋਝ *rojh*, the nilgai or blue bull, the largest antelope of India; ਝੰਖਾਰਾ *jhaṅkhārā*, the barasingha or swamp deer.
+[^3]: Shiromani Steek: Sri Dasmesh Ji took his seat on the Guru's throne in Sammat 1733 (1676 CE), and the move from Anandpur came in Sammat 1743, in September and October 1686 CE.
 [^4]: Paonta, now Paonta Sahib, on the Jamuna in the hill state of Sirmaur (Nahan).
 [^5]: The poet's word is ਕਾਲਿੰਦ੍ਰੀ, Kalindri, the Jamuna as the daughter of Mount Kalinda.
-[^6]: Fateh Shah, raja of Srinagar in Garhwal. Steek: he led the hill rajas in this battle.
-[^7]: Steek: the hill rajas fell on the Guru near the village of Bhangani, where the ground is partly level and partly hill, and at the sound of their war bugles the villagers scattered. A Sikh ran in, out of breath, with news of the hill army while the Guru was at work on the Krishna Avatar of the Dasam Granth; at once everyone in the fort armed and came out, shouting their war cries.
-[^8]: Sri Shah and Shah Sangram are both Sango Shah. Steek: Shah Sangram, King of Battle, was the son of Sadhu and Bibi Viro; he fought so bravely in battle that the Guru gave him that title.
-[^9]: Steek: the five sons of Bibi Viro, the Guru's father's sister: Shah Sri Shah (Sango Shah), Jit Mall, Gulab Chand, Mahri Chand and Ganga Ram. They drew their swords and stood in the path of the armies, and fell on the enemy with such blows that he could come no further. Jit Mall and Gulab Chand brought riders down by cutting their horses' legs, then hacked them apart as carrots and radishes are cut up for pickle; the ground ran red with blood, and flocks of carrion birds wheeled overhead.
-[^10]: ਤਾਮ *tām*, food. Steek: they made the army like roasted mince; Rattan Singh Jaggi: food for the beasts of prey.
-[^11]: Steek: red-faced with fury, Lal Chand raised the war cry, calling on his comrades to roar like lions, thunder like clouds and fall on the enemy; he himself roared as Hanuman roared in the war of Ram and Ravan, and as Bhim Sen roared his challenge in the Mahabharata.
-[^12]: ਮਾਹਰੂ as printed. The Steek reads Mehar Chand; Rattan Singh Jaggi and Narain Singh read Mahri Chand.
-[^13]: Khan, the Pathan title. Steek: some Muslims of the village of Damla, who had left Aurangzeb's service, had been taken into the Guru's army at the request of Pir Buddhu Shah of Sadhaura; these Pathans broke faith with the salt they had eaten and fought for the hill rajas against the Guru.
-[^14]: Steek: Daya Ram, a Brahmin, son of Mall, met the enemy at Bhangani with great courage, and the Guru gives him the title of a god (devtā). When the rajas' soldiers struck at him, their blades flashed like lightning and their own hands shook; when the Brahmin struck, the young men went down senseless. He caught the bridle of Raja Fateh Shah's horse and asked whether he was Fateh Shah, and told him to look how many had died: the Guru Maharaj was full of blessings and nothing would happen to him, but nothing would be left of Fateh Shah. Fateh Shah came on, and dread of the field took him as he saw army upon army coming; the Brahmin told him that the Guru Maharaj had himself invited him, that he was a believer in the Guru's house and no enemy, and had joined this war only for a marriage tie, at the bidding of his kinsman by marriage. As Fateh Shah looked at the Brahmin, he seemed a tall soldier with a long bow and arrow; the raja took fright, put his horse to the gallop and fled.
+[^6]: Fateh Shah, raja of Srinagar in Garhwal. Shiromani Steek: he led the hill rajas in this battle.
+[^7]: Shiromani Steek: the hill rajas fell on the Guru near the village of Bhangani, where the ground is partly level and partly hill, and at the sound of their war bugles the villagers scattered. A Sikh ran in, out of breath, with news of the hill army while the Guru was at work on the Krishna Avatar of the Dasam Granth; at once everyone in the fort armed and came out, shouting their war cries.
+[^8]: Sri Shah and Shah Sangram are both Sango Shah. Shiromani Steek: Shah Sangram, King of Battle, was the son of Sadhu and Bibi Viro; he fought so bravely in battle that the Guru gave him that title.
+[^9]: Shiromani Steek: the five sons of Bibi Viro, the Guru's father's sister: Shah Sri Shah (Sango Shah), Jit Mall, Gulab Chand, Mahri Chand and Ganga Ram. They drew their swords and stood in the path of the armies, and fell on the enemy with such blows that he could come no further. Jit Mall and Gulab Chand brought riders down by cutting their horses' legs, then hacked them apart as carrots and radishes are cut up for pickle; the ground ran red with blood, and flocks of carrion birds wheeled overhead.
+[^10]: ਤਾਮ *tām*, food. Shiromani Steek: they made the army like roasted mince; Rattan Singh Jaggi: food for the beasts of prey.
+[^11]: Shiromani Steek: red-faced with fury, Lal Chand raised the war cry, calling on his comrades to roar like lions, thunder like clouds and fall on the enemy; he himself roared as Hanuman roared in the war of Ram and Ravan, and as Bhim Sen roared his challenge in the Mahabharata.
+[^12]: ਮਾਹਰੂ as printed. The Shiromani Steek reads Mehar Chand; Rattan Singh Jaggi and Narain Singh read Mahri Chand.
+[^13]: Khan, the Pathan title. Shiromani Steek: some Muslims of the village of Damla, who had left Aurangzeb's service, had been taken into the Guru's army at the request of Pir Buddhu Shah of Sadhaura; these Pathans broke faith with the salt they had eaten and fought for the hill rajas against the Guru.
+[^14]: Shiromani Steek: Daya Ram, a Brahmin, son of Mall, met the enemy at Bhangani with great courage, and the Guru gives him the title of a god (devtā). When the rajas' soldiers struck at him, their blades flashed like lightning and their own hands shook; when the Brahmin struck, the young men went down senseless. He caught the bridle of Raja Fateh Shah's horse and asked whether he was Fateh Shah, and told him to look how many had died: the Guru Maharaj was full of blessings and nothing would happen to him, but nothing would be left of Fateh Shah. Fateh Shah came on, and dread of the field took him as he saw army upon army coming; the Brahmin told him that the Guru Maharaj had himself invited him, that he was a believer in the Guru's house and no enemy, and had joined this war only for a marriage tie, at the bidding of his kinsman by marriage. As Fateh Shah looked at the Brahmin, he seemed a tall soldier with a long bow and arrow; the raja took fright, put his horse to the gallop and fled.
 [^15]: Drona, the teacher of arms to the Pandavas and the Kauravas in the Mahabharata.
-[^16]: Steek: Kirpal Das, the Udasi sadhu (in its line-by-line meaning, a Vairagi sadhu). Hayat Khan, a proud Pathan, was roaring and swinging his sword fast, his cap fallen and his shaven head shining. He struck at Kirpal Das, who caught the blow on his club and struck back so hard that the Khan's sword broke in three; at the third blow Hayat Khan lay flat and never rose. Then Khem Chand, a Rajput and a proud player of gatka, came roaring *Jai Deva, Jai Deva* and mocked a sadhu for fighting Rajputs; Kirpal Das called them snakes reared on the scraps of Aurangzeb, whose heads only a sadhu's club could crush, struck him on the head, and with a second blow sent him spinning onto Hayat Khan's body. Seeing Kirpal Das's daring, his companions took heart and beat Rajputs and Pathans with their clubs; but because they fought only with clubs, many sadhus were killed by the arrows of rajas shooting from far off.
-[^17]: ਕੁਤਕਾ *kutkā*, a short, heavy club. Steek: the club he used for grinding bhang, which he took up and laid on his shoulder.
+[^16]: Shiromani Steek: Kirpal Das, the Udasi sadhu (in its line-by-line meaning, a Vairagi sadhu). Hayat Khan, a proud Pathan, was roaring and swinging his sword fast, his cap fallen and his shaven head shining. He struck at Kirpal Das, who caught the blow on his club and struck back so hard that the Khan's sword broke in three; at the third blow Hayat Khan lay flat and never rose. Then Khem Chand, a Rajput and a proud player of gatka, came roaring *Jai Deva, Jai Deva* and mocked a sadhu for fighting Rajputs; Kirpal Das called them snakes reared on the scraps of Aurangzeb, whose heads only a sadhu's club could crush, struck him on the head, and with a second blow sent him spinning onto Hayat Khan's body. Seeing Kirpal Das's daring, his companions took heart and beat Rajputs and Pathans with their clubs; but because they fought only with clubs, many sadhus were killed by the arrows of rajas shooting from far off.
+[^17]: ਕੁਤਕਾ *kutkā*, a short, heavy club. Shiromani Steek: the club he used for grinding bhang, which he took up and laid on his shoulder.
 [^18]: Kanh, Krishna, who as a boy broke the cowherd women's pots of butter.
-[^19]: Nand Chand, the Guru's diwan. Steek: because Kirpal Das had killed Hayat Khan, Najabat Khan fell on him, and Nand Chand came forward to stop the blow; the Turks surrounded him. Spear in one hand and sword in the other, he turned his horse with his feet and challenged Najabat Khan, and they fought hard. Najabat struck at Nand Chand with all his strength; the Guru saved Nand Chand from the blow, and Najabat, striking so hard, pitched forward. Nand Chand's blade went into his side, and when he drew the dagger out, it brought Najabat Khan's entrails with it.
-[^20]: ਬਰੱਛੀ *barachhī*, spear (ਭੱਲ, v. 15, the same) · ਕ੍ਰਿਪਾਣ, a fighter's sword (ਖੱਗ, v. 17, the same).
-[^21]: tegh, ਤੇਗ, the curved sword · ਜਮਦੱਢ *jamdhaṛh*, a thrusting dagger.
-[^22]: The poet's ਸਨੱਢ, read by the Steek and the other commentators as Sodhi, the Guru's own Khatri clan.
-[^23]: Kirpal Chand, the Guru's mother's brother. Steek: when the Turks surrounded Nand Chand, Mama Kirpal came to his aid and drove them off.
+[^19]: Nand Chand, the Guru's diwan. Shiromani Steek: because Kirpal Das had killed Hayat Khan, Najabat Khan fell on him, and Nand Chand came forward to stop the blow; the Turks surrounded him. Spear in one hand and sword in the other, he turned his horse with his feet and challenged Najabat Khan, and they fought hard. Najabat struck at Nand Chand with all his strength; the Guru saved Nand Chand from the blow, and Najabat, striking so hard, pitched forward. Nand Chand's blade went into his side, and when he drew the dagger out, it brought Najabat Khan's entrails with it.
+[^20]: ਬਰੱਛੀ *barachhī*, spear (ਭੱਲ, v. 15, the same); ਕ੍ਰਿਪਾਣ, a fighter's sword (ਖੱਗ, v. 17, the same).
+[^21]: tegh, ਤੇਗ, the curved sword; ਜਮਦੱਢ *jamdhaṛh*, a thrusting dagger.
+[^22]: The poet's ਸਨੱਢ, read by the Shiromani Steek and the other commentators as Sodhi, the Guru's own Khatri clan.
+[^23]: Kirpal Chand, the Guru's mother's brother. Shiromani Steek: when the Turks surrounded Nand Chand, Mama Kirpal came to his aid and drove them off.
 [^24]: Kshatriya, ਛੱਤ੍ਰੀ, the order of warriors.
-[^25]: ਬਾਨੀਨ: the Steek reads the Khans who were shooting arrows; Narain Singh and Rattan Singh Jaggi read the bold, dashing Khans.
-[^26]: Khurasan, the old name for eastern Iran and the country towards Afghanistan. Steek: Khans who were called the suns of Khurasan.
-[^27]: Gopal, raja of Guler. Steek: Nand Chand struck him a heavy blow in the face.
-[^28]: Hari Chand, raja of Handur (Nalagarh), on the side of the hill rajas. Steek: the blow to Gopal stung Hari Chand, and he took up his bow. While Hari Chand was still fighting, a Sikh brought up a wooden cannon; at the Guru's order it was loaded with powder and stone shot and fired, the stones wounded many hill soldiers, and its roar shook the hill.
-[^29]: arrow: ਤੀਰ *tīr*, ਬਾਣ *bāṇ*, and ਖਤੰਗ *khataṅg* (Persian khadang) at v. 24 · bow: ਕਮਾਣ *kamāṇ*.
+[^25]: ਬਾਨੀਨ: the Shiromani Steek reads the Khans who were shooting arrows; Narain Singh and Rattan Singh Jaggi read the bold, dashing Khans.
+[^26]: Khurasan, the old name for eastern Iran and the country towards Afghanistan. Shiromani Steek: Khans who were called the suns of Khurasan.
+[^27]: Gopal, raja of Guler. Shiromani Steek: Nand Chand struck him a heavy blow in the face.
+[^28]: Hari Chand, raja of Handur (Nalagarh), on the side of the hill rajas. Shiromani Steek: the blow to Gopal stung Hari Chand, and he took up his bow. While Hari Chand was still fighting, a Sikh brought up a wooden cannon; at the Guru's order it was loaded with powder and stone shot and fired, the stones wounded many hill soldiers, and its roar shook the hill.
+[^29]: arrow: ਤੀਰ *tīr*, ਬਾਣ *bāṇ*, and ਖਤੰਗ *khataṅg* (Persian khadang) at v. 24; bow: ਕਮਾਣ *kamāṇ*.
 [^30]: ਰਸੰ ਰੁੱਦ੍ਰ, raudra ras, the mood of wrath, one of the nine moods (rasa) of Indian poetics.
-[^31]: ਰਿਸਿਯੋ ਤੇਜਿ ਮਾਣੰ is hard to read. Steek: the blood of a man struck by an arrow shone red as the sun; Narain Singh: he went red as fire with fury.
-[^32]: ਭੇਰਿ *bheri*, the war horn · ਨਗਾਰੇ *nagāre*, the great war drums.
-[^33]: dakinis (ਡਾਕਣੀ), female spirits that feed on the slain · Chamundis (ਚਾਂਵਡੀ), the female spirits in the train of the goddess Chamunda (Rattan Singh Jaggi); the Steek reads kites and yoginis, Narain Singh witches.
-[^34]: Fateh Shah (Steek, Narain Singh).
-[^35]: The poet's diminutives, ਬੀਰੀਯਾ and ਤੀਰੀਯਾ, are scornful. The Steek, Narain Singh and Rattan Singh Jaggi read the line as none of the Guru's warriors shooting an arrow at the fleeing raja.
-[^36]: The Jaswal is Kesari Chand, raja of Jaswan; Madhukar Shah, raja of Dadhwal (Steek).
-[^37]: The Steek names him Ghazi Chand of Chanderi.
+[^31]: ਰਿਸਿਯੋ ਤੇਜਿ ਮਾਣੰ is hard to read. Shiromani Steek: the blood of a man struck by an arrow shone red as the sun; Narain Singh: he went red as fire with fury.
+[^32]: ਭੇਰਿ *bheri*, the war horn; ਨਗਾਰੇ *nagāre*, the great war drums.
+[^33]: dakinis (ਡਾਕਣੀ), female spirits that feed on the slain. Chamundis (ਚਾਂਵਡੀ), the female spirits in the train of the goddess Chamunda (Rattan Singh Jaggi); the Shiromani Steek reads kites and yoginis, Narain Singh witches.
+[^34]: Fateh Shah (Shiromani Steek, Narain Singh).
+[^35]: The poet's diminutives, ਬੀਰੀਯਾ and ਤੀਰੀਯਾ, are scornful. The Shiromani Steek, Narain Singh and Rattan Singh Jaggi read the line as none of the Guru's warriors shooting an arrow at the fleeing raja.
+[^36]: The Jaswal is Kesari Chand, raja of Jaswan; Madhukar Shah, raja of Dadhwal (Shiromani Steek).
+[^37]: The Shiromani Steek names him Ghazi Chand of Chanderi.
 [^38]: ਸੇਲ *sel*, a lance.
-[^39]: Najabat Khan (also written Nijabat), of Kunjpura, leader of the Khans who broke faith with the Guru's salt, and commander of a hundred horsemen; Sain Buddhu Shah of Sadhaura had placed him in the Guru's service, and now he fought on the enemy's side. Steek: Sango Shah and Najabat Khan struck at each other at the same moment, and both fell.
+[^39]: Najabat Khan (also written Nijabat), of Kunjpura, leader of the Khans who broke faith with the Guru's salt, and commander of a hundred horsemen; Sain Buddhu Shah of Sadhaura had placed him in the Guru's service, and now he fought on the enemy's side. Shiromani Steek: Sango Shah and Najabat Khan struck at each other at the same moment, and both fell.
 [^40]: ਅਸਤ੍ਰ *astra*, a weapon that is thrown or shot, as against ਸਸਤ੍ਰ, a weapon held in the hand.
 [^41]: ਕੀਟ *kīṭ*, a worm or insect: the Guru names himself so before Kal.
-[^42]: Steek: Bhikhan Khan was also one of Najabat Khan's companions, commander of a hundred horsemen. In this battle a thousand hillmen died and thousands were wounded; of four hundred Pathans who had broken faith with the Guru's salt, more than three hundred died, offered up to the war; and between three and four hundred Singhs fell as martyrs.
-[^43]: spirits, ਬੀਰ *bīr* · vetalas, ਬੈਤਾਲ, the spirits that haunt cremation grounds and enter corpses · the adepts, ਸਿੱਧ, Shiva's attendants (Narain Singh, Rattan Singh Jaggi).
-[^44]: ਦਈਵ *daīv*, the Divine. The Steek reads Akal Purakh.
-[^45]: ਪੇਟੀ, the belt (Steek: the waistband) · ਚਿਲਕਤ, read here as the bright cloth; Rattan Singh Jaggi: a silk garment · ਦੁਆਲ, the strap of the belt.
-[^46]: Kal (ਕਲ, ਕਾਲ), the Lord as all-conquering Time, the name the Bachittar Natak gives the Supreme Being; the Steek and Narain Singh read Akal Purakh.
-[^47]: Steek: the young warrior of v. 32 was Hari Chand. With his death the rout began: all the hill rajas and their allies slipped away, and women whose husbands and sons had not come home went searching for them. The queen of Raja Hari Chand of Handur came, found her husband's body, had her slave women build a pyre, and became sati with the raja, and so went to heaven.
-[^48]: Karor Rai: the chief of Kot Lehar (Steek, Narain Singh).
-[^49]: Kahlur, the hill state later called Bilaspur, on the Satluj. Steek: after the victory at Bhangani the Sikhs wanted to take Fateh Shah's state and hold the road from Anandpur to Paonta, but the Guru's aim was not to take any land; it was to give courage and daring to the downtrodden. After the battle he cared for the enemy's wounded as well as his own wounded Sikhs, and for this reason Bhim Chand and many other rajas came to Anandpur in Sammat 1746 (1689 CE), asked his pardon and made peace.
-[^50]: Steek: Anandpur had first been founded by Guru Tegh Bahadur. In Sammat 1745 (1688 CE) the Guru came back to it and settled it again, for in his three or four years away the town had emptied. The raja of Nahan was devoted to the Guru, but for fear of his own brotherhood he fought on neither side, so the Guru left without meeting him. At the full moon of Sammat 1745 he reached the fair at Kapal Mochan and taught the Sikh way there; at Raipur the rani served him with body and mind and took up his Sikhi, and memorials were built wherever his feet had rested; at Dhakauli the Pathans gave him a great welcome, and he had a stepwell dug there. The hill rajas were brought so low, by weddings and by war, that they spent months in weeping. The Steek asks what kind of people they are who call the Bachittar Natak the work of poets.
-[^51]: ਨਿਦਾਨਾ, read as fools by the Steek and Rattan Singh Jaggi; Surinder Singh Kohli reads it as in the end. Steek: he hanged those fools and evildoers from trees.
+[^42]: Shiromani Steek: Bhikhan Khan was also one of Najabat Khan's companions, commander of a hundred horsemen. In this battle a thousand hillmen died and thousands were wounded; of four hundred Pathans who had broken faith with the Guru's salt, more than three hundred died, offered up to the war; and between three and four hundred Singhs fell as martyrs.
+[^43]: spirits, ਬੀਰ *bīr*; vetalas, ਬੈਤਾਲ, the spirits that haunt cremation grounds and enter corpses; the adepts, ਸਿੱਧ, Shiva's attendants (Narain Singh, Rattan Singh Jaggi).
+[^44]: ਦਈਵ *daīv*, the Divine. The Shiromani Steek reads Akal Purakh.
+[^45]: ਪੇਟੀ, the belt (Shiromani Steek: the waistband); ਚਿਲਕਤ, read here as the bright cloth; Rattan Singh Jaggi: a silk garment; ਦੁਆਲ, the strap of the belt.
+[^46]: Kal (ਕਲ, ਕਾਲ), the Lord as all-conquering Time, the name the Bachittar Natak gives the Supreme Being; the Shiromani Steek and Narain Singh read Akal Purakh.
+[^47]: Shiromani Steek: the young warrior of v. 32 was Hari Chand. With his death the rout began: all the hill rajas and their allies slipped away, and women whose husbands and sons had not come home went searching for them. The queen of Raja Hari Chand of Handur came, found her husband's body, had her slave women build a pyre, and became sati with the raja, and so went to heaven.
+[^48]: Karor Rai: the chief of Kot Lehar (Shiromani Steek, Narain Singh).
+[^49]: Kahlur, the hill state later called Bilaspur, on the Satluj. Shiromani Steek: after the victory at Bhangani the Sikhs wanted to take Fateh Shah's state and hold the road from Anandpur to Paonta, but the Guru's aim was not to take any land; it was to give courage and daring to the downtrodden. After the battle he cared for the enemy's wounded as well as his own wounded Sikhs, and for this reason Bhim Chand and many other rajas came to Anandpur in Sammat 1746 (1689 CE), asked his pardon and made peace.
+[^50]: Shiromani Steek: Anandpur had first been founded by Guru Tegh Bahadur. In Sammat 1745 (1688 CE) the Guru came back to it and settled it again, for in his three or four years away the town had emptied. The raja of Nahan was devoted to the Guru, but for fear of his own brotherhood he fought on neither side, so the Guru left without meeting him. At the full moon of Sammat 1745 he reached the fair at Kapal Mochan and taught the Sikh way there; at Raipur the rani served him with body and mind and took up his Sikhi, and memorials were built wherever his feet had rested; at Dhakauli the Pathans gave him a great welcome, and he had a stepwell dug there. The hill rajas were brought so low, by weddings and by war, that they spent months in weeping. The Shiromani Steek asks what kind of people they are who call the Bachittar Natak the work of poets.
+[^51]: ਨਿਦਾਨਾ, read as fools by the Shiromani Steek and Rattan Singh Jaggi; Surinder Singh Kohli reads it as in the end. Shiromani Steek: he hanged those fools and evildoers from trees.

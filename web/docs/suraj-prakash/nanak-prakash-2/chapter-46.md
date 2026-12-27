@@ -1,18 +1,28 @@
-# Nanak Prakash, Part 2, Chapter 46
+# Nanak Prakash, Part 2, Chapter 46 (ਨਾਨਕ ਪ੍ਰਕਾਸ਼, ਉੱਤਰਾਰਧ, ਅਧਯਾਯ ੪੬)
 
-## Serving the Guru's Feet, and His Teaching; Bhai Buddha; Bhai Bala Passes from This World
+## Serving the Guru's Feet, and His Teaching; Bhai Buddha; Bhai Bala Passes from This World (ਭਾਈ ਬਾਲੇ ਕੋ ਪ੍ਰਲੋਕ ਗਮਨ)
 
->**Questions**
+>**Before this:** Bhai Bala has been telling Guru Angad Dev Ji the whole life of Guru Nanak Dev Ji. He now comes to the last part of the story.
 >
->1. The goatherd boy's name and caste?
->2. His gift to the Guru next morning?
->3. Bura's complaint: the worst beating?
->4. How he got the name Bhai Buddha?
->5. Successor Guru Nanak named to Bala?
->6. Bala's request, and Guru Angad's reply?
->7. Who lit Bala's pyre?
+>**Big question:** Can a child be wise?
+>
+>**Key word:** Tapā (ਤਪਾ), an ascetic; the name the villagers gave Guru Nanak Dev Ji
+>
+>**New people:** Bura (ਬੂੜਾ), a boy who grazes goats
+>
+>**The story**
+>
+>- **1–12** The boy with the goats
+>- **13–18** "The light has not dawned"
+>- **19–32** A pot of butter
+>- **33–41** The boy stays
+>- **42–54** Who will come after?
+>- **55–63** The story is told
+>- **64–74** Bala's last days
+>
+>**Key lines:** 11, 27, 53
 
-ਦੋਹਰਾ: *Dohra*
+ਦੋਹਰਾ *Dohra*
 
 ਕਿਉਂ ਜਂਜਾਰ ਉਰਝਯੋ ਮਨਾ! ਕਾਜ ਨ ਤੇਰੇ ਕੋਇ।\
 ਸਤਿਗੁਰ ਚਰਣ ਸਰੋਜ ਕੋ, ਸੇਵਿ ਸਦਾ ਸੁਖ ਹੋਇ ॥੧॥
@@ -22,7 +32,7 @@ Serve the lotus feet of the Satguru, and you will have peace for ever. (1)
 
 ਸ਼੍ਰੀ ਬਾਲਾ ਸੰਧੁਰੁ ਵਾਚ ॥ *Srī Bālā Sandhuru vāch*
 
-ਚੌਪਈ: *Chaupai*
+ਚੌਪਈ *Chaupai*
 
 ਸੁਣਿ ਸ਼੍ਰੀ ਤੇਹਣ ਕੁਲ ਉਜਿਯਾਰਾ! ਪ੍ਰਭੂ ਬਿਰਾਜਹਿਂ ਪੁਰਿ ਕਰਤਾਰਾ।\
 ਇਕ ਦਿਨ ਬਹਿਰ ਬਿਰਛ ਕੀ ਛਾਯਾ। ਬੈਠਿ ਰਹੇ ਗੁਰ ਸਹਿਜ ਸੁਭਾਯਾ ॥੨॥
@@ -208,7 +218,7 @@ and brought it as my gift to you.\
 When I woke at dawn a new eagerness filled me,\
 and I set out without telling anyone." (24)
 
-ਦੋਹਰਾ: *Dohra*
+ਦੋਹਰਾ *Dohra*
 
 'ਭੋ ਬਾਲਿਕ! ਪਿਤ ਮਾਤ ਤੇ, ਆਨਯੋ ਘ੍ਰਿੱਤ ਚੁਰਾਇ।\
 ਬਹੁਰੋ ਜੇ ਘਰ ਜਾਵਈਂ, ਮਾਰਹਿਂ ਤੋਹਿ ਰਿਸਾਇ॥
@@ -216,7 +226,7 @@ and I set out without telling anyone." (24)
 "O boy, you have stolen this ghee from your father and mother and brought it here;\
 if you go home again, they will beat you in their anger. (25)
 
-ਚੌਪਈ: *Chaupai*
+ਚੌਪਈ *Chaupai*
 
 ਇਹ ਮਾਖਨ ਹਮ ਲੇਵਹਿਂ ਨਾਂਹੀ। ਗਮਨਹੁ ਲੇ ਅਪਨੇ ਘਰ ਮਾਂਹੀ।\
 ਪਹੁਂਚਯੋ ਹਮ ਕੋ ਤੈਂ ਜੋ ਲਯਾਇ। ਹ੍ਵੈ ਪ੍ਰਸੰਨ ਦੇਖਯੋ ਉਰ ਭਾਇ' ॥੨੬॥
@@ -258,7 +268,7 @@ to pour in oil and raise the wick,[^7]\
 to drive away the dark and show me what is truly there,\
 to fulfil my hope and so end my pain." (30)
 
-ਸੋਰਠਾ: *Sortha*
+ਸੋਰਠਾ *Sortha*
 
 ਮੁਸਕਾਨੇ ਗੁਨਖਾਨ, ਬਾਣੀ ਤਿਹ ਸੋਂ ਪੁਨ ਭਨੀ।\
 'ਬੂਢੇ ਬਡੇ ਸਮਾਨ, ਬਾਤੈਂ ਤੂੰ ਮੁਖ ਤੇ ਕਹੈਂ' ॥੩੧॥
@@ -272,7 +282,7 @@ The Treasure of virtues smiled and spoke to him again:\
 From that day he has been called "Bhai Buddha," the Old One.\
 He took refuge with the Home of peace, and the Guru of the world showed him compassion. (32)
 
-ਚੌਪਈ: *Chaupai*
+ਚੌਪਈ *Chaupai*
 
 'ਹੇ ਸਿਸੁ ਕਰਿ ਕੈ ਭਾਉਨਿ ਭਾਰੀ। ਬੰਦਨ ਕਰਿ ਕਰਤਾਰ ਅਗਾਰੀ।\
 ਪੂਰਨ ਹੋਵਹਿ ਉਰ ਕੀ ਆਸਾ। ਪ੍ਰਾਪਤਿ ਭਲੋ ਗਯਾਨ ਸੁਖ ਰਾਸਾ' ॥੩੩॥
@@ -354,7 +364,7 @@ One day I went to Sulakhani[^11]\
 and sat down with her quite at ease,\
 and this is what she said to me. (42)
 
-ਦੋਹਰਾ: *Dohra*
+ਦੋਹਰਾ *Dohra*
 
 'ਟਿਕਨ ਦੇਹੁ ਅਬ ਤਪੇ ਕੋ, ਬਿਚਰਣ ਕੀਨ ਬਿਸ਼ਾਲ।\
 ਦੇਸ਼ ਬਿਦੇਸ਼ਨ ਕੇ ਬਿਖੈ, ਰਹਯੋ ਸੰਗ ਚਿਰਕਾਲ ॥੪੩॥
@@ -362,7 +372,7 @@ and this is what she said to me. (42)
 "Let the Tapa stay at home now; he has wandered far and wide,\
 and in our own land and in foreign lands you were with him a long time. (43)
 
-ਚੌਪਈ: *Chaupai*
+ਚੌਪਈ *Chaupai*
 
 ਲੇ ਤੁਝ ਕੋ ਨਿਜ ਸੰਗ ਸਿਧਾਰੈਂ। ਬਾਹਰ ਕਾਲ ਬਿਸਾਲ ਗੁਜ਼ਾਰੈਂ।\
 ਹਮਰੇ ਪਾਸ ਰਹਿਨ ਦਿਹੁ ਅਬ ਹੀ। ਤੁਝ ਬਿਨ ਜਾਇਂ ਵਹਿਰ ਨਹਿਂ ਕਬਿ ਹੀ' ॥੪੪॥
@@ -492,7 +502,7 @@ his heart was glad, and he spoke:\
 "Listen, Bala, you are equal to the Sri Guru;[^17]\
 blessed, blessed, and blessed again is your birth. (59)
 
-ਦੋਹਰਾ: *Dohra*
+ਦੋਹਰਾ *Dohra*
 
 ਤੁਮਰੋ ਮੁਖ ਰਾਂਕਾ ਸ਼ਸ਼ੀ, ਸੁਧਾ ਗਿਰਾ ਸਮ ਭਾਇ।\
 ਸਿਖ ਬਿੰਦਾਰਕ ਪੀਵਹੀਂ, ਨਿਤਪ੍ਰਤਿ ਨਹੀਂ ਅਘਾਇਂ ॥੬੦॥
@@ -500,7 +510,7 @@ blessed, blessed, and blessed again is your birth. (59)
 "Your face is the full moon, and your words are nectar, full of love;\
 the Sikhs will drink them like the gods drinking nectar, day after day, and never have their fill. (60)
 
-ਚੌਪਈ: *Chaupai*
+ਚੌਪਈ *Chaupai*
 
 ਇਸ ਕੀ ਮਹਿਮਾ ਕਹੀ ਨ ਜਾਇ। ਸੁਨਿ ਕੈ ਚਾਰ ਪਦਾਰਥ ਪਾਇ।\
 ਨਹੀ ਅਲਭ ਵਸਤੁ ਹ੍ਵੈ ਕੋਈ। ਜਿਉਂ ਪਾਰਸ ਧਨ ਤੋਟ ਨ ਹੋਈ ॥੬੧॥
@@ -615,13 +625,20 @@ and praised Bala greatly.\
 "he was the loving friend of Sri Nanak." (74)
 
 ---
-ਇਤਿ ਸ਼੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਪ੍ਰਕਾਸ਼ ਗ੍ਰੰਥੇ ਉੱਤਰਾਰ੍ਧੇ 'ਭਾਈ ਬਾਲੇ ਕੋ ਪ੍ਰਲੋਕ ਗਮਨ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਛਿਤਾਲੀਸਮੋਂ ਅਧਯਾਯ ॥੪੬॥\
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਪ੍ਰਕਾਸ਼ ਗ੍ਰੰਥੇ ਉੱਤਰਾਰ੍ਧੇ 'ਭਾਈ ਬਾਲੇ ਕੋ ਪ੍ਰਲੋਕ ਗਮਨ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਛਿਤਾਲੀਸਮੋਂ ਅਧਯਾਯ ॥੪੬॥
+
 *Thus ends the forty-sixth chapter of the Sri Guru Nanak Prakash, Second Half, named "The Account of Bhai Bala's Passing to the Next World."*
+
+---
+### Discussion
+
+1. The Guru calls the boy over and then gives him no work. What was he looking for? (9–11)
+2. "Bodies meet and then must part; but those whose minds have met are never parted" (53). What does the Guru mean? Do you agree?
 
 ---
 ### Notes
 
-[^1]: Bhai Bala, the Sandhu Jatt of Talwandi who travelled with Guru Nanak, is telling the Guru's story to Guru Angad; the heading reads "Sri Bala Sandhu speaks." · The poet writes ਤੇਹਣ for Trehan, Guru Angad's Khatri clan.
+[^1]: Bhai Bala, the Sandhu Jatt of Talwandi who travelled with Guru Nanak, is telling the Guru's story to Guru Angad; the heading reads "Sri Bala Sandhu speaks." The poet writes ਤੇਹਣ for Trehan, Guru Angad's Khatri clan.
 [^2]: Prabhu, the Lord: Bala's name for Guru Nanak throughout.
 [^3]: Kartarpur (ਪੁਰਿ ਕਰਤਾਰਾ), the town Guru Nanak founded on the Ravi, where he spent his last years.
 [^4]: Tapa (ਤਪਾ), an ascetic: the name by which Bala and the country people speak of Guru Nanak.
@@ -634,7 +651,7 @@ and praised Bala greatly.\
 [^11]: Sulakhani (ਸੁਲਖਣੀ), Guru Nanak's wife.
 [^12]: ਉਦਾਸੀ (udāsī), detachment from the world; the name given to Guru Nanak's long journeys.
 [^13]: Siri Chand and Lakhmi Das, Guru Nanak's two sons.
-[^14]: Lahina (ਲਹਿਣਾ), Guru Angad's name before he became Guru. · Khatri (ਛੱਤ੍ਰੀ), the caste of all the Gurus.
+[^14]: Lahina (ਲਹਿਣਾ), Guru Angad's name before he became Guru. Khatri (ਛੱਤ੍ਰੀ), the caste of all the Gurus.
 [^15]: Talwandi, Talwandi Rai Bhoi, Guru Nanak's birthplace and Bala's home; today Nankana Sahib.
 [^16]: Tradition holds that Guru Angad had Bala's account of Guru Nanak written down by Paira Mokha; this is the Janamsakhi of Bhai Bala.
 [^17]: Bhai Vir Singh holds that Guru Angad could never have called anyone equal to Guru Nanak, nor could Bala have heard it or the poet written it; he calls it an early copyist's slip and suggests the reading ਪ੍ਰਿਯ, "dear to the Sri Guru."

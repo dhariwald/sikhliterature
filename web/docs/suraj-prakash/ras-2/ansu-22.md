@@ -1,13 +1,29 @@
-# Ras 2, Ansu 22
+# Ras 2, Ansu 22 (ਰਾਸਿ ੨, ਅੰਸੂ ੨੨)
 
-## The Guruship given to Sri Arjan Ji; the fourth pad of the shabad composed
+## The Guruship given to Sri Arjan Ji; the fourth pad of the shabad composed (ਸ੍ਰੀ ਅਰਜਨ ਕੋ ਗੁਰਿਆਈ ਦੈਨਿ)
 
-*Dohra*
+>**Before this:** Guru Ram Das has three sons, Prithi Chand, Mahadev and Arjan, and Baba Buddha has just spoken in praise of the youngest.
+>
+>**Big question:** What makes someone worthy of the Guruship?
+>
+>**Key words:** tilak (ਤਿਲਕ), the mark on the forehead that installs the Guru; bakhīlī (ਬਖੀਲੀ), backbiting, speaking ill of someone out of envy
+>
+>**The story**
+>
+>- **1–13** The coconut and the tilak
+>- **14–21** The fourth pad
+>- **22–37** Prithi Chand and Baba Buddha
+>- **38–47** Prithi Chand and his father
+>- **48–60** The Guru's answer
+>
+>**Key lines:** 21, 34, 59
+
+ਦੋਹਰਾ *Dohra*
 
 **[1]** Joy rose in the Satguru's heart as he heard the Elder[^1] out. *Buddha has praised him, and
 with that Sri Arjan has become the moon of the lineage.*
 
-*Chaupai*
+ਚੌਪਈ *Chaupai*
 
 **[2]** *The Guruship has been carried on many days now, and in that time he has gained the eye that
 tells substance from worthlessness. When the chief jeweller appraises a jewel, the world learns what
@@ -73,7 +89,7 @@ fitting indeed." Sri Arjan bowed to his father there and then, and composed the 
 > *hau gholī jīu ghol ghumāī jan nānak dās tumāre jīu rahāu 1 8*\
 > I am a sacrifice, my soul a sacrifice; Nanak your servant, your slave.
 
-*Chaupai*
+ਚੌਪਈ *Chaupai*
 
 **[19-21]** Sri Guru Ram Das was gladdened to hear it, and judged: *He will compose a great body of
 sacred verse.* He saw that the making of it was fine and clear, and that it had come at once, with no
@@ -133,7 +149,7 @@ hand." He raised much quarrelling of this kind, and to that Sri Guru uttered a s
 >
 > ਸਾਰਗ ਮਹਲਾ ੪ ਘਰੁ ੩ ਦੁਪਦਾ\
 > ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥\
-> *sārag mahalā 4 gharu 3 dupadā · ik oaṅkār satigur prasād*
+> *sārag mahalā 4 gharu 3 dupadā, ik oaṅkār satigur prasād*
 >
 > ਕਾਹੇ ਪੂਤ ਝਗਰਤ ਹਉ ਸੰਗਿ ਬਾਪ ॥\
 > *kāhe pūt jhagrat hau saṅg bāp*\
@@ -159,7 +175,7 @@ hand." He raised much quarrelling of this kind, and to that Sri Guru uttered a s
 > *updes karat nānak jan tum kau, jau sunahu tau jāi saṅtāp 2 1 7*\
 > Nanak the servant gives you this teaching: if you listen, your torment goes.
 
-*Chaupai*
+ਚੌਪਈ *Chaupai*
 
 **[42-43]** "Prithia, listen. What pride is there in wealth, which forsakes a man and will not stay
 an instant for anyone? Regret is what is left behind, and quarrelling with a father brings no honour.
@@ -217,7 +233,7 @@ one love is in the doing of wrong.* Then he composed a second shabad and recited
 > *chahu pīṛī ād jugād bakhīlī kinai na pāio, har sevak bhāi nistārā 4 2 9*\
 > Through four generations, from the beginning of the ages, no one has gained by backbiting; deliverance comes by the servant's way.
 
-*Chaupai*
+ਚੌਪਈ *Chaupai*
 
 **[48-51]** "The love of Hari is fixed within the man whose good fortune is written from the
 beginning, and Sri Arjan's helper, always, is Hari the Creator, lord of the whole world. What
@@ -251,12 +267,16 @@ hand. Even now, live always in accord. Put pride away, and let the mind be low."
 counselled Prithia, and much restrained him from quarrelling.
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਸ੍ਰੀ ਅਰਜਨ ਕੋ ਗੁਰਿਆਈ ਦੈਨਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਦੁਇ ਬਿੰਸਤੀ ਅੰਸੂ ॥੨੨॥
+
 *Thus in the Sri Gur Pratap Suraj Granth, in the second Ras, the twenty-second ansu, named "The
 Description of the Episode of Giving the Guruship to Sri Arjan".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.22.31.*
+---
+### Discussion
+
+1. Prithi Chand says the seat is his because he is the eldest and he ran the affairs (25). What does Baba Buddha say he was missing? (33–36)
+2. The Guru compares seva to a tree with roots, bark and fruit (56–58). Why must faith come before the fruit?
 
 ---
 ### Notes

@@ -1,6 +1,22 @@
-# Ras 2, Ansu 36
+# Ras 2, Ansu 36 (ਰਾਸਿ ੨, ਅੰਸੂ ੩੬)
 
-## The Yogi Is Taught and Set Free
+## The Yogi Is Taught and Set Free (ਜੋਗੀ ਕੋ ਪ੍ਰਸੰਗ)
+
+>**Before this:** Guru Arjan Dev Ji is answering the yogi's questions about Brahm and Maya.
+>
+>**Big question:** What is left to do once you know the One?
+>
+>**Key word:** jīvan mukt (ਜੀਵਨ ਮੁਕਤ), one who is free while still alive
+>
+>**The story**
+>
+>- **1–7** The snake and the rope
+>- **8–15** Milk and curd, gold and ornaments
+>- **16–20** Those who are free while living
+>- **21–32** The yogi asks to leave
+>- **33–41** The crowd comes to see
+>
+>**Key lines:** 6, 18, 25
 
 ਦੋਹਰਾ *Dohra*
 
@@ -333,9 +349,15 @@ Blessed indeed are such men as this in the world,\
 whose minds have never once been touched by any vice." (41)
 
 ---
+ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਜੋਗੀ ਕੋ ਪ੍ਰਸੰਗ' ਬਰਨਨੰ ਨਾਮ ਖਸ਼ਟਤ੍ਰਿੰਸਤੀ ਅੰਸੂ ॥੩੬॥
+
 *Thus ends the thirty-sixth ansu of the second Ras of Sri Gur Pratap Suraj Granth, named "The Episode of the Yogi".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Ras 2.36.21.*
+---
+### Discussion
+
+1. The Guru asks the yogi to stay for the good of the people (25–26), and the yogi would rather go (27–29). What is the difference between the Guru's path and the yogi's?
+2. How is a rope mistaken for a snake like the world as we see it? (6–7)
 
 ---
 ### Notes

@@ -1,12 +1,20 @@
-# Ras 2, Ansu 38
+# Ras 2, Ansu 38 (ਰਾਸਿ ੨, ਅੰਸੂ ੩੮)
 
-## The Signs of the Pool of Amrit Are Revealed
+## The Signs of the Pool of Amrit Are Revealed (ਪਿੰਗਲ)
 
->**Questions**
->1. Where the healed man waited
->2. What Raj Kuir accused him of
->3. The crowd's advice
->5. What the Guru did before judging
+>**Before this:** Raj Kuir has left her sick husband by a small pool while she begs for food in the village of Tung.
+>
+>**Big question:** How do you know the truth when it is hard to believe?
+>
+>**The story**
+>
+>- **1–8** The husband waits
+>- **9–18** "Where is my husband?"
+>- **19–25** The crowd sends them to the Guru
+>- **26–36** Raj Kuir tells her story
+>- **37–47** The husband tells his
+>
+>**Key lines:** 17, 18, 29
 
 ਦੋਹਰਾ *Dohra*
 
@@ -389,11 +397,15 @@ Saying this, he closed his eyes in meditation,\
 and the wise Guru stilled his mind. (47)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਪਿੰਗਲ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਅਸ਼ਟਤ੍ਰਿੰਸਤੀ ਅੰਸੂ ॥੩੮॥
+
 *Thus ends the thirty-eighth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the Episode of the Cripple.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.38.47.*
+---
+### Discussion
+
+1. Raj Kuir's husband is handsome and well, and she will not go near him (9–18). What does this show about her?
+2. Why does the Guru ask to hear both sides, if he already knows every heart? (25, 37–38, 46–47)
 
 ---
 ### Notes
@@ -403,5 +415,5 @@ BVS. Cite as Ras 2.38.47.*
 [^3]: Ber (ਬਦਰੀ): the jujube tree; this one is Dukh Bhanjani at the edge of the pool in Amritsar.
 [^4]: Raj Kuir (ਰਾਜ ਕੁਇਰ): known in later tradition as Bibi Rajni.
 [^5]: Tung: a village about two miles to the north of Amritsar (Bhai Vir Singh).
-[^6]: Sidhs (ਸਿੱਧ): yogis who claimed miraculous powers · pirs: Muslim holy men.
+[^6]: Sidhs (ਸਿੱਧ): yogis who claimed miraculous powers; pirs: Muslim holy men.
 [^7]: ਚੱਕ, chakk: the Guru's town, Guru ka Chakk, later Amritsar.

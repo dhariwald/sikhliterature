@@ -1,14 +1,27 @@
-# Panth Prakash, Episode 43
+# Panth Prakash, Episode 43 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੪੩)
 
-## The Episode of Maler
+## The Episode of Maler (ਮਲੇਰ ਕਾ ਪ੍ਰਸੰਗ)
 
-### (maler koṭle dī sudhāī: Malerkotla is brought to account)
+### Malerkotla is brought to account (ਮਲੇਰ ਕੋਟਲੇ ਦੀ ਸੁਧਾਈ)
 
->**Questions**
+>**Before this:** Banda now turns to Maler, the town of the Pathans who fought for Wazir Khan.
 >
->1. Kishan Das's request?
->2. What was done with Khwaja Khidar's body?
->3. Miracle of the Panipat banners?
+>**Big question:** What can one good word save?
+>
+>**New people:** Kishan Das (ਕਿਸ਼ਨ ਦਾਸ), a merchant of Maler
+>
+>**New places:** Panipat (ਪਾਣੀਪਤ), where Banda sets his border with Delhi
+>
+>**The story**
+>
+>- **1–2** The Guru's word stands in the way
+>- **3–5** The merchant's request
+>- **6–8** The Pathans leave
+>- **9–11** The graves
+>- **12–14** The country is shared out
+>- **15–16** The banners
+>
+>**Key lines:** 2, 4, 5
 
 ਚੌਪਈ *Chaupai*
 
@@ -144,19 +157,22 @@ no guard at all was set there to keep watch over the banners,\
 for when a Turk came close to one, his body burst into flames. (16)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 43.4.*
+### Discussion
+
+1. Kishan Das can ask for anything (4). What does he ask for, and what else could he have asked?
+2. Two things protect Maler: the Guru's word and an old kindness (2–5). How do they work together?
 
 ---
 ### Notes
 
 [^1]: Maler: Malerkotla, the town of the Pathans south-west of Sirhind.
-[^2]: BSS: the word Guru Gobind Singh spoke for Sher Muhammad of Malerkotla, who protested at the killing of the Sahibzadas, saying that his root would remain (Episode 38).
-[^3]: BSS: in the days when Banda wandered as a faqir he spent the four months of the rains at Malerkotla, and Kishan Das, a bania, looked after him.
+[^2]: Baba Santa Singh: the word Guru Gobind Singh spoke for Sher Muhammad of Malerkotla, who protested at the killing of the Sahibzadas, saying that his root would remain (Episode 38).
+[^3]: Baba Santa Singh: in the days when Banda wandered as a faqir he spent the four months of the rains at Malerkotla, and Kishan Das, a bania, looked after him.
 [^4]: Khwaja Khidar: killed at Ropar (Episode 38); the poet writes Akhvāj Khidar, usually Khwaja Khizar.
 [^5]: Accursed: the poet's mardūd (Persian), cast out, accursed, the name the Guru gave him.
 [^6]: hardest knot of gristle: the poet's gadūd, a gland, a hard lump; a man hard to kill (Episode 38).
 [^7]: Sheikh Sado: the poet's line may also read "another, called a Sheikh". Kulwant Singh: Sheikh Sadruddin, the founder of Malerkotla.
-[^8]: The second line is unclear. BSS: women and men alike made offerings to him. BSS adds that Banda burned him by the power of a mantra.
+[^8]: The second line is unclear. Baba Santa Singh: women and men alike made offerings to him. Baba Santa Singh adds that Banda burned him by the power of a mantra.
 [^9]: Turks: the poet's word for the Muslim rulers and their armies.
 [^10]: Malwais: the Singhs of the Malwa, the country south of the Satluj.
 [^11]: Bhai Fateh Singh: Kulwant Singh: of the family of Bhai Bhagtu, a Sikh of Guru Gobind Singh's time.

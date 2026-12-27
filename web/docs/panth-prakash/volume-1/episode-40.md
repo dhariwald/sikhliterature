@@ -1,14 +1,25 @@
-# Panth Prakash, Episode 40
+# Panth Prakash, Episode 40 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੪੦)
 
-## The Story of the Killing of Bajid
+## The Story of the Killing of Bajid (ਸਾਖੀ ਬਜੀਦੈ ਬਧ ਕੀ ਲਿਖਯਤੇ)
 
-### (itī bajīrā mārio jeṭh sudī ke māṅhi: So Wazira was killed in the bright fortnight of Jeth)
+### So Wazira was killed in the bright fortnight of Jeth (ਇਤੀ ਬਜੀਰਾ ਮਾਰਿਓ ਜੇਠ ਸੁਦੀ ਕੇ ਮਾਂਹਿ)
 
->**Questions**
+>**Before this:** Banda has made his camp on a mound, and Wazir Khan is coming out to meet him.
 >
->1. The Singhs' plea, and Banda's reply?
->2. What Banda's arrow did?
->3. Wazira's end?
+>**Big question:** Where does courage come from when you are losing?
+>
+>**New places:** Chappar Chiri, the plain where the battle is fought
+>
+>**The story**
+>
+>- **1–5** Smoke and guns
+>- **6–11** Who runs, and who stays
+>- **12–23** The Singhs plead with Banda
+>- **24–29** Banda sits on the mound
+>- **30–32** The arrow
+>- **33–34** The end of Wazir Khan
+>
+>**Key lines:** 7, 11, 16
 
 ਚੌਪਈ *Chaupai*
 
@@ -292,24 +303,27 @@ This is how Wazira was killed, struck down at last, in the bright fortnight of t
 in the year Sammat 1767 (1710 CE), at the place called Chappar Chiri.[^16] (34)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 40.4.*
+### Discussion
+
+1. The two sides are very unequal (8–11). Why does the poet make a list of everything Banda does not have?
+2. The Singhs first beg Banda to act, and then tell him to stay seated while they fight (12–28). What changed?
 
 ---
 ### Notes
 
 [^1]: Wazira: the poet's scornful short form for Wazir Khan, the nawab of Sirhind; the title calls him Bajid.
-[^2]: swivel guns mounted on camels: the poet's shutar hathnār, the shutarnāl, a light gun fired from a camel's back (the hathnāl, fired from an elephant, may be meant as well). BSS: camels carrying small guns and long-barrelled muskets.
-[^3]: BSS reads the line as the cannonballs flying in a line, one after another, like the links of a chain. Kulwant Singh: chain firing.
+[^2]: swivel guns mounted on camels: the poet's shutar hathnār, the shutarnāl, a light gun fired from a camel's back (the hathnāl, fired from an elephant, may be meant as well). Baba Santa Singh: camels carrying small guns and long-barrelled muskets.
+[^3]: Baba Santa Singh reads the line as the cannonballs flying in a line, one after another, like the links of a chain. Kulwant Singh: chain firing.
 [^4]: matches: the poet's toṛe, the slow-burning cords that fired the matchlock.
-[^5]: priming pans: the poet's pyāle, cups. BSS: the small cups at the touchhole of a gun, where the priming powder is fired.
-[^6]: faqir: a holy beggar, a wandering ascetic. BSS: they said this sadhu had brought them there to be killed.
+[^5]: priming pans: the poet's pyāle, cups. Baba Santa Singh: the small cups at the touchhole of a gun, where the priming powder is fired.
+[^6]: faqir: a holy beggar, a wandering ascetic. Baba Santa Singh: they said this sadhu had brought them there to be killed.
 [^7]: gold coins: the poet's mohar.
 [^8]: Prabhu: the Lord, a name of the divine.
 [^9]: Meru: the golden mountain at the centre of the world in the Puranas.
 [^10]: Turks: the poet's word for the Muslim rulers and their armies.
 [^11]: Majhail Singhs: the Singhs of the Majha, the country between the Beas and the Ravi, who had joined Banda after the battle at Ropar (Episodes 38 and 39).
-[^12]: double-dealer: the poet's dagābāz. BSS: the trickster who had come over from Wazira with a thousand men and passed himself off as a Hindu (Episode 37); as he fell his foot caught in the stirrup. Kulwant Singh: a traitor among the Khalsa. The poet's ḍār lūṭ, here taken as turning to plunder, is unclear.
-[^13]: arrow: the poet's tīr. BSS: one of the arrows the Satguru had given Banda for the hour of need (Episode 29).
-[^14]: BSS: the Singhs were so angry with him that they drove the stake into his anus; and he was burned alive, for the Satguru had ordered that his body be defiled. Kulwant Singh: a wooden peg driven through his body.
+[^12]: double-dealer: the poet's dagābāz. Baba Santa Singh: the trickster who had come over from Wazira with a thousand men and passed himself off as a Hindu (Episode 37); as he fell his foot caught in the stirrup. Kulwant Singh: a traitor among the Khalsa. The poet's ḍār lūṭ, here taken as turning to plunder, is unclear.
+[^13]: arrow: the poet's tīr. Baba Santa Singh: one of the arrows the Satguru had given Banda for the hour of need (Episode 29).
+[^14]: Baba Santa Singh: the Singhs were so angry with him that they drove the stake into his anus; and he was burned alive, for the Satguru had ordered that his body be defiled. Kulwant Singh: a wooden peg driven through his body.
 [^15]: Jeth: the month from mid-May to mid-June; the bright fortnight (sudī) is the half of the month when the moon is waxing.
 [^16]: Chappar Chiri: a village on the road from Kharar to Banur, near present-day Mohali, where the battle was fought.

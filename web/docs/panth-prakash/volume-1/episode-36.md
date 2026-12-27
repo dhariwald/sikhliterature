@@ -1,8 +1,23 @@
-# Panth Prakash, Episode 36
+# Panth Prakash, Episode 36 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੬)
 
-## The Episode of the Slaughter at Sadhaura
+## The Episode of the Slaughter at Sadhaura (ਸਢੌਰੈ ਕਤਲ ਕੋ ਪ੍ਰਸੰਗ)
 
-### ('jār usai dayo rākh uḍāī'...: 'I shall burn him and scatter his ashes'...)
+### I shall burn him and scatter his ashes... (ਜਾਰ ਉਸੈ ਦਯੋ ਰਾਖ ਉਡਾਈ...)
+
+>**Before this:** Samana has fallen. The Majhail Singhs are still on the road, held back beyond Ropar.
+>
+>**Big question:** What did people fear about the pir, and what did Banda want to show?
+>
+>**New places:** Sadhaura (ਸਢੌਰਾ), a town with the tomb of a famous pir
+>
+>**The story**
+>
+>- **1–2** Waiting for the Majhails
+>- **3–5** The pir of Sadhaura
+>- **6–7** Who was spared
+>- **8–11** The coffin over the gate
+>
+>**Key lines:** 4, 7, 11
 
 ਚੌਪਈ *Chaupai*
 
@@ -99,7 +114,10 @@ this pir knew only a quarter of that same mantra,\
 and with that much he was able to keep the fire from burning." (11)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 36.4.*
+### Discussion
+
+1. Why does the poet tell us so much about the pir's coffin? What had it done to the Hindus of the town? (3, 8–10)
+2. The attack falls on a whole town (6–7). How does the poet tell it, and what do you think about it?
 
 ---
 ### Notes
@@ -108,11 +126,11 @@ and with that much he was able to keep the fire from burning." (11)
 [^2]: Majhail Singhs: the Singhs of the Majha, the country around Amritsar, who were waiting near Kiratpur to come through (Episode 33).
 [^3]: Turks: the poet's word for the Muslim rulers and their people.
 [^4]: the Jamuna: the poet's Jaman.
-[^5]: Kunjpura: a Muslim town near Karnal, on the Punjab side of the Jamuna. Kulwant Singh: the birthplace of Wazir Khan. BSS: an old enemy of the Singhs.
+[^5]: Kunjpura: a Muslim town near Karnal, on the Punjab side of the Jamuna. Kulwant Singh: the birthplace of Wazir Khan. Baba Santa Singh: an old enemy of the Singhs.
 [^6]: Sadhaura: a town near Naraingarh, in the Ambala country. Pir Buddhu Shah of Sadhaura had fought for Guru Gobind Singh at Bhangani and was later put to death by the Mughals.
 [^7]: pir: a Muslim holy man, a Sufi master.
-[^8]: BSS: Hindus and Muslims lived in separate quarters; Banda kept the Singhs off the Hindu quarter and ordered a general slaughter of the Muslims, because they had had Pir Buddhu Shah, the Guru's follower, put to death.
+[^8]: Baba Santa Singh: Hindus and Muslims lived in separate quarters; Banda kept the Singhs off the Hindu quarter and ordered a general slaughter of the Muslims, because they had had Pir Buddhu Shah, the Guru's follower, put to death.
 [^9]: bodī: the tuft of hair a Hindu leaves uncut on the crown of the head; Muslims kept none.
-[^10]: BSS: Muslims do not burn their dead, so a body the fire would not take had to be buried like a Turk's, and could not have the Hindu rites.
-[^11]: match: the poet's toṛā, the slow-burning cord of a matchlock. BSS reads it as a flask of gunpowder.
-[^12]: Aluna: the adept (sidh) whose book of powers Banda kept (Episode 28). Kulwant Singh: a disciple of Gorakhnath. BSS: Banda had the whole mantra in his book, and by heart, for kindling fire and putting it out.
+[^10]: Baba Santa Singh: Muslims do not burn their dead, so a body the fire would not take had to be buried like a Turk's, and could not have the Hindu rites.
+[^11]: match: the poet's toṛā, the slow-burning cord of a matchlock. Baba Santa Singh reads it as a flask of gunpowder.
+[^12]: Aluna: the adept (sidh) whose book of powers Banda kept (Episode 28). Kulwant Singh: a disciple of Gorakhnath. Baba Santa Singh: Banda had the whole mantra in his book, and by heart, for kindling fire and putting it out.

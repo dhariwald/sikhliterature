@@ -1,17 +1,24 @@
-# Panth Prakash, Episode 91
+# Panth Prakash, Episode 91 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੯੧)
 
-## The Episode of Jassa Singh
+## The Episode of Jassa Singh (ਸਾਖੀ ਜੱਸਾ ਸਿੰਘ ਕੀ)
 
-### (shāh kahāyo jassā siṅgh kalāl: Jassa Singh the Kalal came to be called Shah.)
+### Jassa Singh the Kalal came to be called Shah (ਸ਼ਾਹਿ ਕਹਾਯੋ ਜੱਸਾ ਸਿੰਘ ਕਲਾਲ)
 
->**Questions**
+>**Before this:** Kapur Singh is now Nawab, and the Panth is living in peace for a short while.
 >
+>**Big question:** How does a child who sings for his bread become a leader?
 >
->**Understand/Summarize:**
+>**New people:** Jassa Singh's mother; the poet does not give her name
 >
->1. Jassa Singh's mother and the life of kīrtan they led.
->2. How Jassa Singh joined the Khalsa and what Kapur Singh promised him.
->3. What Asmund Khan did, and how the Khalsa answered.
+>**The story**
+>
+>- **1–4** A poor family
+>- **5–9** A life of kirtan
+>- **10–11** The Panth takes the boy
+>- **12–16** The boy who cried
+>- **17–19** The peace ends
+>
+>**Key lines:** 6, 11, 15
 
 ਦੋਹਰਾ *Dohra*
 
@@ -177,32 +184,35 @@ The armies of the Turks[^24] came against the Singhs,\
 and the Singhs fought them from hiding, wherever they could. (19)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 2, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 91.4.*
+### Discussion
+
+1. What did Jassa Singh's mother give him before the Khalsa ever saw him? (4–9)
+2. Jassa Singh comes to Kapur Singh in tears (12–15). What does Kapur Singh see in him?
 
 ---
 ### Notes
 
 [^1]: sākhī: a story told of the Gurus or the Sikhs.
-[^2]: Jassa Singh: Jassa Singh Ahluwalia (1718 to 1783), later leader of the Khalsa. BSS: he became the fourth jathedar of the Budha Dal; born by the Guru's blessing, he was taken as a child with his mother to Mata Sundari Ji in Delhi, who sent him to Nawab Kapur Singh.
-[^3]: Ahluwalias: the poet's ਆਲੂਵਾਲ. BSS: Ahlu is a village, and these Kalals take their name from it.
+[^2]: Jassa Singh: Jassa Singh Ahluwalia (1718 to 1783), later leader of the Khalsa. Baba Santa Singh: he became the fourth jathedar of the Budha Dal; born by the Guru's blessing, he was taken as a child with his mother to Mata Sundari Ji in Delhi, who sent him to Nawab Kapur Singh.
+[^3]: Ahluwalias: the poet's ਆਲੂਵਾਲ. Baba Santa Singh: Ahlu is a village, and these Kalals take their name from it.
 [^4]: Kasur: a town south-east of Lahore.
 [^5]: Kalal: a caste whose trade was distilling and selling liquor.
-[^6]: ਸਰਬਹਿ, all. BSS reads it as sharāb, liquor: he distilled liquor and held the liquor contract. Kulwant Singh: odd jobs.
+[^6]: ਸਰਬਹਿ, all. Baba Santa Singh reads it as sharāb, liquor: he distilled liquor and held the liquor contract. Kulwant Singh: odd jobs.
 [^7]: bāṇī: sacred verse, the Guru's word.
-[^8]: at her side: ਗਾਤ੍ਰੈ, in her gātrā, the belt worn across the body. BSS: the pothī of her daily bāṇī (nitnem).
-[^9]: sat to sing the shabads: ਚੌਂਕੀ, chauṅkī, a sitting of shabad singing. BSS: the Asa di Var in the last watch of the night.
-[^10]: So Dar (ਸੋਦਰ): the evening bāṇī that opens Rahras. BSS: she read Sri Rahras Sahib.
-[^11]: two-stringed lute: ਦੁਤਾਰਾ, dutārā. Read with BSS: the mother held the lute, with the boy and a servant's love; Kulwant Singh has the boy play it.
-[^12]: festival: ਮੇਲਾ, melā, a festival gathering. BSS: Vaisakhi, Diwali and every gathering at Sri Amritsar.
+[^8]: at her side: ਗਾਤ੍ਰੈ, in her gātrā, the belt worn across the body. Baba Santa Singh: the pothī of her daily bāṇī (nitnem).
+[^9]: sat to sing the shabads: ਚੌਂਕੀ, chauṅkī, a sitting of shabad singing. Baba Santa Singh: the Asa di Var in the last watch of the night.
+[^10]: So Dar (ਸੋਦਰ): the evening bāṇī that opens Rahras. Baba Santa Singh: she read Sri Rahras Sahib.
+[^11]: two-stringed lute: ਦੁਤਾਰਾ, dutārā. Read with Baba Santa Singh: the mother held the lute, with the boy and a servant's love; Kulwant Singh has the boy play it.
+[^12]: festival: ਮੇਲਾ, melā, a festival gathering. Baba Santa Singh: Vaisakhi, Diwali and every gathering at Sri Amritsar.
 [^13]: dīvān: the Khalsa's gathering, an assembly for bāṇī and kīrtan.
 [^14]: darshan: a sight of the Guru; here, of the Panth.
 [^15]: Kapur Singh: Nawab Kapur Singh (died 1753), leader of the Khalsa (Episode 90).
-[^16]: BSS: twelve thousand horses were kept with the Panth, and the boy was set to feed them all.
-[^17]: ਕਰਿਯੁਗੁ is obscure; read as "will make (over)". BSS: the Panth will hand you the Patshahi. Kulwant Singh: will one day make the boy a ruler.
+[^16]: Baba Santa Singh: twelve thousand horses were kept with the Panth, and the boy was set to feed them all.
+[^17]: ਕਰਿਯੁਗੁ is obscure; read as "will make (over)". Baba Santa Singh: the Panth will hand you the Patshahi. Kulwant Singh: will one day make the boy a ruler.
 [^18]: Rattan Singh: the poet, Rattan Singh Bhangu.
 [^19]: The source starts its verse numbers again at ॥੧॥ under this heading; the English numbering runs on, 17 to 19.
-[^20]: Aslam Khan: the poet's nawab of Lahore (Episode 90). passed away: ਭਯੋ ... ਬਹੀਰ, read with BSS as died; bahīr is the baggage train that moves off behind a camp.
-[^21]: Asmund Khan: the poet's form; Kulwant Singh reads Abdul Samad Khan. BSS: he took the governorship of Lahore.
-[^22]: rabāb: the stringed instrument of kīrtan; his rabāb sounded: his rule began (BSS).
-[^23]: BSS: the estate of twelve villages and the daily allowance that had been granted to the Khalsa.
+[^20]: Aslam Khan: the poet's nawab of Lahore (Episode 90). passed away: ਭਯੋ ... ਬਹੀਰ, read with Baba Santa Singh as died; bahīr is the baggage train that moves off behind a camp.
+[^21]: Asmund Khan: the poet's form; Kulwant Singh reads Abdul Samad Khan. Baba Santa Singh: he took the governorship of Lahore.
+[^22]: rabāb: the stringed instrument of kīrtan; his rabāb sounded: his rule began (Baba Santa Singh).
+[^23]: Baba Santa Singh: the estate of twelve villages and the daily allowance that had been granted to the Khalsa.
 [^24]: Turks: the poet's word for the Muslim rulers and their armies.

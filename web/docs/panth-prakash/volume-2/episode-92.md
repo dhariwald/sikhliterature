@@ -1,17 +1,25 @@
-# Panth Prakash, Episode 92
+# Panth Prakash, Episode 92 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੯੨)
 
-## The Episode of Nawab Kapur Singh the Bhujaṅgī
+## The Episode of Nawab Kapur Singh the Bhujaṅgī (ਸਾਖੀ ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ ਭੁਜੰਗੀ ਕੀ)
 
-### (bhayo ālo khālse panth maī: Ala became one with the Khalsa Panth.)
+### Ala became one with the Khalsa Panth (ਭਯੋ ਆਲੋ ਖਾਲਸੇ ਪੰਥ ਮਈ)
 
->**Questions**
+>**Before this:** The peace with Lahore is over. Nadir Shah's army is on the road, and the Singhs have had to scatter.
 >
->**Define:** Nadir Shah (ਨਾਦਰ ਸ਼ਾਹ), Ala Singh (ਆਲਾ ਸਿੰਘ), the house of Phul (ਫੁਲਾਇਣ),
->**Summarize (2–3 sentences each):**
+>**Big question:** Why did the Singhs risk their lives to bathe at Amritsar?
 >
->1. The Panth in the Malwa, and how Ala Singh joined it.
->2. Why and how the Khalsa sacked Sirhind.
->3. What the Khalsa found at Amritsar, and what it did there.
+>**New people:** Ala Singh (ਆਲਾ ਸਿੰਘ), of the family of Phul
+>
+>**The story**
+>
+>- **1–4** The Panth in the Malwa
+>- **5–11** Ala Singh joins the Panth
+>- **12–18** "Strike the murdering city"
+>- **19–23** The sack of Sirhind
+>- **24–27** The road to Amritsar
+>- **28–31** The pool is made clean
+>
+>**Key lines:** 17, 24, 29
 
 ਦੋਹਰਾ *Dohra*
 
@@ -270,41 +278,44 @@ They held the festival of Diwali,[^33] and stayed some days in peace;\
 then the armies of the Turks came in strength, and the Singhs went off wherever they could. (31)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 2, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 92.4.*
+### Discussion
+
+1. Why does the Panth choose Sirhind? (14–18) Compare the time when Banda spared it (Episode 41).
+2. What do the Singhs find at Amritsar, and what do they do first? (28–30) What does this place mean to them?
 
 ---
 ### Notes
 
-[^1]: Nadir Shah: the ruler of Persia, who invaded India in 1738 to 1739. BSS: whenever such an invader came, the Khalsa and its families left the Majha for the Malwa, each band on a road it had chosen beforehand.
-[^2]: bhujaṅgī: a young Singh of the Khalsa. BSS: here the Tatt Khalsa; the word was used of those who wore blue.
+[^1]: Nadir Shah: the ruler of Persia, who invaded India in 1738 to 1739. Baba Santa Singh: whenever such an invader came, the Khalsa and its families left the Majha for the Malwa, each band on a road it had chosen beforehand.
+[^2]: bhujaṅgī: a young Singh of the Khalsa. Baba Santa Singh: here the Tatt Khalsa; the word was used of those who wore blue.
 [^3]: the Malwa: the country south of the Satluj.
-[^4]: Brar: a Jatt clan of the Malwa. BSS: they welcomed the Singhs as guests, then, fearing the cost, complained of them and drove them out of the Jangal country.
-[^5]: Thikriwal: the poet's ਠੀਕਰੀ ਵਾਰੇ, a village near Barnala (BSS).
+[^4]: Brar: a Jatt clan of the Malwa. Baba Santa Singh: they welcomed the Singhs as guests, then, fearing the cost, complained of them and drove them out of the Jangal country.
+[^5]: Thikriwal: the poet's ਠੀਕਰੀ ਵਾਰੇ, a village near Barnala (Baba Santa Singh).
 [^6]: the Majha: the country between the Beas and the Ravi, round Amritsar and Lahore.
-[^7]: Budha Singh: the poet writes ਬੁੱਢੋ. BSS: of the line of Bhais settled at Bhai ke Chakk, near Damdama Sahib.
+[^7]: Budha Singh: the poet writes ਬੁੱਢੋ. Baba Santa Singh: of the line of Bhais settled at Bhai ke Chakk, near Damdama Sahib.
 [^8]: laṅgar: the Guru's free kitchen; here, food for the whole Panth.
-[^9]: ਆਕੀ ਹੁਤੋ ਜੋ ਉਸ ਕੁਲੋਂ, read as those who had risen against his house. BSS: he named the men of Raikot and Malerkotla as the ones troubling them.
-[^10]: BSS: he pointed out the rebel nawabs beyond Patiala, and the Khalsa put them down.
-[^11]: Ala: Ala Singh (died 1765), founder of the Patiala state. BSS: until then he was called Ala, Ala the Brar.
-[^12]: the house of Phul: ਫੁਲਾਇਣ, the descendants of Phul, the Phulkians (BSS).
+[^9]: ਆਕੀ ਹੁਤੋ ਜੋ ਉਸ ਕੁਲੋਂ, read as those who had risen against his house. Baba Santa Singh: he named the men of Raikot and Malerkotla as the ones troubling them.
+[^10]: Baba Santa Singh: he pointed out the rebel nawabs beyond Patiala, and the Khalsa put them down.
+[^11]: Ala: Ala Singh (died 1765), founder of the Patiala state. Baba Santa Singh: until then he was called Ala, Ala the Brar.
+[^12]: the house of Phul: ਫੁਲਾਇਣ, the descendants of Phul, the Phulkians (Baba Santa Singh).
 [^13]: khanda pāhul: the Khalsa's amrit, stirred with the khanda, the double-edged sword.
-[^14]: for nothing: ਮੁਖਤ, muft. BSS: the Akali army of the Panth.
-[^15]: Gorjiana: as printed. BSS: the Panth gave the village its name.
+[^14]: for nothing: ਮੁਖਤ, muft. Baba Santa Singh: the Akali army of the Panth.
+[^15]: Gorjiana: as printed. Baba Santa Singh: the Panth gave the village its name.
 [^16]: Sunam: a town south-west of Patiala.
 [^17]: The source starts its verse numbers again at ॥੧॥ under this heading; the English numbering runs on, 12 to 31.
 [^18]: sākhī: a story told of the Gurus or the Sikhs.
 [^19]: Sirhind: the poet's ਸ੍ਰਹੰਦ, the seat of the Mughal governor, north of Patiala.
-[^20]: festival: ਮੇਲਾ, melā, a festival gathering. BSS: the Diwali gathering at Sri Amritsar.
+[^20]: festival: ਮੇਲਾ, melā, a festival gathering. Baba Santa Singh: the Diwali gathering at Sri Amritsar.
 [^21]: sarovar: the pool of amrit round Sri Harimandar Sahib.
 [^22]: the Sahibzadas: Zorawar Singh and Fateh Singh, the younger sons of Guru Gobind Singh, put to death at Sirhind in 1705.
-[^23]: BSS: the Guru's word that within a few days ploughs would be drawn by donkeys over Sirhind, and it would lie waste.
-[^24]: BSS: they rode by night from Thikriwal and went in as the gates were opened at dawn.
+[^23]: Baba Santa Singh: the Guru's word that within a few days ploughs would be drawn by donkeys over Sirhind, and it would lie waste.
+[^24]: Baba Santa Singh: they rode by night from Thikriwal and went in as the gates were opened at dawn.
 [^25]: Turks: the poet's word for the Muslim rulers and their armies.
 [^26]: Malwai: the Singhs and people of the Malwa.
 [^27]: ardās: the standing prayer of the Khalsa.
-[^28]: BSS: they crossed at Hari ke Pattan and the other fords.
+[^28]: Baba Santa Singh: they crossed at Hari ke Pattan and the other fords.
 [^29]: bunga: a building for Sikhs to stay in near a gurdwara.
-[^30]: BSS: dead cattle and horses and horses' dung; barley was sown in the bed of the sarovar as fodder.
+[^30]: Baba Santa Singh: dead cattle and horses and horses' dung; barley was sown in the bed of the sarovar as fodder.
 [^31]: Akal Bunga: the Akal Takht, facing Sri Harimandar Sahib.
-[^32]: ਬਾਧਾ, read with both commentators as vādhā, growth; as printed it means hindrance. BSS: wherever the Panth went, more were made Singhs.
+[^32]: ਬਾਧਾ, read with both commentators as vādhā, growth; as printed it means hindrance. Baba Santa Singh: wherever the Panth went, more were made Singhs.
 [^33]: Diwali: the poet's ਦੀਪ ਮਾਲ, the festival of lamps.

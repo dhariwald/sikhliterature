@@ -1,15 +1,33 @@
-# Rut 1, Ansu 24
-## Having the Ranjit Nagara made
+# Rut 1, Ansu 24 (ਰੁਤ ੧, ਅੰਸੂ ੨੪)
 
-Questions: 
-1. Raja Ratan Rai’s gift to Guru Gobind Singh 2. Define - nagara:  3. Who opposed having a nagara made, and why?  Who did they approach to convince the Guru? 4. (Who is) Raja Bhim Chand :
+## Having the Ranjit Nagara made (ਦੁੰਦਭਿ)
 
+>**Before this:** Raja Ratan Rai of Assam has given his gifts, among them an elephant, and gone home. Anandpur is growing.
+>
+>**Big question:** What does a drum say?
+>
+>**Key word:** nagārā (ਨਗਾਰਾ), a great war drum; only a ruler might beat one
+>
+>**New people:** Raja Bhim Chand (ਭੀਮਚੰਦ) of Kahlur, the hill state around Anandpur
+>
+>**New places:** Bilaspur (ਬਿਲਾਸਪੁਰ), Bhim Chand's capital
+>
+>**The story**
+>
+>- **1–6** An army gathers
+>- **7–12** The Guru orders a drum
+>- **13–19** The masands are afraid
+>- **20–32** They go to Mata Gujri Ji
+>- **33–42** Mata Gujri Ji's plan
+>- **43–45** Her brother answers
+>
+>**Key lines:** 8, 29, 44
 
-*Dohra*
+ਦੋਹਰਾ *Dohra*
 
 **[1]** Raja Ratan Rai[^1] went away, having made his gift of the elephant, and the thought of the Guru left him overcome even as he went. He praised that gentle form, and his praise was great.
 
-*Chaupai*
+ਚੌਪਈ *Chaupai*
 
 **[2-3]** Anandpur stood high in joy, and Guru Mukand[^2] made it bright. Saṅgats came in from wherever they were, and new companies sat down in the paṅgat[^3] every day. Gifts arrived in heaps, and open-handed men brought horses from one country after another. The Guru gave his hukam, and his servants gladly began to settle near him.
 
@@ -58,9 +76,15 @@ Questions:
 **[44-45]** "When men hear his purpose they honour it, every one of them, and they speak as he speaks. It is he who gives instruction to them all, and no one can say a contrary word in his presence. If the restraining of him can be done by you, then say it, and counsel him well. What power have the rest of us to speak of it? Whoever speaks, repents of it afterwards."
 
 ---
+ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਦੁੰਦਭਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਚਤੁਰ ਬਿੰਸਤੀ ਅੰਸੂ ॥੨੪॥
+
 *Thus in the Sri Gur Pratap Suraj Granth, in the first Rut, the twenty-fourth ansu, named the telling of the prasaṅg of the "Dundabhi".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Rut 1.24.12.*
+---
+### Discussion
+
+1. Why does the Guru want a drum? What does he see in the time to come? (7–8)
+2. Which of the masands' reasons are care for the Guru, and which are care for themselves? (14–32)
 
 ---
 ### Notes

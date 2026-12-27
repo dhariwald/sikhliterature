@@ -1,10 +1,26 @@
-# Panth Prakash, Episode 14
+# Panth Prakash, Episode 14 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੧੪)
 
-## Another Prasaṅg[^1]
+## Another Prasaṅg (ਹੋਰ ਪ੍ਰਸੰਗ)[^1]
 
-### (...khālso hovai khud khudā...: ...the Khalsa will be God in himself...)
+### ...The Khalsa will be God in himself... (...ਖਾਲਸੋ ਹੋਵੈ ਖੁਦ ਖੁਦਾ...)
 
-*Dohra* ਦੋਹਰਾ
+>**Before this:** Rattan Singh has told Captain Murray why the Guru gave his sons. Murray now asks how the Panth itself was made.
+>
+>**Big question:** Who should be given power?
+>
+>**Key words:** pāhul (ਪਾਹੁਲ), the water that makes a Sikh; first of the Guru's foot, now of the khanda; khaṇḍā (ਖੰਡਾ), a sword with two edges
+>
+>**The story**
+>
+>- **1–5** Murray's questions
+>- **6–12** A Panth that cannot hide
+>- **13–22** To whom shall I give it?
+>- **23–28** "We are sparrows and they are hawks"
+>- **29–36** A new form, a new name
+>
+>**Key lines:** 17, 19, 26
+
+ਦੋਹਰਾ *Dohra*
 
 ਤਉ ਮਰੀ ਮੁਹਿ ਸੋਂ ਕਹੀ ਫਿਰ ਭਿੰਨ ਭਿੰਨ ਮੋਹਿ ਸਮਝਾਇ ॥\
 ਪੰਥ ਰਚਿਓ ਜਿਮ ਸਤਿਗੁਰੂ ਔਰ ਭਯੋ ਕਿਤ ਦਾਇ ॥੧॥
@@ -12,7 +28,7 @@
 Then Murray[^2] spoke to me again: "Explain it to me point by point,\
 how the Satguru created the Panth, and by what means it came to be. (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਥੀ ਤੁਰਕਨ ਕੀ ਬਡ ਪਤਿਸਾਹੀ ॥ ਹੁਕਮ ਤੁਰਤਿ ਲੰਘ ਸੂਬੇ ਬਾਈ ॥\
 ਮਧ ਸਮੁੰਦਰ ਟਾਪੂ ਘਣੇ ॥ ਦੱਖਣ ਪੂਰਬ ਪਰਬਤ ਸਣੇ ॥੨॥
@@ -46,7 +62,7 @@ so that they did not see the Singhs for what they were?\
 Or did the Panth never press its claim to Patshahi?\
 Or did the Panth stay hidden from them?" (5)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਜਿਮ ਤਿਸ ਉੱਤਰ ਮੈਂ ਦਯੋ ਸੁਨੋਂ ਸੋਊ ਗੁਰ ਸਿੱਖ ॥\
 ਜਨਮਤਿ ਲੁਕਯੋ ਨ ਪੰਥ ਯਹ ਦਭ ਸੂਲਨ ਜਿਉਂ ਮੁਖ ਤਿੱਖ ॥੬॥
@@ -54,7 +70,7 @@ Or did the Panth stay hidden from them?" (5)
 Listen, Sikhs of the Guru, to the answer I gave him:\
 from its birth this Panth was never hidden, like the thorns of dabh grass,[^5] sharp at the point from the first. (6)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਸਿੰਘਨ ਪੰਥ ਕਬ ਲੁਕ ਛਿਪ ਹੋਯੋ ॥ ਸਿੰਘਨ ਪੰਥੁ ਕਬ ਲੁਕੈ ਲੁਕੋਯੋ ॥\
 ਸਿੰਘਨ ਪੰਥ ਦੰਗੈ ਕੋ ਭਇਓ ॥ ਸਿੰਘਨ ਜਨਮ ਸੰਗ ਸ਼ਸਤ੍ਰਨ ਲਇਓ ॥੭॥
@@ -80,7 +96,7 @@ because it was needed for the sake of battle.\
 Without war, when is Patshahi ever won?\
 From the very start the Guru took up the way of war. (9)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਗੁਰੂਅਨ ਮੱਧ ਪਤਿਸ਼ਾਹ ਤੇ ਵਧਯੋ ਹੁਤੋ ਥੋ ਬੈਰ ॥\
 ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਸਿਰ ਦਯੋ ਉਨਿ ਸਿਖ ਕਰੈਂ ਕਿਮ ਖੈਰ ॥੧੦॥
@@ -88,7 +104,7 @@ From the very start the Guru took up the way of war. (9)
 Between the Gurus and the Patshah the enmity had grown and grown.\
 Guru Tegh Bahadur gave his head: how could his Sikhs wish them well? (10)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਗੁਰ ਤੇਗ ਬਹਾਦ੍ਰ ਦੇਹ ਦਿੱਲੀ ਲਾਈ ॥ ਦਿੱਲੀ ਪਤ ਉਨ੍ਹ ਜੜਹਿ ਉਖੜਾਈ ॥\
 ਗੁਰ ਗੋਬਿੰਦ ਸਿੰਘ ਸੋ ਲਖ ਲਈ ॥ ਅਬ ਤੁਰਕਨ ਜੜ੍ਹ ਥੋ ਸੁਕ ਭਈ ॥੧੧॥
@@ -122,7 +138,7 @@ Then the Satguru thought this in his mind:\
 *What do I care for Patshahi?*\
 *I will raise up servants and give the Patshahi to them.* (14)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸਤਿਗੁਰ ਚਿਤ ਮਧ ਇਮ ਠਟੀ ਦਈਐ ਰਾਜਨ ਰਾਜ ਉਠਾਇ ॥\
 ਸਭ ਰਾਜਨ ਏ ਪਰਬਤੀ ਦਯੈ ਖੰਡੋ ਫੜਵਾਇ ॥੧੫॥
@@ -130,7 +146,7 @@ Then the Satguru thought this in his mind:\
 The Satguru resolved in his mind: *let the rule be taken from those who rule,*\
 *and let all these rajas of the hills be made to take up the khanda.* (15)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਫਿਰ ਸਤਿਗੁਰ ਚਿਤ ਸੋਝੀ ਆਈ ॥ ਏਹ ਕਬ ਸਿੱਖ ਬਨੈਂ ਹਮ ਆਈ ॥\
 ਮੁਖਤ ਨਿਆਮਤ ਇਨ ਕਿਮ ਦੱਯੈ ॥ ਕਿਮ ਪੁਤ ਬਿਗਾਨੇ ਮੁੱਖ ਚੁਮੱਯੈ ॥੧੬॥
@@ -153,7 +169,7 @@ Then understanding came into the Satguru's mind:\
 *Now I will raise up the poor and give Patshahi to them,*\
 *and they will know it was the Guru, as a mother, who gave it.* (18)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਦਯੀ ਚੀਜ ਚਹੈ ਗ੍ਰੀਬ ਕਉ ਕਿਉਂ ਅਤਿ ਦਯੋ ਅਖਾਇ ॥\
 ਯਹਿ ਦਯਾਵਾਨ ਘਰ ਗੁਰੂ ਕੋ ਅਰ ਗ੍ਰੀਬ ਨਿਵਾਜ ਅਖਵਾਇ ॥੧੯॥
@@ -161,7 +177,7 @@ Then understanding came into the Satguru's mind:\
 *A gift should go to the poor; why give to those who have been given plenty?*\
 *The house of the Guru is the house of compassion, and is called the cherisher of the poor.* (19)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਸਤ ਸਨਾਤਿ ਔ ਬਾਰਹ ਜਾਤ ॥ ਜਾਨ ਨਹਿ ਰਾਜਨੀਤ ਕੀ ਬਾਤ ॥\
 ਜੱਟ ਬੂਟ ਕਹਿਂ ਜਿਂਹ ਜਗ ਮਾਂਹੀ ॥ ਬਣੀਏ ਬਕਾਲ ਕਿਰਾੜ ਖੱਤ੍ਰੀ ਸਦਾਈ ॥੨੦॥
@@ -195,7 +211,7 @@ Then understanding came into the Satguru's mind:\
 Then the Satguru called the Sikhs and challenged them:\
 "Take up arms and kill the Turks!" (23)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਤੌ ਗਰੀਬ ਸਿੱਖਨ ਨੇ ਨਹਿਂ ਮਨਯੋ ਤੁਰਕਨ ਤੇ ਖ਼ੌਫ ਕੀਨ ॥\
 ਉਨ ਪਹਿ ਫੌਜੈਂ ਅਤਿ ਘਨੀ ਕਬ ਛੋਡੈਂ ਰਾਜ ਜਮੀਨ ॥੨੪॥
@@ -203,7 +219,7 @@ Then the Satguru called the Sikhs and challenged them:\
 But the poor Sikhs would not accept it, for they were afraid of the Turks:\
 the Turks had armies beyond counting, and when would they ever give up their rule and their land? (24)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਤੌ ਸਿੱਖਨ ਯੌ ਮੰਨੀ ਨ ਬਾਤ ॥ ਹਮ ਤੇ ਤੁਰਕ ਕਬ ਮਾਰੇ ਜਾਤ ॥\
 ਅਸੀਂ ਚਿਰੀਆ ਵੈ ਸਾਨੀ ਬਾਜ ॥ ਹਮ ਛੇਲੈ ਵੈ ਬਘਯਾੜਨ ਸਾਜ ॥੨੫॥
@@ -229,7 +245,7 @@ who were all without arms.\
 Challenge some Rajput raja instead,\
 someone who could get your work done." (27)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਤੌ ਸ੍ਰੀ ਸਤਿਗੁਰ ਸੋਚਿਓ ਕਯਾ ਯਹ ਸਿੱਖਨ ਕੀਨ ॥\
 ਹਮ ਚਹਿਂ ਦੇਂ ਪਤਿਸਾਹੀ ਸਿੱਖਨ ਉਨ ਨੈ ਨਾਹਿ ਨਾਹਿ ਕੀਨ ॥੨੮॥
@@ -237,7 +253,7 @@ someone who could get your work done." (27)
 Then Sri Satguru thought: *what is this the Sikhs have done?*\
 *I want to give the Sikhs Patshahi, and they have said no and no again.* (28)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਹੁਤੋ ਗੁਰੂ ਸ੍ਰੀ ਜਾਣੀ ਜਾਣ ॥ ਸਭੀ ਬਿਧੀ ਗੁਰੂ ਲਈ ਪਛਾਣ ॥\
 ਯਹ ਚਰਣ ਪਹੁਲ ਹੈ ਸ਼ਾਂਤ ਸਰੂਪ ॥ ਤੇਜ ਨਾਹਿ ਯਹਿ ਮਾਂਹਿ ਅਨੂਪ ॥੨੯॥
@@ -247,7 +263,7 @@ understood every part of it:\
 this charan pāhul[^15] is of the nature of peace,\
 and peerless as it is, there is no fire in it. (29)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸੇਹਲੀ ਟੋਪੀ ਸਿਰ ਧਰੈਂ ਦਾਸਹਿ ਨਾਮ ਕਹਾਇ ॥\
 ਹੁਤੀ ਦਯਾ ਮਧ ਰੂਪ ਬਹੁ ਇਮ ਨਹਿਂ ਸ਼ਸਤ੍ਰ ਫੜਾਇ ॥੩੦॥
@@ -255,7 +271,7 @@ and peerless as it is, there is no fire in it. (29)
 They wore the selhī topī[^16] on their heads and took the name Das;[^17]\
 they were steeped in compassion, and so they would not take up arms. (30)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਅਬ ਸਿੱਖਨ ਰੂਪ ਪਲਟਾਈਐ ॥ ਤੇਜ ਧਾਰੀ ਜਿਮ ਲਖ ਭੌ ਖਾਈਐ ॥\
 ਤੇਜ ਨਾਮ ਕੋਊ ਇਨੈ ਧਰੱਯੈ ॥ ਕਰ ਪਾਹੁਲ ਇਨੈਂ ਤੇਜ ਪਿਲੱਯੈ ॥੩੧॥
@@ -289,7 +305,7 @@ and every one of them, each on his own, will be a Patshah.\
 With iron they will cut through men as through reeds and stubble;\
 having drunk the pāhul of the khanda, they will not turn from the khanda. (34)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਖਾਲਸੋ ਹੋਵੈ ਖੁਦ ਖੁਦਾ ਜਿਮ ਖੂਬੀ ਖੂਬ ਖੁਦਾਇ ॥\
 ਆਨ ਨ ਮਾਨੈ ਆਨ ਕੀ ਇਕ ਸੱਚੇ ਬਿਨ ਪਤਿਸ਼ਾਹ ॥੩੫॥
@@ -297,7 +313,7 @@ having drunk the pāhul of the khanda, they will not turn from the khanda. (34)
 The Khalsa will be khud khudā,[^19] God in himself, as God is the best of all that is good;\
 he will accept the authority of no other, only of the one true Patshah. (35)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਭੂਤ ਪ੍ਰੇਤ ਔ ਮੜ੍ਹੀ ਮਸਾਣ ॥ ਨਹਿਂ ਮਾਨੈ ਵਹਿ ਗੁਗੋ ਸੁਲਤਾਨ ॥\
 ਟਿੱਕੋ ਜਨੇਊ ਪਹਿਰੈਂ ਨ ਧੋਤੀ, ਇਕ ਸੁਨਹਿਰੇ ਖਾਹਿਂ ਗਹੁ ਗੋਤੀ ॥੩੬॥
@@ -308,10 +324,14 @@ They will wear no tilak,[^21] no sacred thread and no dhoti,\
 and men of many a clan will eat together from one sunehria.[^22] (36)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 14.1.*
+### Discussion
+
+1. The Guru could give power to the rajas of the hills. Why does he choose the poor? (15–23)
+2. The Sikhs say that they are sparrows and kids, and the Turks are hawks and wolves (25–27). What does the Guru see that they need? (29–34)
 
 ---
 ### Notes
+
 [^1]: prasaṅg: an episode or account within a longer telling.
 [^2]: The poet writes the name as Marī. Captain William Murray, the East India Company's agent at Ambala, at whose asking Rattan Singh Bhangu set down this history.
 [^3]: suba here is a province of the Mughal Patshahi.
@@ -324,13 +344,13 @@ and men of many a clan will eat together from one sunehria.[^22] (36)
 [^10]: kard: a knife or short blade.
 [^11]: talwar: the curved sword.
 [^12]: Rajput: the warrior jāti of the hill rajas.
-[^13]: The seven sanāts and twelve jātis: a stock phrase for the whole range of low-born groups; jāti is caste group by birth. · The jātis named in verses 20 to 22: Jatt, landholding farmers (Jatt-būt, a jingle, is Jatts and their like, said with contempt); bania, bakāl, kirar, traders and shopkeepers; Khatri, the trading and clerical jāti of the Punjab; Lohar, blacksmiths; Tarkhan, carpenters; Chhimba, cloth printers; Kalal, distillers; Gujjar, Gwar, Ahir, herders; Kamboj, farmers; Sudra, the lowest of the four varnas; Jhinwar, water carriers; Nai, barbers; Aroria, traders (the source has Rore); Ghumiar, potters; Saini, market gardeners; Sunar, goldsmiths; Chuhra, sweepers; Chamar, leatherworkers; Bhatt, bards; bahurupia, players in many disguises; Labana, carriers and traders.
+[^13]: The seven sanāts and twelve jātis: a stock phrase for the whole range of low-born groups; jāti is caste group by birth. The jātis named in verses 20 to 22: Jatt, landholding farmers (Jatt-būt, a jingle, is Jatts and their like, said with contempt); bania, bakāl, kirar, traders and shopkeepers; Khatri, the trading and clerical jāti of the Punjab; Lohar, blacksmiths; Tarkhan, carpenters; Chhimba, cloth printers; Kalal, distillers; Gujjar, Gwar, Ahir, herders; Kamboj, farmers; Sudra, the lowest of the four varnas; Jhinwar, water carriers; Nai, barbers; Aroria, traders (the source has Rore); Ghumiar, potters; Saini, market gardeners; Sunar, goldsmiths; Chuhra, sweepers; Chamar, leatherworkers; Bhatt, bards; bahurupia, players in many disguises; Labana, carriers and traders.
 [^14]: Jani Jan: one who knows what is in every heart, a title of the Guru.
 [^15]: charan pāhul: initiation by water touched by the Guru's foot, the Sikh rite before the Khalsa.
 [^16]: selhī topī: a cap worn with a woollen cord, the dress of the Udasi ascetics; Baba Santa Singh Akali notes that Sikhs wore it up to the time of the Tenth Guru.
 [^17]: Das, servant, added to their names.
 [^18]: Kshatriya: the warrior varna.
 [^19]: khud khudā: God in himself.
-[^20]: Guga: Guga Pir, a snake saint worshipped in the Punjab. · the Sultan: Sakhi Sarwar Sultan, a Muslim saint whose shrine drew many Hindus.
+[^20]: Guga: Guga Pir, a snake saint worshipped in the Punjab. The Sultan: Sakhi Sarwar Sultan, a Muslim saint whose shrine drew many Hindus.
 [^21]: tilak: the mark on the forehead.
 [^22]: sunehria: a large metal bowl.

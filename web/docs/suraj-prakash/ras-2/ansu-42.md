@@ -1,14 +1,22 @@
-# Ras 2, Ansu 42
+# Ras 2, Ansu 42 (ਰਾਸਿ ੨, ਅੰਸੂ ੪੨)
 
-## Bhai Bhagtu, Continued
+## Bhai Bhagtu, Continued (ਭਾਈ ਭਗਤੂ)
 
->**Questions**
+>**Before this:** By Guru Ram Das Ji's word, a son has been born to the old couple Adam and his wife.
 >
->1. Who fed the family at the birth?
->2. The old man's prediction?
->3. Bhagtu's instruction to his mother?
->4. Who found the hidden water?
->5. Bhagtu's seva at the end?
+>**Big question:** Why would someone hide a miracle?
+>
+>**Key word:** Jangal (ਜੰਗਲ ਦੇਸ਼), the dry country in the south of Punjab
+>
+>**The story**
+>
+>- **1–7** A child of good signs
+>- **8–15** Thirst on the road
+>- **16–21** The water under the clod
+>- **22–30** The shepherd
+>- **31–34** Bhagtu at the pool
+>
+>**Key lines:** 8, 19, 34
 
 ਦੋਹਰਾ *Dohra*
 
@@ -311,12 +319,15 @@ and kept at it with love till evening. (34)
 
 *Thus ends the forty-second ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Bhai Bhagtu.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.42.34.*
+---
+### Discussion
+
+1. Bhagtu tells his mother to put the clod back and tell no one (18–19). Why does he not want it known?
+2. Bhagtu can bring water out of dry ground, but at Amritsar he digs and carries earth like everyone else (33–34). What does this show?
 
 ---
 ### Notes
+
 [^1]: Bhai Vir Singh: the kin here are the sharīk, the rival kinsmen of the clan.
 [^2]: Satnam: the True Name, the Name of Akal Purakh.
 [^3]: Jeth: the hottest month, May to June.

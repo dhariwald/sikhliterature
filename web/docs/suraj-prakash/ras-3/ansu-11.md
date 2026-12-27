@@ -1,16 +1,23 @@
-# Ras 3, Ansu 11
+# Ras 3, Ansu 11 (ਰਾਸਿ ੩, ਅੰਸੂ ੧੧)
 
-## The Return to Sri Amritsar
+## The Return to Sri Amritsar (ਸ਼੍ਰੀ ਗੁਰ ਰਾਮਦਾਸ ਨਗਰ ਪ੍ਰਵੇਸ਼)
 
->**Questions**
+>**Before this:** Guru Arjan Dev Ji's family has lived three years at Vadali, and Hargobind Ji has come through several dangers there.
 >
+>**Big question:** How do you treat a brother who wishes you harm?
 >
+>**Key word:** paṅgat (ਪੰਗਤ), the row in which everyone sits together to eat
 >
->**Summarize:**
+>**The story**
 >
->1. The journey from Vadali back to Ramdaspur.
->2. The Guru's visits to Prithia and to Mahadev.
->3. The great feast when Sri Hargobind turned three.
+>- **1–7** Home to Ramdaspur
+>- **8–12** A visit to Prithia
+>- **13–15** A visit to Mahadev
+>- **16–18** The child at home
+>- **19–25** The feast
+>- **26–31** Mahadev goes home happy
+>
+>**Key lines:** 8, 11, 26
 
 ਦੋਹਰਾ *Dohra*
 
@@ -80,7 +87,7 @@ may you be happy always and stay settled in this city; accept our gifts, and be 
 When the household goods had been seen to and unloaded, the Guru went to his father's place.[^8]\
 Barefoot, with her son in her lap, Mata Ganga went with him, taking a great deal of fine prashad.[^9]\
 They went with joined hands and bowed there, made their prayer, and had the prashad shared out.\
-In deep humility they made the pradakshiṇā (walking in a circle) three times, sat a little while, and bowed again with faithful hearts. (7)
+In deep humility they made the parikarma (walking in a circle) three times, sat a little while, and bowed again with faithful hearts. (7)
 
 ਤੈਸੀ ਬਿਧਿ ਗੰਗ ਸੁਤ ਸੰਗ ਲੈ ਕਰਤਿ ਭਈ ਪੂਜ ਗੁਰੂ ਥਾਨ ਕੋ ਸਦਨ ਪੁਨਿ ਆਇ ਕੈ।\
 ਜਗਤ ਮ੍ਰਿਜਾਦ ਹੇਤ ਬਹੁਰੋ ਬਿਚਾਰਯੋ ਉਰ, -ਜੇਠੋ ਹੈ ਸਹੋਦਰ ਸਮੀਪ ਮਿਲੈਂ ਜਾਇ ਕੈ-।\
@@ -302,20 +309,24 @@ until evening, all in peace: small drums and many trumpets. (30)
 A great joyful din rose, and the Satguru's fame spread wide;\
 in the Guru's darbar[^28] there was great giving and receiving. (31)
 ---
+
+---
 ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਤ੍ਰਿਤਿਯ ਰਾਸੇ 'ਸ਼੍ਰੀ ਗੁਰ ਰਾਮਦਾਸ ਨਗਰ ਪ੍ਰਵੇਸ਼' ਬਰਨਨੰ ਨਾਮ ਇਕਾਦਸ਼ਮੋਂ ਅੰਸੂ ॥੧੧॥
 
 *Thus ends the eleventh ansu of the third Ras of Sri Gur Pratap Suraj Granth, telling of the entry into the city of Sri Guru Ram Das.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 3.11.5.*
+---
+### Discussion
+
+1. The Guru knows what Prithia is like, and still bows to him and puts his son at Prithia's feet (8–12). Why?
+2. Prithia and Mahadev are both elder brothers who did not become Guru. How does each one take it? (11, 13–15, 25–28)
 
 ---
 ### Notes
 
 [^1]: Mata Ganga: Guru Arjan's wife, Sri Hargobind's mother.
 [^2]: The city of Ramdas: Ramdaspur, the early name of Amritsar, after Guru Ram Das.
-[^3]: small drums: the poet's dundabhi, war drums, here small ones · trumpets: the poet's nafīr (Bhai Vir Singh: tūtīāṅ) · mridang: a two-headed drum.
+[^3]: small drums: the poet's dundabhi, war drums, here small ones; trumpets: the poet's nafīr (Bhai Vir Singh: tūtīāṅ); mridang: a two-headed drum.
 [^4]: rabābī: the players of the rabāb, the stringed instrument of kīrtan, who sang the Guru's shabads.
 [^5]: Vadali: Guru ki Wadali, about four miles west of Amritsar, where the Guru had moved to escape Prithia's trouble (Ansu 4).
 [^6]: ardās: a prayer of petition made standing before the Guru.

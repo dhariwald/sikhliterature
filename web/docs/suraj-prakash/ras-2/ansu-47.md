@@ -1,13 +1,23 @@
-# Ras 2, Ansu 47
+# Ras 2, Ansu 47 (ਰਾਸਿ ੨, ਅੰਸੂ ੪੭)
 
-## Bhai Behlo, Continued
+## Bhai Behlo, Continued (ਭਾਈ ਬਹਿਲੋ)
 
->**Questions**
+>**Before this:** Bhai Behlo, a leader of the Sultanis, has asked Guru Arjan Dev Ji for a sign before he will come.
 >
->1. What Behlo threw into the Satluj?
->3. What made the bricks fire red?
->4. Behlo's offering, and the Guru's reply?
->5. Where Behlo's eyes stayed while carrying?
+>**Big question:** What does it take to change your path?
+>
+>**Key word:** shardhā (ਸ਼ਰਧਾ), faith; the Guru calls it the root of everything
+>
+>**The story**
+>
+>- **1–8** The sign
+>- **9–16** The boat on the Satluj
+>- **17–25** Behlo comes to the Guru
+>- **26–36** The brick kilns
+>- **37–43** Behlo gives back his wages
+>- **44–54** Eyes on the Guru
+>
+>**Key lines:** 16, 22, 46
 
 ਦੋਹਰਾ *Dohra*
 
@@ -448,12 +458,15 @@ sometimes he dug, sometimes he lifted loads on his head. (54)
 
 *Thus ends the forty-seventh ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Bhai Behlo.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.47.54.*
+---
+### Discussion
+
+1. Behlo does not decide all at once (4–15). How does he test himself, and what does he throw away?
+2. The men laugh and overload Behlo's basket (48–50). Why does he not mind?
 
 ---
 ### Notes
+
 [^1]: Sarvar: Sakhi Sarvar, the pir whom Behlo had served before he came to the Guru.
 [^2]: Ardās: the Sikh's prayer and petition, made standing.
 [^3]: Turk: the poet's word for Muslims; here Sakhi Sarvar.

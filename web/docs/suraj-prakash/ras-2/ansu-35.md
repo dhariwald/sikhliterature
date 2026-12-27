@@ -1,15 +1,24 @@
-# Ras 2, Ansu 35
+# Ras 2, Ansu 35 (ਰਾਸਿ ੨, ਅੰਸੂ ੩੫)
 
-## The Yogi Is Taught the Vedanta
+## The Yogi Is Taught the Vedanta (ਜੋਗੀ)
 
->1. If the world is false, why does it appear true to everyone?
-> if the world is true, then why do the spiritually wise call it false?
->3. If the Atma of everyone is one, then why do we see them as many? 
->4. If all beings are living [and dieing], then how is Braham unchanging?
->5. How can Braham be the form of the world and within it, but also not attached to the world at the same time? 
->6. How can I realize that Braham-Atma inside me?
+>**Before this:** The yogi found under Santokhsar has asked Guru Arjan Dev Ji his questions: is the world false or true, and how can Brahm be known?
+>
+>**Big question:** If the world passes away like a dream, what is real?
+>
+>**Key words:** Brahm (ਬ੍ਰਹਮ), the One behind all things; Maya (ਮਾਇਆ), the power that hides the One and makes the many appear; agyān (ਅਗਯਾਨ), ignorance, not knowing one's true self
+>
+>**The story**
+>
+>- **1–13** The dream
+>- **14–19** The conjurer
+>- **20–28** Water and waves, gold and ornaments
+>- **29–35** The seed, and the sky in the pots
+>- **36–44** How Maya works
+>- **45–48** When ignorance goes
+>
+>**Key lines:** 13, 24, 32
 
- 
 ਦੋਹਰਾ *Dohra*
 
 ਸ਼੍ਰੀ ਗੁਰ ਕ੍ਰਿਪਾ ਨਿਧਾਨ ਸੁਨਿ, ਲਖਿ ਕੈ ਸੁਧਿ ਅਧਿਕਾਰ।\
@@ -121,42 +130,42 @@ On this, Sri Guru recited a shabad (one of his own, in Raag Suhi). (13)
 > ਸ੍ਰੀ ਮੁਖਵਾਕ:\
 > ਰਾਗੁ ਸੂਹੀ ਮਹਲਾ ੫ ਘਰੁ ੧\
 > ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥\
-> *srī mukhvāk · rāgu sūhī mahalā 5 gharu 1 · ik oaṅkār satigur prasād*
+> *srī mukhvāk, rāgu sūhī mahalā 5 gharu 1, ik oaṅkār satigur prasād*
 >
 > ਬਾਜੀਗਰਿ ਜੈਸੇ ਬਾਜੀ ਪਾਈ ॥ ਨਾਨਾ ਰੂਪ ਭੇਖ ਦਿਖਲਾਈ ॥\
-> *bājīgari jaise bājī pāī · nānā rūp bhekh dikhlāī*\
+> *bājīgari jaise bājī pāī, nānā rūp bhekh dikhlāī*\
 > As a conjurer stages his show, displaying many forms and many disguises,
 >
 > ਸਾਂਗੁ ਉਤਾਰਿ ਥੰਮਿ੍ਓ ਪਾਸਾਰਾ ॥ ਤਬ ਏਕੋ ਏਕੰਕਾਰਾ ॥੧॥\
-> *sāṅgu utāri thammio pāsārā · tab eko ekaṅkārā 1*\
+> *sāṅgu utāri thammio pāsārā, tab eko ekaṅkārā 1*\
 > so, when the costume is taken off and the whole display is wound up, there is the One, the One alone.
 >
 > ਕਵਨ ਰੂਪ ਦ੍ਰਿਸਟਿਓ ਬਿਨਸਾਇਓ ॥ ਕਤਹਿ ਗਇਓ ਉਹੁ ਕਤ ਤੇ ਆਇਓ ॥੧॥ ਰਹਾਉ ॥\
-> *kavan rūp drisaṭio binsāio · katahi gaio uhu kat te āio 1 rahāu*\
+> *kavan rūp drisaṭio binsāio, katahi gaio uhu kat te āio 1 rahāu*\
 > How many forms were seen, and how many vanished? Where did they go, and where did they come from?
 >
 > ਜਲ ਤੇ ਊਠਹਿ ਅਨਿਕ ਤਰੰਗਾ ॥ ਕਨਿਕ ਭੂਖਨ ਕੀਨੇ ਬਹੁ ਰੰਗਾ ॥\
-> *jal te ūṭhahi anik taraṅgā · kanik bhūkhan kīne bahu raṅgā*\
+> *jal te ūṭhahi anik taraṅgā, kanik bhūkhan kīne bahu raṅgā*\
 > Countless waves rise up out of the water; ornaments of many kinds are made from gold;
 >
 > ਬੀਜੁ ਬੀਜਿ ਦੇਖਿਓ ਬਹੁ ਪਰਕਾਰਾ ॥ ਫਲ ਪਾਕੇ ਤੇ ਏਕੰਕਾਰਾ ॥੨॥\
-> *bīju bīji dekhio bahu parkārā · phal pāke te ekaṅkārā 2*\
+> *bīju bīji dekhio bahu parkārā, phal pāke te ekaṅkārā 2*\
 > I have seen a seed sown spread out in many forms; when the fruit ripens, there is the One again.
 >
 > ਸਹਸ ਘਟਾ ਮਹਿ ਏਕੁ ਆਕਾਸੁ ॥ ਘਟ ਫੂਟੇ ਤੇ ਓਹੀ ਪ੍ਰਗਾਸੁ ॥\
-> *sahas ghaṭā mahi eku ākāsu · ghaṭ phūṭe te ohī pragāsu*\
+> *sahas ghaṭā mahi eku ākāsu, ghaṭ phūṭe te ohī pragāsu*\
 > The one sky is in a thousand water pots; when the pots are broken, that same sky alone shines out.
 >
 > ਭਰਮ ਲੋਭ ਮੋਹ ਮਾਇਆ ਵਿਕਾਰ ॥ ਭ੍ਰਮ ਛੂਟੇ ਤੇ ਏਕੰਕਾਰ ॥੩॥\
-> *bharam lobh moh māiā vikār · bhram chhūṭe te ekaṅkār 3*\
+> *bharam lobh moh māiā vikār, bhram chhūṭe te ekaṅkār 3*\
 > Doubt comes of greed, attachment and the corruption of Maya; when doubt is gone, there is the One.
 >
 > ਓਹੁ ਅਬਿਨਾਸੀ ਬਿਨਸਤ ਨਾਹੀ ॥ ਨਾ ਕੋ ਆਵੈ ਨਾ ਕੋ ਜਾਹੀ ॥\
-> *ohu abināsī binsat nāhī · nā ko āvai nā ko jāhī*\
+> *ohu abināsī binsat nāhī, nā ko āvai nā ko jāhī*\
 > That One is imperishable and never perishes; no one comes, and no one goes.
 >
 > ਗੁਰਿ ਪੂਰੈ ਹਉਮੈ ਮਲੁ ਧੋਈ ॥ ਕਹੁ ਨਾਨਕ ਮੇਰੀ ਪਰਮ ਗਤਿ ਹੋਈ ॥੪॥੧॥\
-> *guri pūrai haumai malu dhoī · kahu nānak merī param gati hoī 4 1*\
+> *guri pūrai haumai malu dhoī, kahu nānak merī param gati hoī 4 1*\
 > The perfect Guru has washed away the filth of ego; says Nanak, I have reached the highest state.
 
 ਚੌਪਈ *Chaupai*
@@ -442,9 +451,15 @@ from it there is no coming back[^16] into the world again;\
 it is the One, unchanging, whose very form is amrit." (48)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਜੋਗੀ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਪੰਚਤ੍ਰਿੰਸਤੀ ਅੰਸੂ ॥੩੫॥
+
 *Thus, in Sri Gur Pratap Suraj Granth, in the Second Ras, ends the thirty-fifth ansu, named "The Episode of the Yogi".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Ras 2.35.31.*
+---
+### Discussion
+
+1. Choose one of the Guru's pictures: the conjurer, the waves, the gold, the seed or the pots. How does it explain the One and the many? (14–34)
+2. The Guru compares the Satguru to someone who wakes a man from a bad dream (10–12). Why can the dreamer not wake himself?
 
 ---
 ### Notes

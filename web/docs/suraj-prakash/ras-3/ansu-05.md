@@ -1,16 +1,22 @@
-# Ras 3, Ansu 5
+# Ras 3, Ansu 5 (ਰਾਸਿ ੩, ਅੰਸੂ ੫)
 
-## Baba Buddha Ji Comes for the Darshan of the Sahibzada
+## Baba Buddha Ji Comes for the Darshan of the Sahibzada (ਸ਼੍ਰੀ ਹਰਿ ਗੋਬਿੰਦ ਜਨਮ)
 
->**Questions**
+>**Before this:** A son has been born to Mata Ganga Ji at Vadali in the middle of the night.
 >
->**Define:**  Bhai Gurdas (ਗੁਰਦਾਸ), Dhadis, Doms and Bhatts (ਢਾਢੀ, ਡੋਮ, ਭਾਟ), the marks of the canopy and the chaur (ਰੇਖ ਛੱਤ੍ਰ ਕੀ, ਚਮਰੁ ਰੇਖ)
+>**Big question:** What do people see when they look at this child?
 >
->**Summarize (2–3 sentences each):**
+>**Key word:** Sāhibzāda (ਸਾਹਿਬਜ਼ਾਦਾ), a son of the Guru
 >
->1. How the Guru heard the news, and the two shabads
->2. The rejoicing at Vadali, and what the gods foretold.
->3. Baba Buddha's visit, and his darshan of the child.
+>**The story**
+>
+>- **1–9** The news reaches the Guru
+>- **10–19** The village celebrates
+>- **20–24** Baba Buddha arrives
+>- **25–29** The women of Ramdaspur
+>- **30–36** Baba Buddha sees the child
+>
+>**Key lines:** 4, 21, 22
 
 ਦੋਹਰਾ *Dohra*
 
@@ -28,7 +34,7 @@ the Treasure of Mercy was awake, waiting for the birth of his son. (1)
 ਅਤਿ ਅਨੰਦ ਹੁਇ ਸਦਨ ਅੰਦਰੇ ਉਤਸਵ ਕਰਤਿ ਸਰਬ ਹੀ ਨਾਰਿ' ॥੨॥
 
 He was remembering the Undying, the best of men, saying "Satnam" with his blessed lips;\
-Prabhu[^1] sat alone on a fine couch, his mind wide and generous.\
+Prabhu[^1] sat alone on a fine palaṅgh,[^2] his mind wide and generous.\
 The maid brought him the news and said, "Sri Guru! A son is born to you;\
 there is great joy within the house, and all the women are celebrating." (2)
 
@@ -49,7 +55,7 @@ In the last three hours of the night he bathed, then spread his seat and sat dow
 
 He made a fine shabad about his son: *a great man, an avatar, wise,\
 doing good to many people, he will give the wicked heavy punishment;\
-he will wield both pīrī and mīrī,[^2] and show the world a new way;\
+he will wield both pīrī and mīrī,[^3] and show the world a new way;\
 he will wear arms and sit on the throne, and make the line grow, honoured for ages.* (4)
 
 ਦੋਹਰਾ *Dohra*
@@ -77,39 +83,39 @@ the Guru, the Root of all peace, sang the shabad in Raag Asa: (6)
 > *āsā mahalā 5*
 >
 > ਸਤਿਗੁਰ ਸਾਚੈ ਦੀਆ ਭੇਜਿ ॥ ਚਿਰੁ ਜੀਵਨੁ ਉਪਜਿਆ ਸੰਜੋਗਿ ॥\
-> *satigur sāchai dīā bhej · chir jīvan upjiā saṅjog*\
+> *satigur sāchai dīā bhej, chir jīvan upjiā saṅjog*\
 > The True Guru has sent him; the long-lived one is born by destiny.
 >
 > ਉਦਰੈ ਮਾਹਿ ਆਇ ਕੀਆ ਨਿਵਾਸੁ ॥ ਮਾਤਾ ਕੈ ਮਨਿ ਬਹੁਤੁ ਬਿਗਾਸੁ ॥੧॥\
-> *udrai māhi āe kīā nivās · mātā kai man bahut bigās 1*\
+> *udrai māhi āe kīā nivās, mātā kai man bahut bigās 1*\
 > He came and made his home in the womb, and his mother's heart is full of gladness.
 >
 > ਜੰਮਿਆ ਪੂਤੁ ਭਗਤੁ ਗੋਵਿੰਦ ਕਾ ॥ ਪ੍ਰਗਟਿਆ ਸਭ ਮਹਿ ਲਿਖਿਆ ਧੁਰ ਕਾ ॥ ਰਹਾਉ ॥\
-> *jaṅmiā pūt bhagat govind kā · pragaṭiā sabh mahi likhiā dhur kā · rahāu*\
+> *jaṅmiā pūt bhagat govind kā, pragaṭiā sabh mahi likhiā dhur kā, rahāu*\
 > A son is born, a devotee of Govind; what was written from the beginning is now revealed to all.
 >
 > ਦਸੀ ਮਾਸੀ ਹੁਕਮਿ ਬਾਲਕ ਜਨਮੁ ਲੀਆ ॥ ਮਿਟਿਆ ਸੋਗੁ ਮਹਾ ਅਨੰਦੁ ਥੀਆ ॥\
-> *dasī māsī hukam bālak janam līā · miṭiā sog mahā anaṅd thīā*\
+> *dasī māsī hukam bālak janam līā, miṭiā sog mahā anaṅd thīā*\
 > In the tenth month, by the Lord's command, the child was born; grief is gone, and great joy has come.
 >
 > ਗੁਰਬਾਣੀ ਸਖੀ ਅਨੰਦੁ ਗਾਵੈ ॥ ਸਾਚੇ ਸਾਹਿਬ ਕੈ ਮਨਿ ਭਾਵੈ ॥੨॥\
-> *gurbāṇī sakhī anaṅd gāvai · sāche sāhib kai man bhāvai 2*\
+> *gurbāṇī sakhī anaṅd gāvai, sāche sāhib kai man bhāvai 2*\
 > The companions sing the Guru's bāṇī in joy, and this pleases the True Master.
 >
 > ਵਧੀ ਵੇਲਿ ਬਹੁ ਪੀੜੀ ਚਾਲੀ ॥ ਧਰਮ ਕਲਾ ਹਰਿ ਬੰਧਿ ਬਹਾਲੀ ॥\
-> *vadhī vel bahu pīṛī chālī · dharam kalā hari baṅdh bahālī*\
+> *vadhī vel bahu pīṛī chālī, dharam kalā hari baṅdh bahālī*\
 > The vine has grown and will run on for many generations; Hari has set the power of dharam firmly in place.
 >
 > ਮਨ ਚਿੰਦਿਆ ਸਤਿਗੁਰੂ ਦਿਵਾਇਆ ॥ ਭਏ ਅਚਿੰਤ ਏਕ ਲਿਵ ਲਾਇਆ ॥੩॥\
-> *man chiṅdiā satigurū divāiā · bhae achiṅt ek liv lāiā 3*\
+> *man chiṅdiā satigurū divāiā, bhae achiṅt ek liv lāiā 3*\
 > The True Guru has given what my mind longed for; I am free of care, my mind fixed on the One.
 >
 > ਜਿਉ ਬਾਲਕੁ ਪਿਤਾ ਊਪਰਿ ਕਰੇ ਬਹੁ ਮਾਣੁ ॥ ਬੁਲਾਇਆ ਬੋਲੈ ਗੁਰ ਕੈ ਭਾਣਿ ॥\
-> *jiu bālak pitā ūpar kare bahu māṇ · bulāiā bolai gur kai bhāṇ*\
+> *jiu bālak pitā ūpar kare bahu māṇ, bulāiā bolai gur kai bhāṇ*\
 > As a child trusts his father fully, so I speak as the Guru wills me to speak.
 >
 > ਗੁਝੀ ਛੰਨੀ ਨਾਹੀ ਬਾਤ ॥ ਗੁਰੁ ਨਾਨਕੁ ਤੁਠਾ ਕੀਨੀ ਦਾਤਿ ॥੪॥੭॥੧੦੧॥\
-> *gujhī chhaṅnī nāhī bāt · gur nānak tuṭhā kīnī dāt 4 7 101*\
+> *gujhī chhaṅnī nāhī bāt, gur nānak tuṭhā kīnī dāt 4 7 101*\
 > This is no hidden secret: Guru Nanak, well pleased, has given this gift.
 
 > *Sri Guru Granth Sahib, Raag Bilaval, Mahalla 5; Ang 806 to 807.*
@@ -178,7 +184,7 @@ through the whole village the glad news was told, and those who heard it came at
 ਅਬਲਾ ਲਲਿਤ ਕਲਿਤ ਬਰ ਬਸਤ੍ਰਨਿ ਜੇਵਰਜ਼ੇਬ ਅਜਾਇਬ ਜੋਇ।\
 ਦੇਤਿ ਬਧਾਈ ਆਪਸ ਮਹਿਂ ਮਿਲਿ, ਬੋਲਹਿਂ ਹਰਖ ਭਰੀ ਸਭਿ ਕੋਇ ॥੧੧॥
 
-They made garlands[^3] of green leaves and flowers of many colours\
+They made garlands[^4] of green leaves and flowers of many colours\
 and hung many over the door of Sri Guru's house, and the small drums sounded sweetly.\
 The women, lovely in their fine clothes, wore ornaments wondrous to see;\
 they met and gave each other good wishes, and everyone spoke full of joy. (11)
@@ -189,7 +195,7 @@ they met and gave each other good wishes, and everyone spoke full of joy. (11)
 ਭਈ ਭੀਰ ਕੋ ਸਕਿਯ ਪਛਾਨ ਨ ਸੁੰਦਰ ਮੰਦਿਰ ਜੁਤਿ ਬਿਸਤਾਰ ॥੧੨॥
 
 Doe-eyed, with garlands on their lovely necks, moon-faced, they adorned themselves again and again;\
-with voices like the koel's[^4] they sang their songs, laughing and laughing as they teased each other in song;\
+with voices like the koel's[^5] they sang their songs, laughing and laughing as they teased each other in song;\
 the wives of the gods put on disguises and sang the festival songs in sweet, sweet voices;\
 the crowd grew so great that no one could tell them apart in that lovely, spacious house. (12)
 
@@ -219,9 +225,9 @@ A son is born to you, a warrior who loves battle, and his name is Hargobind. (14
 ਨਹੀਂ ਅਰਿਨਿ ਕੋ ਅਰਨਿ ਦੇਹਿਂਗੇ, ਅਰੁਨ ਕਰਹਿਂ ਰਨ ਅਰਨ ਸਮਾਨ' ॥੧੫॥
 
 "He will burn the wicked, take virtue to himself and love dharam, a strong-armed young warrior;\
-he will take up arms and fight great battles, and strike down the mighty armies of the Turks;[^5]\
+he will take up arms and fight great battles, and strike down the mighty armies of the Turks;[^6]\
 to the humble servants who worship he will be a great protector;\
-he will not let his enemies stand their ground; he will make the field red as the dawn."[^6] (15)
+he will not let his enemies stand their ground; he will make the field red as the dawn."[^7] (15)
 
 ਨਮਸਕਾਰ ਕਰਿ ਸੁਰਗ ਸਿਧਾਰੈ, ਗੁਰ ਕੇ ਚਰਿਤ ਉਚਾਰਤਿ ਜਾਤਿ।\
 'ਕਲਜੁਗ ਬਿਖੈ ਪ੍ਰਕਾਸ਼ ਪੰਥ ਕੋ, ਸੱਤਿਨਾਮ ਸਿਮਰਨਿ ਅਵਦਾਤਿ।\
@@ -229,7 +235,7 @@ he will not let his enemies stand their ground; he will make the field red as th
 ਜੋਗ ਭੋਗ ਮਹਿਂ ਹਰਖ ਸੋਗ ਮਹਿਂ ਸਿਮਰਹਿਂ ਸਦਾ ਹੁਕਮ ਪ੍ਰਭੁ ਦਾਤਿ' ॥੧੬॥
 
 They bowed and went back to heaven, telling the Guru's deeds as they went:\
-"In the Kaliyuga the Panth will shine forth, and the simran[^7] of Satnam is pure;\
+"In the Kaliyuga the Panth will shine forth, and the simran[^8] of Satnam is pure;\
 people of great fortune will take it up and win liberation, with peace in their hearts;\
 in yoga and in enjoyment, in joy and in grief, they will always remember the hukam, the gift of Prabhu." (16)
 
@@ -239,7 +245,7 @@ in yoga and in enjoyment, in joy and in grief, they will always remember the huk
 ਬਸਤ੍ਰ ਅੰਨ ਭੂਖਨ ਤੇ ਆਦਿਕ ਬਖਸ਼ਹਿਂ ਗੁਰੂ ਨ ਲਾਵੈਂ ਬਾਰ ॥੧੭॥
 
 Beggars asked for whatever their hearts desired, and Guru Arjan's heart was great and generous;\
-Dhadis, Doms and bhāts[^8] came in numbers, and the trained singers[^9] sang festival songs.\
+Dhadis, Doms and bhāts[^9] came in numbers, and the trained singers[^10] sang festival songs.\
 Given money, they took it and spoke their blessing: "May your son live age upon age."\
 Clothes, grain, ornaments and more the Guru gave, and made no one wait. (17)
 
@@ -248,10 +254,10 @@ Clothes, grain, ornaments and more the Guru gave, and made no one wait. (17)
 ਭਯੋ ਕੁਲਾਹਲ ਕੌਤਕ ਦੇਖਹਿਂ ਪਾਵਹਿਂ ਨਟ ਬਾਜੀ ਹਿਤ ਧਾਰਿ।\
 ਅਪਰ ਸਿੱਖ ਸੇਵਕ ਦੇ ਧਨ ਕੋ ਲੇਂ ਮੰਗਤ ਜੈਕਾਰ ਉਚਾਰਿ ॥੧੮॥
 
-Trumpets, drums and great drums sounded, and the soft mridang, the rabāb and the sitār;[^10]\
-the rabābīs[^11] sang shabads in the raags, spreading the praise of Satnam.\
+Trumpets, drums and great drums sounded, and the soft mridang, the rabāb and the sitār;[^11]\
+the rabābīs[^12] sang shabads in the raags, spreading the praise of Satnam.\
 There was a great noise of rejoicing; people watched the shows, and acrobats did their tricks with delight;\
-other Sikhs and servants gave money, and the beggars took it and raised the jaikārā.[^12] (18)
+other Sikhs and servants gave money, and the beggars took it and raised the jaikārā.[^13] (18)
 
 ਕਹਿਂ ਲਗ ਕਹੋਂ ਮਹਿਦ ਉਤਸਾਹੂ ਸਭਿਹਿਨਿ ਰਿਦੇ ਅਨੰਦ ਬਿਲੰਦ।\
 'ਚਿਰਜੀਵੋ' ਆਸ਼ਿਖ ਮੁਖ ਭਾਖਤਿ 'ਚਿਰੰਕਾਲ ਕੇ ਚਾਹਤਿ ਨੰਦ।\
@@ -270,7 +276,7 @@ Saying this again and again, the beggars went home, singing the praise of Sri Ar
 
 In the village of Vadali, in house after house, crowds of men and women celebrated, full of joy.\
 When the day was three hours old, Buddha Sahib, the generous saint, full of joy,\
-came with Bhai Gurdas[^13] for darshan[^14] at the Guru's darbar;[^15]\
+came with Bhai Gurdas[^14] for darshan[^15] at the Guru's darbar;[^16]\
 the celebration was loud and great, and he heard the lovely sound of the small drums. (20)
 
 ਪੁੱਤ੍ਰ ਜਨਮ ਗੁਰ ਘਰ ਮਹਿਂ ਹੋਯਹੁ ਸੁਨਤਿ ਅਨੰਦਤਿ ਦਰਸ਼ਨ ਕੀਨਿ।\
@@ -288,7 +294,7 @@ have the state of a king and all its splendour, and enjoy the joys of both yoga 
 ਭਸਮ ਬਿਖੈ ਪਾਵਕ ਜਿਮ ਛਪ ਰਹਿ, ਸਕਲ ਕਲਾ ਜੁਤਿ ਪੂਰਨ ਗਯਾਨਿ।\
 ਬਚਨ ਅਮਿਟ, ਦੁਖ ਕਟਹਿ ਬਿਕਟ ਜੋ ਧੰਨ ਧੰਨ ਤੁਮ ਬਡੇ ਸੁਜਾਨ ॥੨੨॥
 
-Sri Arjan honoured the Elder[^16] greatly, speaking gentle words of praise:\
+Sri Arjan honoured the Elder[^17] greatly, speaking gentle words of praise:\
 "You are a servant of Sri Nanak, your mind the same in joy and in grief;\
 like fire hidden in ashes, you hold every power and are full of knowledge;\
 your word cannot be wiped out, and it cuts away the hardest sorrows; blessed, blessed are you, and very wise. (22)
@@ -299,7 +305,7 @@ your word cannot be wiped out, and it cuts away the hardest sorrows; blessed, bl
 ਤੁਮਰੀ ਮਹਿਮਾ ਕੌਨ ਸਕਹਿ ਕਹਿ ਸੰਤ ਰੂਪ ਪਰਮੇਸ਼੍ਵਰ ਮਾਨ' ॥੨੩॥
 
 "By the glory of your boon, revered one, this has come about; you gave the gift of joy to the woman who served you.\
-Whoever you favour and love wins the four aims of life;[^17]\
+Whoever you favour and love wins the four aims of life;[^18]\
 you love austerity, and practise long austerities, the greatest and first among the Guru's Sikhs;\
 who can tell your greatness? Know a saint to be the form of Parmeshur." (23)
 
@@ -319,7 +325,7 @@ all of them were pleased with him, and no one else is known to be like him." (24
 ਭੇਟ ਜਥੋਚਿਤ ਲੈ ਸਭਿ ਗਮਨੇ ਚਿਤ ਸਚੌਂਪ ਉਰ ਧਰੇ ਹੁਲਾਸ ॥੨੫॥
 
 So the Elder's many virtues were told, and then they stayed with Sri Satguru.\
-News reached Ramdaspur:[^18] "A son has come forth to Guru Arjan."\
+News reached Ramdaspur:[^19] "A son has come forth to Guru Arjan."\
 Dressed in fine clothes and ornaments, the men and women left their homes;\
 all set out with fitting offerings, eager at heart and full of delight. (25)
 
@@ -328,7 +334,7 @@ all set out with fitting offerings, eager at heart and full of delight. (25)
 'ਅਧਿਕ ਜਤਨ ਤੇ ਨੰਦਨ ਉਪਜਯੋ, ਚਿਰ ਜੀਵੀ ਹੁਇ ਸ਼੍ਰੀ ਗੁਰ ਜੋਤਿ।\
 ਚਾਹਤਿ ਸੁਤ ਚਿਤ ਚਿੰਤ ਉਦਧਿ ਵਤ ਅਸ ਗੰਗਾ ਤਿਸ ਕੇ ਇਹ ਪੋਤ' ॥੨੬॥
 
-They came into the Guru's house at Vadali[^19] while the celebration went on;\
+They came into the Guru's house at Vadali[^20] while the celebration went on;\
 they gave their good wishes, laid down their gifts and fell at his feet, shining with joy:\
 "After great effort a son is born; may he live long, the light of Sri Guru;\
 the longing for a son lay on Ganga's heart like an ocean of worry, and he has come to her like a ship." (26)
@@ -340,7 +346,7 @@ the longing for a son lay on Ganga's heart like an ocean of worry, and he has co
 
 All the women of Ramdaspur together longed to see the child;\
 they stood at the door of that house and bowed, their hearts full of eagerness;\
-"Let us have the blessed darshan of the Sahibzada,"[^20] they said, overflowing with love;\
+"Let us have the blessed darshan of the Sahibzada,"[^21] they said, overflowing with love;\
 the nurse took the baby on both her hands, and they gazed and gazed and gave their hearts to him. (27)
 
 ਸਭਿ ਨਾਰਿਨਿ ਸੋਂ ਗੰਗ ਉਚਾਰਤਿ 'ਹੇ ਪ੍ਰਿਯ ਸਖੀ ਸੁਨਹੁ ਮਨ ਲਾਇ।\
@@ -359,8 +365,8 @@ O friends! My heart leaps and leaps, and would give itself for this night." (28)
 ਸੁਜਸ ਪਰਸਪਰ ਉਚਰਤਿ ਹਿਤ ਧਰਿ ਪਹੁਂਚੇ ਸਦਨ ਨਾਰਿ ਨਰ ਜਾਲ ॥੨੯॥
 
 Having seen the lovely child, they praised his beauty greatly;\
-"By the Elder's boon may he grow old in years,"[^21] they blessed him with love.\
-All of them ate from the Guru's degh,[^22] and took the road to Ramdaspur;\
+"By the Elder's boon may he grow old in years,"[^22] they blessed him with love.\
+All of them ate from the Guru's degh,[^23] and took the road to Ramdaspur;\
 praising him to one another with love, the crowds of women and men reached their homes. (29)
 
 ਪੁਨ ਸ਼੍ਰੀ ਗੁਰ ਸੰਗ ਬੁੱਢਾ ਬੋਲਯੋ 'ਬਾਲਕ ਦਰਸ਼ਨ ਦਿਹੁ ਦਿਖਰਾਇ।\
@@ -370,7 +376,7 @@ praising him to one another with love, the crowds of women and men reached their
 
 Then Buddha said to Sri Guru, "Let me have darshan of the child;\
 there is a great longing in my mind, and it has filled my heart since he was in his mother's womb;\
-for his sake the good omens came, which I saw all at once, in wonder;[^23]\
+for his sake the good omens came, which I saw all at once, in wonder;[^24]\
 for his sake his mother made herself humble, and after so much effort she now has a son." (30)
 
 ਸ਼੍ਰੀ ਅਰਜਨ ਕਹਿ ਧਾਇ ਹਕਾਰੀ 'ਲੇਹੁ ਬ੍ਰਿੱਧ ਕੋ ਸੰਗ ਸਿਧਾਰ।\
@@ -380,7 +386,7 @@ for his sake his mother made herself humble, and after so much effort she now ha
 
 Sri Arjan called the nurse and said, "Take the Elder with you;\
 show him the child inside the house, speaking the name of Guru Nanak;\
-have no other fear, and be glad; Sri Kartar[^24] is the child's protector;\
+have no other fear, and be glad; Sri Kartar[^25] is the child's protector;\
 whatever he wishes in his heart and says with his lips, keep to it as a command." (31)
 
 ਸੁਨਿ ਬ੍ਰਿਧ ਕੋ ਲੇ ਸੰਗ ਸਿਧਾਰੀ, ਅਜਰ ਬਿਠਾਯਹੁ ਆਸਨ ਡਾਰਿ।\
@@ -401,17 +407,17 @@ he is dearer to Buddha Sahib than to us; let him look on the lovely fruit of his
 Holding the lovely child on her hands, the nurse hurried and brought him to the door of the house;\
 seeing him, the Elder rose from his seat and rejoiced to see his long, fine frame;\
 the soft red feet were like red lotuses, lifted up as if to show them;\
-his limbs were large, with every good mark, and lines in the shape of a fish on his hands and feet.[^25] (33)
+his limbs were large, with every good mark, and lines in the shape of a fish on his hands and feet.[^26] (33)
 
 ਰੇਖ ਛੱਤ੍ਰ ਕੀ ਦਾਹਨ ਕਰ ਮਹਿਂ ਚਮਰੁ ਰੇਖ ਸ਼ੋਭਤਿ ਹੈ ਬਾਮ।\
 ਨਖ ਗਨ ਰਕਤ ਸੁਮਿਲਿ ਸਭਿ ਅੰਗੁਰੀ, ਬ੍ਰਤਲਾਕਾਰ ਬਦਨ ਹੈ ਬਾਮ।\
 ਰੁਚਿਰ ਚਿਕਰ ਮੇਚਕ ਲਘੁ ਚਿਕ੍ਵਨ, ਬਡੇ ਬਿਲੋਚਨ, ਬਰਨੀ ਬਾਮ।\
 ਬਾਲਕ ਬਪੂ ਬਿਰਾਜਤਿ ਸ਼੍ਰੀ ਪ੍ਰਭੁ ਬਰਨਤਿ ਬਾਨੀ, ਬ੍ਰਹਮਾ, ਬਾਮ ॥੩੪ ॥
 
-In his right hand was the line of the royal canopy, and in the left shone the line of the chaur;[^26]\
+In his right hand was the line of the royal canopy, and in the left shone the line of the chaur;[^27]\
 all his nails were red, his fingers close together, his face round and beautiful;\
 his hair dark, short, glossy and curling, his eyes large, his lashes lovely;\
-Sri Prabhu shone in the body of a child, as Saraswati, Brahma and Shiva describe him.[^27] (34)
+Sri Prabhu shone in the body of a child, as Saraswati, Brahma and Shiva describe him.[^28] (34)
 
 ਦੋਹਰਾ *Dohra*
 
@@ -425,44 +431,48 @@ he told the name to everyone, saying, "Sri Hargobind, the blessed." (35)
 ਨਿਜ ਥਲ ਗਮਨਯੋ ਬੀੜ ਕੋ, ਸੱਤਯਨਾਮ ਲਿਵਲਾਇ ॥੩੬॥
 
 He came to Guru Arjan and joyfully took his leave,\
-and went back to his own place, the bīṛ,[^28] his mind fixed in love on Satnam. (36)
+and went back to his own place, the bīṛ,[^29] his mind fixed in love on Satnam. (36)
 
 ---
 ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਤ੍ਰਿਤਿਯ ਰਾਸੇ 'ਸ਼੍੍ਰੀ ਹਰਿ ਗੋਬਿੰਦ ਜਨਮ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਪੰਚਮੋਂ ਅੰਸੂ ॥੫॥
 
 *Thus ends the fifth ansu of the third Ras of Sri Gur Pratap Suraj Granth, telling the episode of the birth of Sri Hargobind.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 3.5.14.*
+---
+### Discussion
+
+1. What does the Guru do first when he hears the news? (3–9) What does this show about him?
+2. The Guru praises Baba Buddha, and Baba Buddha bows to the Guru and his son (21–24, 35). Who is greater here, and does the question matter to them?
 
 ---
 ### Notes
+
 [^1]: Prabhu: the Lord; here the Guru.
-[^2]: pīrī: the authority of the Guru as a holy man · mīrī: the authority of a ruler.
-[^3]: The poet's bandanvār. Bhai Vir Singh: a string of leaves hung across the front of a house at a time of joy.
-[^4]: koel: the Indian cuckoo, famed for its sweet call · the teasing songs are the sitthṇīāṅ sung by women at weddings and births (Bhai Vir Singh).
-[^5]: Turks: the poet's word for the Muslim rulers and their armies.
-[^6]: The poet plays on ari (enemy), arani (to stand firm), arun (red, the dawn) and ran (the battlefield).
-[^7]: simran: repeating the Name.
-[^8]: Dhadi: the singers of ballads with the small drum and fiddle · Dom: hereditary singers and musicians · bhāt: bards who sing a patron's praise (Bhai Vir Singh: Mirasis and Bhatts).
-[^9]: The poet's kalāvant (Bhai Vir Singh: kalaunt): professional singers trained in the raags.
-[^10]: mridang: a two-headed drum · rabāb: the stringed instrument of kīrtan · sitār: the long-necked lute · the trumpets are the poet's turhī (Bhai Vir Singh: tūtīāṅ).
-[^11]: rabābī: the players of the rabāb who sang the Guru's shabads.
-[^12]: jaikārā: the cry of "Jai! Jai!", victory.
-[^13]: Bhai Gurdas: a nephew of Guru Amar Das, the scribe of the Adi Granth and author of the Vārāṅ.
-[^14]: darshan: a sight of the Guru.
-[^15]: darbar: court.
-[^16]: The Elder: Baba Buddha Ji (the poet's ਬ੍ਰਿਧ).
-[^17]: The four aims of life: dharam, wealth, desire and liberation.
-[^18]: Ramdaspur: the early name of Amritsar, after Guru Ram Das.
-[^19]: Vadali: Guru ki Wadali, about four miles west of Amritsar, where the Guru had moved (Ansu 4).
-[^20]: Sahibzada: the Guru's son.
-[^21]: The poet plays on bridh: the Elder, and old age.
-[^22]: degh: the Guru's kitchen pot, the kitchen open to all.
-[^23]: The omens of cloud and lightning that came while Baba Buddha ate the Guru's meal (Ansu 3).
-[^24]: Kartar: the Creator.
-[^25]: The poet's lakshans, the marks on the body said to show a great man, read on hands and feet.
-[^26]: The royal canopy (chhatr) and the chaur, the whisk waved over a king or over the Guru, are the marks of a ruler.
-[^27]: Each line of this verse ends on bām, in a new sense each time: the left hand, beautiful, curving (of the lashes), and Shiva (Sanskrit vāma). Bhai Vir Singh also reads the third line as the lashes curving, or the glance from those eyes. The poet's bāṇī here is Saraswati, the goddess of speech.
-[^28]: The poet's bīṛ: a grassland kept for grazing the Guru's animals, where Baba Buddha lived.
+[^2]: palaṅgh: ਪ੍ਰਯੰਕ, a wide, low seat on four legs, used for sitting and for sleeping.
+[^3]: pīrī: the authority of the Guru as a holy man; mīrī: the authority of a ruler.
+[^4]: The poet's bandanvār. Bhai Vir Singh: a string of leaves hung across the front of a house at a time of joy.
+[^5]: koel: the Indian cuckoo, famed for its sweet call; the teasing songs are the sitthṇīāṅ sung by women at weddings and births (Bhai Vir Singh).
+[^6]: Turks: the poet's word for the Muslim rulers and their armies.
+[^7]: The poet plays on ari (enemy), arani (to stand firm), arun (red, the dawn) and ran (the battlefield).
+[^8]: simran: repeating the Name.
+[^9]: Dhadi: the singers of ballads with the small drum and fiddle. Dom: hereditary singers and musicians; bhāt: bards who sing a patron's praise (Bhai Vir Singh: Mirasis and Bhatts).
+[^10]: The poet's kalāvant (Bhai Vir Singh: kalaunt): professional singers trained in the raags.
+[^11]: mridang: a two-headed drum; rabāb: the stringed instrument of kīrtan; sitār: the long-necked lute; the trumpets are the poet's turhī (Bhai Vir Singh: tūtīāṅ).
+[^12]: rabābī: the players of the rabāb who sang the Guru's shabads.
+[^13]: jaikārā: the cry of "Jai! Jai!", victory.
+[^14]: Bhai Gurdas: a nephew of Guru Amar Das, the scribe of the Adi Granth and author of the Vārāṅ.
+[^15]: darshan: a sight of the Guru.
+[^16]: darbar: court.
+[^17]: The Elder: Baba Buddha Ji (the poet's ਬ੍ਰਿਧ).
+[^18]: The four aims of life: dharam, wealth, desire and liberation.
+[^19]: Ramdaspur: the early name of Amritsar, after Guru Ram Das.
+[^20]: Vadali: Guru ki Wadali, about four miles west of Amritsar, where the Guru had moved (Ansu 4).
+[^21]: Sahibzada: the Guru's son.
+[^22]: The poet plays on bridh: the Elder, and old age.
+[^23]: degh: the Guru's kitchen pot, the kitchen open to all.
+[^24]: The omens of cloud and lightning that came while Baba Buddha ate the Guru's meal (Ansu 3).
+[^25]: Kartar: the Creator.
+[^26]: The poet's lakshans, the marks on the body said to show a great man, read on hands and feet.
+[^27]: The royal canopy (chhatr) and the chaur, the whisk waved over a king or over the Guru, are the marks of a ruler.
+[^28]: Each line of this verse ends on bām, in a new sense each time: the left hand, beautiful, curving (of the lashes), and Shiva (Sanskrit vāma). Bhai Vir Singh also reads the third line as the lashes curving, or the glance from those eyes. The poet's bāṇī here is Saraswati, the goddess of speech.
+[^29]: The poet's bīṛ: a grassland kept for grazing the Guru's animals, where Baba Buddha lived.

@@ -1,15 +1,28 @@
-# Ras 2, Ansu 30
+# Ras 2, Ansu 30 (ਰਾਸਿ ੨, ਅੰਸੂ ੩੦)
 
-## Bhai Kalyana Reaches the Raja of Mandi
+## Bhai Kalyana Reaches the Raja of Mandi (ਨ੍ਰਿਪ ਕੋ)
 
-Questions: 
->1. Where did Bhai Kalyana go
->2. Purpose of travel
->3. What was celebrated/worshipped where he arrived
->4. Bhai Kalyana's message to the people
->5. Where was he taken?
+>**Before this:** Guru Arjan Dev Ji wants to build the pool at Amritsar, as his father asked, but the work needs a great deal of money.
+>
+>**Big question:** Where is God to be found?
+>
+>**Key words:** sāligrām (ਸਾਲਗਰਾਮ), a black stone worshipped as Vishnu; charaṇāmrit (ਚਰਣਾਮ੍ਰਿਤ), water that has washed the feet of a holy person or an image
+>
+>**New people:** Bhai Kalyana (ਕੱਲਯਾਨਾ), a Sikh of Guru Arjan Dev Ji; the raja of Mandi, whom the poet does not name
+>
+>**New places:** Mandi (ਮੰਡੀ), a kingdom in the hills to the north
+>
+>**The story**
+>
+>- **1–14** The Guru wants to build the pool
+>- **15–20** Kalyana sets out
+>- **21–28** The fast of Janam Ashtami
+>- **29–36** Word reaches the raja
+>- **37–45** Kalyana answers the raja
+>
+>**Key lines:** 4, 28, 41
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਰਾਮਦਾਸ ਗੁਰ ਪਿਤਾ ਕੋ, ਸਿਮਰਤਿ ਬਾਕ ਹਮੇਸ਼।\
 -ਸ਼੍ਰੀ ਅੰਮ੍ਰਿਤ ਸਰ ਬਨਹਿ ਜਿਮ, ਹੋਹਿ ਜਿ ਦਰਬ ਵਿਸ਼ੇਸ਼- ॥੧॥
@@ -17,7 +30,7 @@ Questions:
 The Guru always kept in mind the words of his father, Guru Ram Das:\
 *how the pool of Sri Amritsar might be built, if there were wealth enough.* (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਇਕ ਦਿਨ ਬੈਠੇ ਸਭਾ ਮਝਾਰੀ। ਸਭਿਨਿ ਸੁਨਾਵਤਿ ਗਿਰਾ ਉਚਾਰੀ।\
 'ਸਰਬ ਸਿੱਖ ਹੁਇਂ ਪਰ ਉਪਕਾਰੀ। ਇਸ ਸਮ ਅਪਰ ਨ ਪੁੰਨ ਉਦਾਰੀ ॥੨॥
@@ -372,9 +385,15 @@ The living man who is awake is our Guru;\
 know him as our helper always." (45)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਨ੍ਰਿਪ ਕੋ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਤ੍ਰਿੰਸਤੀ ਅੰਸੂ ॥੩੦॥
+
 *Here ends the thirtieth ansu, named "The Account of the Episode of the Raja", in the second Ras of Sri Gur Pratap Suraj Granth.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Ras 2.30.1.*
+---
+### Discussion
+
+1. Kalyana could have kept quiet and kept the raja's favour. Why does he speak? (28–30, 38–45)
+2. What does the story of the Sultan and the grass say about worshipping a stone? (42–44)
 
 ---
 ### Notes

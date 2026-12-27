@@ -1,8 +1,24 @@
-# Panth Prakash, Episode 34
+# Panth Prakash, Episode 34 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੪)
 
-## The Episode of the Singhs of Salaudi
+## The Episode of the Singhs of Salaudi (ਪ੍ਰਸੰਗ ਸਲੌਦੀ ਕੇ ਸਿੰਘਾਂ ਕਾ)
 
-### (ālī siṅgh mālī siṅgh dā bande nūṅ milṇā: Ali Singh and Mali Singh meet Banda)
+### Ali Singh and Mali Singh meet Banda (ਆਲੀ ਸਿੰਘ ਮਾਲੀ ਸਿੰਘ ਦਾ ਬੰਦੇ ਨੂੰ ਮਿਲਣਾ)
+
+>**Before this:** Banda is waiting at Sehar Khand while Singhs from every side try to reach him.
+>
+>**Big question:** How do you test a leader?
+>
+>**New people:** Ali Singh (ਆਲੀ ਸਿੰਘ) and Mali Singh (ਮਾਲੀ ਸਿੰਘ), brothers in the nawab's service; Bhai Fateh Singh (ਫਤੇ ਸਿੰਘ), leader of the Malwa Singhs
+>
+>**The story**
+>
+>- **1–4** The nawab's threat
+>- **5–7** The Singhs walk out
+>- **8–13** The test of the names
+>- **14–16** Why Banda is waiting
+>- **17–19** Who came, and who did not
+>
+>**Key lines:** 3, 9, 12
 
 ਚੌਪਈ *Chaupai*
 
@@ -162,25 +178,28 @@ Not a single man came to Banda from Kot Kapura,[^17]\
 and so Kapura (who had failed the Guru once before) was left with nothing again. (19)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 34.4.*
+### Discussion
+
+1. Ali Singh and Mali Singh worked for the nawab who killed the Guru's sons. What makes them leave? (2–7)
+2. Banda says that the miracle is not his (12). Why does he say so just when they are ready to praise him?
 
 ---
 ### Notes
 
-[^1]: Salaudi: the poet writes Silaudi in the verse and Salaudi in the title; a village near Sirhind. BSS: it is still called Salaudi of the Singhs, and Baba Banta Singh Nihang is of this family.
+[^1]: Salaudi: the poet writes Silaudi in the verse and Salaudi in the title; a village near Sirhind. Baba Santa Singh: it is still called Salaudi of the Singhs, and Baba Banta Singh Nihang is of this family.
 [^2]: Wazira: the poet's scornful short form (also Bajira) for Wazir Khan, the nawab of Sirhind, who had the Guru's two younger sons put to death.
 [^3]: Turks: the poet's word for the Muslim rulers and their men.
-[^4]: spirits: the poet's bīr, spirit servants. BSS: they were Banda's; the Turks could not see them, but they showed themselves to the Singhs.
+[^4]: spirits: the poet's bīr, spirit servants. Baba Santa Singh: they were Banda's; the Turks could not see them, but they showed themselves to the Singhs.
 [^5]: Fateh: the Khalsa greeting, Vahiguru ji ka Khalsa, Vahiguru ji ki Fateh (the Khalsa is Vahiguru's; the victory is Vahiguru's).
 [^6]: Sehar Khand: the poet's Sehar Khanda, the village in the Bangar where Banda had camped (Episode 33).
 [^7]: Khakhrod: as printed; probably Kharkhauda, near Sonipat in Haryana (unverified).
 [^8]: kos: about 3 km.
 [^9]: bhujaṅgī: young Singhs (the word means young serpents).
-[^10]: Akal: the Timeless One. BSS: they raised the cry of Sat Sri Akal.
-[^11]: Bhasaur: a village of the Malwa. BSS: men of Bhasaur came with the two brothers; Kulwant Singh reads the brothers themselves as men of Bhasaur.
+[^10]: Akal: the Timeless One. Baba Santa Singh: they raised the cry of Sat Sri Akal.
+[^11]: Bhasaur: a village of the Malwa. Baba Santa Singh: men of Bhasaur came with the two brothers; Kulwant Singh reads the brothers themselves as men of Bhasaur.
 [^12]: the Malwa: the country south of the Satluj.
-[^13]: Bhai Ka: as printed. Kulwant Singh reads a village, Bhaika; BSS: Bhai ke Chakk. BSS also says Fateh Singh led the fighting at Samana and was put over the army (Episode 35).
+[^13]: Bhai Ka: as printed. Kulwant Singh reads a village, Bhaika; Baba Santa Singh: Bhai ke Chakk. Baba Santa Singh also says Fateh Singh led the fighting at Samana and was put over the army (Episode 35).
 [^14]: Rupa: the village of Bhai Rupa in the Malwa. Kulwant Singh reads one man, Karam Singh.
-[^15]: Rama and Tiloka: Ram Singh and Tilok Singh, sons of Phul, the Malwa chief from whom the houses of Patiala, Nabha and Jind descend. BSS: they held great estates, and sent other Singhs to the war with money for the road.
+[^15]: Rama and Tiloka: Ram Singh and Tilok Singh, sons of Phul, the Malwa chief from whom the houses of Patiala, Nabha and Jind descend. Baba Santa Singh: they held great estates, and sent other Singhs to the war with money for the road.
 [^16]: Mehraj: the village of Phul's family, in the Malwa.
-[^17]: Kot Kapura: a fort town of the Malwa, whose chief Kapura had refused Guru Gobind Singh shelter. BSS: Kapura had already drawn the Guru's curse, and now he let this chance pass as well.
+[^17]: Kot Kapura: a fort town of the Malwa, whose chief Kapura had refused Guru Gobind Singh shelter. Baba Santa Singh: Kapura had already drawn the Guru's curse, and now he let this chance pass as well.

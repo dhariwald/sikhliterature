@@ -1,16 +1,24 @@
-# Panth Prakash, Episode 86
+# Panth Prakash, Episode 86 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੮੬)
 
-## How Tara Singh Attained Martyrdom
+## How Tara Singh Attained Martyrdom (ਇਮ ਤਾਰਾ ਸਿੰਘ ਸ਼ਹੀਦੀ ਪਾਈ)
 
->**Questions**
+>**Before this:** Moman Khan is marching on Van with more than two thousand horsemen. Tara Singh has twenty-two companions.
 >
->**Define (1 line each):**  Nihang (ਨਿਹੰਗ), sauṅchī (ਸੌਂਚੀ, a Punjabi game of strength), Purbias (ਪੂਰਬੀਏ), 
+>**Big question:** What did Tara Singh win?
 >
->**Summarize (2–3 sentences each):**
+>**Key words:** shahīdī (ਸ਼ਹੀਦੀ), giving one's life as a witness to the truth; sauñchī (ਸੌਂਚੀ), a rough team game of Punjab
 >
->1. How Ghumanda and the Pathan tried to save Tara Singh.
->2. The night battle, up to the fight for the elephant.
->3. How the battle ended at daybreak.
+>**The story**
+>
+>- **1–6** Ghumanda leads the army astray
+>- **7–12** Two warnings
+>- **13–17** The last seva
+>- **18–25** The night battle
+>- **26–31** Taki's wound
+>- **32–43** The fight for the elephant
+>- **44–51** Daybreak
+>
+>**Key lines:** 7, 14, 50
 
 ਦੋਹਰਾ *Dohra*
 
@@ -437,42 +445,45 @@ Blessed, blessed are those Singhs (of the Khalsa Panth), who did this legendary 
 the name won by deeds endures for ever, in a world of coming and going. (51)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 86.4.*
+### Discussion
+
+1. A Jatt and a Pathan both risk themselves to warn Tara Singh (3–12). Why do they do it? Why does he stay?
+2. Even in the battle Tara Singh jokes (30–31, 37–38). What does this show about him and his men?
 
 ---
 ### Notes
 
-[^1]: The source prints ਘਵੰਡੋ; Kulwant Singh and BSS read Ghumanda. The words ਊਸੁ ਜਾ before his name are obscure · Uppal: a Jatt clan.
-[^2]: Nihang: a Singh of the Khalsa's warrior order, dressed in blue. BSS: in earlier times every Sikh was a Nihang, and the talk of sardars, Nihangs and Khalsa as different kinds was started by those who wanted to split the Panth; he quotes a line describing the Panth of Nihangs and bhujaṅgīs with khandas at their necks and clubs in their hands.
+[^1]: The source prints ਘਵੰਡੋ; Kulwant Singh and Baba Santa Singh read Ghumanda. The words ਊਸੁ ਜਾ before his name are obscure. Uppal: a Jatt clan.
+[^2]: Nihang: a Singh of the Khalsa's warrior order, dressed in blue. Baba Santa Singh: in earlier times every Sikh was a Nihang, and the talk of sardars, Nihangs and Khalsa as different kinds was started by those who wanted to split the Panth; he quotes a line describing the Panth of Nihangs and bhujaṅgīs with khandas at their necks and clubs in their hands.
 [^3]: Turks: the poet's word for the Muslim rulers and their armies.
-[^4]: Dalla: a village near Tara Singh's place (BSS).
-[^5]: BSS: they were all of one clan, and Tara Singh praises the messenger for keeping the bond of kin in his heart.
-[^6]: ਰਾਠ, a chief or fighting man; BSS: a warrior.
-[^7]: nagārā. BSS: from the sound the Turks knew the Singhs' camp lay further on.
-[^8]: BSS: a Pathan in the army who was Tara Singh's friend; he learned where the army was going, since soldiers were told only after they had set out.
+[^4]: Dalla: a village near Tara Singh's place (Baba Santa Singh).
+[^5]: Baba Santa Singh: they were all of one clan, and Tara Singh praises the messenger for keeping the bond of kin in his heart.
+[^6]: ਰਾਠ, a chief or fighting man; Baba Santa Singh: a warrior.
+[^7]: nagārā. Baba Santa Singh: from the sound the Turks knew the Singhs' camp lay further on.
+[^8]: Baba Santa Singh: a Pathan in the army who was Tara Singh's friend; he learned where the army was going, since soldiers were told only after they had set out.
 [^9]: degh.
-[^10]: Dwarka: Krishna's city on the coast of Gujarat, where Vaishnava pilgrims were branded with the marks of the conch and discus. BSS: so the way of the Khalsa is that every weapon that strikes the body makes it pure.
-[^11]: BSS: some of the Singhs had gone for water and saw the Turks coming; when they came back, Tara Singh gave the order to all.
-[^12]: ਧੌਂਸ ਨਗਾਰ, great war drums · sauṅchī: a Punjabi contest of strength between strong young men, in which a player strikes at the other side and must break away without being caught. BSS calls it sauṅchī pakkī.
-[^13]: tegh: the broad curved sword · arrow: tīr.
-[^14]: BSS: they stood back to back, facing all four sides.
-[^15]: BSS: as the horses charged, the Singhs struck them in the mouth or forehead with spears.
+[^10]: Dwarka: Krishna's city on the coast of Gujarat, where Vaishnava pilgrims were branded with the marks of the conch and discus. Baba Santa Singh: so the way of the Khalsa is that every weapon that strikes the body makes it pure.
+[^11]: Baba Santa Singh: some of the Singhs had gone for water and saw the Turks coming; when they came back, Tara Singh gave the order to all.
+[^12]: ਧੌਂਸ ਨਗਾਰ, great war drums; sauṅchī: a Punjabi contest of strength between strong young men, in which a player strikes at the other side and must break away without being caught. Baba Santa Singh calls it sauṅchī pakkī.
+[^13]: tegh: the broad curved sword; arrow: tīr.
+[^14]: Baba Santa Singh: they stood back to back, facing all four sides.
+[^15]: Baba Santa Singh: as the horses charged, the Singhs struck them in the mouth or forehead with spears.
 [^16]: bandūk.
 [^17]: tamāchā.
-[^18]: ਤਕੀ; Kulwant Singh calls him Takki Khan, BSS Taki Beg.
-[^19]: ਮੁੰਡਾਸਾ; BSS: his dumala · armour: ਸੰਜੋਇ, a coat of mail.
+[^18]: ਤਕੀ; Kulwant Singh calls him Takki Khan, Baba Santa Singh Taki Beg.
+[^19]: ਮੁੰਡਾਸਾ; Baba Santa Singh: his dumala; armour: ਸੰਜੋਇ, a coat of mail.
 [^20]: ਪਿਪਲਾ, the tip of the sword.
-[^21]: pān: betel leaf, chewed with lime and areca nut, which stains the mouth red. BSS: Moman Khan saw the stream of blood from his mouth.
-[^22]: ਬੀੜੇ, folded packets of pān. BSS: Tara Singh sits there with a tray of pān, handing one to each man who goes forward.
-[^23]: chelā. BSS: the army's five elephants carried its chiefs, Moman Khan's disciples; this one was a strong young man who set two arrows on his bow at once.
-[^24]: BSS: Bhima Singh was a Singh from Peshawar · pressing the ear is the signal by which those who know elephants make them sit.
-[^25]: ਅੰਕੁਸ, the elephant driver's iron hook · sword: talwār.
+[^21]: pān: betel leaf, chewed with lime and areca nut, which stains the mouth red. Baba Santa Singh: Moman Khan saw the stream of blood from his mouth.
+[^22]: ਬੀੜੇ, folded packets of pān. Baba Santa Singh: Tara Singh sits there with a tray of pān, handing one to each man who goes forward.
+[^23]: chelā. Baba Santa Singh: the army's five elephants carried its chiefs, Moman Khan's disciples; this one was a strong young man who set two arrows on his bow at once.
+[^24]: Baba Santa Singh: Bhima Singh was a Singh from Peshawar; pressing the ear is the signal by which those who know elephants make them sit.
+[^25]: ਅੰਕੁਸ, the elephant driver's iron hook; sword: talwār.
 [^26]: ਕੱਟਾ, a young buffalo calf; Tara Singh's joke on the elephant.
-[^27]: falcon: ਬਹਰੀ; BSS: a hunting bird like a hawk · cranes: ਕੁੰਜ.
+[^27]: falcon: ਬਹਰੀ; Baba Santa Singh: a hunting bird like a hawk; cranes: ਕੁੰਜ.
 [^28]: nejā.
-[^29]: BSS: Tara Singh said it; when the Khalsa rules, they will give many elephants even to their servants.
-[^30]: Purbias: soldiers from the east (Purab), Hindustanis in Mughal service · Hazari: a Mughal rank, commander of a thousand. BSS: some held the rank of five thousand or ten thousand.
+[^29]: Baba Santa Singh: Tara Singh said it; when the Khalsa rules, they will give many elephants even to their servants.
+[^30]: Purbias: soldiers from the east (Purab), Hindustanis in Mughal service. Hazari: a Mughal rank, commander of a thousand. Baba Santa Singh: some held the rank of five thousand or ten thousand.
 [^31]: Kundalpur: unidentified.
-[^32]: ਸ਼ੀਹਆਣਾ; BSS: fear.
+[^32]: ਸ਼ੀਹਆਣਾ; Baba Santa Singh: fear.
 [^33]: The twenty-two are counted in Episode 84, verse 57.
 [^34]: resolve: ਸਿਰਰ. The line is Guru Gobind Singh's on Guru Tegh Bahadur, Bachittar Natak 5.14: ਸੀਸੁ ਦੀਆ ਪਰ ਸਿਰਰੁ ਨ ਦੀਆ.

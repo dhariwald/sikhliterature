@@ -1,16 +1,22 @@
-# Ras 3, Ansu 4
+# Ras 3, Ansu 4 (ਰਾਸਿ ੩, ਅੰਸੂ ੪)
 
-## Sri Hargobind Ji Takes Birth
+## Sri Hargobind Ji Takes Birth (ਸ਼੍ਰੀ ਹਰਿ ਗੋਵਿੰਦ ਜਨਮ)
 
->**Questions**
+>**Before this:** Baba Buddha has given his word that a son will be born. His earlier word, that the household would flee, has still to come true.
 >
->**Define:** Sulhi (ਸੁਲਹੀ), Vadali (ਵਡਾਲੀ), Chheharta (ਛਿਹਰਟਾ),  Sammat 1652, 21 Harh
+>**Big question:** How can the same days hold both fear and joy?
 >
->**Summarize:**
+>**New places:** Vadali (ਵਡਾਲੀ), a village near Amritsar
 >
->1. Why Sulhi came, and why the Guru left for Vadali.
->2. The meeting of Prithia and Sulhi, and what came of it.
->3. The Guru's life at Vadali, and the birth of Hargobind.
+>**The story**
+>
+>- **1–6** The Guru leaves home
+>- **7–14** Prithia meets Sulhi
+>- **15–22** Life at Vadali
+>- **23–27** The night of the birth
+>- **28–31** The mother's joy
+>
+>**Key lines:** 3, 6, 26
 
 ਦੋਹਰਾ *Dohra*
 
@@ -335,12 +341,15 @@ it leapt out of doors, a great and happy festival. (31)
 
 *Thus ends the fourth ansu of the third Ras of Sri Gur Pratap Suraj Granth, telling the episode of the birth of Sri Hargobind.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 3.4.24.*
+---
+### Discussion
+
+1. The Guru says, "Whoever wishes for joy must taste pain as well" (3). How do the events of this chapter show it?
+2. Prithia has the town, and the Guru has a village. What does each of them have there? (15–19)
 
 ---
 ### Notes
+
 [^1]: Mata Ganga: Guru Arjan's wife.
 [^2]: The Elder: Baba Buddha Ji (the poet's ਬ੍ਰਿਧ); his boon is told in Ansu 3.
 [^3]: Each line of this verse ends on gan, a host or throng: every one, on every side. The play cannot be kept in English.
@@ -362,12 +371,12 @@ BVS. Cite as Ras 3.4.24.*
 [^19]: shardhā: faith.
 [^20]: ardās: a prayer of petition made standing before the Guru.
 [^21]: kaṛāh prashad: the sweet offering of flour, ghee and sugar made in the Guru's house and shared out.
-[^22]: Khurasan: the eastern lands of Persia · Dhanni and Gheb: districts of the Potohar, in the northwest Punjab · the Lamma country: the lands to the west · Balkh and Bukhara: cities of Central Asia.
+[^22]: Khurasan: the eastern lands of Persia. Dhanni and Gheb: districts of the Potohar, in the northwest Punjab; the Lamma country: the lands to the west. Balkh and Bukhara: cities of Central Asia.
 [^23]: The heron stands still in the water as if in meditation, only to catch fish; the swan, in the old saying, can tell pearls from pebbles and milk from water. They put on the look of saints while hunting for gain.
 [^24]: Bhai Vir Singh: this old well still stands at Vadali Sahib, just before the gate of the Janam Asthan gurdwara.
 [^25]: masaṅd: the Guru's agents, who gathered the offerings of the saṅgat.
 [^26]: Harh (Asarh) runs from mid-June to mid-July. Bhai Vir Singh: 21 Harh, Sammat 1652.
-[^27]: Pushya: the lunar mansion the poet calls pukkhya, counted among the most fortunate · the conjunction of kingship: the rāj yog, a placing of the planets said to promise rule.
+[^27]: Pushya: the lunar mansion the poet calls pukkhya, counted among the most fortunate; the conjunction of kingship: the rāj yog, a placing of the planets said to promise rule.
 [^28]: Kama: the god of love. The verse chains its rhymes, each line opening on the sound that ended the one before (balihārū, hārū; mārū, mārū; udārū, dārū), with a new sense each time: hārū a garland or a stealer of hearts, mārū Kama and a slayer. Bhai Vir Singh also reads the second line as a moon risen high to make the lotuses of the heart bloom.
 [^29]: Prabhu: the Lord.
 [^30]: The poet's sharīkan; a sharīk is a rival among one's own kin, here Prithia's household.

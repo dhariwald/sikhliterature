@@ -1,14 +1,23 @@
-# Panth Prakash, Episode 38
+# Panth Prakash, Episode 38 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੮)
 
-## The Episode of the Pathans of Maler: the Battle in Which Khwaja Khidar the Accursed and Two of His Brothers Died
+## The Episode of the Pathans of Maler: the Battle in Which Khwaja Khidar the Accursed and Two of His Brothers Died (ਸਾਖੀ ਪ੍ਰਸੰਗ ਮਲੇਰੀਏ ਪਠਾਨ ਅਖਵਾਜਾ ਖਿਦੂ ਮਰਦੂਦ ਔਰ ਦੋਇ ਭਾਈ ਮਰਨੈ ਕੈ ਜੰਗ ਕੀ)
 
-### (mayo akhvāj ju gurū kahyo mardūd...: Khwaja died, the one the Guru had called the Accursed)
+### Khwaja died, the one the Guru had called the Accursed (ਮਯੋ ਅਖ੍ਵਾਜ ਜੁ ਗੁਰੂ ਕਹਯੋ ਮਰਦੂਦ...)
 
->**Questions**
+>**Before this:** Banda has sent for the Majhail Singhs, who must fight their way past Ropar to reach him.
 >
->1. The Guru's name for Khwaja Khidar?
->2. How Khwaja Khidar died?
->3. Why Sher Muhammad was spared?
+>**Big question:** Why does the poet remember an enemy who spoke up?
+>
+>**New people:** Khwaja Khidar (ਖਿਦਰ) of Maler, whom the Guru called Mardud, the accursed
+>
+>**The story**
+>
+>- **1–3** Two armies at Ropar
+>- **4–8** The Singhs hold the ground
+>- **9–12** One or two bullets left
+>- **13–16** The brothers of Maler
+>
+>**Key lines:** 5, 12, 15
 
 ਦੋਹਰਾ *Dohra*
 
@@ -151,7 +160,10 @@ They took up the bodies of the fallen and turned back, fleeing toward Maler,\
 and buried all three in their graves; and Wazira's heart was thrown into turmoil, shaken to its very depths. (16)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 38.4.*
+### Discussion
+
+1. The Singhs sit down where they are and will not move (7–9). What are they trying to do?
+2. Sher Muhammad had spoken up for the Sahibzadas (15). What did it cost him to speak, and what did it bring?
 
 ---
 ### Notes
@@ -162,7 +174,7 @@ and buried all three in their graves; and Wazira's heart was thrown into turmoil
 [^4]: Khwaja Khidar: the poet writes Akhvāj (Akhvājā) Khidar; the name is usually Khwaja Khizar.
 [^5]: cannon, swivel guns and field guns: the poet's top, jambūre and rahkale; the rahkalā was a light gun drawn on a cart.
 [^6]: Turks: the poet's word for the Muslim rulers and their armies; here the Pathans of Maler.
-[^7]: Accursed: the poet's mardūd (Persian), cast out, accursed. BSS: the Guru gave him the name at Chamkaur, where he hid among the dead to save his life. Kulwant Singh: the coward, who would not come out and face the Guru in single combat.
-[^8]: hardest knot of gristle: the poet's gadūd, a gland, a hard lump. BSS: the tough lump on the head of a hornless goat, which a sword bounces off; so, the man hardest to kill. Kulwant Singh: the most formidable and fleshy of the Pathans.
-[^9]: raised his voice in protest: the poet's hāh dā nāʿrā, the cry of protest against a wrong; this verse is in Punjabi. BSS: he told Wazir Khan that children at the breast are not killed, and that such a crime is written nowhere in the Quran.
+[^7]: Accursed: the poet's mardūd (Persian), cast out, accursed. Baba Santa Singh: the Guru gave him the name at Chamkaur, where he hid among the dead to save his life. Kulwant Singh: the coward, who would not come out and face the Guru in single combat.
+[^8]: hardest knot of gristle: the poet's gadūd, a gland, a hard lump. Baba Santa Singh: the tough lump on the head of a hornless goat, which a sword bounces off; so, the man hardest to kill. Kulwant Singh: the most formidable and fleshy of the Pathans.
+[^9]: raised his voice in protest: the poet's hāh dā nāʿrā, the cry of protest against a wrong; this verse is in Punjabi. Baba Santa Singh: he told Wazir Khan that children at the breast are not killed, and that such a crime is written nowhere in the Quran.
 [^10]: Sahibzadas: the two younger sons of Guru Gobind Singh, put to death at Sirhind on Wazir Khan's order.

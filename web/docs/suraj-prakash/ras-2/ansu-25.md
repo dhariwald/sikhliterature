@@ -1,11 +1,27 @@
-# Ras 2, Ansu 25
+# Ras 2, Ansu 25 (ਰਾਸਿ ੨, ਅੰਸੂ ੨੫)
 
-## The Turban Is Tied; the Friendship of Prithia and Sulhi
+## The Turban Is Tied; the Friendship of Prithia and Sulhi (ਪ੍ਰਿਥੀਆ ਸੁਲਹੀ ਮੇਲ)
 
-Questions: Define the following two terms, and describe how it is related to Prithi Chand: 
-Dastar bandi, Sulhi Khan
+>**Before this:** Guru Ram Das Ji has left the body at Goindval. He gave the Guruship to Guru Arjan Dev Ji, his youngest son.
+>
+>**Big question:** Does a turban make a Guru?
+>
+>**Key word:** tying the turban (ਪਾਗ), the rite on the thirteenth day that seats a son in his father's place
+>
+>**New people:** Jahangir (ਜਹਾਂਗੀਰ), the Patshah at Delhi; Sulhi Khan (ਸੁਲਹੀ), one of his nobles
+>
+>**The story**
+>
+>- **1–8** The Guru's flowers are gathered
+>- **9–19** Prithi Chand arrives
+>- **20–31** The court at the stepwell
+>- **32–40** Who wears the turban
+>- **41–47** Where the saṅgat goes
+>- **48–61** Prithi Chand and Sulhi
+>
+>**Key lines:** 33, 37, 40
 
-*Dohra*
+ਦੋਹਰਾ *Dohra*
 
 ਸੋਰਹ ਸਤ ਅਠਤੀਸ ਮਹਿਂ, ਪਾਵਸੁ ਭਾਦ੍ਰੋਂ ਮਾਸ।\
 ਤੀਜ ਦਯੋਸ ਪਖ ਚਾਂਦਨੋ, ਤਜਯੋ ਦੇਹਿ ਗੁਨਰਾਸ ॥੧॥
@@ -13,7 +29,7 @@ Dastar bandi, Sulhi Khan
 In Sammat 1638 (1581 CE), in the rains, in the month of Bhadon,[^1]\
 on the third day of the bright half, the treasury of virtues[^2] gave up his body. (1)
 
-*Chaupai*
+ਚੌਪਈ *Chaupai*
 
 ਤਿਸ ਤੇ ਚਉਥੇ ਦਿਨ ਮਿਲਿ ਸਾਰੇ। ਗਮਨੇ ਜਹਿਂ ਸਤਿਗੁਰ ਸਸਕਾਰੇ।\
 ਤਿਸ ਥਲ ਭਸਮ ਰਾਸ ਕੋ ਹੇਰੇ। ਸ਼੍ਰੀ ਅਰਜਨ ਲੋਚਨ ਜਲ ਗੇਰੇ ॥੨॥
@@ -496,13 +512,20 @@ Having spent much wealth to win the Turk over,\
 Prithia swelled with pride: *No one is my equal.* (61)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਪ੍ਰਿਥੀਆ ਸੁਲਹੀ ਮੇਲ' ਕੋ ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਪੰਚਬਿੰਸਤੀ ਅੰਸੂ ॥੨੫॥
+
 *Thus ends the twenty-fifth ansu of the second Ras of Sri Gur Pratap Suraj Granth, named "The Episode of the Meeting of Prithia and Sulhi".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Ras 2.25.12.*
+---
+### Discussion
+
+1. Guru Arjan gives the turban away and loses nothing (33–39). Why does he do it?
+2. Prithi Chand gives gifts to Sulhi and his men (49–55). What is he trying to buy? Can it be bought?
 
 ---
 ### Notes
-[^1]: Bhadon runs from mid-August to mid-September · the day is the third of the bright half of the month (Bhadon sudi 3).
+
+[^1]: Bhadon runs from mid-August to mid-September; the day is the third of the bright half of the month (Bhadon sudi 3).
 [^2]: Guru Ram Das.
 [^3]: Guru Amar Das's younger son, brother of Guru Arjan's mother, Bibi Bhani.
 [^4]: The pieces of bone left after cremation, gathered up to be immersed.

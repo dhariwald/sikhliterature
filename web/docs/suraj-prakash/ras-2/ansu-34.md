@@ -1,10 +1,28 @@
-# Ras 2, Ansu 34
+# Ras 2, Ansu 34 (ਰਾਸਿ ੨, ਅੰਸੂ ੩੪)
 
-## A Yogi Comes Out of Santokhsar
+## A Yogi Comes Out of Santokhsar (ਜੋਗੀ ਨਿਕਸਨਿ)
 
->Outline/List the 7 philosophical questions asked by the Yogi.
+>**Before this:** Guru Arjan Dev Ji now has the wealth to build. He looks for the first pool his father had begun.
+>
+>**Big question:** What do people find when they dig for the Guru?
+>
+>**Key word:** Tenth Door (ਦਸਮ ਦ੍ਵਾਰ), the opening at the crown of the head, where a yogi holds the breath
+>
+>**New people:** the yogi (ਜੋਗੀ) of Santokhsar, who has sat under the earth for ages; the poet does not name him
+>
+>**The story**
+>
+>- **1–9** The lost pool
+>- **10–23** The digging
+>- **24–30** The Guru plans the work
+>- **31–39** The cell in the earth
+>- **40–51** Baba Buddha tells of the Gurus
+>- **52–59** The yogi's story
+>- **60–66** The yogi's questions
+>
+>**Key lines:** 23, 46, 60
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸ਼੍ਰੀ ਅਰਜਨ ਜੀ ਗੁਰ ਭਏ, ਪਰਉਪਕਾਰੀ ਪੀਨ।\
 ਕਰਹਿਂ ਉਧਾਰਨ ਅਨਿਕ ਹੀ, ਦੇ ਉਪਦੇਸ਼ ਪ੍ਰਬੀਨ ॥੧॥
@@ -12,7 +30,7 @@
 Sri Arjan Ji had become Guru, abounding in good to others;\
 he delivered many, giving them his skilled teaching. (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਬਚਨ ਪਿਤਾ ਕੇ ਸਿਮਰਨ ਕਰੇ। ਤੀਰਥ ਸਿਰਜਨ ਇੱਛਾ ਧਰੇ।\
 ਕਰਯੋ ਪ੍ਰਿਥਮ ਬੀਤਯੋ ਚਿਰਕਾਲ। ਪੁਨ ਇਕੱਤ੍ਰ ਹੁਇ ਨੀਰ ਬਿਸਾਲ ॥੨॥
@@ -535,9 +553,15 @@ Before them all the yogi spoke these words,\
 and the crowds who watched stood amazed. (66)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਜੋਗੀ ਨਿਕਸਨਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਚਤਰਤਿੰਸਤੀ ਅੰਸੂ ॥੩੪॥
+
 *Thus ends the thirty-fourth ansu of the second Ras of Sri Gur Pratap Suraj Granth, named "The Episode of the Yogi Brought Out".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Ras 2.34.1.*
+---
+### Discussion
+
+1. Baba Buddha calls the Gurus torches, each lit from the one before (46–49). What does this picture say about the Gurus who came one after another?
+2. The yogi has sat still for ages and still has questions (59–65). What could he not find by himself?
 
 ---
 ### Notes

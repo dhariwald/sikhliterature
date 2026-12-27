@@ -1,15 +1,23 @@
-# Ras 2, Ansu 55
+# Ras 2, Ansu 55 (ਰਾਸਿ ੨, ਅੰਸੂ ੫੫)
 
-## The Sikhs of Sri Guru Arjan Dev Ji
+## The Sikhs of Sri Guru Arjan Dev Ji (ਸ੍ਰੀ ਅੰਮ੍ਰਿਤਸਰ ਅਰੁ ਸਿੱਖੁਨਿ)
 
->**Questions**
+>**Before this:** The fame of the pool of Amritsar is spreading, and Sikhs come from many villages to serve there.
 >
->**Vocabulary:** Mansarovar (ਮਾਨ ਸਰੋਵਰ), tīrath (ਤੀਰਥ ਮਹਾਂ), the Madra des (ਮੱਦ੍ਰ ਦੇਸ਼),
+>**Big question:** What is an offering to the Guru for?
 >
->**Summarize (2–3 sentences each):**
+>**Key word:** tīrath (ਤੀਰਥ), a holy place where people go to bathe
 >
->1. The Guru's promises for the sarovar.
->2. Guru Amar Das's instruction/words
+>**New people:** Lal and Langah (ਲੰਗਾਹ), chaudharis of Patti; Paira and Kandu (ਕੰਦੂ), two brothers in sikhi
+>
+>**The story**
+>
+>- **1–8** Lal and Langah
+>- **9–12** The Guru's question to the masands
+>- **13–21** Paira and Kandu ask the way
+>- **22–30** They carry the teaching home
+>
+>**Key lines:** 11, 14, 28
 
 ਦੋਹਰਾ *Dohra*
 
@@ -274,12 +282,15 @@ the dread of birth and death was wiped away. (30)
 
 *Thus ends the fifty-fifth ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Sri Amritsar and the Sikhs.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.55.30.*
+---
+### Discussion
+
+1. The masands say that they hold the Guru's wealth "as poison" (11). Why is this the right answer? Compare the masands in the chapter about the bricks (Ras 2.51).
+2. What does the Guru ask of Paira and Kandu (14), and what do they do with it at home (24–29)?
 
 ---
 ### Notes
+
 [^1]: Patti: a town in the Majha, south of Amritsar. Chaudhari: the headman of a district.
 [^2]: Dhillon: a Jatt clan. Bhai Vir Singh: Lal and Langah are two names; Langah is said to have been the chaudhari of the Patti country and a man of the village of Chubhal. He had become a Sikh, leaving the following of Sakhi Sarvar, after Guru Arjan's blessing cured him of an illness.
 [^3]: sarovar (ਸਰ, ਤਾਲ): the sacred pool.

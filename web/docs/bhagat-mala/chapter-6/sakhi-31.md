@@ -1,12 +1,21 @@
 # 6.31 Bhai Manjh and Pirana
 
-## Bhai Manjh, Punnu and Pirana
+## Bhai Manjh, Punnu and Pirana (ਭਾਈ ਮੰਞ, ਪੁੰਨੂੰ, ਪੀਰਾਣਾ)
 
->**Questions**
+>**Before this:** Guru Arjan Dev Ji is the Guru. Many people in Punjab follow the pir Sakhi Sarvar.
 >
->1. Guru's condition before accepting them?
->2. In the well, what did Manjh save first?
->3. Name Manjh's 3 requests.
+>**Big question:** What makes service pure?
+>
+>**New people:** Bhai Manjh (ਮੰਞ), Bhai Punnu (ਪੁੰਨੂੰ) and Bhai Pirana (ਪੀਰਾਣਾ), followers of Sarvar who come to the Guru
+>
+>**The story**
+>
+>- The Guru's condition
+>- Water and firewood
+>- "Where do you get your food?"
+>- Bad news from home
+>- The well
+>- "Ask for something"
 
 ਸਾਖੀ ਹੋਰ ਚਲੀ {ਭਾਈ ਮੰਞ, ਪੁੰਨੂੰ, ਪੀਰਾਣਾ}
 
@@ -105,16 +114,19 @@ Then he made his ardās: "Cherisher of the humble! Grant me the gift of steadfas
 "Bhai Manjh and Pirana! You shall have steadfast faith, and others who meet you shall have steadfast faith as well."
 
 ---
-*Sikhan di Bhagatmala, the exposition of Bhai Gurdas, Var 11, Bhai Vir Singh's edition (first published 1912; new edition, Bhai Vir Singh Sahit Sadan, New Delhi, 2011), Pauri 23, Sakhi 63, printed pages 93 to 95. Bhai Vir Singh's notes are marked BVS.*
+### Discussion
+
+1. The Guru says that to serve and then eat in return is "only a labourer's wage". What is the difference between work and seva?
+2. What does Bhai Manjh ask for? What could he have asked for instead?
 
 ---
 ### Notes
 
-[^1]: sākhī: an account of a Sikh of the Gurus · The print spells the first name ਮੰਞ, an older spelling of Manjh (ਮੰਝ), the well-known Sikh of Guru Arjan's time. Punnu is named only here and plays no further part.
+[^1]: sākhī: an account of a Sikh of the Gurus. The print spells the first name ਮੰਞ, an older spelling of Manjh (ਮੰਝ), the well-known Sikh of Guru Arjan's time. Punnu is named only here and plays no further part.
 [^2]: Sarvar: Sakhi Sarvar (Sultan Sakhi Sarvar), a Muslim pir whose shrine is at Nigaha, near Dera Ghazi Khan; many Hindus of the Punjab kept his shrines and followed him. murīd *disciples*; mukām *shrine*.
 [^3]: laṅgar: the Guru's free kitchen.
 [^4]: ardās: a Sikh's prayer or humble plea to the Guru; before they were Sikhs, the same word is given as *a humble plea*.
 [^5]: charan pāhul: initiation with water that had touched the Guru's feet, the rite of making Sikhs before the Khalsa's khande kī pāhul.
-[^6]: BVS: Some slip by the scribe seems to have crept in here.
+[^6]: Bhai Vir Singh: Some slip by the scribe seems to have crept in here.
 [^7]: Kaliyuga: the last and darkest of the four ages.
 [^8]: The couplet is the Guru's blessing as the book gives it; the print has ਲਘਣ ਹਾਰਾ for *laṅghaṇ hārā*, "the one who carries across".

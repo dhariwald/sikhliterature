@@ -1,14 +1,22 @@
-# Panth Prakash, Episode 41
+# Panth Prakash, Episode 41 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੪੧)
 
-## Banda Enters the City
+## Banda Enters the City (ਬੰਦੇ ਸ਼ਹਿਰ ਦਾਖਲ ਹੋਣਾ)
 
-### (shahar bāvan madh bāvanī tahiṅ turak dae bhajāi: In the city and through all the Bavani, the Turks were driven out)
+### In the city and through all the Bavani, the Turks were driven out (ਸ਼ਹਰ ਬਾਵਨ ਮਧ ਬਾਵਨੀ ਤਹਿਂ ਤੁਰਕ ਦਏ ਭਜਾਇ)
 
->**Questions**
+>**Before this:** Wazir Khan is dead, and the road to Sirhind is open.
 >
->1. Banda's diwan of Sirhind?
->2. The Guru's command Banda forgot?
->3. What came of it?
+>**Big question:** Is mercy always obedience?
+>
+>**Key word:** Bāvanī (ਬਾਵਨੀ), the district of Sirhind, worth fifty-two lakhs a year
+>
+>**The story**
+>
+>- **1–4** Baj Singh is given charge
+>- **5–7** The city is spared
+>- **8–9** The Khalsa rules
+>
+>**Key lines:** 3, 5, 6
 
 ਦੋਹਰਾ *Dohra*
 
@@ -87,16 +95,19 @@ A district of thirty-six lakh[^8] was set free from the Turks in a single moment
 and Banda called the Khalsa together and said, "Plunder the Turks, and live on what you take." (9)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 41.4.*
+### Discussion
+
+1. The Guru had ordered Sirhind to be flattened, and Banda spares it (5–7). Why might he have spared it? What does the poet think?
+2. The four brothers who now govern the Bavani came from one village (1–3). What has changed in Punjab?
 
 ---
 ### Notes
 
 [^1]: Jatt: the great farming caste of the Punjab; Bal is one of its clans.
 [^2]: Mirpur Patti: Mirpur, by Patti in the Majha. Kulwant Singh: Baj Singh was sent with Banda by Guru Gobind Singh, and died a martyr with him at Delhi.
-[^3]: posts: the poet's ṭhāṇe, the posts of armed men that held the country and kept order. BSS: much like a district police chief today.
-[^4]: Bavani: the fifty-two, the district of Sirhind. Kulwant Singh: a province of fifty-two villages; BSS: a district bringing in fifty-two lakh a year in revenue.
+[^3]: posts: the poet's ṭhāṇe, the posts of armed men that held the country and kept order. Baba Santa Singh: much like a district police chief today.
+[^4]: Bavani: the fifty-two, the district of Sirhind. Kulwant Singh: a province of fifty-two villages; Baba Santa Singh: a district bringing in fifty-two lakh a year in revenue.
 [^5]: Ali Singh: of Salaudi (Episode 34).
 [^6]: Wazira: the poet's scornful short form for Wazir Khan, the nawab of Sirhind, killed at Chappar Chiri (Episode 40).
-[^7]: Turk: the poet's word for the Muslim rulers and their armies, and for Muslims generally. BSS: Baj Singh made it his rule to strike down one Turk every day before he mounted.
-[^8]: lakh: a hundred thousand. BSS: thirty-six lakh rupees of revenue a year; Kulwant Singh: thirty-six lakh people. BSS faults Banda for keeping the royal treasure and leaving the Khalsa to plunder, when he should have shared it all out.
+[^7]: Turk: the poet's word for the Muslim rulers and their armies, and for Muslims generally. Baba Santa Singh: Baj Singh made it his rule to strike down one Turk every day before he mounted.
+[^8]: lakh: a hundred thousand. Baba Santa Singh: thirty-six lakh rupees of revenue a year; Kulwant Singh: thirty-six lakh people. Baba Santa Singh faults Banda for keeping the royal treasure and leaving the Khalsa to plunder, when he should have shared it all out.

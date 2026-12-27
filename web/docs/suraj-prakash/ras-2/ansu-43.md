@@ -1,14 +1,24 @@
-# Ras 2, Ansu 43
+# Ras 2, Ansu 43 (ਰਾਸਿ ੨, ਅੰਸੂ ੪੩)
 
-## Bhai Manjh
+## Bhai Manjh (ਭਾਈ ਮੰਞ ਕੋ)
 
->**Questions**
+>**Before this:** Sikhs are coming to Guru Arjan Dev Ji from many villages. One of them is a rich chaudhari named Manjh.
 >
->1. Manjh's pir before the Guru?
->2. The Guru's condition for sikhī?
->3. What befell Manjh's wealth?
->4. How Manjh earned his living?
->5. How the 21 rupees were found?
+>**Big question:** What is it worth giving up everything for?
+>
+>**New people:** Bhai Manjh (ਮੰਞ), who earns his living by selling grass; Sarvar (ਸਰਵਰ), the pir whom he used to follow
+>
+>**The story**
+>
+>- **1–6** A longing to see the Guru
+>- **7–12** The Guru's warning
+>- **13–20** Manjh's plea
+>- **21–25** The shrine of Sarvar
+>- **26–32** What the village says
+>- **33–40** A letter from the Guru
+>- **41–49** Twenty-one rupees
+>
+>**Key lines:** 9, 29, 40
 
 ਦੋਹਰਾ *Dohra*
 
@@ -410,16 +420,23 @@ and cast off every evil of the mind. (49)
 *Thus ends the forty-third ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Bhai Manjh.*
 
 ---
+### Discussion
+
+1. The Guru warns Manjh how hard the way of the Sikhs is (8–12). Why does he not simply welcome him?
+2. Manjh loses his cattle, house and headship (26–31). How does he explain it, and how do his neighbours explain it?
+
+---
 ### Notes
-[^1]: Rajput: the warrior caste · chaudhari: the head of a village or a group of villages.
-[^2]: Sarvar: Sakhi Sarvar (Sayyid Ahmad, called Lakhdata), the Muslim pir of Nigaha, whose shrines were widely worshipped by Hindus of the Punjab · pir: a Muslim holy man and spiritual guide.
+
+[^1]: Rajput: the warrior caste; chaudhari: the head of a village or a group of villages.
+[^2]: Sarvar: Sakhi Sarvar (Sayyid Ahmad, called Lakhdata), the Muslim pir of Nigaha, whose shrines were widely worshipped by Hindus of the Punjab; pir: a Muslim holy man and spiritual guide.
 [^3]: Vairāg: detachment from the world and its ties.
 [^4]: The three fevers (trai tāp): the afflictions of body, of mind, and those that come from outside.
 [^5]: Turk: the poet's word for Muslims and the Muslim rulers.
 [^6]: Khanda: the double-edged sword. Bhai Vir Singh: the path of the Sikh is finer than a hair.
 [^7]: Barbarians (mlechh, ਮਲੇਛ): the unclean outsider, a word of contempt for those outside the Hindu orders, here the Muslims.
 [^8]: Chandal: the lowest caste, outside the four orders.
-[^9]: Durūd: the Muslim blessing on the Prophet · shīrnī: sweets offered at a shrine (Bhai Vir Singh: the panjiri of the offerings).
+[^9]: Durūd: the Muslim blessing on the Prophet; shīrnī: sweets offered at a shrine (Bhai Vir Singh: the panjiri of the offerings).
 [^10]: Prabhu: Lord, used of the Guru.
 [^11]: Satnam: the True Name, the Name of Akal Purakh.
 [^12]: Mevṛā: Bhai Vir Singh: a courier, one who carries the saṅgat's ardās and the Guru's word.

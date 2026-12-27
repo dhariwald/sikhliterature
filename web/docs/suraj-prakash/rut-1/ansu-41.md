@@ -1,13 +1,25 @@
-# Rut 1, Ansu 41
+# Rut 1, Ansu 41 (ਰੁਤ ੧, ਅੰਸੂ ੪੧)
 
-## The Hill Rajas Gather and Take Counsel
+## The Hill Rajas Gather and Take Counsel (ਭੀਮਚੰਦ)
 
->Note:\
->1. Bhim Chand's message to Anandpur Sahib
->2. The Guru's response
->3. Kripal Katoch's advice to Bhim Chand
+>**Before this:** Kesri Chand and Pamma have been thrown out of Anandpur, and are on their way home to Bhim Chand.
+>
+>**Big question:** What makes a person want war?
+>
+>**New people:** Kripal Katoch (ਕਟੋਚ), a hill raja and Bhim Chand's adviser
+>
+>**The story**
+>
+>- **1–7** Turbans on the floor
+>- **8–13** Bhim Chand's letter
+>- **14–18** The Guru's reply
+>- **19–25** Kripal's counsel
+>- **26–30** Bhim Chand cannot sleep
+>- **31–35** The feud is put off
+>
+>**Key lines:** 10, 15, 23
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਗਯੋ ਕੇਸਰੀ ਚੰਦ ਤਬਿ, ਪੰਮਾ ਜਿਸ ਕੇ ਸਾਥ।\
 ਜਨੁ ਲੂਟਯੋ ਬਣੀਓ ਕਿਨੈ, ਝੁਰਤਿ ਜਾਤਿ ਧੁਨਿ ਮਾਥ ॥੧॥
@@ -15,7 +27,7 @@
 Then Kesari Chand[^1] went away, and Pamma with him,\
 like a merchant someone has robbed, grieving as they went and beating their brows. (1)
 
-*Nishani Chhand* ਨਿਸ਼ਾਨੀ ਛੰਦ
+ਨਿਸ਼ਾਨੀ ਛੰਦ *Nishani Chhand*
 
 ਨਿਜ ਰਜਧਾਨੀ ਨਗਰ ਮਹਿਂ, ਪਹੁਂਚੇ ਸਹਿਸਾਈ।\
 ਉਤਰਿ ਤੁਰੰਗਨਿ ਤੇ ਗਏ, ਬੈਠਯੋ ਜਹਿਂ ਰਾਈ।\
@@ -358,9 +370,15 @@ Holding to his hostility toward the Guru, the stubborn, proud fool\
 wished: *I shall take my revenge again, with a great army.* (35)
 
 ---
+ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਭੀਮਚੰਦ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਏਕ ਚਤਵਾਰਿੰਸਤੀ ਅੰਸੂ ॥੪੧॥
+
 *Here ends the forty-first ansu, called the episode of "Bhim Chand", in the first Rut of Sri Gur Pratap Suraj Granth.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Rut 1.41.20.*
+---
+### Discussion
+
+1. What do Kesri Chand and Pamma leave out when they tell their story? (2–7)
+2. Kripal advises peace. Is he a friend of peace? (19–23, 31–33)
 
 ---
 ### Notes

@@ -1,16 +1,29 @@
-# Panth Prakash, Episode 27
+# Panth Prakash, Episode 27 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੨੭)
 
-## The First Story of Banda
+## The First Story of Banda (ਪ੍ਰਿਥਮ ਬੰਦੇ ਕੀ ਸਾਖੀ)
 
-### (Dādū Duār mahant Jait Rām nāl mel: The Meeting with Mahant Jait Ram at Dadu Dwar)
+### The Meeting with Mahant Jait Ram at Dadu Dwar (ਦਾਦੂ ਦੁਆਰ ਮਹੰਤ ਜੈਤ ਰਾਮ ਨਾਲ ਮੇਲ)
 
->Note:\
->Name of banis (compositions) recited by the Singhs\
->Name of the mahant who met the Guru at Dadu Dwar\
->The Mahant's request to the Guru\
->The Guru's response\
+>**Before this:** The Guru has left Talwandi and is marching south with some thousands of Singhs.
+>
+>**Big question:** What does a guest owe a host whose ways are different?
+>
+>**Key word:** mahant (ਮਹੰਤ), the head of a religious house
+>
+>**New people:** Mahant Jait Ram (ਜੈਤ ਰਾਮ)
+>
+>**New places:** Dadu Dwar (ਦਾਦੂ ਦੁਆਰ), the seat of the followers of the saint Dadu
+>
+>**The story**
+>
+>- **1–5** Bani and music
+>- **6–10** The Guru's court on the road
+>- **11–15** The mahant comes
+>- **16–18** An invitation
+>
+>**Key lines:** 12, 15, 18
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਜਬ ਸਤਿਗੁਰ ਦੱਖਣ ਪੁੱਜੇ ਜਹਿਂ ਥੋ ਦਾਦੂ ਦ੍ਵਾਰ ॥\
 ਡੇਰਾ ਲਾਯਾ ਦੇਖ ਥਾਮ ਸੰਗ ਪੰਜ ਸਤ ਸਿੰਘ ਹਜ਼ਾਰ ॥੧॥
@@ -18,7 +31,7 @@
 When the Satguru reached the south, where Dadu Dwar[^1] stood,\
 he saw the spot and pitched his camp, with five to seven thousand Singhs about him. (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਬਜੈਂ ਨਗਾਰੇ ਝੂਲਹਿਂ ਨਿਸ਼ਾਨ ॥ ਪੜ੍ਹੈਂ ਬਾਣੀਆਂ ਕਿਸ ਕਰੈਂ ਨ ਕਾਣ ॥\
 ਚੰਡੀ ਚਰਿਤ੍ਰ ਔ ਚੰਡੀ ਕੀ ਵਾਰ ॥ ਅਕਾਲ ਉਸਤਤ ਕੋ ਕਰੈਂ ਉਚਾਰ ॥੨॥
@@ -36,7 +49,7 @@ and the frog calls out and is at ease,\
 and the peacocks cry when they hear the dark clouds thunder:\
 with such beauty the Sikhs recited the sacred verse. (3)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਕਿਤੈ ਗ੍ਰੰਥ ਕਿਤ ਪੁਸਤਕਹਿਂ ਕਿਤੈਂ ਪੜ੍ਹੈਂ ਮੁਖ ਵਾਕ ॥\
 ਕਈ ਪੜ੍ਹੈਂ ਰਬਾਬੀ ਰਬਾਬ ਲੈ ਲਗ ਰਹਯੋ ਇੰਦ੍ਰਾਸਨ ਠਾਠ ॥੪॥
@@ -44,7 +57,7 @@ with such beauty the Sikhs recited the sacred verse. (3)
 Some read from the Granth, some from books, and some recited the words the Guru spoke;\
 many rabābīs sang, rabāb in hand:[^5] the splendour of Indra's court[^6] was set out there. (4)
 
-*Savaiya* ਸ੍ਵੈਯਾ
+ਸ੍ਵੈਯਾ *Savaiya*
 
 ਕਿਤ ਝਾਂਝ ਮ੍ਰਿੰਦਗ ਉਪੰਗ ਬਜੈ ਕਿਤ ਦੁਇ ਕਰ ਤਾਲ ਰਬਾਬ ਬਜੈ ॥\
 ਜਲ ਬੀਨ ਸੁ ਬੀਨ ਪ੍ਰਵੀਨ ਸਜੈ ਕਿਤ ਤਾਰ ਸਤਾਰ ਤੰਬੂਰ ਸਜੈ ॥\
@@ -56,7 +69,7 @@ the skilled set out their water bowls and vinas; here the strings of sitar and t
 such music rose as the Yakshas and Kinnars make, and Narad, Haha and Huhu, Tumbar and Uluk;[^8]\
 such splendour was set out in the Guru's presence that Indra's court, seeing it, was put to shame.[^9] (5)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਕਈ ਸਤਿਗੁਰ ਕੈ ਆ ਚਰਨੀਂ ਪੜੈਂ ॥ ਲੈ ਸਤਿਗੁਰ ਹੁਕਮ ਕਈ ਡੇਰੋ ਕਰੈਂ ॥\
 ਧੁੂਪ ਧੁਖਾਇ ਕਈ ਗਿਰਦੈ ਫਿਰਾਹਿ ॥ ਜਿਵੈਂ ਧ੍ਰਵ ਗਿਰਦ ਤਾਰੈਂ ਘੁਮਾਹਿਂ ॥੬॥
@@ -79,7 +92,7 @@ firm as a tree held fast by its root. (7)
 They stood as if planted there like pillars,\
 and would not leave in wind or sun.[^11] (8)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸੂਰਜਮੁਖੀ ਸਮ ਸੂਰਜੈ ਬਿਜਨ ਸੁ ਬਿੱਜ ਸਮਾਨ ॥\
 ਬਾਦਲ ਜਿਮ ਛਤ੍ਰ ਘੁਮੇ ਬਡ ਤੰਬੂ ਘਟਨ ਸਮਾਨ ॥੯॥
@@ -93,7 +106,7 @@ the royal canopy wheeled like a cloud, and the great tents were like massed clou
 The Guru sat like Indra; the bow[^13] in his hand was like Indra's bow, the rainbow;\
 the chaur[^14] swept round in its grip as though a peacock were dancing. (10)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਤਹਾਂ ਸ਼ਹਿਰ ਮੈਂ ਪਰ ਗਈ ਧਾਕ ॥ ਦੇਖਣ ਲੋਕ ਲੱਗ ਗਈ ਲਾਕ ॥\
 ਦਰਸ਼ਨ ਤੇ ਉਨ ਮਨ ਪਤਿਆਯਾ ॥ ਲਈ ਚੜ੍ਹਾਵੈ ਸ਼ਹਰ ਚਲ ਆਯਾ ॥੧੧॥
@@ -103,7 +116,7 @@ people came in a long line to see him.\
 At the sight of him their hearts believed,\
 and the whole town came bringing offerings. (11)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਬਡੋ ਅਚੰਭਾ ਤਿਹ ਲਖਾ ਅਚੰਭਤ ਭਯੋ ਸੰਸਾਰ ॥\
 ਆਏ ਦਰਸ਼ਨ ਸਤਿਗੁਰੂ ਛਡ ਛਡ ਦਾਦੂ ਦ੍ਵਾਰ ॥੧੨॥
@@ -111,7 +124,7 @@ and the whole town came bringing offerings. (11)
 They saw a great wonder, and all the world was filled with wonder;\
 one after another they left Dadu Dwar and came to see the Satguru. (12)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਦਾਦੂ ਦ੍ਵਾਰੇ ਖਬਰੋ ਪਈ ॥ ਨਾਨਕ ਆਯੋ ਦਸਮੋਂ ਜਈ ॥\
 ਤਿਸ ਕਉ ਦੱਯੈ ਧਾਮ ਖੁਲਾਈ ॥ ਮਹੰਤ ਆਯੋ ਸੰਗ ਚੇਲੇ ਲਾਈ ॥੧੩॥
@@ -137,7 +150,7 @@ as water mixed with milk can no longer be told apart."\
 Jait Ram was the mahant's name;\
 a good man he was, that mahant. (15)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਹਾਥ ਜੋੜ ਠਾਂਢੋ ਭਯੋ ਤੌ ਉਨ ਕਹੀ ਅਰਦਾਸ ॥\
 ਧੰਨ ਹਮਾਰੇ ਭਾਗ ਹੈਂ ਤੁਮ ਆਏ ਹਮਰੇ ਪਾਸ ॥੧੬॥
@@ -145,7 +158,7 @@ a good man he was, that mahant. (15)
 He stood with his hands joined and made this humble request:\
 "Blessed is our fortune, that you have come to us. (16)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਹਮ ਤੇ ਭੋਜ ਸੁ ਇਕ ਡੰਗ ਲੀਜੈ ॥ ਸਾਧ ਸੰਗਤ ਕੋ ਧਰਮ ਰਖ ਲੀਜੈ ॥\
 ਤੌ ਸਤਿਗੁਰ ਹਸ ਐਸ ਉਚਾਰਾ ॥ ਤੁਮ ਤੇ ਭੋਜਨ ਹਮ ਸਰੈ ਨ ਸਾਰਾ ॥੧੭॥
@@ -164,7 +177,10 @@ Then these words came from the mahant's mouth:\
 "By Dadu's truth, we shall feed them millet."[^18] (18)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 27.4.*
+### Discussion
+
+1. The Singhs recite Chandi and Akal Ustat, and musicians sing (2–5). What kind of camp is this?
+2. The followers of Dadu eat no meat. How do the Guru and the mahant speak to each other about it? (15–18)
 
 ---
 ### Notes

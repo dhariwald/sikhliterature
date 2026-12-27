@@ -1,14 +1,26 @@
-# Bachittar Natak, Chapter 6
+# Bachittar Natak, Chapter 6 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੬)
 
-## ਮਮ ਆਗਿਆ ਕਾਲ ਜਗ ਪ੍ਰਵੇਸ ਕਰਨ Kal's Command to Me to Enter the World
+## Kal's Command to Me to Enter the World (ਮਮ ਆਗਿਆ ਕਾਲ ਜਗ ਪ੍ਰਵੇਸ ਕਰਨ)
 
->**Questions**
->**Define :** Hemkunt (ਹੇਮਕੁੰਟ), tapasya (ਤਪੱਸਿਆ), Akal Purakh (ਅਕਾਲ ਪੁਰਖ), Bach (ਬਾਚ),  smritis (ਸਿੰਮ੍ਰਿਤੀਆਂ), bhekh (ਭੇਖ), empty dharam (ਫੋਕਟ ਧਰਮ)
->**Summarize:**
->1. Whom the Guru worships, and does not?
->3. What Akal Purakh says about the previous religious paths?
->4. The 3 purposes of the Guru's birth 
->5. What the Guru says he is, and is not?
+>**Before this:** The Guru has told the story of the Gurus before him, down to the sacrifice of his father.
+>
+>**Big question:** Why was I sent into this world?
+>
+>**Key words:** tapasya (ਤਪੱਸਿਆ), long, hard devotion that burns away the self; Akal Purakh (ਅਕਾਲ ਪੁਰਖ), the Being beyond time and death; bhekh (ਭੇਖ), holy dress worn for show
+>
+>**New places:** Hemkunt (ਹੇਮ ਕੁੰਟ), the mountain of seven peaks
+>
+>**The story**
+>
+>- **1–5** The call at Hemkunt
+>- **6–16** Those who were sent before
+>- **17–28** The makers of paths
+>- **29–33** The command
+>- **34–41** What the Guru will and will not do
+>- **42–46** Why he was born
+>- **47–64** Show and truth
+>
+>**Key lines:** 32, 42, 60
 
 ਚੌਪਈ ॥ *Chaupai*
 
@@ -567,7 +579,12 @@ now I tell the story to all, in brief. (64)
 
 *Here ends the sixth chapter of the holy book Bachittar Natak, called Kal's Command to Me to Enter the World. Let it be complete, and let it be blessed. Chapter 6; verses so far, 279.*
 
-*Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 54; the closing line divided ਸਮਾਪਤ ਮਸਤੁ ਸੁਭ ਮਸਤੁ (samāptam astu, shubham astu). Punjabi commentary from the steek of Narain Singh. Cite as Bachittar Natak 6.43.*
+---
+### Discussion
+
+1. What went wrong each time someone was sent into the world? (6–28) What is the pattern?
+2. Why does the Guru warn people not to call him the Supreme Lord? (32–33) What does he say that he is?
+
 ---
 ### Notes
 

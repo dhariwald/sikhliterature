@@ -1,8 +1,25 @@
-# Panth Prakash, Episode 33
+# Panth Prakash, Episode 33 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੩)
 
-## The Story of the Village of Sehar Khand
+## The Story of the Village of Sehar Khand (ਸਾਖੀ ਪਿੰਡ ਸੇਹਰ ਖੰਡ ਕੀ)
 
-### (...maiṅ hoṅ usī purakh ko dās: ...I am the servant of that same Man)
+### ...I am the servant of that same Man (ਮੈਂ ਹੋ ਉਸੀ ਪੁਰਖ ਕੋ ਦਾਸ...)
+
+>**Before this:** Banda has beaten the commander of Kaithal, and the country around Delhi has begun to pay him revenue.
+>
+>**Big question:** What would make you leave home for a cause?
+>
+>**New people:** Pishor Singh (ਪਿਸ਼ੌਰ ਸਿੰਘ), an Aroria of means
+>
+>**New places:** Sehar Khand (ਸੇਹਰ ਖੰਡ), the village where Banda waits for the Singhs
+>
+>**The story**
+>
+>- **1–6** Banda writes to the Singhs
+>- **7–9** The letters are carried
+>- **10–12** How the poor Singhs travelled
+>- **13–17** The long road round
+>
+>**Key lines:** 3, 5, 11
 
 ਦੋਹਰਾ *Dohra*
 
@@ -147,23 +164,26 @@ From the day they set out from Amritsar, and all the while they sat waiting in t
 there was one Pishor Singh, an Aroria[^15] and a man of means, who thought it through with care and met every cost they had. (17)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 33.4.*
+### Discussion
+
+1. In his letters Banda calls himself a servant and asks the Singhs as brothers (3–6). Why does he write in this way?
+2. The Singhs borrow money and promise to pay "in the world to come" (11). What does this say about them, and about those who lent?
 
 ---
 ### Notes
 
-[^1]: Sehar Khand: the poet's Sehar Khanda, a village of the Bangar, the dry upland north of Delhi, now in Haryana. BSS: it lies about thirty kos (a kos is about 3 km) on the near side of Delhi.
+[^1]: Sehar Khand: the poet's Sehar Khanda, a village of the Bangar, the dry upland north of Delhi, now in Haryana. Baba Santa Singh: it lies about thirty kos (a kos is about 3 km) on the near side of Delhi.
 [^2]: Sirhind: the Mughal city and province whose governor, Wazir Khan, had the Guru's two younger sons put to death.
 [^3]: baṅdā: servant; it is also Banda's own name, and the line plays on it.
-[^4]: ardās: the Sikh prayer of petition; here a written appeal. BSS calls these letters hukamnamas.
+[^4]: ardās: the Sikh prayer of petition; here a written appeal. Baba Santa Singh calls these letters hukamnamas.
 [^5]: Sahibzadas: the Guru's four sons. The two elder fell in battle at Chamkaur; the two younger were put to death at Sirhind.
 [^6]: Thatta and Bhakkar: towns on the Indus in Sindh. Kulwant Singh places Bhakkar in Afghanistan.
 [^7]: Majhail Singhs: the Singhs of the Majha, the country between the Beas and the Ravi around Amritsar.
-[^8]: Turks: the poet's word for the Muslim rulers and their armies. BSS: Lahore, Kasur, Jalandhar and Sirhind all had Muslim governors, and the whole road was in their hands.
-[^9]: Banjaras: the travelling carriers who moved grain and goods on pack oxen. BSS: the Singhs passed the guard posts by posing as guards of the Banjaras' goods.
+[^8]: Turks: the poet's word for the Muslim rulers and their armies. Baba Santa Singh: Lahore, Kasur, Jalandhar and Sirhind all had Muslim governors, and the whole road was in their hands.
+[^9]: Banjaras: the travelling carriers who moved grain and goods on pack oxen. Baba Santa Singh: the Singhs passed the guard posts by posing as guards of the Banjaras' goods.
 [^10]: spears: the poet's barchhe.
 [^11]: the Malwa: the country south of the Satluj.
 [^12]: jatha: a band of Singhs under its own leader.
-[^13]: Kiratpur: the poet's Kiratipur, a town on the Satluj near Anandpur, founded by Guru Hargobind. BSS: they came this way because it lay close to Sirhind, and in the end camped at Anandpur Sahib.
-[^14]: Ropar: a town on the Satluj below Kiratpur. BSS: the Turks had set a guard post there and would not let them through.
-[^15]: Aroria: the poet's Roṛā, the Arora trading caste of the western Punjab. BSS: he took it as a chance for seva and sent money and rations to every jatha camped there.
+[^13]: Kiratpur: the poet's Kiratipur, a town on the Satluj near Anandpur, founded by Guru Hargobind. Baba Santa Singh: they came this way because it lay close to Sirhind, and in the end camped at Anandpur Sahib.
+[^14]: Ropar: a town on the Satluj below Kiratpur. Baba Santa Singh: the Turks had set a guard post there and would not let them through.
+[^15]: Aroria: the poet's Roṛā, the Arora trading caste of the western Punjab. Baba Santa Singh: he took it as a chance for seva and sent money and rations to every jatha camped there.

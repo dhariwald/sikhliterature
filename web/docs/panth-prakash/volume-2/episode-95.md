@@ -1,15 +1,21 @@
-# Panth Prakash, Episode 95
+# Panth Prakash, Episode 95 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੯੫)
 
-## The Episode of the Khalsa's Plea Reaching the True Court; Nadir and Khanu, Question and Answer
+## The Episode of the Khalsa's Plea Reaching the True Court; Nadir and Khanu, Question and Answer (ਸਾਖੀ ਖਾਲਸੇ ਕੀ ਫਰਯਾਦ ਸੱਚੀ ਦਰਗਾਹ ਪਹੁੰਚੀ ਨਾਦਰ ਤੇ ਖਾਨੂ ਦੇ ਸਵਾਲ ਜਵਾਬ)
 
-### (siṅghan kī phariād jab pujī sachī dargāhi: When the plea of the Singhs reached the True Court.)
+### When the plea of the Singhs reached the True Court (ਸਿੰਘਨ ਕੀ ਫਰਿਆਦ ਜਬ ਪੁਜੀ ਸੱਚੀ ਦਰਗਾਹਿ...)
 
->**Questions**
+>**Before this:** Nadir Shah is going home from Delhi with his treasure, and the Singhs have been robbing him along the way.
 >
->**Summarize:**
+>**Big question:** How does your enemy describe you?
 >
->1. What Khan told Nadir about how the Singhs live and fight.
->2. What Nadir learned of the Singhs' origin, his verdict, and what Khanu did after.
+>**The story**
+>
+>- **1–3** Who dares to rob me?
+>- **4–7** Khanu describes the Singhs
+>- **8–11** Whose people are they?
+>- **12–14** Nadir's judgement
+>
+>**Key lines:** 4, 6, 12
 
 ਦੋਹਰਾ *Dohra*
 
@@ -124,23 +130,26 @@ What I have heard, I shall tell,\
 just as the men of old have told it.[^15] (14)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 2, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 95.4.*
+### Discussion
+
+1. Khanu hates the Singhs, and yet his description sounds like praise (4–7). Why?
+2. Nadir says that such people cannot be conquered (12). What convinces him?
 
 ---
 ### Notes
 
-[^1]: Khurasan: the poet's ਕੁਰਾਸਾਨ, the eastern country of Persia, from which Nadir Shah came. BSS: this scourge is Nadir Shah, who came only after the Khalsa's plea against Khan Bahadur's cruelty had been heard in the Court of God.
+[^1]: Khurasan: the poet's ਕੁਰਾਸਾਨ, the eastern country of Persia, from which Nadir Shah came. Baba Santa Singh: this scourge is Nadir Shah, who came only after the Khalsa's plea against Khan Bahadur's cruelty had been heard in the Court of God.
 [^2]: padam: a number past counting, in the old reckoning a thousand million million.
-[^3]: BSS: Nadir came from Delhi to Lahore, where Khanu had made himself his friend from the day he first arrived. Word had reached Nadir that of the wealth he had sent on ahead, little had got through; raiders had plundered it on the road.
+[^3]: Baba Santa Singh: Nadir came from Delhi to Lahore, where Khanu had made himself his friend from the day he first arrived. Word had reached Nadir that of the wealth he had sent on ahead, little had got through; raiders had plundered it on the road.
 [^4]: Khanu: the poet's short name for Khan Bahadur, Zakariya Khan, governor of Lahore.
-[^5]: BSS: they keep no fixed time even to eat or drink; they are always on the move, and never stay in a village at all.
+[^5]: Baba Santa Singh: they keep no fixed time even to eat or drink; they are always on the move, and never stay in a village at all.
 [^6]: Harh: the month of mid-June to mid-July, the hottest of the year.
-[^7]: BSS: they bear the suffering of the gallows and the wheel and sing in their joy. When winter comes and others wrap themselves in blankets and quilts, they do not warm themselves at a fire, but stand like trees, ready to meet the enemy.
+[^7]: Baba Santa Singh: they bear the suffering of the gallows and the wheel and sing in their joy. When winter comes and others wrap themselves in blankets and quilts, they do not warm themselves at a fire, but stand like trees, ready to meet the enemy.
 [^8]: people: ਉਮੱਤ, ummat, the community of a prophet's followers.
-[^9]: BSS: if the subjects have simply risen of themselves, they can be beaten.
-[^10]: Janamsakhi: the stories of Guru Nanak's life. BSS: Khanu had the Janamsakhi brought and read it out to Nadir, with such stories as how Guru Nanak gave Daulat Khan sons, and how both Hindus and Muslims fell at his feet.
-[^11]: the Satguru: BSS: Sri Guru Arjan Dev Ji, the fifth Patshah, whose martyrdom Khanu told in full. Khanu boasted that they had used every force to wipe out the Sikhs, and it was they who were wearing out instead.
+[^9]: Baba Santa Singh: if the subjects have simply risen of themselves, they can be beaten.
+[^10]: Janamsakhi: the stories of Guru Nanak's life. Baba Santa Singh: Khanu had the Janamsakhi brought and read it out to Nadir, with such stories as how Guru Nanak gave Daulat Khan sons, and how both Hindus and Muslims fell at his feet.
+[^11]: the Satguru: Baba Santa Singh: Sri Guru Arjan Dev Ji, the fifth Patshah, whose martyrdom Khanu told in full. Khanu boasted that they had used every force to wipe out the Sikhs, and it was they who were wearing out instead.
 [^12]: the four Sahibzadas: the four sons of Guru Gobind Singh.
-[^13]: the Master: the poet's ਸਾਹਿਬ. BSS: Nadir rebuked them that the Gurus had given them so many blessings, and still they had wronged them; the fault was theirs, not the Singhs'.
-[^14]: BSS: Khanu had boasted to Nadir of all he had done to the Sikhs, and Nadir's answer shamed him; galled by it, he took up the sword against the Singhs again.
-[^15]: BSS: Bhai Rattan Singh speaks here; the men of old are the elder Singhs who told him.
+[^13]: the Master: the poet's ਸਾਹਿਬ. Baba Santa Singh: Nadir rebuked them that the Gurus had given them so many blessings, and still they had wronged them; the fault was theirs, not the Singhs'.
+[^14]: Baba Santa Singh: Khanu had boasted to Nadir of all he had done to the Sikhs, and Nadir's answer shamed him; galled by it, he took up the sword against the Singhs again.
+[^15]: Baba Santa Singh: Bhai Rattan Singh speaks here; the men of old are the elder Singhs who told him.

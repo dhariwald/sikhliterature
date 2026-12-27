@@ -1,12 +1,23 @@
-# Ras 2, Ansu 52
+# Ras 2, Ansu 52 (ਰਾਸਿ ੨, ਅੰਸੂ ੫੨)
 
-## Vahiguru Himself Comes to Work on the sarovar
+## Vahiguru Himself Comes to Work on the sarovar (ਸ਼੍ਰੀ ਪ੍ਰਭੁ ਸਰ ਕੀ ਕਾਰ ਕਰਨ)
 
->**Questions**
+>**Before this:** Guru Arjan Dev Ji has said that the hollow work of the masands will one day be torn down and built again.
 >
->2. Who filled in the sarovar?
->3. Who came to dig as a labourer?
->5. How many doors for the Harmandir Sahib?
+>**Big question:** Can God come and work beside us?
+>
+>**Key word:** bhagat (ਭਗਤ), one who loves God before everything else
+>
+>**The story**
+>
+>- **1–4** What came later
+>- **5–15** The Lord decides to come
+>- **16–25** The new labourers
+>- **26–32** The two look at each other
+>- **33–41** How the Harmandir should be built
+>- **42–47** The strangers leave
+>
+>**Key lines:** 13, 26, 35
 
 ਦੋਹਰਾ *Dohra*
 
@@ -244,7 +255,7 @@ and so made known, for all to hear, the height of his own joy. (29)
 >
 > ਸ੍ਰੀ ਮੁਖਵਾਕ:\
 > ਸੂਹੀ ਮਹਲਾ ੫ ॥\
-> *srī mukhvāk · sūhī mahalā 5*
+> *srī mukhvāk, sūhī mahalā 5*
 >
 > ਸੰਤਾ ਕੇ ਕਾਰਜਿ ਆਪਿ ਖਲੋਇਆ ਹਰਿ ਕੰਮੁ ਕਰਾਵਣਿ ਆਇਆ ਰਾਮ ॥\
 > *saṅtā ke kāraji āpi khaloiā hari kammu karāvaṇi āiā rām*\
@@ -493,22 +504,25 @@ and Sri Arjan, the giver of peace, told of its great glory. (47)
 
 *Thus ends the fifty-second ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Sri Prabhu working on the sarovar.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.52.47.*
+---
+### Discussion
+
+1. The Lord comes as a labourer with a spade and a basket (14–15, 21–22), and not as a king. What does this say about seva?
+2. The shabad says, "The work was his, and he himself has done it; what can a poor mortal do?" (after 29). How does it fit the story?
 
 ---
 ### Notes
+
 [^1]: Masaṅd: the Guru's appointed agents, who led the saṅgats in distant places and brought their offerings to the Guru.
-[^2]: Turks: the poet's word for the Muslim rulers and their armies · the lord of the Turks from Kabul: Ahmad Shah Durrani (Abdali), who blew up the Harmandir and filled in the sarovar in 1762.
+[^2]: Turks: the poet's word for the Muslim rulers and their armies; the lord of the Turks from Kabul: Ahmad Shah Durrani (Abdali), who blew up the Harmandir and filled in the sarovar in 1762.
 [^3]: The foreigners: the poet's jaman (Sanskrit yavana, first the Greeks, later any foreign invader); Bhai Vir Singh: the Turks.
-[^4]: Ekankar: the One · Lakshmi: the goddess of wealth, Vishnu's consort · Bhai Vir Singh: the Lord of Lakshmi here is not Vishnu, whose home is Vaikuntha, but Akal Purakh, whose home is Sach Khand (v. 8), the One who made Maya and holds it in his power; Ekankar is a name of Akal Purakh, not of Vishnu, as in *bhram chhūṭe te ekaṅkār* (when doubt is gone, there is the One) and *sachkhaṇḍi vasai niraṅkāru* (in Sach Khand dwells the Formless One).
+[^4]: Ekankar: the One. Lakshmi: the goddess of wealth, Vishnu's consort. Bhai Vir Singh: the Lord of Lakshmi here is not Vishnu, whose home is Vaikuntha, but Akal Purakh, whose home is Sach Khand (v. 8), the One who made Maya and holds it in his power; Ekankar is a name of Akal Purakh, not of Vishnu, as in *bhram chhūṭe te ekaṅkār* (when doubt is gone, there is the One) and *sachkhaṇḍi vasai niraṅkāru* (in Sach Khand dwells the Formless One).
 [^5]: Sach Khand: the realm of truth, the home of Akal Purakh.
 [^6]: Madhusudan, Madho: names of Hari, as the slayer of the demon Madhu and as the husband of Lakshmi; Bhai Vir Singh: Parmeshur, the Supreme Lord.
-[^7]: Bhagat Kabir, Namdev: devotees whose verses are in the Guru Granth Sahib · Banjara: the travelling carriers with pack oxen; the story is that Hari came to Kabir's house as a Banjara with oxen loaded with grain, when Kabir had given away all he had · Namdev: the story is that Hari thatched his hut when the roof was gone.
-[^8]: The temple turned round to face Namdev when the Brahmins drove him to its back, and the cow the Sultan had killed was brought back to life at Namdev's prayer · Sain: a devotee of the Nai (barber) caste, whose verse is in the Guru Granth Sahib; the story is that Hari took his form and served the raja in his place while Sain was with holy men.
-[^9]: Chhant: a song form of the Guru Granth Sahib, here in four stanzas · Bilaval: another raag of the morning.
+[^7]: Bhagat Kabir, Namdev: devotees whose verses are in the Guru Granth Sahib. Banjara: the travelling carriers with pack oxen; the story is that Hari came to Kabir's house as a Banjara with oxen loaded with grain, when Kabir had given away all he had. Namdev: the story is that Hari thatched his hut when the roof was gone.
+[^8]: The temple turned round to face Namdev when the Brahmins drove him to its back, and the cow the Sultan had killed was brought back to life at Namdev's prayer. Sain: a devotee of the Nai (barber) caste, whose verse is in the Guru Granth Sahib; the story is that Hari took his form and served the raja in his place while Sain was with holy men.
+[^9]: Chhant: a song form of the Guru Granth Sahib, here in four stanzas. Bilaval: another raag of the morning.
 [^10]: The poet plays on Arjan, arz (a humble plea) and arjan (bright, Bhai Vir Singh's gloss).
-[^11]: Domed pavilion: the poet's bangla, a pavilion with a curved roof; Bhai Vir Singh: the great dome in the middle of the roof · bridge: the causeway that leads to the Harmandir.
+[^11]: Domed pavilion: the poet's bangla, a pavilion with a curved roof; Bhai Vir Singh: the great dome in the middle of the roof; bridge: the causeway that leads to the Harmandir.
 [^12]: Bhai Vir Singh: the five Gurus from Guru Hargobind to Guru Gobind Singh.
 [^13]: Bhai Vir Singh: Akal Purakh's joining in the seva is a wonder of the spirit, meaning that his own hand was in the making of the sarovar and the temple; since we cannot grasp so subtle a play, the poet tells it in a way our speech and understanding can hold, and the Guru says the same in his own words in the shabad of v. 29, *saṅtā ke kāraji āpi khaloiā* (Hari himself stood up to do the work of his saints).

@@ -1,17 +1,26 @@
-# Panth Prakash, Episode 85
+# Panth Prakash, Episode 85 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੮੫)
 
-## Moman Khan's Campaign
+## Moman Khan's Campaign (ਮੋਮਨ ਖਾਂ ਦੀ ਚੜ੍ਹਾਈ)
 
-### (jitnak būṅd siṅghan kī parai, titnak siṅgh phir haiṅ kharai: As many drops of the Singhs' blood as fall, so many Singhs stand up again.)
+### As many drops of the Singhs' blood as fall, so many Singhs stand up again (ਜਿਤਨਕ ਬੂੰਦ ਸਿੰਘਨ ਕੀ ਪਰੈ, ਤਿਤਨਕ ਸਿੰਘ ਫਿਰ ਹੈਂ ਖਰੈ)
 
->**Questions**
+>**Before this:** The commander of Patti has been beaten by Tara Singh's few men, and has gone to Lahore for help.
 >
->**Define (1 line each):** Moman Khan (ਮੋਮਨ ਖਾਂ), qazi (ਕਾਜੀ), Kal (ਕਾਲ, Time and Death)
+>**Big question:** Where can you run from death?
 >
->**Summarize (2–3 sentences each):**
+>**Key word:** Kāl (ਕਾਲ), Time, and also Death
 >
->1. How the Nawab's court took the news from Patti.
->2. The warning that reached Tara Singh, and his answer.
+>**New people:** Moman Khan (ਮੋਮਨ ਖਾਂ), the commander sent from Lahore
+>
+>**The story**
+>
+>- **1–4** Anger in Lahore
+>- **5–8** The qazi's advice
+>- **9–11** Moman Khan is sent
+>- **12–15** A warning in the night
+>- **16–18** Tara Singh's answer
+>
+>**Key lines:** 5, 8, 18
 
 ਦੋਹਰਾ *Dohra*
 
@@ -186,24 +195,27 @@ as the revered Satguru's words have shown.[^14] (18)
 > Since there is no escaping him, you fool, why not go gladly, smiling, to take refuge in him?[^16]
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 85.4.*
+### Discussion
+
+1. The qazi says that where the Singhs' blood falls, more Singhs rise (5). What truth is there in this?
+2. Read the savaiya after 18. If no one can escape Kal, what does the poet tell us to do?
 
 ---
 ### Notes
 
-[^1]: bunga: a fortified house of the Singhs. BSS: they settled a gurmata and gathered, read Gurbani and made ardās that the work they had begun would succeed and that they would be granted martyrdom.
+[^1]: bunga: a fortified house of the Singhs. Baba Santa Singh: they settled a gurmata and gathered, read Gurbani and made ardās that the work they had begun would succeed and that they would be granted martyrdom.
 [^2]: Turks: the poet's word for the Muslim rulers and their armies.
-[^3]: Patti: a town of the Majha, south of Amritsar, seat of the Mughal ruler of the district (Episode 84). BSS: his brother and nephews had been killed by the Singhs, and he laid their bodies before the court at Lahore.
-[^4]: BSS reads ਲਾਂਭੇ as standing nearby in the court. He says the Qazi was boasting and carrying tales, since the qazis were glad the more the Singhs were made to suffer, and the Singhs mocked them in turn. He gives the Singhs' saying: Mannu is our sickle and we are his crop; the more he cuts us, the more we grow (Mir Mannu, governor of Lahore 1748 to 1753).
-[^5]: ਮੁੰਗਰ, mallets. BSS: beaten until their bones were crushed to pieces.
-[^6]: BSS: the soldier spoke in mockery; let the Qazi walk in front and seize the Singhs in his arms, and the soldiers would put on the handcuffs.
-[^7]: ਆਇ ਮਿਲਗੁ ਯਹਿ ਜੋਰੂ ਸਾਥ, read as Kulwant Singh reads it. BSS: so far he has only held his wife in his arms; once he grapples with the Singhs he will find out.
-[^8]: dīn and mazhab, faith and religion · Prophet: rasūl. BSS reads the next lines as killing the Hindus by swearing false oaths to them.
-[^9]: commander: fujdār · swivel guns: ਜੰਬੂਰੇ; BSS: small cannon · field guns: ਰਹਿਕਲੇ, light guns on carts; BSS: long-barrelled guns. BSS: many foot soldiers were sent as well, and the court knew the Singhs were only twenty-two.
-[^10]: naqīb. BSS: the herald who goes before an army or a nawab, calling out orders and warnings so that people stand and show respect.
-[^11]: BSS: Singhs who carried on their business in the city of Lahore.
+[^3]: Patti: a town of the Majha, south of Amritsar, seat of the Mughal ruler of the district (Episode 84). Baba Santa Singh: his brother and nephews had been killed by the Singhs, and he laid their bodies before the court at Lahore.
+[^4]: Baba Santa Singh reads ਲਾਂਭੇ as standing nearby in the court. He says the Qazi was boasting and carrying tales, since the qazis were glad the more the Singhs were made to suffer, and the Singhs mocked them in turn. He gives the Singhs' saying: Mannu is our sickle and we are his crop; the more he cuts us, the more we grow (Mir Mannu, governor of Lahore 1748 to 1753).
+[^5]: ਮੁੰਗਰ, mallets. Baba Santa Singh: beaten until their bones were crushed to pieces.
+[^6]: Baba Santa Singh: the soldier spoke in mockery; let the Qazi walk in front and seize the Singhs in his arms, and the soldiers would put on the handcuffs.
+[^7]: ਆਇ ਮਿਲਗੁ ਯਹਿ ਜੋਰੂ ਸਾਥ, read as Kulwant Singh reads it. Baba Santa Singh: so far he has only held his wife in his arms; once he grapples with the Singhs he will find out.
+[^8]: dīn and mazhab, faith and religion. Prophet: rasūl. Baba Santa Singh reads the next lines as killing the Hindus by swearing false oaths to them.
+[^9]: commander: fujdār; swivel guns: ਜੰਬੂਰੇ; Baba Santa Singh: small cannon; field guns: ਰਹਿਕਲੇ, light guns on carts; Baba Santa Singh: long-barrelled guns. Baba Santa Singh: many foot soldiers were sent as well, and the court knew the Singhs were only twenty-two.
+[^10]: naqīb. Baba Santa Singh: the herald who goes before an army or a nawab, calling out orders and warnings so that people stand and show respect.
+[^11]: Baba Santa Singh: Singhs who carried on their business in the city of Lahore.
 [^12]: Fateh: the Khalsa greeting, Vahiguru ji ka Khalsa, Vahiguru ji ki Fateh.
-[^13]: kos: about 3 km, so fifteen kos is about 45 km · mare: ਘੋੜੀ. BSS: he had to be in Lahore before daylight, so that no one would learn he had warned Tara Singh.
+[^13]: kos: about 3 km, so fifteen kos is about 45 km; mare: ਘੋੜੀ. Baba Santa Singh: he had to be in Lahore before daylight, so that no one would learn he had warned Tara Singh.
 [^14]: The words are the Savaiya that follows, printed in the source with no verse number.
-[^15]: Kal (ਕਾਲ): Time and Death, Akal Purakh's name in the Bachittar Natak · sword: asi.
-[^16]: BSS: why not take refuge, laughing and glad, in Sri Kal Ji. Kulwant Singh reads the line as smilingly submitting to death.
+[^15]: Kal (ਕਾਲ): Time and Death, Akal Purakh's name in the Bachittar Natak; sword: asi.
+[^16]: Baba Santa Singh: why not take refuge, laughing and glad, in Sri Kal Ji. Kulwant Singh reads the line as smilingly submitting to death.

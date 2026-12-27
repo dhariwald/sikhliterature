@@ -1,15 +1,26 @@
-# Chaubis Avatar, Opening
+# Chaubis Avatar, Opening (ਚੌਬੀਸ ਅਵਤਾਰ)
 
 ## Kal and His Avatars: the Opening Chaupai
 
->**Questions**
+>**Before this:** This is the opening of the book of the twenty-four avatars of Vishnu in Sri Dasam Granth Sahib.
 >
->**Define:** Chaubis Avatar (ਚੌਬੀਸ ਅਉਤਾਰ), avatar (ਅਵਤਾਰ), Shyam (ਸਯਾਮ), show of piety (ਡਿੰਭ), Bhavani (ਭਵਾਨੀ), Oankar (ਓਅੰਕਾਰ), Purusha and Prakriti (ਪੁਰਖ ਪ੍ਰਕ੍ਰਿਤਿ)
->**Summarize:**
+>**Big question:** Can a name hold the One who has no limit?
 >
->1. Why Kal takes avatars, and the names he is given.
->2. What the poet says of Hindus, Muslims and shows of piety.
->3. How the world and the avatars came forth from Kal.
+>**Key words:** avatar (ਅਉਤਾਰ), a divine being who comes down into the world in a body; ḍimbh (ਡਿੰਭ), a show of piety; Oankar (ਓਅੰਕਾਰ), the first sound, and the One it names
+>
+>**New people:** Shyam (ਸਯਾਮ), the poet's name in this book
+>
+>**The story**
+>
+>- **1–4** The poet begins
+>- **5–8** Kal behind the avatars
+>- **9–16** Many names
+>- **17–23** Hindu and Turk
+>- **24–27** A show of piety
+>- **28–34** How the world began
+>- **35–38** One in all
+>
+>**Key lines:** 7, 19, 24
 
 #### ੴ ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤੇ ॥
 *Ik Oankar. The victory belongs to Sri Vahiguru Ji.*[^1]
@@ -401,7 +412,10 @@ He himself took the blame of no one,\
 but laid the evil on the heads of others. (38)
 
 ---
-*Sri Dasam Granth, Chaubis Avatar, the opening chaupai (verses 1 to 38), Sri Guru Gobind Singh Ji. Gurmukhi text of record from the Shabad OS database, Sri Dasam Granth, section 59, pages 155 to 159; the opening prints no colophon of its own, and the Machh Avatar follows. Punjabi commentary and notes from the Sri Dasam Granth Sahib Steek of Giani Narain Singh, volume 2, named in full in the notes; the Punjabi of Rattan Singh Jaggi and the English of Surinder Singh Kohli, from the same database, are named in the notes. Cite as Chaubis Avatar 29.*
+### Discussion
+
+1. Choose two of the names in verses 6–16. What does each name say about the One?
+2. Why do people put on a show of piety? (23–26) Where might you see this today?
 
 ---
 ### Notes

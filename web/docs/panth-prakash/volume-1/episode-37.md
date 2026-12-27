@@ -1,8 +1,24 @@
-# Panth Prakash, Episode 37
+# Panth Prakash, Episode 37 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੭)
 
-## The Story of the Killing of Wazira
+## The Story of the Killing of Wazira (ਸਾਖੀ ਬਜੀਰੇ ਦੇ ਮਾਰਨਿ ਕੀ)
 
-### (banūṛ val chaṛhāī; vazīr khāṅ dā badh: The march on Banur; the killing of Wazir Khan)
+### The march on Banur; the killing of Wazir Khan (ਬਨੂੜ ਵਲ ਚੜ੍ਹਾਈ; ਵਜੀਰ ਖਾਂ ਦਾ ਬੱਧ)
+
+>**Before this:** Banda has taken Samana and Sadhaura, and Sirhind is next.
+>
+>**Big question:** What is it like to know that you must answer for what you did?
+>
+>**New people:** Suchi Nand, the minister who told Wazir Khan to kill the Sahibzadas
+>
+>**The story**
+>
+>- **1–2** What people say of Banda
+>- **3–8** Wazir Khan's fear
+>- **9–13** The trickster
+>- **14–15** The salt
+>- **16** Banur falls
+>
+>**Key lines:** 6, 8, 15
 
 ਦੋਹਰਾ *Dohra*
 
@@ -137,23 +153,26 @@ Then he sent for the Majhail Singhs[^15] who were waiting near Kiratpur,\
 telling them, "Come to us now, and come by way of the hills." (16)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 37.4.*
+### Discussion
+
+1. Wazir Khan repents (6–8). Is he sorry for what he did, or for what will happen to him?
+2. Banda knows that the man is false, and still takes him in and pays him (12–15). Why?
 
 ---
 ### Notes
 
 [^1]: Nihkalank: the Spotless One, the avatar of Vishnu who is to come at the end of the Kaliyuga riding a white horse and destroy the wicked; also called Kalki.
 [^2]: Musle: a scornful word for Muslims.
-[^3]: alchemist: the poet's rasāingar. BSS: they said he turned iron and copper into gold.
-[^4]: spirits: the poet's bīr, spirit servants. BSS: spirits strong enough to turn a city upside down, held in his power.
-[^5]: Wazira: the poet's scornful short form (also Bajira) for Wazir Khan, the nawab of Sirhind. BSS: he said to himself that Banda was no Nihkalank and no magician, but his own death come for him.
+[^3]: alchemist: the poet's rasāingar. Baba Santa Singh: they said he turned iron and copper into gold.
+[^4]: spirits: the poet's bīr, spirit servants. Baba Santa Singh: spirits strong enough to turn a city upside down, held in his power.
+[^5]: Wazira: the poet's scornful short form (also Bajira) for Wazir Khan, the nawab of Sirhind. Baba Santa Singh: he said to himself that Banda was no Nihkalank and no magician, but his own death come for him.
 [^6]: arrows: the poet's tīr (and bān at verse 5); the five arrows Guru Gobind Singh gave Banda when he sent him to the Punjab (Episode 29).
-[^7]: The first half of the line is obscure; the reading follows BSS, who says Wazira lay awake day and night, one thought rising and another falling, like a thief caught in the hole he has broken through a wall, looking for some trick to get out.
-[^8]: twenty-two provinces: BSS: Hindustan then had twenty-two provinces, and none would give him refuge; and the Patshah would ask why he had fled his post.
-[^9]: Suchi Nand: usually called Sucha Nand, the Hindu official at Wazir Khan's court who, in Sikh tradition, urged the death of the younger Sahibzadas, saying the young of a snake are snakes. BSS: the Khalsa calls him Jhutha Nand, False Nand.
+[^7]: The first half of the line is obscure; the reading follows Baba Santa Singh, who says Wazira lay awake day and night, one thought rising and another falling, like a thief caught in the hole he has broken through a wall, looking for some trick to get out.
+[^8]: twenty-two provinces: Baba Santa Singh: Hindustan then had twenty-two provinces, and none would give him refuge; and the Patshah would ask why he had fled his post.
+[^9]: Suchi Nand: usually called Sucha Nand, the Hindu official at Wazir Khan's court who, in Sikh tradition, urged the death of the younger Sahibzadas, saying the young of a snake are snakes. Baba Santa Singh: the Khalsa calls him Jhutha Nand, False Nand.
 [^10]: faqir: a holy beggar, a wandering ascetic; to his enemies Banda was no more than one.
-[^11]: BSS: Wazira was so afraid of Banda that he did not ask for him alive; he did not want to set eyes on him. He promised to speak for the trickster to the Patshah.
-[^12]: Ranghar: the Muslim Rajputs of the country around Delhi and the Bangar. BSS: he passed himself off as a Hindu, come to help his Hindu brothers.
+[^11]: Baba Santa Singh: Wazira was so afraid of Banda that he did not ask for him alive; he did not want to set eyes on him. He promised to speak for the trickster to the Patshah.
+[^12]: Ranghar: the Muslim Rajputs of the country around Delhi and the Bangar. Baba Santa Singh: he passed himself off as a Hindu, come to help his Hindu brothers.
 [^13]: gold coins: the poet's muhar (mohar).
 [^14]: Banur: a town south of present-day Chandigarh, on the road to Rajpura, with the village of Chhat close by.
 [^15]: Majhail Singhs: the Singhs of the Majha, waiting near Kiratpur and Anandpur (Episode 33).

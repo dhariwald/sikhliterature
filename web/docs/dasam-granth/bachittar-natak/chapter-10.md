@@ -1,11 +1,24 @@
-# Bachittar Natak, Chapter 10
+# Bachittar Natak, Chapter 10 (ਬਚਿਤ੍ਰ ਨਾਟਕ, ਧਿਆਇ ੧੦)
 
-## The Coming of the Khanzada
+## The Coming of the Khanzada (ਖਾਨਜਾਦੇ ਕੋ ਆਗਮਨ)
 
->**Questions**
+>**Before this:** The Guru has come home to Anandpur from the battle of Nadaun, and years have passed.
 >
->1. Who sent his son against Anandpur?
->2. Who woke the Guru?
+>**Big question:** What makes an army run?
+>
+>**Key word:** Khānzādā (ਖਾਨਜਾਦਾ), the son of a Khan
+>
+>**New people:** Dilawar Khan (ਖਾਨ ਦਿਲਾਵਰ), who sends his son against the Guru; Alam (ਆਲਮ), the Sikh who wakes the Guru
+>
+>**The story**
+>
+>- **1** Thieves driven out
+>- **2–3** An alarm in the night
+>- **4–6** Drums across the river
+>- **7–8** The Khan's men
+>- **9–10** The village of Barwa
+>
+>**Key lines:** 3, 6, 10
 
 ਚੌਪਈ ॥ *Chaupai*
 
@@ -104,19 +117,24 @@ as a bania who craves the taste of meat curry makes it of stones and eats that.[
 
 *Here ends the tenth chapter of the holy book Bachittar Natak, called the Account of the Coming of the Khanzada and His Flight in Terror. All is true, all is blessed. Chapter 10; verses so far, 354.*
 
-*Sri Dasam Granth, Bachittar Natak, Sri Guru Gobind Singh Ji. Sri Dasam Granth, section 54. Punjabi commentary and notes from the Shiromani Steek of the Dasam Sri Guru Granth Sahib Ji, part 1, published by Baba Teja Singh Ji Nihang Singh of Mehron, 1999, written Steek in the notes; the steek of Narain Singh consulted for meaning. Cite as Bachittar Natak 10.6.*
+---
+### Discussion
+
+1. The Khans had come to surprise Anandpur. What went wrong for them? (3–6)
+2. How does the poet make fun of the army that attacked Barwa? (8, 10) What does he think of men who hurt villagers?
+
 ---
 ### Notes
 
-[^1]: Dilawar Khan, governor of Lahore. Steek: from Alif Khan's report he judged that the hill rajas had fought at Nadaun with the Guru's help; Bhim Chand, taking counsel in secret, cleared himself and laid all the blame on the Guru, and so proved himself ungrateful. The Guru learned of it and set about his preparations at Anandpur: the fort of Anandgarh was finished, and he turned to the others.
-[^2]: The Khanzada, the son of the Khan: Rustam Khan (Steek, Narain Singh). Steek: Dilawar Khan sent him to avenge the defeat at Nadaun, ordering him to attack the Guru at Anandpur first, for once the Guru was beaten all would be won. When he came near Anandpur the streams were running in flood, and he halted on the far side of the river.
+[^1]: Dilawar Khan, governor of Lahore. Shiromani Steek: from Alif Khan's report he judged that the hill rajas had fought at Nadaun with the Guru's help; Bhim Chand, taking counsel in secret, cleared himself and laid all the blame on the Guru, and so proved himself ungrateful. The Guru learned of it and set about his preparations at Anandpur: the fort of Anandgarh was finished, and he turned to the others.
+[^2]: The Khanzada, the son of the Khan: Rustam Khan (Shiromani Steek, Narain Singh). Shiromani Steek: Dilawar Khan sent him to avenge the defeat at Nadaun, ordering him to attack the Guru at Anandpur first, for once the Guru was beaten all would be won. When he came near Anandpur the streams were running in flood, and he halted on the far side of the river.
 [^3]: ਦ੍ਵੈਕ ਘਰੀ, one or two gharis, the ghari being 24 minutes.
-[^4]: Alam Singh, the Guru's doorkeeper (Steek, Narain Singh). Steek: the Guru at once ordered the Singhs to make ready; the great drums were struck, the muskets fired blank, and the jaikaras rang out, and the Khan's army, already numb with the cold of the dark night, was driven by dread of the Guru's Singhs to run.
+[^4]: Alam Singh, the Guru's doorkeeper (Shiromani Steek, Narain Singh). Shiromani Steek: the Guru at once ordered the Singhs to make ready; the great drums were struck, the muskets fired blank, and the jaikaras rang out, and the Khan's army, already numb with the cold of the dark night, was driven by dread of the Guru's Singhs to run.
 [^5]: ਤੁਫ਼ੰਗ *tufaṅg*, musket.
-[^6]: ਭੇਰ *bher*, the war horn · ਨਗਾਰੇ *nagāre*, the great war drums.
+[^6]: ਭੇਰ *bher*, the war horn; ਨਗਾਰੇ *nagāre*, the great war drums.
 [^7]: Kali, the dark goddess of death and war.
-[^8]: Steek: as the enemy came over the river, the Singhs took up their weapons and roared, and to the enemy the river itself took on the form of death.
-[^9]: Steek: Barwa and Bhalan are villages of the Nurpur police station in the Una tehsil of the Hoshiarpur district (Una is now in Himachal Pradesh).
+[^8]: Shiromani Steek: as the enemy came over the river, the Singhs took up their weapons and roared, and to the enemy the river itself took on the form of death.
+[^9]: Shiromani Steek: Barwa and Bhalan are villages of the Nurpur police station in the Una tehsil of the Hoshiarpur district (Una is now in Himachal Pradesh).
 [^10]: Prabhu, the Lord.
 [^11]: The Shabad OS text prints ਤਬ, then; Narain Singh prints ਤਵ, your: by your might, Lord, they could not fall on us here.
-[^12]: ਸਾਲਿਨ *sālan*, a meat curry · bania, the merchant caste, who keep from meat. Narain Singh: a bania who longs for meat but may not eat it makes his curry of stones; so they could not touch us, and plundered poor villagers instead.
+[^12]: ਸਾਲਿਨ *sālan*, a meat curry; bania, the merchant caste, who keep from meat. Narain Singh: a bania who longs for meat but may not eat it makes his curry of stones; so they could not touch us, and plundered poor villagers instead.

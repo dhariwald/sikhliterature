@@ -1,12 +1,22 @@
-# Ras 2, Ansu 51
+# Ras 2, Ansu 51 (ਰਾਸਿ ੨, ਅੰਸੂ ੫੧)
 
-## The Masaṅds' Crooked Dealing
+## The Masaṅds' Crooked Dealing (ਮਸੰਦਨ ਸ੍ਰਾਪ)
 
->**Questions**
+>**Before this:** The digging of the pool of Amritsar is well on, and the steps are now being laid in brick.
 >
->1. Who handled the sarovar's money?
->2. What the masaṅds put behind the bricks?
->3. The Guru's prophecy for the sarovar?
+>**Big question:** Is work well done if only the outside is good?
+>
+>**Key word:** masaṅd (ਮਸੰਦ), a man chosen to collect the offerings of the Sikhs and bring them to the Guru
+>
+>**The story**
+>
+>- **1–9** The steps are laid
+>- **10–23** The Sikhs' first complaint
+>- **24–33** Mud behind the brick
+>- **34–38** The third complaint
+>- **39–44** The Guru speaks of what will come
+>
+>**Key lines:** 12, 21, 40
 
 ਦੋਹਰਾ *Dohra*
 
@@ -367,12 +377,15 @@ What more is there to say to them now?" (44)
 
 *Thus ends the fifty-first ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of the curse on the masaṅds.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.51.44.*
+---
+### Discussion
+
+1. What reasons do the masands give for saving money (16–20, 31–33)? Which of them are true?
+2. The Guru says that those who built the pool hollow "have made their own roots hollow" (40). What does he mean?
 
 ---
 ### Notes
+
 [^1]: Amritsar: the poet writes Sudhasar, the sarovar of nectar.
 [^2]: Masaṅd: the Guru's appointed agents, who led the saṅgats in distant places and brought their offerings to the Guru.
 [^3]: Degh: the cauldron of the Guru's kitchen; to run a degh is to keep a kitchen open to all.

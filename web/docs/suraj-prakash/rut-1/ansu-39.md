@@ -1,12 +1,24 @@
-# Rut 1, Ansu 39
+# Rut 1, Ansu 39 (ਰੁਤ ੧, ਅੰਸੂ ੩੯)
 
-## Kesri Chand and Pamma Come to Anandpur
+## Kesri Chand and Pamma Come to Anandpur (ਕੇਸਰੀ ਚੰਦ ਪੰਮਾ ਗੁਰ ਢਿਗ ਆਵਨਿ)
 
->Note\
->1. 4 things that are asked for by Pamma & Kesri\
->2. What Pamma & Kesri promise & offer in return
+>**Before this:** The Guru has refused to send the elephant Prasadi. Bhim Chand now tries again before his son's wedding.
+>
+>**Big question:** When is a gift not a gift?
+>
+>**New people:** Kesri Chand (ਕੇਸਰੀ ਚੰਦ), Bhim Chand's brother-in-law; Pamma (ਪੰਮਾ), the family priest
+>
+>**The story**
+>
+>- **1–5** Bhim Chand's instructions
+>- **6–9** Anandpur receives them
+>- **10–13** Waiting at the door
+>- **14–19** Kesri Chand asks for four things
+>- **20–22** Pamma's offer
+>
+>**Key lines:** 4, 18, 21
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਭੀਮਚੰਦ ਬਿਚ ਸਭਾ ਕੇ, ਦੋਨਹੁਂ ਪਠੇ ਬੁਲਾਇ।\
 ਏਕ ਕੇਸਰੀ ਚੰਦ ਕੋ, ਪੰਮਾ ਪ੍ਰੋਹਤ ਆਇ।
@@ -14,7 +26,7 @@
 Bhim Chand,[^1] in the middle of his court, sent for the two of them,\
 and they came: Kesri Chand[^2] and Pamma the family priest. (1)
 
-*Savaiya Chhand* ਸ੍ਵੈਯਾ ਛੰਦ
+ਸ੍ਵੈਯਾ ਛੰਦ *Savaiya Chhand*
 
 ਦੋਨਹੁਂ ਕਹਿ ਬਿਠਾਇ ਸਮੁਝਾਯਹੁ 'ਨੀਤਿ ਰੀਤਿ ਨੀਕੇ ਤੁਮ ਚੀਨ।\
 ਪਹੁੰਚਹੁਂ ਸਤਿਗੁਰ ਕੇ ਸਮੀਪ ਚਲਿ ਨਮੋ ਕਰਹੁ ਕਰ ਜੋਰਿ ਅਧੀਨ।\
@@ -91,17 +103,17 @@ The tall kalgi[^9] looked as if the god of love[^10] had made it, and every limb
 ਇਨ ਤੇ ਆਦਿ ਨਿਕਟ ਜਨ ਬੀਸਕ ਸਨਮਾਨਿਤ ਮ੍ਰਿਦੁ ਭਨਿਤ ਸੁਨਾਇ।\
 ਤਰੁਨ ਤਰਲਿ ਸਮ ਦਿਪਹਿ ਪ੍ਰਤਾਪੂ ਤਰੁਨ ਆਰਬਲ ਤਨ ਮਹਿਂ ਆਇ ॥੯॥
 
-In the inner hall where he stayed, he sat gracefully on a couch.\
-His maternal uncle[^11] and Nand Chand, and with them Daya Ram the Brahmin,[^12] were seated near him,\
+In the inner hall where he stayed, he sat gracefully on a palaṅgh.[^11]\
+His maternal uncle[^12] and Nand Chand, and with them Daya Ram the Brahmin,[^13] were seated near him,\
 and some twenty men close to him besides, honoured, speaking gentle words.\
-His glory shone like the climbing sun,[^13] as youth came into his body. (9)
+His glory shone like the climbing sun,[^14] as youth came into his body. (9)
 
 ਸਿੰਘ ਪੌਰ ਪਰ ਖਰੇ ਸੈਂਕਰੇ ਸ਼ਸਤ੍ਰ ਸਹਿਤ ਸੂਰੇ ਸਵਧਾਨ।\
 ਪੰਮਾ ਪ੍ਰੋਹਤ ਚੰਦ ਕੇਸਰੀ ਲੇ ਬੀਸਕ ਮਾਨਵ ਅਗਵਾਨ।\
 ਆਇ ਦ੍ਵਾਰ ਪਰ ਥਿਰੇ ਸਨਧਬਧ ਗੁਰੂ ਨਿਕਟ ਸੁਧਿ ਕੀਨਿ ਬਖਾਨਿ।\
 ਸ਼੍ਰੀ ਮੁਖ ਤੇ ਫੁਰਮਾਇ ਜਨਾਯਹੁ 'ਚਤਰ ਘਟੀ ਬੈਠਹਿਂ ਇਸ ਥਾਨ' ॥੧੦॥
 
-At the lion gate[^14] stood hundreds of warriors with their arms, alert.\
+At the lion gate[^15] stood hundreds of warriors with their arms, alert.\
 Pamma the family priest and Kesri Chand, with some twenty men going before them,\
 came and stood at the door, fully armed, and word of them was given to the Guru.\
 From his blessed mouth he gave the command: "Let them sit here for an hour and a half." (10)
@@ -123,7 +135,7 @@ crowds of the saṅgat bowing, and the townspeople likewise, then going home. (1
 
 All the men who lived in Sri Anandpur bowed at the door,\
 then went back to their work in all their homes of many kinds.\
-A great crowd came and went to bow, repeating Satnam.[^15]\
+A great crowd came and went to bow, repeating Satnam.[^16]\
 Watching and watching, the visitors were amazed; the Guru is perfect and knows every heart. (12)
 
 ਤਊ ਮਹਾਂ ਦ੍ਰਿੜ੍ਹ ਕਪਟ ਨ ਛੋਡਾ ਭੀਮਚੰਦ ਜਿਮ ਪਠੇ ਸਿਖਾਇ।\
@@ -143,7 +155,7 @@ Slowly they reached the hall where Kalgidhar sat in joy. (13)
 
 At the sight of him they bowed low; they joined their hands and made their bow.\
 Then they bowed at his feet on the raja's behalf and, given leave, sat down, steeped in joy.\
-Sri Gobind Singh[^16] asked, "Is Bhim Chand full of joy?"\
+Sri Gobind Singh[^17] asked, "Is Bhim Chand full of joy?"\
 Hearing this, they told of his wellbeing with joined hands: "By your grace he is at ease. (14)
 
 ਬਿਨਤੀ ਭਨੀ ਆਨ ਤਜਿ ਗਿਨਤੀ ਭਯੋ ਬਯਾਹ ਕੋ ਕਾਜ ਬਿਸਾਲ।\
@@ -153,7 +165,7 @@ Hearing this, they told of his wellbeing with joined hands: "By your grace he is
 
 "He has made a petition, setting all else aside. A great wedding is under way,\
 and he is busy with it night and day, gathering heaps of things from everywhere.\
-The Rajputs[^17] have a singular custom: Fateh Shah,[^18] the great raja,\
+The Rajputs[^18] have a singular custom: Fateh Shah,[^19] the great raja,\
 has sent him word, 'For greater prestige, bring wondrous things to be seen.' (15)
 
 ਖੋਜਤਿ ਜਿਤਿ ਕਿਤ ਤੇ ਗਨ ਆਨੀ ਤਊ ਨ ਹਰਖ ਨ੍ਰਿਪਤਿ ਕੇ ਆਇ।\
@@ -183,7 +195,7 @@ Humbly he said, 'The bridegroom is my son, and so he is dear to the Satguru's he
 
 "'In fame or ill fame, in loss or gain, our honour is in the Guru's hands.'\
 Looking to you as his great support, he sent us, and we two came at once.\
-The Panchkala[^19] weapon, the elephant Prasadi,[^20] the tent of Your Presence,\
+The Panchkala[^20] weapon, the elephant Prasadi,[^21] the tent of Your Presence,\
 and fourth, the beautifully made seat: he would take these with him in the wedding procession. (18)
 
 ਸਕਲ ਮਹੀਪਾਲਨ ਦਿਖਰਾਵਹਿਂ ਦੇਖਤਿ ਜਿਸ ਕੇ ਰਹਿਂ ਬਿਸਮਾਇ।\
@@ -201,7 +213,7 @@ Kesri Chand said this with joined hands: "This is how Bhim Chand put it." (19)
 'ਰਾਜੇ ਅਪਰ ਬਖਾਨੀ ਸੁਨੀਅਹਿ' ਕਹਤਿ ਭਯੋ ਸਨਮੁਖ ਕਰਿ ਨੈਨ।\
 'ਚਾਰ ਹਜ਼ਾਰ ਰਜਤਪਣ ਇਨ ਸੰਗ, ਭੇਜਹਿਂਗੇ ਪੂਜਾ ਗੁਰ ਐਨ ॥੨੦॥
 
-Having said this he fell silent for a while, and the Satguru, having heard, spoke in turn.[^21]\
+Having said this he fell silent for a while, and the Satguru, having heard, spoke in turn.[^22]\
 Pamma, seeing no will to do it, thought over the earlier matter and judged it the moment to raise it.\
 "Hear what else the raja has said," he said, with his eyes turned full on him.\
 "With these he will send four thousand silver rupees as an offering to the Guru's house. (20)
@@ -216,18 +228,24 @@ He will send all the rupees he has named; know it is true and not said falsely.\
 Give the four things and take them back just as they are, and let a bond grow between our houses.\
 In give and take let there be no hindrance, and may loving dealings grow day by day." (21)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਪੰਮੇ ਕੋ ਕਹਿਬੋ ਸੁਨਯੋ, ਕਲਗ਼ੀਧਰ ਜਬਿ ਸ਼੍ਰੋਨ।\
 ਰਿਦੇ ਕ੍ਰੋਧ ਉਪਜਯੋ ਅਧਿਕ, ਰੰਗ ਦ੍ਰਿਗਨਿ ਜਿਮ ਸ਼੍ਰੋਨ ॥੨੨॥
 
 When Kalgidhar heard with his ears what Pamma had said,\
-great anger rose in his heart, and his eyes turned the colour of blood.[^22] (22)
+great anger rose in his heart, and his eyes turned the colour of blood.[^23] (22)
 
 ---
-*Thus ends the thirty-ninth chapter of the first Rut of Sri Gur Pratap Suraj Granth, named the account of the prasaṅg[^23] "Kesri Chand and Pamma Come to the Guru".*
+ਇਤਿ ਸ੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਪ੍ਰਥਮ ਰੁਤੇ 'ਕੇਸਰੀ ਚੰਦ ਪੰਮਾ ਗੁਰ ਢਿਗ ਆਵਨਿ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਏਕ ਊਨ ਚੱਤਵਾਰਿੰਸਤੀ ਅੰਸੂ ॥੩੯॥
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Rut 1.39.5.*
+*Thus ends the thirty-ninth chapter of the first Rut of Sri Gur Pratap Suraj Granth, named the account of the prasaṅg[^24] "Kesri Chand and Pamma Come to the Guru".*
+
+---
+### Discussion
+
+1. The two men ask for the Guru's things for the sake of Bhim Chand's honour (3, 18). What do they think honour is?
+2. Why does the offer of four thousand rupees make the Guru angry? (20–22)
 
 ---
 ### Notes
@@ -239,19 +257,20 @@ great anger rose in his heart, and his eyes turned the colour of blood.[^22] (22
 [^5]: Bhai Vir Singh identifies him as the chobdar, the court usher who carries a silver staff.
 [^6]: degh: the cauldron of the Guru's kitchen, and the food cooked in it.
 [^7]: Thakur: the image of the deity kept for daily worship.
-[^8]: Named weapons: shamsher a curved sword · kodaṇḍa a bow · khataṅg an arrow.
+[^8]: Named weapons: shamsher a curved sword; kodaṇḍa a bow; khataṅg an arrow.
 [^9]: kalgi: the jewelled plume on the Guru's turban; from it he is called Kalgidhar, *wearer of the kalgi*.
 [^10]: Anang, *the bodiless*, a name of Kama, the god of love.
-[^11]: Kirpal Chand, brother of Mata Gujri, the Guru's mother.
-[^12]: Not the Daya Ram, a Khatri of Lahore, who later became Daya Singh, one of the Five Beloved.
-[^13]: Bhai Vir Singh's reading: like the sun climbing towards noon.
-[^14]: The main gate of the Guru's residence.
-[^15]: Satnam: *the True Name*, repeated as a name of God.
-[^16]: The poet uses the name Gobind Singh, though the Guru took it only at the founding of the Khalsa in 1699; until then he was Gobind Rai.
-[^17]: Rajput: the warrior caste to which the hill rajas belonged.
-[^18]: Raja of Garhwal, whose daughter was to marry Bhim Chand's son.
-[^19]: A weapon that combined five weapons in one.
-[^20]: The elephant given to the Guru by Raja Ratan Rai of Assam; the name means *blessed*.
-[^21]: Bhai Vir Singh takes it that the Guru kept silent, and that Pamma read his silence as unwillingness.
-[^22]: The poet rhymes ਸ਼੍ਰੋਨ, *ears*, with ਸ਼੍ਰੋਨ, *blood*.
-[^23]: prasaṅg: an episode of the story.
+[^11]: palaṅgh: ਪ੍ਰਯੰਕ, a wide, low seat on four legs, used for sitting and for sleeping.
+[^12]: Kirpal Chand, brother of Mata Gujri, the Guru's mother.
+[^13]: Not the Daya Ram, a Khatri of Lahore, who later became Daya Singh, one of the Five Beloved.
+[^14]: Bhai Vir Singh's reading: like the sun climbing towards noon.
+[^15]: The main gate of the Guru's residence.
+[^16]: Satnam: *the True Name*, repeated as a name of God.
+[^17]: The poet uses the name Gobind Singh, though the Guru took it only at the founding of the Khalsa in 1699; until then he was Gobind Rai.
+[^18]: Rajput: the warrior caste to which the hill rajas belonged.
+[^19]: Raja of Garhwal, whose daughter was to marry Bhim Chand's son.
+[^20]: A weapon that combined five weapons in one.
+[^21]: The elephant given to the Guru by Raja Ratan Rai of Assam; the name means *blessed*.
+[^22]: Bhai Vir Singh takes it that the Guru kept silent, and that Pamma read his silence as unwillingness.
+[^23]: The poet rhymes ਸ਼੍ਰੋਨ, *ears*, with ਸ਼੍ਰੋਨ, *blood*.
+[^24]: prasaṅg: an episode of the story.

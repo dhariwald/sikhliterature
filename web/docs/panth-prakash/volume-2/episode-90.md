@@ -1,17 +1,31 @@
-# Panth Prakash, Episode 90
+# Panth Prakash, Episode 90 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੯੦)
 
-## The Episode of Kapur Singh's Nawabi
+## The Episode of Kapur Singh's Nawabi (ਕਪੂਰ ਸਿੰਘ ਕੀ ਨਵਾਬੀ ਕੋ ਪ੍ਰਸੰਗ)
 
-### (jai jai kār khālse grih bhayo: Cries of victory rang in the homes of the Khalsa.)
+### Cries of victory rang in the homes of the Khalsa (ਜੈ ਜੈ ਕਾਰ ਖਾਲਸੇ ਗ੍ਰਿਹ ਭਯੋ)
 
->**Questions**
+>**Before this:** The Khalsa has beaten an army that marched against it from Lahore under the green banner of a holy war.
 >
->**Define:**  Subeg Singh (ਸੁਬੇਗ ਸਿੰਘ), tankhāh (ਤਨਖਾਹ), Darbara Singh (ਦਰਬਾਰਾ ਸਿੰਘ), Nawab Kapur Singh (ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ), Akal Bunga (ਅਕਾਲ ਬੁੰਗਾ), the five jathas (ਪੰਜ ਡੇਰੇ, ਪੰਜ ਨਿਸ਼ਾਨ), Ranghreta (ਰੰਘਰੇਟਾ), Jassa Singh Ahluwalia (ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲ)
+>**Big question:** Who should be given honour: the one who asks for it, or the one who is busy serving?
 >
->**Summarize (2–3 sentences each):**
+>**Key words:** navābī (ਨਿਬਾਬੀ), the rank and robe of a nawab; khillat (ਖਿਲਤ), a robe of honour
 >
->1. Subeg Singh's mission, and why Darbara Singh refused the nawabship.
->2. How Kapur Singh became Nawab and ordered the Panth into five jathas.
+>**New people:** Subeg Singh (ਸੁਬੇਗ ਸਿੰਘ), who carries messages between Lahore and the Khalsa; Kapur Singh (ਕਪੂਰ ਸਿੰਘ), later Nawab; Jassa Singh (ਜੱਸਾ ਸਿੰਘ), a boy from Ahluwal
+>
+>**New places:** Akal Bunga (ਅਕਾਲ ਬੁੰਗਾ), the seat of the Akal Takht at Amritsar
+>
+>**The story**
+>
+>- **1–11** The nawab writes to Delhi
+>- **12–21** Subeg Singh is sent
+>- **22–31** In the Khalsa's camp
+>- **32–41** No one wants the robe
+>- **42–48** Kapur Singh
+>- **49–69** The Panth shares everything
+>- **70–77** The five camps
+>- **78–87** Who Kapur Singh was
+>
+>**Key lines:** 25, 38, 47
 
 ਦੋਹਰਾ *Dohra*
 
@@ -758,71 +772,74 @@ if ever the nawab was slow with the money,\
 the Singhs at once plundered the country and lived on it. (87)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the Institute of Sikh Studies, Chandigarh, volume 2, episodes 82 to 169, with the English translation of Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 2, of Singh Sahib Baba Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Kulwant Singh is named in full in the notes; Baba Santa Singh Akali is BSS. Cite as Panth Prakash 90.4.*
+### Discussion
+
+1. Why does Darbara Singh refuse the nawabship (36–39), and why does the Khalsa take it in the end (41–48)?
+2. Look at how the Khalsa lives in 22–25 and 56–65. Which of these ways would be hardest for us to follow?
 
 ---
 ### Notes
 
-[^1]: ਬਿਵਾਸਤੇ, read as the war fought for the faith (ba-wāsta, "for the sake of"; BSS: for dīn and mazhab). Kulwant Singh: the combined forces of the bigoted Muslims. BSS places the battle at Bhilowal (Episode 89).
+[^1]: ਬਿਵਾਸਤੇ, read as the war fought for the faith (ba-wāsta, "for the sake of"; Baba Santa Singh: for dīn and mazhab). Kulwant Singh: the combined forces of the bigoted Muslims. Baba Santa Singh places the battle at Bhilowal (Episode 89).
 [^2]: Turks: the poet's word for the Muslim rulers and their armies.
-[^3]: BSS: the martyred Singhs lay where they fell, as is the way of the shahīds, and not even a mother came near them; the Turks' dead were picked out and buried by their families.
+[^3]: Baba Santa Singh: the martyred Singhs lay where they fell, as is the way of the shahīds, and not even a mother came near them; the Turks' dead were picked out and buried by their families.
 [^4]: Aslam Khan: the poet's nawab of Lahore at this time.
-[^5]: ਤਲਬੀ, the men sent to demand (talab) the revenue. BSS: a force of a thousand Pathans come from Delhi to collect the revenue owed; the men of the faith were the holy warriors and Aslam Khan's own Lahore troops.
+[^5]: ਤਲਬੀ, the men sent to demand (talab) the revenue. Baba Santa Singh: a force of a thousand Pathans come from Delhi to collect the revenue owed; the men of the faith were the holy warriors and Aslam Khan's own Lahore troops.
 [^6]: ਸਿਰ ਸਦਕੇ: given as an offering (sadqa) for the Shah's head, that is, they died for him.
-[^7]: BSS: he hid that the campaign was his own holy war against the Singhs, and that the Delhi force had joined it and lent its guns.
+[^7]: Baba Santa Singh: he hid that the campaign was his own holy war against the Singhs, and that the Delhi force had joined it and lent its guns.
 [^8]: gur: ਗੁੜ, unrefined cane sugar.
-[^9]: Subeg Singh: a Sikh in the service of the rulers at Lahore. BSS: he was the nawab's envoy, and went back and forth to the Panth.
-[^10]: BSS: the Delhi force had been like a louse on his head, always making him scratch.
+[^9]: Subeg Singh: a Sikh in the service of the rulers at Lahore. Baba Santa Singh: he was the nawab's envoy, and went back and forth to the Panth.
+[^10]: Baba Santa Singh: the Delhi force had been like a louse on his head, always making him scratch.
 [^11]: estate: ਜਗੀਰ, jagir, a grant of land and its revenue.
 [^12]: Amritsar: the poet's ਗੁਰ ਚੱਕ, Guru ka Chakk.
-[^13]: BSS: it had come to him from Delhi or from somewhere else. robe of honour: siropāu (ਸਿਰੇ ਪਾਉ); khilat (ਖ਼ਿਲਤ) is the robe given with an office.
+[^13]: Baba Santa Singh: it had come to him from Delhi or from somewhere else. robe of honour: siropāu (ਸਿਰੇ ਪਾਉ); khilat (ਖ਼ਿਲਤ) is the robe given with an office.
 [^14]: written orders: ਪ੍ਰਵਾਨੋ, parwana.
 [^15]: dīvān: the Khalsa's gathering, here an assembly for bāṇī and kīrtan.
 [^16]: rabāb: the stringed instrument of kīrtan.
-[^17]: bhang: ਸੁੱਖਾ, sukkhā, the Nihangs' name for it (BSS: the shahīdī degh, ground and made ready). The poet's ਮਾਜ ਪ੍ਰਸ਼ਾਦਿ is read with Kulwant Singh as meat.
-[^18]: arrows: tīr · muskets: bandūk · chakra: ਚੱਕ੍ਰ, the steel throwing ring with a sharp edge, spun on the finger before it is thrown. BSS: they were practising.
-[^19]: chaur: the whisk waved over the Guru, here waved over the Singhs. BSS: they had come from far away, and served one another.
-[^20]: twigs: ਦਾਤਨ, dātan, a twig chewed to clean the teeth. BSS: one Singh stood holding the water while another cleaned his teeth.
-[^21]: kachhehra: ਕੱਛ, the Sikh's breeches. BSS: as one bathed, another held out a fresh kachhehra and kept his waistband for him.
+[^17]: bhang: ਸੁੱਖਾ, sukkhā, the Nihangs' name for it (Baba Santa Singh: the shahīdī degh, ground and made ready). The poet's ਮਾਜ ਪ੍ਰਸ਼ਾਦਿ is read with Kulwant Singh as meat.
+[^18]: arrows: tīr; muskets: bandūk; chakra: ਚੱਕ੍ਰ, the steel throwing ring with a sharp edge, spun on the finger before it is thrown. Baba Santa Singh: they were practising.
+[^19]: chaur: the whisk waved over the Guru, here waved over the Singhs. Baba Santa Singh: they had come from far away, and served one another.
+[^20]: twigs: ਦਾਤਨ, dātan, a twig chewed to clean the teeth. Baba Santa Singh: one Singh stood holding the water while another cleaned his teeth.
+[^21]: kachhehra: ਕੱਛ, the Sikh's breeches. Baba Santa Singh: as one bathed, another held out a fresh kachhehra and kept his waistband for him.
 [^22]: Fateh: the Khalsa greeting, "Vahiguru ji ka Khalsa, Vahiguru ji ki Fateh" (the Khalsa belongs to Vahiguru, the victory belongs to Vahiguru).
-[^23]: Tatt Khalsa: the true Khalsa. BSS: Subeg Singh, too, was of the Tatt Khalsa, and the Singhs answered him in its way, raising both hands above their heads.
-[^24]: tankhāh: a penance set by the Khalsa for a breach of its discipline. BSS: a Singh who came back from home or from outside stood ten paces off, the Khalsa said an ardās for him, and then set him his penance.
+[^23]: Tatt Khalsa: the true Khalsa. Baba Santa Singh: Subeg Singh, too, was of the Tatt Khalsa, and the Singhs answered him in its way, raising both hands above their heads.
+[^24]: tankhāh: a penance set by the Khalsa for a breach of its discipline. Baba Santa Singh: a Singh who came back from home or from outside stood ten paces off, the Khalsa said an ardās for him, and then set him his penance.
 [^25]: bhujaṅgī: a young Singh of the Khalsa.
-[^26]: ਲੇਹੁ ਤੁਰਕਨ ਤੇ ਤੋੜ, read as settling with the Turks (Kulwant Singh: striking a deal). BSS: help the poor first, and break with the Turks later; a pact does not bind you for ever.
-[^27]: ਕੋੜ, read with BSS as kohṛ, leprosy: the Patshah now paying tribute to the enemy he despised. Kulwant Singh reads it as a crore, ten million rupees, demanded from the Mughals.
-[^28]: Darbara Singh: BSS: the Diwan, the leader of the Panth at that time, who had earlier served in Guru Gobind Singh's court.
+[^26]: ਲੇਹੁ ਤੁਰਕਨ ਤੇ ਤੋੜ, read as settling with the Turks (Kulwant Singh: striking a deal). Baba Santa Singh: help the poor first, and break with the Turks later; a pact does not bind you for ever.
+[^27]: ਕੋੜ, read with Baba Santa Singh as kohṛ, leprosy: the Patshah now paying tribute to the enemy he despised. Kulwant Singh reads it as a crore, ten million rupees, demanded from the Mughals.
+[^28]: Darbara Singh: Baba Santa Singh: the Diwan, the leader of the Panth at that time, who had earlier served in Guru Gobind Singh's court.
 [^29]: the bull: ਧਵਲ, dhaval, the white bull of the old belief that bears the earth on its horns.
 [^30]: every saddle a throne: ਹੰਨੈ ਹੰਨੈ, from hannā, a saddle, the Guru's word that every horseman of the Khalsa shall be a Patshah.
-[^31]: Subeg Singh is named from BSS; the verse names no speaker for lines 3 and 4. BSS: someone who clears the horses' dung, scours the pots or fetches wood for the laṅgar.
+[^31]: Subeg Singh is named from Baba Santa Singh; the verse names no speaker for lines 3 and 4. Baba Santa Singh: someone who clears the horses' dung, scours the pots or fetches wood for the laṅgar.
 [^32]: Kapur Singh: Nawab Kapur Singh (died 1753), leader of the Khalsa after this episode.
 [^33]: tegh: ਤੇਗ਼, the curved sword.
 [^34]: the mark of the deer on the moon: the dark marks that Indian poets saw as a deer (mṛiga) on the moon's face.
 [^35]: Sri Guru Granth Sahib, Raag Gauri, Bavan Akhari, Mahalla 5; Ang 255: *ṭahal mahal tā kau milai jā kau sādh kripāl* (he alone obtains seva and the Mansion of the Lord's presence, on whom the Holy One is merciful). The source prints ਤਾਕਉ as one word.
-[^36]: ਅਵਾਜ਼ ਅਕਾਲੋਂ, a voice from Akal, or from the Akal Bunga. BSS: a leading Singh on the Akal Takht spoke up, pointing to the line of bāṇī.
+[^36]: ਅਵਾਜ਼ ਅਕਾਲੋਂ, a voice from Akal, or from the Akal Bunga. Baba Santa Singh: a leading Singh on the Akal Takht spoke up, pointing to the line of bāṇī.
 [^37]: The source starts its verse numbers again at ॥੧॥ under this heading; the English numbering runs on, 49 to 87.
-[^38]: ਘੂਰ, a threatening glare, read with Kulwant Singh as the threat Aslam Khan held up to Delhi. BSS reads it as the Panth glaring at Aslam Khan whenever the money was late.
-[^39]: Akal Bunga: the Akal Takht, the Takht facing Sri Harimandar Sahib · bunga: a building for Sikhs to stay in near a gurdwara.
+[^38]: ਘੂਰ, a threatening glare, read with Kulwant Singh as the threat Aslam Khan held up to Delhi. Baba Santa Singh reads it as the Panth glaring at Aslam Khan whenever the money was late.
+[^39]: Akal Bunga: the Akal Takht, the Takht facing Sri Harimandar Sahib; bunga: a building for Sikhs to stay in near a gurdwara.
 [^40]: sarovar of Amritsar: ਸਰ ਅੰਮ੍ਰਿਤ, the pool of amrit round Sri Harimandar Sahib.
-[^41]: diwan: BSS: Diwan Darbara Singh.
+[^41]: diwan: Baba Santa Singh: Diwan Darbara Singh.
 [^42]: ardās: the Sikh prayer of supplication.
-[^43]: laṅgar: the Guru's free kitchen · laṅgarī: its cook.
-[^44]: lotus mark: ਪਦਮ, padam, a mark on the palm believed to bring endless plenty. BSS: however much he served, nothing ever ran out.
-[^45]: Jassa Singh: Jassa Singh Ahluwalia (1718 to 1783), later leader of the Dal Khalsa. BSS: he kept the grain for the horses; Mata Sundri taught him kīrtan and sent him to serve the Panth.
+[^43]: laṅgar: the Guru's free kitchen; laṅgarī: its cook.
+[^44]: lotus mark: ਪਦਮ, padam, a mark on the palm believed to bring endless plenty. Baba Santa Singh: however much he served, nothing ever ran out.
+[^45]: Jassa Singh: Jassa Singh Ahluwalia (1718 to 1783), later leader of the Dal Khalsa. Baba Santa Singh: he kept the grain for the horses; Mata Sundri taught him kīrtan and sent him to serve the Panth.
 [^46]: Kalal: the distillers' caste.
 [^47]: field guns: ਰਹਕਲੈ, rahkalā, light guns on carts.
-[^48]: long muskets: ਜੰਜਾਇਲ, janjāil (jazail), the long-barrelled musket · swivel guns: ਜੰਬੂਰ, jambūr. BSS: the big guns were left at Amritsar.
-[^49]: ser: about 930 g. BSS: a ser each day, since only big, strong Singhs could carry the guns.
-[^50]: Hundal: a Jatt clan · Jhita: the poet's ਝੀਤੈ, a village near Amritsar (unverified).
+[^48]: long muskets: ਜੰਜਾਇਲ, janjāil (jazail), the long-barrelled musket; swivel guns: ਜੰਬੂਰ, jambūr. Baba Santa Singh: the big guns were left at Amritsar.
+[^49]: ser: about 930 g. Baba Santa Singh: a ser each day, since only big, strong Singhs could carry the guns.
+[^50]: Hundal: a Jatt clan. Jhita: the poet's ਝੀਤੈ, a village near Amritsar (unverified).
 [^51]: dharamsal: a place where the saṅgat gathers, a gurdwara.
-[^52]: Bhai Mani Singh: BSS: sent by Guru Gobind Singh to care for the Darbar Sahib at Amritsar.
-[^53]: Binod Singh of the Trehans, Guru Angad's clan, from Khadur Sahib; Kahan Singh of the Bhallas, Guru Amar Das's clan (BSS: both sent with the Panth by Guru Gobind Singh from Hazur Sahib, with drum and banner). The source prints ਬਨੋਜ for Binod.
+[^52]: Bhai Mani Singh: Baba Santa Singh: sent by Guru Gobind Singh to care for the Darbar Sahib at Amritsar.
+[^53]: Binod Singh of the Trehans, Guru Angad's clan, from Khadur Sahib; Kahan Singh of the Bhallas, Guru Amar Das's clan (Baba Santa Singh: both sent with the Panth by Guru Gobind Singh from Hazur Sahib, with drum and banner). The source prints ਬਨੋਜ for Binod.
 [^54]: jatha: a band of Singhs under its own leader.
-[^55]: Shahīds: the jatha of the martyrs (shahīd, martyr), the Singhs ready to die · Nihang: the Akalis, the Khalsa's warriors in blue. BSS adds Dial Singh among its leaders.
-[^56]: Kot Buddha: BSS: Budhe ka Kot, beyond Patti toward Sabhrawan, a village of martyrs · Gill: a Jatt clan.
-[^57]: Ranghreta: the Sikhs from the Chuhra caste, by tradition named the Guru's own sons. BSS: Bir Singh and Amar Singh led them; their thirteen hundred horse did not count the men on foot.
-[^58]: Farzulla: Farzullapur near Lahore (BSS).
-[^59]: ਖਾਨੂ ਨਬਾਬ ਖਾਨੋ: read with both commentators as Khano, the sister of the nawab Zakariya Khan, called Khan Bahadur. BSS: his younger sister.
-[^60]: in the rulers' service: ਚਕਰੈਲ, from chākar, servant. BSS: she told her brother they passed his secrets to the Khalsa, and had them all shot.
+[^55]: Shahīds: the jatha of the martyrs (shahīd, martyr), the Singhs ready to die. Nihang: the Akalis, the Khalsa's warriors in blue. Baba Santa Singh adds Dial Singh among its leaders.
+[^56]: Kot Buddha: Baba Santa Singh: Budhe ka Kot, beyond Patti toward Sabhrawan, a village of martyrs. Gill: a Jatt clan.
+[^57]: Ranghreta: the Sikhs from the Chuhra caste, by tradition named the Guru's own sons. Baba Santa Singh: Bir Singh and Amar Singh led them; their thirteen hundred horse did not count the men on foot.
+[^58]: Farzulla: Farzullapur near Lahore (Baba Santa Singh).
+[^59]: ਖਾਨੂ ਨਬਾਬ ਖਾਨੋ: read with both commentators as Khano, the sister of the nawab Zakariya Khan, called Khan Bahadur. Baba Santa Singh: his younger sister.
+[^60]: in the rulers' service: ਚਕਰੈਲ, from chākar, servant. Baba Santa Singh: she told her brother they passed his secrets to the Khalsa, and had them all shot.
 [^61]: Virk: a Jatt clan.
 [^62]: khud khudā: God himself, the Khalsa as the poet sees it.
-[^63]: platform of justice: ਚਬੂਤਰਾ. BSS: the platform where justice was given and pay handed out; he sat there to give judgement.
+[^63]: platform of justice: ਚਬੂਤਰਾ. Baba Santa Singh: the platform where justice was given and pay handed out; he sat there to give judgement.

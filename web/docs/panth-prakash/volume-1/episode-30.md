@@ -1,14 +1,23 @@
-# Panth Prakash, Episode 30
+# Panth Prakash, Episode 30 (ਪੰਥ ਪ੍ਰਕਾਸ਼, ਸਾਖੀ ੩੦)
 
-## The Khalsa's Ardās
+## The Khalsa's Ardās (ਖਾਲਸੇ ਦੀ ਅਰਦਾਸ)
 
-### (jo tūṅ siṅghan khush rakhaiṅ tau rahaiṅ sadā tūṅ sukhi: If you keep the Singhs content, you shall live in peace forever)
+### If you keep the Singhs content, you shall live in peace forever (ਜੋ ਤੂੰ ਸਿੰਘਨ ਖੁਸ਼ ਰਖੈਂ ਤੌ ਰਹੈਂ ਸਦਾ ਤੂੰ ਸੁਖਿ)
 
->note:\\
-> 1. Authority given to the 5 Singhs
-> 2. Guru's Warning to Banda
+>**Before this:** The Guru has given Banda five arrows and told him to punish those who killed the Sahibzadas.
+>
+>**Big question:** How do you keep a leader from becoming a tyrant?
+>
+>**The story**
+>
+>- **1–4** The Khalsa speaks
+>- **5–6** Letters to Punjab
+>- **7–8** Banda's request
+>- **9–10** The Guru's answer
+>
+>**Key lines:** 2, 4, 9
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਤਬੈ ਖਾਲਸੇ ਕਰੀ ਅਰਦਾਸ ॥ ਹਾਥ ਜੋੜ ਸ੍ਰੀ ਸਤਿਗੁਰ ਪਾਸ ॥\
 ਹਜੂਰੋਂ ਪਤਿਸ਼ਾਹੀ ਖਾਲਸੇ ਦਈ ॥ ਹਜੂਰੋਂ ਮੁਖੋਂ ਕਈ ਵਾਰ ਬਖ਼ਸ਼ਈ ॥੧॥
@@ -26,7 +35,7 @@ we know the Turks are finished in the Court of God.\
 If Banda[^3] should want the Patshahi,\
 then we will not walk in his way." (2)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਸਤਿਗੁਰ ਸੁਨੀਓ ਖੁਸ਼ ਭਏ ਸੋਊ ਬੰਦੇ ਕਹਿ ਦੀਨ ॥\
 ਤੂੰ ਨਾ ਮੰਨੈ ਜਬ ਖਾਲਸੈ ਤਬ ਹੁਵੈਗੀ ਤੁਮਰੀ ਹੀਨ ॥੩॥
@@ -40,7 +49,7 @@ The Satguru heard it and was glad, and told Banda the same:\
 "If you keep the Singhs content, you shall live in peace forever;\
 if you bring the Singhs pain, then pain shall be yours." (4)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਤਬ ਬੰਦੈ ਮਨਜੂਰ ਸੁ ਕਰੀ ॥ ਤੁਰਯੋ ਖਾਲਸੋ ਉਸ ਹੀ ਘਰੀ ॥\
 ਚਿੱਠੇ ਹਜ਼ੂਰੀ ਲਏ ਲਿਖਾਇ ॥ ਮੱਧ ਪੰਜਾਬ ਜੁ ਸਿੰਘ ਰਹਾਇਂ ॥੫॥
@@ -50,7 +59,7 @@ and the Khalsa set out that very hour.\
 Banda had letters written from the Guru's presence\
 to the Singhs who lived in the heart of the Punjab.[^4] (5)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਜੋ ਆਇ ਮਿਲੈ ਖਾਲਸੈ ਉਹ ਸੁਖ ਸਾਰਾ ਲੇਹਿ ॥\
 ਜੋ ਆਇ ਰਲੈ ਨ ਖਾਲਸੈ, ਰੱਯਤ ਤਿਸੈ ਬਣੇਹੁ ॥੬॥
@@ -58,7 +67,7 @@ to the Singhs who lived in the heart of the Punjab.[^4] (5)
 "Whoever comes and joins the Khalsa shall have every comfort;\
 whoever does not come and join the Khalsa, make him your subject." (6)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਤਬ ਹੀ ਬੰਦੈ ਬੰਧੇ ਹਾਥਿ ॥ ਹਮ ਮਾਨੇਗੇ ਸਿੰਘਨ ਬਾਤ ॥\
 ਭੀੜ ਪੜੈ ਜਹਿਂ ਹਮ ਪਰ ਆਇ ॥ ਤਹ ਤੁਮ ਕਰਨੀ ਬਨਗੁ ਸਹਾਇ ॥੭॥
@@ -93,11 +102,10 @@ Hearing this, Banda set out on his campaign\
 and moved his camp toward Sirhind.[^7] (10)
 
 ---
-*Sri Gur Panth Prakash, Rattan Singh Bhangu, 1841. Gurmukhi text of record from the edition of the
-Institute of Sikh Studies, Chandigarh, volume 1, episodes 1 to 81, with the English translation of
-Kulwant Singh. Punjabi commentary from the Prachin Panth Prakash Steek, part 1, of Singh Sahib Baba
-Santa Singh Akali, Jathedar of the 96 Krori Budha Dal. Both commentators are named in full in the
-notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 30.4.*
+### Discussion
+
+1. The Singhs tell the Guru their doubt in front of him and Banda (1–2). What are they afraid of?
+2. Banda asks for powers, and the Guru tells him to take five Singhs and make ardas (8–10). What is he teaching him?
 
 ---
 ### Notes
@@ -108,4 +116,4 @@ notes; the project docs abbreviate them KS and BSS. Cite as Panth Prakash 30.4.*
 [^4]: the heart of the Punjab: Baba Santa Singh Akali names the Malwa, the Majha and the Doaba.
 [^5]: riches and powers: the poet's riddhi and siddhi, prosperity and miraculous powers.
 [^6]: five Singhs: in the Khalsa's practice five Singhs together stand for the Guru, as the Five Beloved did when the Khalsa was first made.
-[^7]: Sirhind: the Mughal city where the Guru's two younger sons were put to death · Baba Santa Singh's account is that five leading Singhs went with Banda, and twenty-five more.
+[^7]: Sirhind: the Mughal city where the Guru's two younger sons were put to death. Baba Santa Singh's account is that five leading Singhs went with Banda, and twenty-five more.

@@ -1,16 +1,24 @@
-# Ras 2, Ansu 31
+# Ras 2, Ansu 31 (ਰਾਸਿ ੨, ਅੰਸੂ ੩੧)
 
-## Bhai Kalyana Comes to Sri Amritsar, Bringing the Raja
+## Bhai Kalyana Comes to Sri Amritsar, Bringing the Raja (ਭਾਈ ਕੱਲਯਾਨਾ ਨਿਰਪ ਕੋ ਲਯਾਵਨ)
 
->Note:\
->1. Reason for Kalyana's imprisonment & punishment
->2. Punishment he was sentenced to
->3. The Raja's demand
->4. Kalyana's response
->5. How Kalyana was saved
->6. Kalyana's message to the Guru about the Raja
+>**Before this:** Bhai Kalyana has told the raja of Mandi that a stone cannot be God.
+>
+>**Big question:** What gives Kalyana the courage not to bow?
+>
+>**Key word:** ardās (ਅਰਦਾਸ), a prayer made standing, with joined palms
+>
+>**The story**
+>
+>- **1–8** The raja gives his sentence
+>- **9–18** Kalyana calls on the Guru
+>- **19–26** The ardās
+>- **27–34** The raja takes the road
+>- **35–41** Kalyana before the Guru
+>
+>**Key lines:** 7, 9, 23
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਕਹੀ ਜਥਾਰਥ ਬਾਰਤਾ, ਸੁਨਿ ਕੈ ਨ੍ਰਿਪ ਅੱਗਯਾਨਿ।\
 ਰਿਸਯੋ, ਕਹਿਨ ਲਾਗਯੋ ਤਬੈ, 'ਉਚਿਤ ਸਜਾਇ ਮਹਾਂਨ ॥੧॥
@@ -18,7 +26,7 @@
 When Kalyana had told the true account, the ignorant raja[^1] heard it,\
 flared in anger, and began to say, "This calls for a heavy punishment. (1)
 
-*Chaupai* ਚੌਪਈ
+ਚੌਪਈ *Chaupai*
 
 ਕਰਹੁ ਕੈਦ ਇਸ ਤੇ ਮਨਵਾਵਹੁ। ਠਾਕੁਰ ਆਗੈ ਸੀਸ ਨਿਵਾਵਹੁ।\
 ਨਾਂਹਿ ਤ ਹੋਵਹਿਗੀ ਜਬਿ ਭੋਰ। ਇਸੇ ਸਜ਼ਾਇ ਦੇਯ ਹੈਂ ਘੋਰ' ॥੨॥
@@ -332,7 +340,7 @@ so you act, and no one can overturn it.\
 Your resolve is true: as you wish, so it comes about.\
 Gods and men, everyone, stand under your command. (40)
 
-*Dohra* ਦੋਹਰਾ
+ਦੋਹਰਾ *Dohra*
 
 ਅਬਿ ਡੇਰੋ ਭੂਪਤਿ ਕਰਯੋ, ਸਗਰੀ ਨਿਸਾ ਬਤਾਇ।\
 ਮਿਲਹਿ ਹੋਤਿ ਭੁਨਸਾਰ ਕੇ ਪਗ ਪੰਕਜ ਸਿਰ ਲਾਇ' ॥੪੧॥
@@ -341,12 +349,19 @@ Gods and men, everyone, stand under your command. (40)
 At daybreak he will meet you and touch his head to your lotus feet." (41)
 
 ---
+ਇਤਿ ਸ਼੍ਰੀ ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰਿੰਥੇ ਦੁਤਿਯ ਰਾਸੇ 'ਭਾਈ ਕੱਲਯਾਨਾ ਨਿਰਪ ਕੋ ਲਯਾਵਨ' ਪ੍ਰਸੰਗ ਬਰਨਨੰ ਨਾਮ ਏਕਤ੍ਰਿਸਤੀ ਅੰਸੂ ॥੩੧॥
+
 *Thus, in the second Ras of Sri Gur Pratap Suraj Granth, ends the thirty-first chapter, the episode called "Bhai Kalyana Brings the Raja".*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him BVS. Cite as Ras 2.31.7.*
+---
+### Discussion
+
+1. The raja punished Kalyana, and Kalyana prays for him (23–24). What does that show about Kalyana?
+2. At the end Kalyana says the Guru only makes "a pretext" of needing money (39). What does he think the Guru really wanted?
 
 ---
 ### Notes
+
 [^1]: The raja of Mandi, in the hills, whom Bhai Kalyana reached in the last chapter while collecting for the work at Amritsar.
 [^2]: Thakur: the image of the god worshipped in the temple, here the sacred stone worshipped as Krishna, whose birthday festival the town had kept the day before and Kalyana had refused to keep.
 [^3]: charaṇāmrit: water in which the image's feet have been bathed, sipped as holy.

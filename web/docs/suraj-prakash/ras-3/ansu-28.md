@@ -1,16 +1,25 @@
-# Ras 3, Ansu 28
+# Ras 3, Ansu 28 (ਰਾਸਿ ੩, ਅੰਸੂ ੨੮)
 
-## A Talk with a Hypocrite Brahmin Who Worshipped the Thakur
+## A Talk with a Hypocrite Brahmin Who Worshipped the Thakur (ਬਿੱਪ੍ਰ ਪ੍ਰਸੰਗ)
 
->**Questions**
+>**Before this:** Hargobind Ji has come safely through Prithia's plots, and is growing up at Ramdaspur.
 >
->**Define (1 line each):** Thakur (ਠਾਕੁਰ, the temple image), saligram (ਸਾਲਗਰਾਮ, the sacred stone), the heron's trance (ਬਕ ਧਯਾਨ),  the shabad to the pandit,
+>**Big question:** What makes worship real?
 >
->**Summarize:**
+>**Key word:** ṭhākur (ਠਾਕੁਰ), the Lord; also the name given to a temple image
 >
->1. How Hargobind was cared for and how he grew.
->2. The Brahmin at the sarovar, and why the Guru did not bow.
->3. How the Guru answered him and described the true Thakur.
+>**New people:** a Brahmin (ਬਿੱਪ੍ਰ) who worships by the pool; the poet does not name him
+>
+>**The story**
+>
+>- **1–12** The child grows
+>- **13–24** The Guru's morning
+>- **25–33** The Brahmin on the bank
+>- **34–43** Why did you not bow?
+>- **44–54** The first shabad and its meaning
+>- **55–60** The true Thakur
+>
+>**Key lines:** 27, 38, 53
 
 ਦੋਹਰਾ *Dohra*
 
@@ -208,7 +217,7 @@ in his great love he forgot his body. (19)
 ਬਰ ਬੈਠ ਬਿਰਾਜੇ ਅੰਦਰ ॥੨੦॥
 
 After a while he grew calm again,\
-and the Guru, deep as the sea, walked the pradakshiṇā (walking in a circle),\
+and the Guru, deep as the sea, walked the parikarma (walking in a circle),\
 going four times round the Harimandar;\
 then he went in and sat there in splendour. (20)
 
@@ -309,7 +318,7 @@ Then anger rose in the Brahmin's heart:\
 
 Brooding like this, the Brahmin\
 burned in the great fire of anger and envy.\
-The Guru, the Master, walking the pradakshiṇā,\
+The Guru, the Master, walking the parikarma,\
 the Searcher of hearts, knew what was in the Brahmin's heart. (30)
 
 ਫਿਰ ਸਰੁਵਰ ਕੇ ਚਹੁੰ ਓਰਾ।\
@@ -451,39 +460,39 @@ and shows the form of the great Thakur: (43)
 > *rāmkalī mahalā 5*
 >
 > ਮੁਖ ਤੇ ਪੜਤਾ ਟੀਕਾ ਸਹਿਤ ॥ ਹਿਰਦੈ ਰਾਮੁ ਨਹੀ ਪੂਰਨ ਰਹਤ ॥\
-> *mukh te paṛtā ṭīkā sahit · hirdai rām nahī pūran rahat*\
+> *mukh te paṛtā ṭīkā sahit, hirdai rām nahī pūran rahat*\
 > With your mouth you read the scriptures and their commentaries, but the all-pervading Ram does not dwell in your heart.
 >
 > ਉਪਦੇਸੁ ਕਰੇ ਕਰਿ ਲੋਕ ਦ੍ਰਿੜਾਵੈ ॥ ਅਪਨਾ ਕਹਿਆ ਆਪਿ ਨ ਕਮਾਵੈ ॥੧॥\
-> *updes kare kari lok driṛāvai · apnā kahiā āpi na kamāvai 1*\
+> *updes kare kari lok driṛāvai, apnā kahiā āpi na kamāvai 1*\
 > You preach and press your teaching on others, but you do not live by what you yourself say.
 >
 > ਪੰਡਿਤ ਬੇਦੁ ਬੀਚਾਰਿ ਪੰਡਿਤ ॥ ਮਨ ਕਾ ਕ੍ਰੋਧੁ ਨਿਵਾਰਿ ਪੰਡਿਤ ॥੧॥ ਰਹਾਉ ॥\
-> *paṇḍit bed bīchāri paṇḍit · man kā krodh nivāri paṇḍit 1 rahāu*\
+> *paṇḍit bed bīchāri paṇḍit, man kā krodh nivāri paṇḍit 1 rahāu*\
 > O pandit, reflect on the Veda, pandit; drive the anger out of your mind, pandit.
 >
 > ਆਗੈ ਰਾਖਿਓ ਸਾਲ ਗਿਰਾਮੁ ॥ ਮਨੁ ਕੀਨੋ ਦਹ ਦਿਸ ਬਿਸ੍ਰਾਮੁ ॥\
-> *āgai rākhio sāl girām · man kīno dah dis bisrām*\
+> *āgai rākhio sāl girām, man kīno dah dis bisrām*\
 > You set the sacred stone before you, but your mind wanders off in the ten directions.
 >
 > ਤਿਲਕੁ ਚਰਾਵੈ ਪਾਈ ਪਾਇ ॥ ਲੋਕ ਪਚਾਰਾ ਅੰਧੁ ਕਮਾਇ ॥੨॥\
-> *tilak charāvai pāī pāi · lok pachārā andh kamāi 2*\
+> *tilak charāvai pāī pāi, lok pachārā andh kamāi 2*\
 > You put a tilak on it and fall at its feet; blindly you act to please the people.
 >
 > ਖਟੁ ਕਰਮਾ ਅਰੁ ਆਸਣੁ ਧੋਤੀ ॥ ਭਾਗਠਿ ਗ੍ਰਿਹਿ ਪੜੈ ਨਿਤ ਪੋਥੀ ॥\
-> *khaṭ karmā ar āsaṇ dhotī · bhāgaṭhi grihi paṛai nit pothī*\
+> *khaṭ karmā ar āsaṇ dhotī, bhāgaṭhi grihi paṛai nit pothī*\
 > You perform the six rites[^18] and sit on your seat in your loincloth, and in the houses of the rich you read from the book every day.
 >
 > ਮਾਲਾ ਫੇਰੈ ਮੰਗੈ ਬਿਭੂਤ ॥ ਇਹ ਬਿਧਿ ਕੋਇ ਨ ਤਰਿਓ ਮੀਤ ॥੩॥\
-> *mālā pherai maṅgai bibhūt · ih bidhi koi na tario mīt 3*\
+> *mālā pherai maṅgai bibhūt, ih bidhi koi na tario mīt 3*\
 > You tell your beads and beg for money; no one has ever crossed over this way, my friend.
 >
 > ਸੋ ਪੰਡਿਤੁ ਗੁਰ ਸਬਦੁ ਕਮਾਇ ॥ ਤ੍ਰੈ ਗੁਣ ਕੀ ਓਸੁ ਉਤਰੀ ਮਾਇ ॥\
-> *so paṇḍit gur sabad kamāi · trai guṇ kī os utrī māi*\
+> *so paṇḍit gur sabad kamāi, trai guṇ kī os utrī māi*\
 > He alone is a pandit who lives the Guru's shabad; the Maya of the three qualities falls away from him.
 >
 > ਚਤੁਰ ਬੇਦ ਪੂਰਨ ਹਰਿ ਨਾਇ ॥ ਨਾਨਕ ਤਿਸ ਕੀ ਸਰਣੀ ਪਾਇ ॥੪॥੬॥੧੭॥\
-> *chatur bed pūran hari nāi · nānak tis kī sarṇī pāi 4 6 17*\
+> *chatur bed pūran hari nāi, nānak tis kī sarṇī pāi 4 6 17*\
 > The four Vedas are made whole in the Name of Hari; Nanak seeks the shelter of such a one.
 
 ਹਾਕਲ ਛੰਦ *Hakal Chhand*
@@ -607,39 +616,39 @@ Then Sri Guru Arjan spoke a shabad: (54)
 > *āsā mahalā 5*
 >
 > ਆਠ ਪਹਰ ਉਦਕ ਇਸਨਾਨੀ ॥ ਸਦ ਹੀ ਭੋਗੁ ਲਗਾਇ ਸੁਗਿਆਨੀ ॥\
-> *āṭh pahar udak isnānī · sad hī bhog lagāi sugiānī*\
+> *āṭh pahar udak isnānī, sad hī bhog lagāi sugiānī*\
 > Every hour of the day and night he bathes in water, and always he makes his offering; he is truly wise.
 >
 > ਬਿਰਥਾ ਕਾਹੂ ਛੋਡੈ ਨਾਹੀ ॥ ਬਹੁਰਿ ਬਹੁਰਿ ਤਿਸੁ ਲਾਗਹ ਪਾਈ ॥੧॥\
-> *birthā kāhū chhoḍai nāhī · bahuri bahuri tis lāgah pāī 1*\
+> *birthā kāhū chhoḍai nāhī, bahuri bahuri tis lāgah pāī 1*\
 > He lets nothing go to waste; again and again we fall at his feet.
 >
 > ਸਾਲਗਿਰਾਮੁ ਹਮਾਰੈ ਸੇਵਾ ॥ ਪੂਜਾ ਅਰਚਾ ਬੰਦਨ ਦੇਵਾ ॥੧॥ ਰਹਾਉ ॥\
-> *sālgirām hamārai sevā · pūjā archā bandan devā 1 rahāu*\
+> *sālgirām hamārai sevā, pūjā archā bandan devā 1 rahāu*\
 > This is the sacred stone I serve; this is my worship, my offering of flowers, my bowing to the divine.
 >
 > ਘੰਟਾ ਜਾ ਕਾ ਸੁਨੀਐ ਚਹੁ ਕੁੰਟ ॥ ਆਸਨੁ ਜਾ ਕਾ ਸਦਾ ਬੈਕੁੰਠ ॥\
-> *ghaṇṭā jā kā sunīai chahu kuṇṭ · āsan jā kā sadā baikuṇṭh*\
+> *ghaṇṭā jā kā sunīai chahu kuṇṭ, āsan jā kā sadā baikuṇṭh*\
 > His bell is heard in the four corners of the world; his seat is forever in Vaikuntha.[^22]
 >
 > ਜਾ ਕਾ ਚਵਰੁ ਸਭ ਊਪਰਿ ਝੂਲੈ ॥ ਤਾ ਕਾ ਧੂਪੁ ਸਦਾ ਪਰਫੁਲੈ ॥੨॥\
-> *jā kā chavar sabh ūpari jhūlai · tā kā dhūp sadā parphulai 2*\
+> *jā kā chavar sabh ūpari jhūlai, tā kā dhūp sadā parphulai 2*\
 > His chaur[^23] waves over all; his incense is fragrant forever.
 >
 > ਘਟਿ ਘਟਿ ਸੰਪਟੁ ਹੈ ਰੇ ਜਾ ਕਾ ॥ ਅਭਗ ਸਭਾ ਸੰਗਿ ਹੈ ਸਾਧਾ ॥\
-> *ghaṭi ghaṭi sampaṭ hai re jā kā · abhag sabhā saṅgi hai sādhā*\
+> *ghaṭi ghaṭi sampaṭ hai re jā kā, abhag sabhā saṅgi hai sādhā*\
 > Every heart is the casket that holds him; the company of the holy is his court that never breaks up.
 >
 > ਆਰਤੀ ਕੀਰਤਨੁ ਸਦਾ ਅਨੰਦ ॥ ਮਹਿਮਾ ਸੁੰਦਰ ਸਦਾ ਬੇਅੰਤ ॥੩॥\
-> *ārtī kīrtan sadā anand · mahimā sundar sadā beant 3*\
+> *ārtī kīrtan sadā anand, mahimā sundar sadā beant 3*\
 > His lamp-lit worship is the singing of his praise, a joy forever; his glory is beautiful and forever without end.
 >
 > ਜਿਸਹਿ ਪਰਾਪਤਿ ਤਿਸ ਹੀ ਲਹਨਾ ॥ ਸੰਤ ਚਰਨ ਓਹੁ ਆਇਓ ਸਰਨਾ ॥\
-> *jisahi parāpati tis hī lahnā · sant charan oh āio sarnā*\
+> *jisahi parāpati tis hī lahnā, sant charan oh āio sarnā*\
 > Only the one it is written for receives it; he comes to the shelter of the feet of the saints.
 >
 > ਹਾਥਿ ਚੜਿਓ ਹਰਿ ਸਾਲਗਿਰਾਮੁ ॥ ਕਹੁ ਨਾਨਕ ਗੁਰਿ ਕੀਨੋ ਦਾਨੁ ॥੪॥੩੯॥੯੦॥\
-> *hāthi chaṛio hari sālgirām · kahu nānak guri kīno dān 4 39 90*\
+> *hāthi chaṛio hari sālgirām, kahu nānak guri kīno dān 4 39 90*\
 > Hari, the true sacred stone, has come into my hands; says Nanak, the Guru has given me this gift.
 
 ਹਾਕਲ ਛੰਦ *Hakal Chhand*
@@ -709,9 +718,11 @@ that Sri Guru Arjan described, while the Brahmin listened.[^26] (60)
 
 *Thus ends the twenty-eighth ansu of the third Ras of Sri Gur Pratap Suraj Granth, telling the episode of the Brahmin.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 3.28.25.*
+---
+### Discussion
+
+1. Compare the Guru at prayer (15–23) with the Brahmin at prayer (25–27). What do you see from outside, and what is inside?
+2. If you called an emperor plain "Mian", you would not be honouring him (53). What is the Guru saying about the stone?
 
 ---
 ### Notes
@@ -734,11 +745,11 @@ BVS. Cite as Ras 3.28.25.*
 [^16]: Kshatriya: the warrior order, the second of the four varnas; the Gurus were Khatris, whom the Brahmin counts as Kshatriyas.
 [^17]: Bhai Vir Singh: Thakur here means Vahiguru.
 [^18]: The six rites (khaṭ karam): the six duties of a Brahmin; studying and teaching the Veda, offering sacrifice and having it offered, giving and receiving gifts.
-[^19]: Shesh: the thousand-headed serpent who sings the Lord's praise with every tongue · Sarada: Saraswati, the goddess of speech · Brahma: the creator god.
-[^20]: Lakh: a hundred thousand · Indra: the lord of the gods (the poet's surpati) · Shiva: the poet's Shankar.
+[^19]: Shesh: the thousand-headed serpent who sings the Lord's praise with every tongue. Sarada: Saraswati, the goddess of speech. Brahma: the creator god.
+[^20]: Lakh: a hundred thousand. Indra: the lord of the gods (the poet's surpati); Shiva: the poet's Shankar.
 [^21]: Mian: a polite title for any ordinary man, far beneath the honour due to a Patshah.
 [^22]: Vaikuntha: the heaven of Vishnu.
 [^23]: Chaur: the whisk waved over a king, a holy book or an image as a sign of honour.
 [^24]: Bhagats: devotees.
-[^25]: Madhusudan: the slayer of the demon Madhu · Gobind, Madhav: names of Krishna and Vishnu · the Liberator: the poet's mukand · Sripati: the Lord of Lakshmi · Lakshmi: the poet's ramā.
-[^26]: Bhai Vir Singh holds that both shabads plainly reject the worship of images, and that the first was indeed spoken about a proud Brahmin who worshipped the Thakur. But he doubts that a Brahmin could have sat on the pradakshiṇā with his image in Guru Arjan's day, when the Harimandar was new and the town a small settlement of Sikh traders and working people. He thinks the poet carried a scene of his own day into the Guru's time, when the Dogras and Sikhs in outward dress only were colouring Sikhi with Brahmin ways, and notes that the episode is not in Mahima Prakash.
+[^25]: Madhusudan: the slayer of the demon Madhu. Gobind, Madhav: names of Krishna and Vishnu; the Liberator: the poet's mukand. Sripati: the Lord of Lakshmi. Lakshmi: the poet's ramā.
+[^26]: Bhai Vir Singh holds that both shabads plainly reject the worship of images, and that the first was indeed spoken about a proud Brahmin who worshipped the Thakur. But he doubts that a Brahmin could have sat on the parikarma with his image in Guru Arjan's day, when the Harimandar was new and the town a small settlement of Sikh traders and working people. He thinks the poet carried a scene of his own day into the Guru's time, when the Dogras and Sikhs in outward dress only were colouring Sikhi with Brahmin ways, and notes that the episode is not in Mahima Prakash.

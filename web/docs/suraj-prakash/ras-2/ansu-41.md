@@ -1,14 +1,23 @@
-# Ras 2, Ansu 41
+# Ras 2, Ansu 41 (ਰਾਸਿ ੨, ਅੰਸੂ ੪੧)
 
-## The Birth of Bhai Bhagtu Ji
+## The Birth of Bhai Bhagtu Ji (ਭਾਈ ਭਗਤੂ)
 
->**Questions**
+>**Before this:** The poet begins the stories of the Sikhs who built Amritsar. This one goes back to the time of Guru Ram Das Ji.
 >
->1. Adam's great longing?
->2. Adam's seva at the Guru's camp?
->3. What Adam asked for instead?
->4. What the Guru found in Adam's fate?
->5. The Guru's promise?
+>**Big question:** What does seva bring that asking cannot?
+>
+>**New people:** Adam (ਆਦਮ), an old Jatt of the Bhullar clan
+>
+>**The story**
+>
+>- **1–9** An old man's longing
+>- **10–15** Two loads of wood a day
+>- **16–23** Who gave the firewood?
+>- **24–33** The wish he will not say
+>- **34–40** Husband and wife return
+>- **41–46** The Guru's word
+>
+>**Key lines:** 9, 15, 42
 
 ਦੋਹਰਾ *Dohra*
 
@@ -395,15 +404,18 @@ and remembered the Guru with faith. (46)
 
 *Thus ends the forty-first ansu of the second Ras of Sri Gur Pratap Suraj Granth, telling the episode of Bhai Bhagtu.*
 
-*Sri Gur Pratap Suraj Granth, Bhai Santokh Singh, 1843. Gurmukhi text of record from the Sankhep
-Teeka edition with the annotation of Bhai Vir Singh, 1927 to 1935; the project docs abbreviate him
-BVS. Cite as Ras 2.41.46.*
+---
+### Discussion
+
+1. Adam goes on serving after he has stopped hoping for a son (9–12), and gives away all the wood he gathered (15). What kind of seva is this?
+2. The Guru can see what Adam wants. Why does he still make him say it? (24–37)
 
 ---
 ### Notes
-[^1]: Jatt: the great farming caste of the Punjab · Sidhu: a large Jatt lineage of the Malwa · Bhullar: a Jatt clan (gotra).
+
+[^1]: Jatt: the great farming caste of the Punjab. Sidhu: a large Jatt lineage of the Malwa. Bhullar: a Jatt clan (gotra).
 [^2]: Bhai Vir Singh: this is the story of the Kaithal line, the descendants of Bhai Bhagtu. The poet tells the same episode in his own translation of the Ramayana (Lanka Kand, cantos 130 to 131), written in Sammat 1891 (1834 CE); with small differences this chapter is copied from there.
-[^3]: Pir: a Muslim holy man, often honoured at his tomb · faqir: a wandering Muslim holy man.
+[^3]: Pir: a Muslim holy man, often honoured at his tomb; faqir: a wandering Muslim holy man.
 [^4]: Degh: the great cooking pot of the Guru's kitchen, and the food cooked in it.
 [^5]: Ardās: a humble petition laid before the Guru.
 [^6]: Kartar: the Creator, a name of Akal Purakh.
