@@ -106,10 +106,11 @@ turns it off.
 ## Progress bar and section names
 
 In the **slideshow** it is a strip at the foot: the section before, the section being read and
-the section after, under a progress line cut into the same sections. In **ordinary scrolling** it
+the section after, under a dotted line with a dot for each section. The **Slides** tab can stand
+it on the right instead, and can take the arrow buttons away. In **ordinary scrolling** it
 stands upright on the right of the text: a dotted line with a dot and a name for each section,
 solid as far as the reader has come, and a round handle that can be dragged. On a phone there is
-room for one name, written down the line. The page makes room for it, so it never covers the text.
+only the line; the contents button slides the names out from the right. The page makes room for it, so it never covers the text.
 
 Hover over the line for the verse; click it, or a name, to go there. The **V** key goes to a verse
 by number. The switches are in the **More** tab. **Progress bar** hides all of it, in both; in the

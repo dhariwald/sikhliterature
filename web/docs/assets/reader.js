@@ -139,6 +139,8 @@
     track: true,     // the whole of it: names, line, slideshow buttons
     footsize: 100,   // its size, per cent
     ahead: true,     // name the sections still to come
+    slidebar: 'foot', // foot | side  -- where it is in the slideshow
+    arrows: true,    // the slideshow's arrow buttons
     scale: 100,      // per cent
     measure: 42,     // rem
     ml: -1,          // margins, per cent of the window's width (left, right)
@@ -244,7 +246,8 @@
     applyTheme();
     document.body.classList.toggle('rdr-no-place', !S.place);
     if (marked) { applyAkhar(g); applyMarks(); applyJoin(); applyWrap(); textChanged(); }
-    if (bar) layRail();
+    document.body.classList.toggle('rdr-no-arrows', !S.arrows);
+    if (bar) { settleBar(); layRail(); if (para) paintBar(); }
     if (para) { fitOpening(); paintNotes(); }
   }
 
@@ -692,7 +695,7 @@
     b.classList.toggle('rdr-opening', on);
     if (!on) return;
     var host = article(), aud = document.querySelector('.aud-bar');
-    var room = window.innerHeight - bar.offsetHeight - (aud ? aud.offsetHeight : 0);
+    var room = window.innerHeight - barHeight() - (aud ? aud.offsetHeight : 0);
     host.style.setProperty('--open-room', room + 'px');
     var tall = S.mb >= 0 ? room - window.innerHeight * S.mb / 100 : room * 0.98;
     var last = units[at][units[at].length - 1];
@@ -829,7 +832,7 @@
     return 0;
   }
 
-  var track, nowName, prevName, nextName, tip, current = -1;
+  var track, trackGrip, nowName, prevName, nextName, tip, current = -1;
 
   /* i = which section, part = how much of it has been read, 0 to 1 */
   function paintPlace() {
@@ -838,8 +841,10 @@
     if (para) {
       i = unitSection[at];
       var first = unitSection.indexOf(i), all = unitSection.filter(function (x) { return x === i; }).length;
-      part = (at - first + 1) / all;
-      if (running()) part *= Math.min(1, (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight);
+      /* On a section's first slide the handle is on its dot, on the last slide of
+         all at the end of the line. */
+      var down = running() ? window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight) : 0;
+      part = at === units.length - 1 && !running() ? 1 : (at - first + Math.min(1, down)) / all;
     } else {
       var line = window.innerHeight * 0.22, doc = document.documentElement;
       if (window.scrollY > 0 && window.innerHeight + window.scrollY >= doc.scrollHeight - 2) line = window.innerHeight;
@@ -852,9 +857,14 @@
     }
     [].forEach.call(track.children, function (seg, j) {
       seg.firstChild.style.width = (j < i ? 100 : j > i ? 0 : part * 100) + '%';
+      seg.classList.toggle('rdr-past', j <= i);
     });
+    if (!trackHeld && track.children[i]) {
+      var seg = track.children[i];
+      trackGrip.style.left = seg.offsetLeft + part * seg.offsetWidth + 'px';
+    }
     current = i;
-    if (!para) paintRail(i, part);
+    paintRail(i, part);
     var onward = document.querySelector('a.rdr-next'), after = sections[i + 1];
     label(nowName, sections[i].name);
     /* The opening (titles and question block) is not a section to go back to. */
@@ -893,99 +903,134 @@
   }
 
   /* ---------------------------------------------------------------- rail
-     Ordinary scrolling: an upright dotted line on the right with a dot where
-     each section begins, solid as far as the reader has come, and a round handle
-     at the place itself. The page gives up the room for it (reading.css), so it
-     is always beside the text and never over it.
+     Ordinary scrolling, and the slideshow if the reader likes: an upright dotted
+     line on the right with a dot where each section begins, solid as far as the
+     reader has come, and a round handle at the place itself. The page gives up the
+     room for it (reading.css), so it is beside the text and not over it.
        wide screens     every section's name, beside its dot
-       narrow screens   the name of this section alone, written down the line
+       narrow screens   the line alone; the contents button slides the names out
      A click on a name or on the line goes there; the handle can be dragged. */
 
-  var rail, railRun, railRead, railGrip, railNow, railTip, dots = [], tops = [], held = false;
+  var rail, railIn, railRun, railRead, railGrip, railTip, shade, listBtn;
+  var dots = [], tops = [], railHeld = false, trackHeld = false;
 
-  function railNames() { return rail.classList.contains('rdr-rail-names'); }
+  var CHEVRONS = '<svg viewBox="0 0 24 24"><path d="m12 5.4 4.9 4.9-1.4 1.4L12 8.2l-3.5 3.5-1.4-1.4L12 5.4Zm0 13.2-4.9-4.9 1.4-1.4 3.5 3.5 3.5-3.5 1.4 1.4-4.9 4.9Z"/></svg>';
 
-  function buildRail() {
-    rail = el('<nav class="rdr-rail" aria-label="Sections of this reading"></nav>');
-    railRun = el('<div class="rdr-rail-run"></div>');
-    railRead = el('<div class="rdr-rail-read"></div>');
-    railNow = el('<div class="rdr-rail-now" aria-hidden="true"></div>');
-    railGrip = el('<div class="rdr-rail-grip" aria-hidden="true">' +
-      '<svg viewBox="0 0 24 24"><path d="m12 5.4 4.9 4.9-1.4 1.4L12 8.2l-3.5 3.5-1.4-1.4L12 5.4Zm0 13.2-4.9-4.9 1.4-1.4 3.5 3.5 3.5-3.5 1.4 1.4-4.9 4.9Z"/></svg></div>');
-    railTip = el('<div class="rdr-tip rdr-rail-tip" hidden></div>');
-    rail.appendChild(railRun);
-    rail.appendChild(railRead);
-    dots = sections.map(function (s, i) {
-      var b = el('<button type="button" class="rdr-rail-dot"><span></span></button>');
-      b.addEventListener('click', function (e) { goSection(i); if (e.detail) b.blur(); });
-      rail.appendChild(b);
-      return b;
-    });
-    [railNow, railGrip, railTip].forEach(function (x) { rail.appendChild(x); });
-    document.body.appendChild(rail);
-    document.body.classList.add('rdr-has-rail');
+  function railHas(c) { return rail.classList.contains('rdr-rail-' + c); }
 
-    /* Where on the page a height on the rail stands for. */
-    function under(y) {
-      y = Math.max(0, Math.min(rail.clientHeight - 1, y - rail.getBoundingClientRect().top));
-      var j = 0;
-      tops.forEach(function (t, k) { if (y >= t && k < sections.length) j = k; });
-      return spot(j, (y - tops[j]) / (tops[j + 1] - tops[j]));
-    }
-    function hint(e) {
-      var u = under(e.clientY);
-      /* The names are already there on a wide screen: the verse is enough. */
-      say(railTip, u, railNames() && !rail.classList.contains('rdr-rail-crowded'));
-      railTip.style.top = Math.max(12, Math.min(rail.clientHeight - 12, e.clientY - rail.getBoundingClientRect().top)) + 'px';
-      return u;
-    }
-    railRun.addEventListener('pointermove', function (e) { if (e.pointerType !== 'touch' && !held) hint(e); });
-    railRun.addEventListener('pointerleave', function () { if (!held) railTip.hidden = true; });
-    railRun.addEventListener('click', function (e) { goSpot(under(e.clientY)); railTip.hidden = true; });
-
-    railGrip.addEventListener('pointerdown', function (e) {
+  /* A handle that follows the pointer until it is let go. */
+  function dragging(grip, start, move, stop) {
+    var on = false;
+    grip.addEventListener('pointerdown', function (e) {
       if (e.button) return;
-      held = true;
-      railGrip.setPointerCapture(e.pointerId);
-      rail.classList.add('rdr-rail-held');
+      on = true;
+      grip.setPointerCapture(e.pointerId);
+      grip.classList.add('rdr-held');
+      start();
       e.preventDefault();
     });
-    railGrip.addEventListener('pointermove', function (e) {
-      if (!held) return;
-      var u = hint(e), s = sections[u.section].blocks;
-      var a = sections[u.section].el.getBoundingClientRect().top, z = s[s.length - 1].getBoundingClientRect().bottom;
-      place(Math.max(0, Math.min(rail.clientHeight, e.clientY - rail.getBoundingClientRect().top)));
-      window.scrollTo(0, u.section || u.part > .01 ? window.scrollY + a + u.part * (z - a) - window.innerHeight * 0.22 + 1 : 0);
-    });
+    grip.addEventListener('pointermove', function (e) { if (on) move(e); });
     ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (t) {
-      railGrip.addEventListener(t, function () {
-        if (!held) return;
-        held = false;
-        railTip.hidden = true;
-        rail.classList.remove('rdr-rail-held');
+      grip.addEventListener(t, function () {
+        if (!on) return;
+        on = false;
+        grip.classList.remove('rdr-held');
+        stop();
         paintPlace();
       });
     });
+  }
+
+  function buildRail() {
+    rail = el('<nav class="rdr-rail" aria-label="Sections of this reading"><div class="rdr-rail-in"></div></nav>');
+    railIn = rail.firstChild;
+    railRun = el('<div class="rdr-rail-run"></div>');
+    railRead = el('<div class="rdr-rail-read"></div>');
+    railGrip = el('<div class="rdr-grip rdr-rail-grip" aria-hidden="true">' + CHEVRONS + '</div>');
+    railTip = el('<div class="rdr-tip rdr-rail-tip" hidden></div>');
+    railIn.appendChild(railRun);
+    railIn.appendChild(railRead);
+    dots = sections.map(function (s, i) {
+      var b = el('<button type="button" class="rdr-rail-dot"><span></span></button>');
+      b.addEventListener('click', function (e) { openRail(false); goSection(i); if (e.detail) b.blur(); });
+      railIn.appendChild(b);
+      return b;
+    });
+    railIn.appendChild(railGrip);
+    railIn.appendChild(railTip);
+    shade = el('<div class="rdr-shade" hidden></div>');
+    shade.addEventListener('click', function () { openRail(false); });
+    document.body.appendChild(shade);
+    document.body.appendChild(rail);
+
+    listBtn = el('<button type="button" class="rdr-listbtn" title="Sections" aria-label="Sections of this reading" aria-expanded="false">' +
+      '<svg viewBox="0 0 24 24"><path d="M3 5h12v2H3V5m0 6h12v2H3v-2m0 6h12v2H3v-2M18 4.5h3v3h-3v-3m0 6h3v3h-3v-3m0 6h3v3h-3v-3Z"/></svg></button>');
+    listBtn.addEventListener('click', function () { listBtn.blur(); openRail(!railHas('open')); });
+    var fab = document.querySelector('.rdr-fab');
+    fab.insertBefore(listBtn, fab.firstChild);
+
+    function heightOf(e) { return Math.max(0, Math.min(railIn.clientHeight - 1, e.clientY - railIn.getBoundingClientRect().top)); }
+    /* Where in the reading a height on the rail stands for. */
+    function under(y) {
+      var j = 0;
+      for (var k = 0; k < sections.length; k++) if (y >= tops[k]) j = k;
+      return spot(j, (y - tops[j]) / (tops[j + 1] - tops[j]));
+    }
+    function hint(e) {
+      var y = heightOf(e), u = under(y);
+      /* Where the names are already there, the verse is enough. */
+      say(railTip, u, railHas('names') && !railHas('crowded'));
+      railTip.style.top = Math.max(12, Math.min(railIn.clientHeight - 12, y)) + 'px';
+      return u;
+    }
+    railRun.addEventListener('pointermove', function (e) { if (e.pointerType !== 'touch' && !railHeld) hint(e); });
+    railRun.addEventListener('pointerleave', function () { if (!railHeld) railTip.hidden = true; });
+    railRun.addEventListener('click', function (e) { railTip.hidden = true; goSpot(under(heightOf(e))); });
+
+    dragging(railGrip, function () { railHeld = true; }, function (e) {
+      var u = hint(e), s = sections[u.section];
+      setGrip(heightOf(e));
+      if (para) { goSpot(u); return; }
+      var a = s.el.getBoundingClientRect().top, z = s.blocks[s.blocks.length - 1].getBoundingClientRect().bottom;
+      window.scrollTo(0, u.section || u.part > .01 ? window.scrollY + a + u.part * (z - a) - window.innerHeight * 0.22 + 1 : 0);
+    }, function () { railHeld = false; railTip.hidden = true; });
+
     if (window.ResizeObserver) new ResizeObserver(layRail).observe(rail);
     layRail();
   }
 
-  function place(y) {
+  function setGrip(y) {
     railGrip.style.top = y + 'px';
     railRead.style.height = y + 'px';
   }
 
+  /* Slide the names out over the page, or put them away again. */
+  function openRail(on) {
+    if (!rail || railHas('open') === on) return;
+    rail.classList.toggle('rdr-rail-open', on);
+    document.body.classList.toggle('rdr-list-open', on);
+    shade.hidden = !on;
+    listBtn.setAttribute('aria-expanded', String(on));
+    layRail();
+    if (on) rail.scrollTop = tops[current] - rail.clientHeight * 0.4;
+    else rail.scrollTop = 0;
+  }
+
   /* Set out the dots. A section gets length for its verses, but never so little
      that its name has no line of its own. With more sections than there is height
-     for, some names are left out, and the one being read is always kept. */
+     for, some names are left out, and the one being read is always kept; slid
+     out, there is room to scroll and every name is there. */
   function layRail() {
     if (rail && rail.clientHeight) {
-      document.body.classList.toggle('rdr-rail-one', sections.length < 2);
-      var names = S.place && sections.length > 1 && window.matchMedia('(min-width: 60em)').matches;
+      var n = sections.length, open = railHas('open');
+      document.body.classList.toggle('rdr-rail-one', n < 2);
+      var names = open || (S.place && n > 1 && window.matchMedia('(min-width: 60em)').matches);
       rail.classList.toggle('rdr-rail-names', names);
-      var high = rail.clientHeight, n = sections.length, all = 0, y = 0;
-      var lineH = parseFloat(getComputedStyle(dots[0]).lineHeight) || 18;
-      var least = Math.min(names ? lineH * 1.35 : 6, high / n);
+      railIn.style.height = '';
+      var lineH = parseFloat(getComputedStyle(dots[0]).lineHeight) || 18, high = railIn.clientHeight, all = 0, y = 0;
+      var least = names ? lineH * (open ? 1.9 : 1.35) : 6;
+      if (open && n * least > high) { high = n * least; railIn.style.height = high + 'px'; }
+      least = Math.min(least, high / n);
       sections.forEach(function (s) { all += s.stops.length; });
       tops = sections.map(function (s) {
         var t = y;
@@ -1004,24 +1049,21 @@
 
   function paintRail(i, part) {
     if (!rail || !rail.clientHeight || !tops.length) return;
-    if (!held) place(tops[i] + part * (tops[i + 1] - tops[i]));
-    var lineH = parseFloat(getComputedStyle(dots[0]).lineHeight) || 18, crowded = rail.classList.contains('rdr-rail-crowded');
+    if (!railHeld) setGrip(tops[i] + part * (tops[i + 1] - tops[i]));
+    var lineH = parseFloat(getComputedStyle(dots[0]).lineHeight) || 18, crowded = railHas('crowded');
     var free = -1e9;
     dots.forEach(function (d, k) {
       var name = S.marks ? sections[k].name : bare(sections[k].name);
       var told = k <= i || S.ahead;
       d.firstChild.textContent = told ? name : '';
-      d.title = d.scrollWidth > d.clientWidth && told ? name : '';
+      d.title = told ? name : '';
       d.setAttribute('aria-label', told ? name : 'Section ' + (k + 1));
       if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
-      d.classList.toggle('rdr-rail-past', k < i);
+      d.classList.toggle('rdr-past', k < i);
       var room = !crowded || k === i || (tops[k] - free >= lineH && (k > i || tops[i] - tops[k] >= lineH));
       d.classList.toggle('rdr-rail-mute', !room);
       if (room) free = tops[k];
     });
-    /* Narrow: this section's name, written downwards from its dot. */
-    railNow.textContent = S.marks ? sections[i].name : bare(sections[i].name);
-    railNow.style.top = Math.max(0, Math.min(tops[i], rail.clientHeight - railNow.offsetHeight)) + 'px';
   }
 
   /* A point partway through a section: the verse or paragraph there. */
@@ -1052,19 +1094,28 @@
       seg.style.flexGrow = s.stops.length;
       track.appendChild(seg);
     });
+    trackGrip = el('<div class="rdr-grip rdr-track-grip" aria-hidden="true">' + CHEVRONS + '</div>');
+    bar.insertBefore(trackGrip, tip);
     function under(x) {
       var j = 0, box;
       [].forEach.call(track.children, function (seg, k) { if (x >= seg.getBoundingClientRect().left) j = k; });
       box = track.children[j].getBoundingClientRect();
       return spot(j, (x - box.left) / box.width);
     }
-    track.addEventListener('pointermove', function (e) {
-      if (e.pointerType === 'touch') return;
-      say(tip, under(e.clientX));
+    function hint(e) {
+      var u = under(e.clientX);
+      say(tip, u);
       var half = tip.offsetWidth / 2 + 8;
       tip.style.left = Math.max(half, Math.min(window.innerWidth - half, e.clientX)) + 'px';
-    });
-    track.addEventListener('pointerleave', function () { tip.hidden = true; });
+      return u;
+    }
+    track.addEventListener('pointermove', function (e) { if (e.pointerType !== 'touch' && !trackHeld) hint(e); });
+    dragging(trackGrip, function () { trackHeld = true; }, function (e) {
+      var u = hint(e), seg = track.children[u.section];
+      trackGrip.style.left = seg.offsetLeft + u.part * seg.offsetWidth + 'px';
+      goSpot(u);
+    }, function () { trackHeld = false; tip.hidden = true; });
+    track.addEventListener('pointerleave', function () { if (!trackHeld) tip.hidden = true; });
     track.addEventListener('click', function (e) {
       goSpot(under(e.clientX));
       tip.hidden = true;
@@ -1124,8 +1175,8 @@
     var end = at === units.length - 1 && step >= reveal.length && !(running() && window.innerHeight + window.scrollY < document.documentElement.scrollHeight - 2);
     var onward = end && document.querySelector('a.rdr-next');
     nextBtn.disabled = end && !onward;
-    nextBtn.innerHTML = onward ? 'Next reading &#8594;' : '&#8594;';
-    nextBtn.classList.toggle('rdr-onward', !!onward);
+    nextBtn.innerHTML = onward && !onSide() ? 'Next reading &#8594;' : '&#8594;';
+    nextBtn.classList.toggle('rdr-onward', !!onward && !onSide());
   }
 
   function show(i, fromEnd) {
@@ -1178,7 +1229,7 @@
   function running() { return document.body.classList.contains('rdr-running'); }
   function turn(by) {
     if (!running()) return false;
-    var was = window.scrollY, page = window.innerHeight - bar.offsetHeight;
+    var was = window.scrollY, page = window.innerHeight - barHeight();
     window.scrollTo(0, was + by * page * 0.82);
     return Math.abs(window.scrollY - was) > 2;
   }
@@ -1222,13 +1273,24 @@
     show(i);
   }
 
-  function measureBar() { root.style.setProperty('--rdr-bar-h', bar.offsetHeight + 'px'); }
+  /* The slideshow's progress bar can stand on the right too. Then only its buttons
+     are left at the foot, out of the way of the text, and take no height. */
+  function onSide() { return para && S.slidebar === 'side' && S.track && sections.length > 0; }
+  function barHeight() { return onSide() ? 0 : bar.offsetHeight; }
+  function settleBar() {
+    document.body.classList.toggle('rdr-side', onSide());
+    document.body.classList.toggle('rdr-railed', sections.length > 0 && S.track && (!para || onSide()));
+    measureBar();
+  }
+  function measureBar() { root.style.setProperty('--rdr-bar-h', barHeight() + 'px'); }
 
   function setPara(on) {
     if (on && !paraAvailable()) on = false;
     para = on;
     document.body.classList.toggle('rdr-para', on);
-    measureBar();
+    openRail(false);
+    settleBar();
+    layRail();
     var b = document.querySelector('.rdr-showbtn');
     if (b) {
       b.title = on ? 'Leave the slideshow' : 'Slideshow';
@@ -1445,6 +1507,8 @@
     if (window.ResizeObserver) new ResizeObserver(measureBar).observe(bar);
     measureBar();
     if (sections.length) buildRail();
+    settleBar();
+    layRail();
     var soon = 0;
     function onScroll() {
       if (soon || (para && !running())) return;
@@ -1542,7 +1606,7 @@
     var wheelSw = sw('Mouse wheel changes slide', function () { return S.wheel; },
       function (v) { S.wheel = v; save(); });
     wheelSw.classList.add('rdr-desktop');
-    var note = el('<p class="rdr-note">Move with &#8592; &#8594;, space, a presenter clicker or a swipe. Esc leaves; with the footer off, so does the screen button above the gear.</p>');
+    var note = el('<p class="rdr-note">Move with &#8592; &#8594;, space, a presenter clicker or a swipe. Esc leaves; with the progress bar off or on the right, so does the screen button above the gear.</p>');
     var beforeSw = sw('Show the verse before, faintly', function () { return S.before; },
       function (v) { S.before = v; save(); if (para) show(at); });
 
@@ -1770,7 +1834,7 @@
       return Math.round(k === 'ml' ? (r.left - m.left + parseFloat(c.paddingLeft)) / window.innerWidth * 100
         : k === 'mr' ? (m.right - r.right + parseFloat(c.paddingRight)) / window.innerWidth * 100
         : k === 'mt' ? parseFloat(c.paddingTop) / window.innerHeight * 100
-        : Math.max(0, parseFloat(c.paddingBottom) - (para ? bar.offsetHeight : 0)) / window.innerHeight * 100);
+        : Math.max(0, parseFloat(c.paddingBottom) - (para ? barHeight() : 0)) / window.innerHeight * 100);
     }
     function setMargins(list) {
       list.forEach(function (x) { S[x[0]] = x[1]; });
@@ -1826,7 +1890,12 @@
     var hasNotes = !!document.querySelector('a.footnote-ref');
     var noteSize = slideRow('Footnote size', 'notesize', 40, 120, 4, pct);
     noteSize.style.display = S.slidenotes ? '' : 'none';
+    /* The bar's own settings mean nothing while it is off, nor its arrows on the
+       right of a narrow screen, where there is no room for them. */
+    var barRow = footPart(row('Progress bar in the slideshow', '', seg('slidebar', [['foot', 'At the foot'], ['side', 'On the right']],
+      function () { return S.slidebar; }, function (v) { S.slidebar = v; apply(); save(); if (para) show(at); })));
     tab('Slides', canShow ? [
+      hasPlace && barRow, footPart(plainSw('Arrow buttons', 'arrows')),
       hasNotes && sw('Footnotes at the foot of the slide', function () { return S.slidenotes; }, function (v) {
         S.slidenotes = v; save();
         noteSize.style.display = v ? '' : 'none';
@@ -1841,7 +1910,7 @@
     tab('More', [
       verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
       (hasPlace || canShow) && plainSw('Progress bar', 'track'),
-      hasPlace && footPart(plainSw('Section names on it', 'place')), hasPlace && footPart(aheadSw),
+      hasPlace && footPart(plainSw('Always show the section names', 'place')), hasPlace && footPart(aheadSw),
       (hasPlace || canShow) && footPart(slideRow('Progress bar size', 'footsize', 60, 200, 10, pct)),
       !home && navSw, !home && tocSw,
       hasQuotes && plainSw('Transliteration in Gurbani quotes', 'translit'),
@@ -1882,6 +1951,7 @@
     exit.addEventListener('click', function () { slideshow(false); });
 
     document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && document.body.classList.contains('rdr-list-open')) { openRail(false); listBtn.focus(); return; }
       if (e.key === 'Escape' && !panel.hidden) { showPanel(false); setBtn.focus(); return; }
       if (e.target.matches('input, select, textarea, [contenteditable]')) return;
       if ((e.key === 'g' || e.key === 'G') && !e.ctrlKey && !e.metaKey && !e.altKey &&

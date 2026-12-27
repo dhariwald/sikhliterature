@@ -651,22 +651,23 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
 .rdr-ctl { display: flex; align-items: center; gap: calc(.6 * var(--foot)); }
 .rdr-ctl button,
 .rdr-bar .rdr-exit {
-  min-width: calc(2.4 * var(--foot));
-  height: calc(2.2 * var(--foot));
-  padding: 0 calc(.7 * var(--foot));
+  min-width: calc(1.7 * var(--foot));
+  height: calc(1.5 * var(--foot));
+  padding: 0 calc(.4 * var(--foot));
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 6px;
   background: transparent;
   color: var(--md-default-fg-color);
   font: inherit;
-  font-size: calc(.95 * var(--foot));
+  font-size: calc(.78 * var(--foot));
   white-space: nowrap;
   cursor: pointer;
 }
 .rdr-bar button:hover:not(:disabled) { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
 .rdr-bar button:disabled { opacity: .3; cursor: default; }
 .rdr-bar .rdr-count { min-width: calc(4.4 * var(--foot)); text-align: center; font-variant-numeric: tabular-nums; }
-.rdr-bar .rdr-exit { justify-self: end; font-size: calc(.68 * var(--foot)); letter-spacing: .06em; text-transform: uppercase; }
+body.rdr-no-arrows .rdr-count { text-align: left; }
+.rdr-bar .rdr-exit { justify-self: end; padding: 0 calc(.6 * var(--foot)); font-size: calc(.6 * var(--foot)); letter-spacing: .06em; text-transform: uppercase; }
 .rdr-bar button.rdr-onward {
   font-size: calc(.72 * var(--foot));
   letter-spacing: .04em;
@@ -674,11 +675,12 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
   border-color: var(--md-accent-fg-color);
 }
 body:not(.rdr-para) .rdr-bar,
+body.rdr-no-arrows .rdr-ctl button:not(.rdr-onward),
 body.rdr-no-place .rdr-place,
 body.rdr-no-foot .rdr-bar,
 body.rdr-no-foot .rdr-footpart { display: none; }
 
-body.rdr-para .rdr-bar { padding-top: calc(calc(.62 * var(--foot)) + var(--rdr-track) / 2); padding-bottom: calc(calc(.7 * var(--foot)) + env(safe-area-inset-bottom)); }
+body.rdr-para .rdr-bar { padding-top: calc(.85 * var(--foot)); padding-bottom: calc(calc(.5 * var(--foot)) + env(safe-area-inset-bottom)); }
 @media screen and (min-width: 60em) {
   body.rdr-para .rdr-bar { grid-template-columns: min(calc(13 * var(--foot)), 28vw) minmax(0, 1fr) min(calc(13 * var(--foot)), 28vw); }
   body.rdr-para .rdr-exit { grid-column: 3; }
@@ -723,7 +725,8 @@ body.rdr-para .rdr-place { font-size: calc(clamp(.72rem, 1.25vw, 1.1rem) * var(-
 .rdr-then::after { content: "\203a"; margin-left: .5em; }
 /* Phones: this section only, with an arrow on each side. */
 @media screen and (max-width: 44.9375em) {
-  /* the slideshow's buttons have to stay on one line */
+  /* the slideshow's buttons have to stay on one line, and be big enough to touch */
+  .rdr-ctl button, .rdr-bar .rdr-exit { min-width: calc(2.2 * var(--foot)); height: calc(1.9 * var(--foot)); }
   .rdr-ctl, .rdr-bar .rdr-exit { --foot: calc(1rem * min(var(--rdr-foot), 1.15)); }
   .rdr-place { grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem; column-gap: calc(.3 * var(--foot)); align-items: center; }
   .rdr-place button span { display: none; }
@@ -732,23 +735,66 @@ body.rdr-para .rdr-place { font-size: calc(clamp(.72rem, 1.25vw, 1.1rem) * var(-
   .rdr-now { justify-content: center; }
 }
 
-/* The progress line along the top edge, one piece to a section. The strip that
-   answers to the mouse is taller than the line. */
+/* The slideshow's progress line, along the top edge: dotted, with a dot where each
+   section begins, solid as far as the class has come, and a handle to drag. The
+   strip that answers to the mouse is taller than the line. */
 .rdr-track {
   position: absolute;
-  left: 0;
-  right: 0;
-  top: calc(var(--rdr-track) / -2 - calc(.28 * var(--foot)));
-  height: calc(var(--rdr-track) + calc(.56 * var(--foot)));
+  left: calc(1 * var(--foot));
+  right: calc(1 * var(--foot));
+  top: calc(-.7 * var(--foot));
+  height: calc(1.4 * var(--foot));
   display: flex;
   align-items: center;
-  gap: 3px;
   cursor: pointer;
 }
-.rdr-track i { flex: 1 1 0; min-width: 2px; height: var(--rdr-track); background: var(--md-default-fg-color--lightest); transition: height .12s ease; }
+.rdr-track i {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 2px;
+  height: var(--rdr-track);
+  background: radial-gradient(circle, var(--md-default-fg-color--lighter) 1px, transparent 1.6px) left center / 9px 4px repeat-x;
+}
 .rdr-track b { display: block; width: 0; height: 100%; background: var(--md-accent-fg-color); }
-body.rdr-para .rdr-track b { transition: width .22s ease; }
-.rdr-track:hover i { height: calc(var(--rdr-track) + 4px); }
+.rdr-track i::after {
+  content: "";
+  position: absolute;
+  left: calc(-.24 * var(--foot));
+  top: 50%;
+  width: calc(.48 * var(--foot));
+  height: calc(.48 * var(--foot));
+  margin-top: calc(-.24 * var(--foot));
+  border-radius: 50%;
+  background: var(--md-default-fg-color--light);
+  box-shadow: 0 0 0 3px var(--md-default-bg-color);
+}
+.rdr-track i.rdr-past::after { background: var(--md-accent-fg-color); }
+
+/* The round handle, on either line. */
+.rdr-grip {
+  position: absolute;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 50%;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 1px 6px rgba(0,0,0,.2);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+/* easier to catch with a thumb */
+.rdr-grip::before { content: ""; position: absolute; inset: -.6rem -.3rem; }
+.rdr-grip svg { position: relative; display: block; width: 100%; height: 100%; fill: var(--md-accent-fg-color); pointer-events: none; }
+.rdr-grip.rdr-held { cursor: grabbing; border-color: var(--md-accent-fg-color); }
+.rdr-track-grip {
+  top: 0;
+  margin-left: calc(1 * var(--foot));
+  width: calc(1.35 * var(--foot));
+  height: calc(1.35 * var(--foot));
+  transform: translate(-50%, -50%) rotate(90deg);
+}
 .rdr-tip {
   position: absolute;
   bottom: calc(100% + calc(.6 * var(--foot)));
@@ -764,26 +810,29 @@ body.rdr-para .rdr-track b { transition: width .22s ease; }
 }
 .rdr-tip[hidden] { display: none; }
 
-/* The rail: the same progress bar, upright on the right, for ordinary scrolling.
-   --rail-x is how far the line is from the edge of the screen; on a wide screen
-   that puts it in line with the round buttons under it. */
-body { --rail-size: min(var(--rdr-foot), 1.5); --rail-x: 2.3rem; --rail-w: 3.9rem; }
+/* The rail: the same progress bar, upright on the right. Ordinary scrolling has it
+   always, the slideshow if the reader chooses. --rail-x is how far the line is
+   from the edge of the screen; on a wide screen that puts it in line with the
+   round buttons under it. body.rdr-railed means that it is showing. */
+body { --rail-type: calc(.74rem * min(var(--rdr-foot), 1.5)); --rail-x: 2.3rem; --rail-w: 3.9rem; --rail-foot: 10.4rem; }
+body.rdr-side { --rail-type: calc(clamp(.74rem, 1.15vw, 1rem) * min(var(--rdr-foot), 1.5)); }
 .rdr-rail {
   position: fixed;
   z-index: 3;
   top: 3.6rem;
   right: 0;
-  bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + 10.4rem);
+  bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + var(--rail-foot));
   width: var(--rail-w);
-  font: calc(.74rem * var(--rail-size))/1.35 var(--md-text-font-family, system-ui, sans-serif);
+  font: var(--rail-type)/1.35 var(--md-text-font-family, system-ui, sans-serif);
   color: var(--md-default-fg-color--light);
 }
-body.has-audio .rdr-rail { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + 10.4rem + var(--aud-h)); }
-body.rdr-para .rdr-rail,
-body.rdr-no-foot .rdr-rail { display: none; }
+body.has-audio .rdr-rail { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + var(--rail-foot) + var(--aud-h)); }
+body.rdr-side .rdr-rail { top: 1.6rem; }
+body:not(.rdr-railed) :is(.rdr-rail, .rdr-listbtn) { display: none; }
 /* The room for it, taken from the page. */
-body.rdr-has-rail:not(.rdr-para, .rdr-no-foot) :is(.md-main, .md-footer) { padding-right: var(--rail-w); }
+body.rdr-railed :is(.md-main, .md-footer) { padding-right: var(--rail-w); }
 
+.rdr-rail-in { position: relative; height: 100%; }
 .rdr-rail-run,
 .rdr-rail-read { position: absolute; top: 0; right: var(--rail-x); }
 /* dotted, and wide enough to click */
@@ -820,52 +869,21 @@ body.rdr-has-rail:not(.rdr-para, .rdr-no-foot) :is(.md-main, .md-footer) { paddi
   background: var(--md-default-fg-color--light);
   box-shadow: 0 0 0 3px var(--md-default-bg-color);
 }
-.rdr-rail-past::after,
+.rdr-rail-dot.rdr-past::after,
 .rdr-rail-dot[aria-current]::after { background: var(--md-accent-fg-color); }
 .rdr-rail-dot span { display: none; }
 .rdr-rail-dot:hover { color: var(--md-default-fg-color); }
-
-.rdr-rail-grip {
-  position: absolute;
-  right: var(--rail-x);
-  width: 1.5rem;
-  height: 1.5rem;
-  transform: translate(50%, -50%);
-  border: 1px solid var(--md-default-fg-color--lighter);
-  border-radius: 50%;
-  background: var(--md-default-bg-color);
-  box-shadow: 0 1px 6px rgba(0,0,0,.2);
-  cursor: grab;
-  touch-action: none;
-}
-/* easier to catch with a thumb */
-.rdr-rail-grip::before { content: ""; position: absolute; inset: -.6rem -.3rem; }
-.rdr-rail-grip svg { position: relative; display: block; width: 100%; height: 100%; fill: var(--md-accent-fg-color); pointer-events: none; }
-.rdr-rail-held .rdr-rail-grip { cursor: grabbing; border-color: var(--md-accent-fg-color); }
-.rdr-rail-held { user-select: none; -webkit-user-select: none; }
+.rdr-rail-grip { right: var(--rail-x); transform: translate(50%, -50%); }
 .rdr-rail-tip { top: 0; right: calc(var(--rail-x) + 1.2rem); bottom: auto; transform: translateY(-50%); padding: .35rem .65rem; font-size: 1em; }
-
-/* Narrow: this section's name written down the line. */
-.rdr-rail-now {
-  position: absolute;
-  right: calc(var(--rail-x) + .85rem);
-  max-height: 100%;
-  overflow: hidden;
-  writing-mode: vertical-rl;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  line-height: 1.1;
-  pointer-events: none;
-}
-body:is(.rdr-no-place, .rdr-rail-one) .rdr-rail-now,
-.rdr-rail-names .rdr-rail-now { display: none; }
 
 /* Wide: every name, beside its dot. This says all that the theme's own list of
    headings does, so that one makes way for it. */
 @media screen and (min-width: 60em) {
-  body:not(.rdr-no-place, .rdr-rail-one) { --rail-w: calc(3.6rem + 9.6rem * var(--rail-size)); }
-  body.rdr-has-rail:not(.rdr-no-foot, .rdr-no-place, .rdr-rail-one) :is(.md-sidebar--secondary, .rdr-tocsw) { display: none; }
+  body:not(.rdr-no-place, .rdr-rail-one) { --rail-w: calc(3.6rem + 13 * var(--rail-type)); }
+  body.rdr-railed:not(.rdr-no-place, .rdr-rail-one) :is(.md-sidebar--secondary, .rdr-tocsw, .rdr-listbtn) { display: none; }
 }
+body.rdr-rail-one .rdr-listbtn { display: none; }
+@media screen and (min-width: 60em) { body.rdr-no-place:not(.rdr-rail-one) { --rail-foot: 13.5rem; } }
 .rdr-rail-names .rdr-rail-dot { width: calc(100% - var(--rail-x) - .4rem); }
 .rdr-rail-names .rdr-rail-dot span {
   display: block;
@@ -880,16 +898,58 @@ body:is(.rdr-no-place, .rdr-rail-one) .rdr-rail-now,
 .rdr-rail-mute span { visibility: hidden; }
 .rdr-rail-crowded .rdr-rail-dot::after { width: .3rem; height: .3rem; right: -.15rem; top: calc(.675em - .15rem); box-shadow: none; }
 
-/* Phones and small tablets: hard against the edge, in what was the margin. */
+/* Phones and small tablets: the line alone, hard against the edge, in what was
+   the margin. */
 @media screen and (max-width: 59.9375em) {
-  body { --rail-x: .75rem; --rail-w: 1.5rem; }
-  body:not(.rdr-no-place, .rdr-rail-one) { --rail-w: calc(1.5rem + .75rem * var(--rail-size)); }
-  .rdr-rail { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + 7.2rem); }
-  body.has-audio .rdr-rail { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + 7.2rem + var(--aud-h)); }
+  body { --rail-x: .75rem; --rail-w: 1.5rem; --rail-foot: 10.4rem; }
+  body.rdr-rail-one { --rail-foot: 7.2rem; }
   .rdr-rail-grip { width: 1.15rem; height: 1.15rem; }
-  .rdr-rail-now { font-size: .94em; }
-  body.rdr-has-rail:not(.rdr-para, .rdr-no-foot) .md-typeset.md-content__inner { padding-right: .55rem; }
+  body.rdr-railed:not(.rdr-para) .md-typeset.md-content__inner { padding-right: .7rem; }
 }
+
+/* Slid out by the contents button: the names, over the page until one is chosen
+   or the page is touched. */
+body .rdr-rail.rdr-rail-open {
+  --rail-x: 1.7rem;
+  z-index: 25;
+  top: 0;
+  bottom: 0;
+  width: min(19rem, 82vw);
+  padding: 2.6rem 0 max(1.6rem, env(safe-area-inset-bottom));
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  background: var(--md-default-bg-color);
+  box-shadow: -4px 0 30px rgba(0,0,0,.28);
+  font-size: calc(.9rem * min(var(--rdr-foot), 1.3));
+  animation: rdr-slide .2s ease-out;
+}
+.rdr-rail-open .rdr-rail-grip { width: 1.5rem; height: 1.5rem; }
+@keyframes rdr-slide { from { transform: translateX(100%); } }
+.rdr-shade { position: fixed; inset: 0; z-index: 24; background: rgba(0,0,0,.32); }
+.rdr-shade[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { body .rdr-rail.rdr-rail-open { animation: none; } }
+
+/* The slideshow with its bar on the right: what is left of the foot is the count
+   and the arrows, beside the gear under the names. Without the names there is no
+   room for them clear of the text. */
+body.rdr-side .rdr-bar {
+  display: none;
+  left: auto;
+  right: 4.3rem;
+  bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + .5rem);
+  padding: 0;
+  border: 0;
+  background: none;
+}
+body.rdr-side.has-audio .rdr-bar { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + .5rem + var(--aud-h)); }
+body.rdr-side .rdr-bar > :not(.rdr-ctl) { display: none; }
+body.rdr-side .rdr-ctl { --foot: 1rem; gap: .2rem; }
+body.rdr-side { --rail-foot: 7.2rem; }
+@media screen and (min-width: 60em) {
+  body.rdr-side:not(.rdr-no-place, .rdr-rail-one) .rdr-bar { display: block; }
+  body.rdr-side.rdr-no-place:not(.rdr-rail-one) { --rail-foot: 10.4rem; }
+}
+@media screen and (max-width: 59.9375em) { body.rdr-side:not(.rdr-rail-one) { --rail-foot: 10.4rem; } }
 
 /* Go to verse: a row in the panel, or a small box above the bar (V key). */
 .rdr-goto { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .6rem; }
@@ -954,13 +1014,13 @@ body.rdr-para.rdr-one-line .md-typeset.md-content__inner > .rdr-unit-prev:has(.r
 .rdr-fab { bottom: calc(var(--rdr-bar-h) + max(.8rem, env(safe-area-inset-bottom))); }
 .rdr-panel { bottom: var(--panel-foot); }
 body.rdr-para .rdr-fab .rdr-navbtn,
-body.rdr-para:not(.rdr-no-foot) .rdr-fab .rdr-showbtn { display: none; }
-/* With no footer there is no Exit, so the screen button leaves the slideshow. */
+body.rdr-para:not(.rdr-no-foot, .rdr-side) .rdr-fab .rdr-showbtn { display: none; }
+/* With no footer, or the bar on the right, there is no Exit, so the screen button leaves the slideshow. */
 body.rdr-para .rdr-fab .rdr-showbtn { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
 
 @media print {
-  .rdr-fab, .rdr-panel, .rdr-bar, .rdr-rail, .rdr-quick { display: none !important; }
-  body.rdr-has-rail.rdr-has-rail :is(.md-main, .md-footer) { padding-right: 0; }
+  .rdr-fab, .rdr-panel, .rdr-bar, .rdr-rail, .rdr-shade, .rdr-quick { display: none !important; }
+  body.rdr-railed.rdr-railed :is(.md-main, .md-footer) { padding-right: 0; }
 }
 
 /* ---------------------------------------------------------------------------
