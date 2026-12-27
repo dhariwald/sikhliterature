@@ -349,7 +349,10 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
   z-index: 19;
   width: 20.5rem;
   max-width: calc(100vw - 2rem);
-  max-height: min(78vh, 40rem);
+  /* never taller than the room above the buttons; dvh counts a phone's address bar */
+  --panel-foot: calc(var(--rdr-bar-h) + max(.8rem, env(safe-area-inset-bottom)) + 3.2rem);
+  max-height: min(calc(100vh - var(--panel-foot) - .6rem), 40rem);
+  max-height: min(calc(100dvh - var(--panel-foot) - .6rem), 40rem);
   overflow-y: auto;
   padding: 0 1.1rem 1.15rem;
   background: var(--md-default-bg-color);
@@ -826,7 +829,7 @@ body.rdr-para.rdr-one-line .md-typeset.md-content__inner > .rdr-unit-prev:has(.r
 /* What floats, or ends the page, stays clear of the bar. */
 .md-footer { padding-bottom: var(--rdr-bar-h); }
 .rdr-fab { bottom: calc(var(--rdr-bar-h) + max(.8rem, env(safe-area-inset-bottom))); }
-.rdr-panel { bottom: calc(var(--rdr-bar-h) + max(.8rem, env(safe-area-inset-bottom)) + 3.2rem); }
+.rdr-panel { bottom: var(--panel-foot); }
 body.rdr-para .rdr-fab .rdr-navbtn,
 body.rdr-para .rdr-fab .rdr-showbtn { display: none; }
 
@@ -1102,7 +1105,7 @@ body.has-audio .md-footer,
 body.has-audio .md-main { padding-bottom: calc(var(--aud-h) + var(--rdr-bar-h) + env(safe-area-inset-bottom)); }
 body.has-audio .md-footer { margin-bottom: 0; }
 body.has-audio .rdr-fab { bottom: calc(var(--aud-h) + var(--rdr-bar-h) + max(.6rem, env(safe-area-inset-bottom))); }
-body.has-audio .rdr-panel { bottom: calc(var(--aud-h) + var(--rdr-bar-h) + max(.6rem, env(safe-area-inset-bottom)) + 3.2rem); }
+body.has-audio .rdr-panel { --panel-foot: calc(var(--aud-h) + var(--rdr-bar-h) + max(.6rem, env(safe-area-inset-bottom)) + 3.2rem); }
 body.has-audio .aud-inner { padding-right: 0; }
 
 /* The audio bar sits just above the section bar. */
@@ -1448,3 +1451,30 @@ body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-
 .nt-item.nt-pink { --nt: var(--nt-pink); }
 .nt-item b { display: block; margin-top: .15rem; font-weight: 400; white-space: pre-wrap; }
 @media print { .nt-pop { display: none; } }
+
+/* ---------------------------------------------------------------------------
+   Margins set by the reader (reader.js). Each side has its own class, so one
+   left alone keeps what the page gives it.
+   --------------------------------------------------------------------------- */
+
+body.rdr-ml .md-main__inner.md-grid { max-width: none; }
+body.rdr-ml .md-content { overflow-x: clip; }
+body.rdr-ml.rdr-mr .md-typeset.md-content__inner {
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: var(--rdr-ml);
+  padding-right: var(--rdr-mr);
+}
+body.rdr-mt.rdr-mt .md-typeset.md-content__inner.md-content__inner { padding-top: var(--rdr-mt); }
+body.rdr-mb.rdr-mb .md-typeset.md-content__inner.md-content__inner { padding-bottom: var(--rdr-mb); }
+body.rdr-mb.rdr-para:not(.rdr-opening) .md-typeset.md-content__inner.md-content__inner { padding-bottom: calc(var(--rdr-bar-h) + var(--rdr-mb)); }
+body.has-audio.rdr-mb.rdr-para:not(.rdr-opening) .md-typeset.md-content__inner.md-content__inner { padding-bottom: calc(var(--rdr-bar-h) + var(--aud-h) + var(--rdr-mb)); }
+/* With text running under it, the gear on a slide steps back until wanted. */
+body.rdr-para.rdr-edge .rdr-fab:not(:hover, :focus-within) button:not([aria-expanded="true"]) { opacity: .35; }
+
+.rdr-more { margin-top: .6rem; }
+.rdr-more > summary { cursor: pointer; color: var(--md-default-fg-color--light); }
+.rdr-more > summary:hover { color: var(--md-accent-fg-color); }
+.rdr-more[open] > summary { margin-bottom: .8rem; }
+.rdr-more .rdr-row { margin-bottom: .6rem; }

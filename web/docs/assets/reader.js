@@ -139,6 +139,10 @@
     ahead: true,     // name the section after (off: just "Next section")
     scale: 100,      // per cent
     measure: 42,     // rem
+    ml: -1,          // margins, per cent of the window's width (left, right)
+    mr: -1,          // or height (top, bottom); -1 = left to the page
+    mt: -1,
+    mb: -1,
     leading: 185,    // hundredths
     align: 'left',
     tint: true,      // light tint behind quotations and question blocks
@@ -206,6 +210,11 @@
     root.style.setProperty('--reader-scale', (S.scale / 100).toFixed(2));
     root.style.setProperty('--reader-measure', S.measure >= 99 ? '100%' : S.measure + 'rem');
     root.style.setProperty('--reader-grid', S.measure >= 99 ? '100%' : (S.measure + 26) + 'rem');
+    [['ml', 'vw'], ['mr', 'vw'], ['mt', 'vh'], ['mb', 'vh']].forEach(function (m) {
+      document.body.classList.toggle('rdr-' + m[0], S[m[0]] >= 0);
+      root.style.setProperty('--rdr-' + m[0], Math.max(0, S[m[0]]) + m[1]);
+    });
+    document.body.classList.toggle('rdr-edge', S.mr >= 0 && S.mr < 5);
     root.style.setProperty('--reader-leading', (S.leading / 100).toFixed(2));
     root.style.setProperty('--reader-align', S.align === 'justify' ? 'justify' : 'left');
     document.body.setAttribute('data-reader-align', S.align);
@@ -683,10 +692,11 @@
     var host = article(), aud = document.querySelector('.aud-bar');
     var room = window.innerHeight - bar.offsetHeight - (aud ? aud.offsetHeight : 0);
     host.style.setProperty('--open-room', room + 'px');
+    var tall = S.mb >= 0 ? room - window.innerHeight * S.mb / 100 : room * 0.98;
     var last = units[at][units[at].length - 1];
     function fits(px) {
       host.style.setProperty('--open-size', px + 'px');
-      return last.getBoundingClientRect().bottom - host.getBoundingClientRect().top <= room * 0.98 && host.scrollWidth <= host.clientWidth + 1;
+      return last.getBoundingClientRect().bottom - host.getBoundingClientRect().top <= tall && host.scrollWidth <= host.clientWidth + 1;
     }
     var lo = 8, hi = window.innerHeight * 0.05;
     if (fits(hi)) return;
@@ -1324,6 +1334,7 @@
     function showPanel(on) {
       panel.hidden = !on;
       setBtn.setAttribute('aria-expanded', String(on));
+      if (on) syncMargins();
     }
 
     /* Tabs. One with nothing in it for this page is left out. */
@@ -1581,12 +1592,63 @@
     var markRow = marks && row('Bookmarks', '', marks.panel());
     if (markRow) markRow.classList.add('rdr-marks');
 
+    /* Page width and margins. The width centres the text; the margins say how far
+       it stays from each edge. Moving a side margin takes over from the width, and
+       moving the width gives the sides back to it. */
+    var MARGINS = ['ml', 'mr', 'mt', 'mb'];
+    var widthRow = row('Page width', '', document.createComment('')), widthVal = widthRow.querySelector('.rdr-val');
+    function widthText() { return S.ml >= 0 ? 'set by margins' : S.measure >= 99 ? 'full' : S.measure + 'rem'; }
+    var widthSl = slider(28, 99, 1, function () { return S.measure; }, function (v) {
+      S.measure = v; S.ml = S.mr = -1;
+      apply(); save(); syncMargins();
+    }, widthText, widthVal);
+    widthRow.appendChild(widthSl);
+
+    /* The margin a side has now, whoever set it. */
+    function marginNow(k) {
+      if (S[k] >= 0) return S[k];
+      var a = article(), c = getComputedStyle(a), r = a.getBoundingClientRect();
+      var m = a.closest('.md-content').getBoundingClientRect();
+      return Math.round(k === 'ml' ? (r.left - m.left + parseFloat(c.paddingLeft)) / window.innerWidth * 100
+        : k === 'mr' ? (m.right - r.right + parseFloat(c.paddingRight)) / window.innerWidth * 100
+        : k === 'mt' ? parseFloat(c.paddingTop) / window.innerHeight * 100
+        : Math.max(0, parseFloat(c.paddingBottom) - (para ? bar.offsetHeight : 0)) / window.innerHeight * 100);
+    }
+    function setMargins(list) {
+      list.forEach(function (x) { S[x[0]] = x[1]; });
+      apply(); save(); syncMargins();
+    }
+    var fillSeg = seg('margins', [['normal', 'Normal'], ['fill', 'Fill the screen']], function () {
+      return MARGINS.every(function (k) { return S[k] === -1; }) ? 'normal'
+        : MARGINS.every(function (k) { return S[k] === 1; }) ? 'fill' : 'own';
+    }, function (v) { setMargins(MARGINS.map(function (k) { return [k, v === 'fill' ? 1 : -1]; })); });
+    var marginRow = row('Margins', '', fillSeg);
+    var each = el('<details class="rdr-more"><summary>Set each margin</summary></details>');
+    var marginSl = [['ml', 'Left', 40], ['mr', 'Right', 40], ['mt', 'Top', 30], ['mb', 'Bottom', 30]].map(function (m) {
+      var k = m[0], r = row(m[1], '', document.createComment(''));
+      var s = slider(0, m[2], 1, function () { return marginNow(k); }, function (v) {
+        var other = k === 'ml' ? 'mr' : k === 'mr' ? 'ml' : null;
+        /* the other side stays where it is */
+        setMargins(other ? [[other, marginNow(other)], [k, v]] : [[k, v]]);
+      }, pct, r.querySelector('.rdr-val'));
+      r.appendChild(s);
+      each.appendChild(r);
+      return s;
+    });
+    each.appendChild(el('<p class="rdr-note">Per cent of the screen. A verse shorter than the screen still sits in the middle.</p>'));
+    marginRow.appendChild(each);
+    function syncMargins() {
+      fillSeg.repaint();
+      widthSl.sync();
+      marginSl.forEach(function (s) { s.sync(); });
+    }
+
     /* The commonest settings come first, both in the tabs and in each one. */
     tab('Text', [
       bgRow,
       slideRow('Text size', 'scale', 80, 300, 5, pct),
       picker('Typeface', FONTS, 'font', fontById(S.font).id),
-      slideRow('Page width', 'measure', 28, 99, 1, function (v) { return v >= 99 ? 'full' : v + 'rem'; }),
+      widthRow, marginRow,
       row('Accent colour', '', accentPicker())
     ]);
     tab('Gurmukhi', hasGm ? [
