@@ -1622,6 +1622,14 @@
     var TAB = 'sikhlit.reader.tab', tabs = [];
     var tabRow = el('<div class="rdr-tabs" role="tablist"></div>');
     panel.appendChild(tabRow);
+    /* Settings that go together, under a heading. */
+    function group(title, items, kind) {
+      items = items.filter(Boolean);
+      if (!items.length) return null;
+      var g = el('<section class="rdr-group' + (kind ? ' ' + kind : '') + '"><h3>' + title + '</h3></section>');
+      items.forEach(function (i) { g.appendChild(i); });
+      return g;
+    }
     function tab(title, items) {
       items = items.filter(Boolean);
       if (!items.length) return;
@@ -1769,9 +1777,6 @@
     ownBg.addEventListener('input', function () { S.bg = ownBg.value; setTheme('custom'); });
     var ownRow = el('<label class="rdr-ownbg"><span>A page colour of your own</span></label>');
     ownRow.appendChild(ownBg);
-    var bgRow = row('Theme', '', themeSeg);
-    bgRow.appendChild(themeBox);
-    bgRow.appendChild(ownRow);
     themeBox.repaint();
 
     /* Gurmukhi and English. One of the two always stays on. */
@@ -1818,8 +1823,7 @@
     var layoutSeg = seg('layout', [['split', 'Split view'], ['lines', 'Line by line'], ['para', 'Paragraph'], ['flow', 'Continuous']],
       function () { return S.layout; }, setLayout);
     layoutSeg.classList.add('rdr-seg4');
-    var layoutRow = row('Verse layout', '', layoutSeg), layoutNote = el('<p class="rdr-note"></p>');
-    layoutRow.appendChild(layoutNote);
+    var layoutNote = el('<p class="rdr-note"></p>');
     var SAYS = {
       split: 'The Gurmukhi line by line, then its English.',
       lines: 'Each Gurmukhi line with its English under it.',
@@ -1859,13 +1863,13 @@
     var navSw = plainSw('Navigation sidebar', 'nav'), tocSw = plainSw('Contents sidebar', 'toc');
     navSw.classList.add('rdr-desktop');
     tocSw.classList.add('rdr-desktop', 'rdr-tocsw');
-    var scrollSw = sw('Auto-scroll', function () { return !!scrolling; }, function (v) {
+    var scrollSw = sw('Scroll the page by itself', function () { return !!scrolling; }, function (v) {
       if (!v) { stopScroll(); return; }
       if (para) slideshow(false);
       showPanel(false);
       startScroll();
     });
-    var speedRow = slideRow('Auto-scroll speed', 'speed', 5, 150, 5, function (v) { return String(v); });
+    var speedRow = slideRow('Speed', 'speed', 5, 150, 5, function (v) { return String(v); });
     speedRow.appendChild(el('<p class="rdr-note">A click, a key or the mouse wheel stops it.</p>'));
     /* Moves the page down at a steady pace until the reader does anything. */
     var scrolling = 0;
@@ -1893,8 +1897,11 @@
       window.addEventListener(t, stopScroll, { passive: true });
     });
 
-    var reset = el('<button type="button" class="rdr-reset">Reset to defaults</button>');
+    /* Under every tab, so it asks before it does anything. */
+    var reset = el('<button type="button" class="rdr-reset">Reset all settings</button>'), sure = false;
+    reset.addEventListener('blur', function () { sure = false; reset.textContent = 'Reset all settings'; });
     reset.addEventListener('click', function () {
+      if (!sure) { sure = true; reset.focus(); reset.textContent = 'Press again to reset every setting'; return; }
       for (var k in DEFAULTS) S[k] = DEFAULTS[k];
       save();
       location.reload();
@@ -1956,63 +1963,80 @@
       marginSl.forEach(function (s) { s.sync(); });
     }
 
-    /* The commonest settings come first, both in the tabs and in each one. */
-    tab('Text', [
-      bgRow,
-      slideRow('Text size', 'scale', 80, 300, 5, pct),
-      picker('Typeface', FONTS, 'font', fontById(S.font).id),
-      widthRow, marginRow,
-      row('Accent colour', '', accentBox)
-    ]);
-    tab('Gurmukhi', hasGm ? [
-      gmSw, enSw, lariSw, assistSw,
-      slideRow('Gurmukhi size', 'gmscale', 70, 220, 5, pct),
-      picker('Gurmukhi typeface', GM_FONTS, 'gmfont', gmFontById(S.gmfont).id)
-    ] : []);
-    tab('Layout', [
-      hasVerses && layoutRow,
-      hasVerses && gapRow,
-      slideRow(hasVerses ? 'Between verses and paragraphs' : 'Between paragraphs', 'pspace', 0, 400, 10, pct),
-      slideRow('Between lines', 'leading', 130, 260, 5, function (v) { return (v / 100).toFixed(2); }),
-      hasVerses && joinRow,
-      row('Right edge', '', seg('align', [['left', 'Ragged'], ['justify', 'Justified']],
-        function () { return S.align; }, function (v) { S.align = v; apply(); save(); }))
-    ]);
     var hasNotes = !!document.querySelector('a.footnote-ref');
     var noteSize = slideRow('Footnote size', 'notesize', 40, 120, 4, pct);
     noteSize.style.display = S.slidenotes ? '' : 'none';
-    var barRow = footPart(row('Progress bar in the slideshow', '', seg('slidebar', [['foot', 'At the foot'], ['side', 'On the right']],
+    var barRow = footPart(row('In the slideshow', '', seg('slidebar', [['foot', 'At the foot'], ['side', 'On the right']],
       function () { return S.slidebar; }, function (v) { S.slidebar = v; apply(); save(); if (para) show(at); })));
-    tab('Slides', canShow ? [
-      hasNotes && sw('Footnotes at the foot of the slide', function () { return S.slidenotes; }, function (v) {
-        S.slidenotes = v; save();
-        noteSize.style.display = v ? '' : 'none';
-        if (para) show(at);
-      }),
-      hasNotes && noteSize,
-      hasVerses && perRow, hasVerses && wrapRow,
-      hasVerses && beforeRow, wheelSw,
-      hasVerses && perNote, note
-    ] : []);
     var home = document.querySelector('.idx-home');
-    tab('More', [
-      verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
-      (hasPlace || canShow) && plainSw('Progress bar', 'track'),
-      (hasPlace || canShow) && footPart(slideRow('Progress bar size', 'footsize', 60, 200, 10, pct)),
-      hasPlace && footPart(plainSw('Always show the section names', 'place')), hasPlace && footPart(aheadSw),
-      hasPlace && canShow && barRow, canShow && footPart(plainSw('Arrow buttons in the slideshow', 'arrows')),
-      !home && navSw, !home && tocSw,
-      hasQuotes && plainSw('Transliteration in Gurbani quotes', 'translit'),
-      hasQuotes && plainSw('Centre Gurbani quotes', 'center'),
-      document.querySelector('article blockquote') && plainSw('Light tint behind quotes', 'tint'),
-      plainSw('Accent marks (s\u0101kh\u012b, not sakhi)', 'marks'),
-      scrollSw, speedRow, reset
-    ]);
     var notes = window.SIKHLIT_NOTES, noteList = notes.panel(function () { showPanel(false); });
+
+    /* A setting goes in the tab, and under the heading, that says what it changes:
+       colours, the letters, their arrangement on the page, slides only, finding
+       one's way, or the reader's own marks. The commonest come first. */
+    tab('Colour', [
+      group('Theme', [themeSeg, themeBox, ownRow]),
+      group('Accent colour', [accentBox]),
+      group('Quotes', [document.querySelector('article blockquote') && plainSw('Light tint behind quotes', 'tint')])
+    ]);
+    tab('Text', [
+      group('Size and typeface', [
+        slideRow('Text size', 'scale', 80, 300, 5, pct),
+        picker('Typeface', FONTS, 'font', fontById(S.font).id),
+        hasGm && slideRow('Gurmukhi size', 'gmscale', 70, 220, 5, pct),
+        hasGm && picker('Gurmukhi typeface', GM_FONTS, 'gmfont', gmFontById(S.gmfont).id)
+      ]),
+      group('Show', [
+        hasGm && gmSw, hasGm && enSw,
+        hasQuotes && plainSw('Transliteration in Gurbani quotes', 'translit'),
+        plainSw('Accent marks (s\u0101kh\u012b, not sakhi)', 'marks'),
+        hasGm && lariSw, hasGm && assistSw
+      ])
+    ]);
+    tab('Layout', [
+      group('Verse layout', [hasVerses && layoutSeg, hasVerses && layoutNote, hasVerses && joinRow]),
+      group('Spacing', [
+        slideRow('Between lines', 'leading', 130, 260, 5, function (v) { return (v / 100).toFixed(2); }),
+        hasVerses && gapRow,
+        slideRow(hasVerses ? 'Between verses and paragraphs' : 'Between paragraphs', 'pspace', 0, 400, 10, pct)
+      ]),
+      group('Page', [
+        widthRow, marginRow,
+        row('Right edge', '', seg('align', [['left', 'Ragged'], ['justify', 'Justified']],
+          function () { return S.align; }, function (v) { S.align = v; apply(); save(); })),
+        hasQuotes && plainSw('Centre Gurbani quotes', 'center')
+      ])
+    ]);
+    tab('Slides', canShow ? [
+      group('On each slide', [
+        hasVerses && perRow, hasVerses && perNote,
+        hasVerses && beforeRow,
+        hasVerses && wrapRow,
+        hasNotes && sw('Footnotes at the foot of the slide', function () { return S.slidenotes; }, function (v) {
+          S.slidenotes = v; save();
+          noteSize.style.display = v ? '' : 'none';
+          if (para) show(at);
+        }),
+        hasNotes && noteSize
+      ]),
+      group('Turning slides', [footPart(plainSw('Arrow buttons', 'arrows')), wheelSw, note])
+    ] : []);
+    tab('Navigate', [
+      verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
+      group('Progress bar', [
+        (hasPlace || canShow) && plainSw('Show the progress bar', 'track'),
+        (hasPlace || canShow) && footPart(slideRow('Size', 'footsize', 60, 200, 10, pct)),
+        hasPlace && canShow && barRow,
+        hasPlace && footPart(plainSw('Always show the section names', 'place')), hasPlace && footPart(aheadSw)
+      ]),
+      group('Sidebars', [!home && navSw, !home && tocSw], 'rdr-desktop'),
+      group('Auto-scroll', [scrollSw, speedRow])
+    ]);
     tab('Notes', [
       noteList && notes.can && sw('Show highlights', notes.shown, notes.show),
       noteList, markRow
     ]);
+    panel.appendChild(reset);
     var lastTab = null;
     try { lastTab = localStorage.getItem(TAB); } catch (e) {}
     openTab(lastTab);

@@ -56,9 +56,19 @@ of the reading's `.md` file instead:
 
 Three round buttons float at the bottom right: sidebars, slideshow and settings (the gear).
 The slideshow button shows only on readings, and **Exit** or Esc leaves the slideshow. The
-settings are in six short tabs: **Text**, **Gurmukhi**, **Layout**, **Slides**, **More** and **Notes**.
-A new setting belongs in the tab where a reader would look for it, and in *More* if few will
-need it; bookmarks stay last, at the end of *Notes*. The tabs are listed near the end of `build()` in
+settings are in six tabs, each divided under headings:
+
+| Tab | What it changes |
+| --- | --- |
+| **Colour** | theme, accent colour, tint behind quotes |
+| **Text** | size and typeface of both scripts, what is shown, larivaar |
+| **Layout** | how a verse is set, spacing, page width and margins |
+| **Slides** | what is on each slide, and turning them |
+| **Navigate** | go to verse, progress bar, sidebars, auto-scroll |
+| **Notes** | highlights, notes and bookmarks |
+
+A new setting goes in the tab and under the heading that say what it changes. There is no tab
+for leftovers, on purpose. The tabs are listed near the end of `build()` in
 `web/docs/assets/reader.js`.
 
 ## Verse layout and slideshow
@@ -106,14 +116,14 @@ turns it off.
 ## Progress bar and section names
 
 In the **slideshow** it is a strip at the foot: the section before, the section being read and
-the section after, under a dotted line with a dot for each section. The **More** tab can stand
-it on the right instead, and can take the arrow buttons away. In **ordinary scrolling** it
+the section after, under a dotted line with a dot for each section. The **Navigate** tab can stand
+it on the right instead, and the **Slides** tab can take the arrow buttons away. In **ordinary scrolling** it
 stands upright on the right of the text: a dotted line with a dot and a name for each section,
 solid as far as the reader has come, and a round handle that can be dragged. On a phone there is
 only the line; the contents button slides the names out from the right. The page makes room for it, so it never covers the text.
 
 Hover over the line for the verse; click it, or a name, to go there. The **V** key goes to a verse
-by number. The switches are in the **More** tab. **Progress bar** hides all of it, in both; in the
+by number. The switches are in the **Navigate** tab. **Progress bar** hides all of it, in both; in the
 slideshow the screen button above the gear then leaves it, and a swipe or the arrow keys turn slides.
 
 The names come from **The story** in the question block, so keep this form:
@@ -127,7 +137,7 @@ A reading without that list shows its title, and any `##` or `###` headings furt
 
 ## Adding a Gurmukhi font
 
-Readers pick the Gurmukhi typeface in the **Gurmukhi** tab (Latin text keeps its own
+Readers pick the Gurmukhi typeface in the **Text** tab (Latin text keeps its own
 typeface, which is used for the whole site, menus included). Five Google fonts are built in. To add another, unzip it and upload the font file(s) to
 `web/docs/assets/fonts/` (**Add file → Upload files**). `.woff2`, `.woff`, `.ttf` and
 `.otf` all work. The name in the menu comes from the file name
