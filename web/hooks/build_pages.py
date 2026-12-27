@@ -98,6 +98,11 @@ def _header(path):
     return ''
 
 
+def _is_blank(path):
+    with open(path, encoding='utf8') as fh:
+        return not fh.read().strip()
+
+
 # The next posted reading after each one, filled in by on_files:
 #   'panth-prakash/volume-1/episode-15.md' -> ('panth-prakash/volume-1/episode-16.md', 'Episode 16', 'header')
 _NEXT = {}
@@ -240,8 +245,15 @@ def on_files(files, config):
             return
         add.append(File.generated(config, src_uri, content='\n'.join(lines)))
 
+    # A blank .md file holds a reading's place until its text is pasted in.
+    # Until then it counts as not posted, like a file that isn't there.
+    blank = [f for f in files if f.src_uri.endswith('.md') and f.abs_src_path and _is_blank(f.abs_src_path)]
+    for f in blank:
+        files.remove(f)
+
     def posted(src_uri):
-        return os.path.exists(os.path.join(docs_dir, src_uri))
+        path = os.path.join(docs_dir, src_uri)
+        return os.path.exists(path) and not _is_blank(path)
 
     def voiced(src_uri):
         return any(os.path.exists(os.path.join(docs_dir, a)) for a in _audio_for(src_uri))
