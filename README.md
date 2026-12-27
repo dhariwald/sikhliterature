@@ -103,12 +103,16 @@ a chhand's Gurmukhi lines average 6 words or fewer over the page, the site sets 
 line, and the English too if its lines are short. The slider in the **Layout** tab changes the 6 or
 turns it off.
 
-## Section footer
+## Progress bar and section names
 
-The strip at the foot of a reading names the section before, the section being read and the
-section after, under a progress line cut into the same sections. Hover over the line for the
-section and verse; click it, or a name, to go there. The **V** key goes to a verse by number.
-The switches are in the **More** tab. **Footer and progress bar** hides the whole strip; in the
+In the **slideshow** it is a strip at the foot: the section before, the section being read and
+the section after, under a progress line cut into the same sections. In **ordinary scrolling** it
+stands upright on the right of the text: a dotted line with a dot and a name for each section,
+solid as far as the reader has come, and a round handle that can be dragged. On a phone there is
+room for one name, written down the line. The page makes room for it, so it never covers the text.
+
+Hover over the line for the verse; click it, or a name, to go there. The **V** key goes to a verse
+by number. The switches are in the **More** tab. **Progress bar** hides all of it, in both; in the
 slideshow the screen button above the gear then leaves it, and a swipe or the arrow keys turn slides.
 
 The names come from **The story** in the question block, so keep this form:

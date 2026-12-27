@@ -624,9 +624,8 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
 
 @keyframes rdr-fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 
-/* The bar at the foot of the screen. In slideshow mode it holds the buttons and
-   the section names; in ordinary scrolling, the names alone in a thin strip.
-   reader.js keeps --rdr-bar-h equal to its height. */
+/* The bar at the foot of the screen in slideshow mode: the buttons and the section
+   names. (In ordinary scrolling the rail, below, takes its place.) reader.js keeps --rdr-bar-h equal to its height. */
 /* Everything in the bar is measured in --foot, so the Footer size slider sets the
    names, the arrows, the buttons and the line together. */
 :root { --rdr-bar-h: 0px; --rdr-foot: 1; }
@@ -674,13 +673,10 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
   color: var(--md-accent-fg-color);
   border-color: var(--md-accent-fg-color);
 }
-body:not(.rdr-para) .rdr-ctl,
-body:not(.rdr-para) .rdr-exit,
+body:not(.rdr-para) .rdr-bar,
 body.rdr-no-place .rdr-place,
 body.rdr-no-foot .rdr-bar,
 body.rdr-no-foot .rdr-footpart { display: none; }
-/* The line by itself, with no names under it. */
-body.rdr-no-place:not(.rdr-para) .rdr-bar { padding: 0 0 env(safe-area-inset-bottom); height: calc(var(--rdr-track) / 2); border-top: 0; }
 
 body.rdr-para .rdr-bar { padding-top: calc(calc(.62 * var(--foot)) + var(--rdr-track) / 2); padding-bottom: calc(calc(.7 * var(--foot)) + env(safe-area-inset-bottom)); }
 @media screen and (min-width: 60em) {
@@ -768,6 +764,133 @@ body.rdr-para .rdr-track b { transition: width .22s ease; }
 }
 .rdr-tip[hidden] { display: none; }
 
+/* The rail: the same progress bar, upright on the right, for ordinary scrolling.
+   --rail-x is how far the line is from the edge of the screen; on a wide screen
+   that puts it in line with the round buttons under it. */
+body { --rail-size: min(var(--rdr-foot), 1.5); --rail-x: 2.3rem; --rail-w: 3.9rem; }
+.rdr-rail {
+  position: fixed;
+  z-index: 3;
+  top: 3.6rem;
+  right: 0;
+  bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + 10.4rem);
+  width: var(--rail-w);
+  font: calc(.74rem * var(--rail-size))/1.35 var(--md-text-font-family, system-ui, sans-serif);
+  color: var(--md-default-fg-color--light);
+}
+body.has-audio .rdr-rail { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + 10.4rem + var(--aud-h)); }
+body.rdr-para .rdr-rail,
+body.rdr-no-foot .rdr-rail { display: none; }
+/* The room for it, taken from the page. */
+body.rdr-has-rail:not(.rdr-para, .rdr-no-foot) :is(.md-main, .md-footer) { padding-right: var(--rail-w); }
+
+.rdr-rail-run,
+.rdr-rail-read { position: absolute; top: 0; right: var(--rail-x); }
+/* dotted, and wide enough to click */
+.rdr-rail-run {
+  bottom: 0;
+  width: 1.6rem;
+  transform: translateX(50%);
+  cursor: pointer;
+  background: radial-gradient(circle, var(--md-default-fg-color--lighter) 1px, transparent 1.6px) center top / 4px 9px repeat-y;
+}
+.rdr-rail-read { width: 2px; transform: translateX(50%); background: var(--md-accent-fg-color); pointer-events: none; }
+
+.rdr-rail-dot {
+  position: absolute;
+  right: var(--rail-x);
+  height: 1.35em;
+  margin-top: -.675em;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: right;
+  cursor: pointer;
+}
+.rdr-rail-dot::after {
+  content: "";
+  position: absolute;
+  right: -.24rem;
+  top: calc(.675em - .24rem);
+  width: .48rem;
+  height: .48rem;
+  border-radius: 50%;
+  background: var(--md-default-fg-color--light);
+  box-shadow: 0 0 0 3px var(--md-default-bg-color);
+}
+.rdr-rail-past::after,
+.rdr-rail-dot[aria-current]::after { background: var(--md-accent-fg-color); }
+.rdr-rail-dot span { display: none; }
+.rdr-rail-dot:hover { color: var(--md-default-fg-color); }
+
+.rdr-rail-grip {
+  position: absolute;
+  right: var(--rail-x);
+  width: 1.5rem;
+  height: 1.5rem;
+  transform: translate(50%, -50%);
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 50%;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 1px 6px rgba(0,0,0,.2);
+  cursor: grab;
+  touch-action: none;
+}
+/* easier to catch with a thumb */
+.rdr-rail-grip::before { content: ""; position: absolute; inset: -.6rem -.3rem; }
+.rdr-rail-grip svg { position: relative; display: block; width: 100%; height: 100%; fill: var(--md-accent-fg-color); pointer-events: none; }
+.rdr-rail-held .rdr-rail-grip { cursor: grabbing; border-color: var(--md-accent-fg-color); }
+.rdr-rail-held { user-select: none; -webkit-user-select: none; }
+.rdr-rail-tip { top: 0; right: calc(var(--rail-x) + 1.2rem); bottom: auto; transform: translateY(-50%); padding: .35rem .65rem; font-size: 1em; }
+
+/* Narrow: this section's name written down the line. */
+.rdr-rail-now {
+  position: absolute;
+  right: calc(var(--rail-x) + .85rem);
+  max-height: 100%;
+  overflow: hidden;
+  writing-mode: vertical-rl;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  line-height: 1.1;
+  pointer-events: none;
+}
+body:is(.rdr-no-place, .rdr-rail-one) .rdr-rail-now,
+.rdr-rail-names .rdr-rail-now { display: none; }
+
+/* Wide: every name, beside its dot. This says all that the theme's own list of
+   headings does, so that one makes way for it. */
+@media screen and (min-width: 60em) {
+  body:not(.rdr-no-place, .rdr-rail-one) { --rail-w: calc(3.6rem + 9.6rem * var(--rail-size)); }
+  body.rdr-has-rail:not(.rdr-no-foot, .rdr-no-place, .rdr-rail-one) :is(.md-sidebar--secondary, .rdr-tocsw) { display: none; }
+}
+.rdr-rail-names .rdr-rail-dot { width: calc(100% - var(--rail-x) - .4rem); }
+.rdr-rail-names .rdr-rail-dot span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-right: 1.25rem;
+}
+.rdr-rail-names .rdr-rail-two { height: auto; }
+.rdr-rail-names .rdr-rail-two span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal; text-wrap: balance; }
+.rdr-rail-names .rdr-rail-dot[aria-current] { color: var(--md-accent-fg-color); font-weight: 600; }
+.rdr-rail-mute span { visibility: hidden; }
+.rdr-rail-crowded .rdr-rail-dot::after { width: .3rem; height: .3rem; right: -.15rem; top: calc(.675em - .15rem); box-shadow: none; }
+
+/* Phones and small tablets: hard against the edge, in what was the margin. */
+@media screen and (max-width: 59.9375em) {
+  body { --rail-x: .75rem; --rail-w: 1.5rem; }
+  body:not(.rdr-no-place, .rdr-rail-one) { --rail-w: calc(1.5rem + .75rem * var(--rail-size)); }
+  .rdr-rail { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + 7.2rem); }
+  body.has-audio .rdr-rail { bottom: calc(max(.8rem, env(safe-area-inset-bottom)) + 7.2rem + var(--aud-h)); }
+  .rdr-rail-grip { width: 1.15rem; height: 1.15rem; }
+  .rdr-rail-now { font-size: .94em; }
+  body.rdr-has-rail:not(.rdr-para, .rdr-no-foot) .md-typeset.md-content__inner { padding-right: .55rem; }
+}
+
 /* Go to verse: a row in the panel, or a small box above the bar (V key). */
 .rdr-goto { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .6rem; }
 .rdr-goto label { flex: 1 1 auto; display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
@@ -836,7 +959,8 @@ body.rdr-para:not(.rdr-no-foot) .rdr-fab .rdr-showbtn { display: none; }
 body.rdr-para .rdr-fab .rdr-showbtn { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
 
 @media print {
-  .rdr-fab, .rdr-panel, .rdr-bar, .rdr-quick { display: none !important; }
+  .rdr-fab, .rdr-panel, .rdr-bar, .rdr-rail, .rdr-quick { display: none !important; }
+  body.rdr-has-rail.rdr-has-rail :is(.md-main, .md-footer) { padding-right: 0; }
 }
 
 /* ---------------------------------------------------------------------------
