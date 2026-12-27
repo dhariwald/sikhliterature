@@ -1373,14 +1373,12 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(2.4
 .idx-tools button:disabled { opacity: .35; cursor: default; }
 .idx-tools output { min-width: 2.8rem; text-align: center; font-variant-numeric: tabular-nums; }
 
-.md-typeset .idx { font-size: calc(1em * var(--idx-zoom, 1)); line-height: 1.5; }
+.md-typeset .idx { font-size: max(.4rem, calc(1em * var(--idx-zoom, 1))); line-height: 1.5; }
 .md-typeset .idx h2 { font-size: 1.35em; }
 .md-typeset .idx-home h3 { margin: 0; font-size: 1.35em; font-weight: 500; line-height: 1.35; }
 /* "All books", "Grade 10"...: the headings the books sit under. */
 .md-typeset .idx-home .idx-band { margin: 2.2em 0 0; font-size: 1.7em; font-weight: 600; }
 .md-typeset .idx-home .idx-band:first-child { margin-top: 0; }
-.idx-cards .md-typeset .idx-home .idx-band { grid-column: 1 / -1; margin-top: 1em; }
-.idx-cards .md-typeset .idx-home .idx-band:first-child { margin-top: 0; }
 
 /* Straight to a grade, from the top of the main page; and in a grade, the parts
    of a book that the grade reads. */
@@ -1425,14 +1423,12 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(2.4
 
 /* Cards need more room across than a page of verse does. */
 .idx-cards .md-typeset.md-content__inner { max-width: 68rem; }
-.idx-cards .idx-home,
 .idx-cards .idx-text ul {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 15em), 1fr));
   gap: 1em;
 }
 .idx-cards .md-typeset .idx-text ul { margin: 1em 0; padding: 0; list-style: none; }
-.idx-cards .md-typeset .idx-item,
 .idx-cards .md-typeset .idx-text li {
   position: relative;
   margin: 0;
@@ -1440,16 +1436,13 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(2.4
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 8px;
 }
-.idx-cards .md-typeset .idx-item:not(.idx-empty):hover,
 .idx-cards .md-typeset .idx-text li:hover { border-color: var(--md-accent-fg-color); }
 .idx-cards .md-typeset .idx-text li > a { font-weight: 600; }
 .idx-cards .md-typeset .idx-text li .idx-gm { display: block; }
 .idx-cards .md-typeset .idx-text .idx-head { display: block; margin-top: .2em; }
 .idx-cards .md-typeset .idx-text .idx-head::before { content: none; }
 /* The whole card is the link. */
-.idx-cards .md-typeset .idx-item h3 > a:not(.headerlink)::after,
 .idx-cards .md-typeset .idx-text li > a::after { content: ""; position: absolute; inset: 0; }
-.idx-cards .md-typeset .idx-parts a { position: relative; z-index: 1; }
 
 @media print { .idx-tools { display: none; } }
 
@@ -1471,22 +1464,22 @@ body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-
 .home-top {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 1.6rem;
-  margin-bottom: 2.2rem;
-  padding-bottom: 2rem;
+  gap: calc(1.6rem * var(--home-out));
+  margin-bottom: calc(2.2rem * var(--home-out));
+  padding-bottom: calc(2rem * var(--home-out));
   border-bottom: 3px double var(--home-gold);
 }
 @media screen and (min-width: 52em) {
-  .home-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2.4rem; align-items: center; }
+  .home-top { grid-template-columns: minmax(0, 1fr) calc((100% - 2.4rem) * .535 * var(--home-out)); gap: 2.4rem; align-items: center; }
 }
-.md-typeset .home-top h1 { margin: 0; font: 500 2.5rem/1.05 var(--home-title); letter-spacing: -.01em; }
+.md-typeset .home-top h1 { margin: 0; font: 500 calc(2.5rem * var(--home-text))/1.05 var(--home-title); letter-spacing: -.01em; }
 .md-typeset .home-top .headerlink { display: none; }
-.md-typeset .home-sub { margin: 1.1rem 0 1.5rem; }
+.md-typeset .home-sub { margin: calc(1.1rem * var(--home-out)) 0 calc(1.5rem * var(--home-out)); }
 .home-sub > span { display: block; }
-.home-gm { color: var(--home-red); font: 600 1.45rem/1.5 "Noto Serif Gurmukhi", serif; }
-.home-name { margin-top: .15rem; font: 500 1.25rem/1.35 var(--home-title); }
-.home-en { font: 500 1.05rem/1.4 var(--home-title); color: var(--md-default-fg-color--light); }
-.md-typeset .home-top .idx-jump { margin: 0; }
+.home-gm { color: var(--home-red); font: 600 calc(1.45rem * var(--home-text))/1.5 "Noto Serif Gurmukhi", serif; }
+.home-name { margin-top: .15rem; font: 500 calc(1.25rem * var(--home-text))/1.35 var(--home-title); }
+.home-en { font: 500 calc(1.05rem * var(--home-text))/1.4 var(--home-title); color: var(--md-default-fg-color--light); }
+.md-typeset .home-top .idx-jump { margin: 0; font-size: calc(1em * var(--home-text)); }
 
 .md-typeset .home-pic { display: block; width: 100%; max-width: none; margin: 0; text-align: left; }
 .md-typeset .home-pic img {
@@ -1502,7 +1495,7 @@ body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-
 .md-typeset .home-pic figcaption {
   max-width: none;
   margin: .7rem 0 0;
-  font-size: .72rem;
+  font-size: calc(.72rem * max(.75, var(--home-out)));
   font-style: normal;
   line-height: 1.5;
   color: var(--md-default-fg-color--light);
@@ -1521,11 +1514,14 @@ body[data-md-color-scheme="slate"]:has(.idx-home) { --home-red: #f0866b; --home-
 .md-typeset .home-top .idx-jump a:hover { background: var(--home-red); border-color: var(--home-red); color: var(--md-default-bg-color); }
 .md-typeset .idx-home .idx-parts a:hover { color: var(--home-red); border-color: var(--home-red); }
 
-/* The list, two books across where there is room. */
+/* Two books across where there is room, and more as the page is zoomed out. */
 @media screen and (min-width: 52em) {
-  html:not(.idx-cards) .idx-home { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
-  html:not(.idx-cards) .idx-home .idx-band { grid-column: 1 / -1; }
+  .idx-home { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(20em, 50% - 1.5em), 1fr)); column-gap: 3em; }
+  .idx-home .idx-band { grid-column: 1 / -1; }
 }
+
+/* Zoomed out, the top of the page draws in too, so that more of the books show. */
+:root { --home-out: min(1, var(--idx-zoom, 1)); --home-text: max(.6, var(--home-out)); }
 
 /* ---------------------------------------------------------------------------
    Bookmarks (bookmarks.js)

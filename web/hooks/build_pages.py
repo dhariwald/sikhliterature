@@ -289,7 +289,7 @@ def on_files(files, config):
 
     # ---- home ------------------------------------------------------------
     # Every book first, for any reader, then the same books by grade.
-    # index.js puts the card / list switch and the zoom above these, and keeps
+    # index.js puts the zoom above these, and keeps
     # the sidebars closed until the button at the bottom right is pressed.
     grades = []
     for title, books in _grades(texts):

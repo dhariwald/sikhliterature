@@ -1,13 +1,13 @@
-/* Index pages (the main page, each text, each division): a list or cards, and
-   a zoom that makes the titles larger or smaller. Both are remembered in the
-   browser and shared by every index page. */
+/* Index pages (the main page, each text, each division): a zoom that makes the
+   titles larger or smaller and, on the pages of a text or division, a choice of
+   list or cards. Both are remembered in the browser and shared by every index page. */
 (function () {
   'use strict';
 
   var idx = document.querySelector('.idx');
   if (!idx) return;
 
-  var KEY = 'sikhlit.index.v1', STEPS = [60, 70, 80, 90, 100, 115, 130, 150, 175, 200];
+  var KEY = 'sikhlit.index.v1', STEPS = [30, 40, 50, 60, 70, 80, 90, 100, 115, 130, 150, 175, 200];
   var S = { view: 'list', zoom: 100 };
   try {
     var raw = JSON.parse(localStorage.getItem(KEY) || '{}');
@@ -17,10 +17,11 @@
 
   var bar = document.createElement('div');
   bar.className = 'idx-tools';
+  var views = idx.matches('.idx-text');
   bar.innerHTML =
-    '<div role="group" aria-label="View">' +
+    (!views ? '' : '<div role="group" aria-label="View">' +
       '<button type="button" data-view="list">List</button>' +
-      '<button type="button" data-view="cards">Cards</button></div>' +
+      '<button type="button" data-view="cards">Cards</button></div>') +
     '<div role="group" aria-label="Zoom">' +
       '<button type="button" data-zoom="-1" aria-label="Zoom out">&minus;</button>' +
       '<output></output>' +
@@ -28,7 +29,7 @@
   idx.parentNode.insertBefore(bar, idx);
 
   function paint() {
-    document.documentElement.classList.toggle('idx-cards', S.view === 'cards');
+    document.documentElement.classList.toggle('idx-cards', views && S.view === 'cards');
     document.documentElement.style.setProperty('--idx-zoom', S.zoom / 100);
     bar.querySelectorAll('[data-view]').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.view === S.view));
