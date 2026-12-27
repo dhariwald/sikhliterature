@@ -45,7 +45,7 @@ def _grades(texts):
                 raise ValueError('contents.yml, ' + grade['title'] + ': ' + book['text'] +
                                  ' has no ' + ', '.join(sorted(unknown)))
             divs = [d for d in text['divisions'] if not parts or d['slug'] in parts]
-            books.append((text, divs, len(divs) == len(text['divisions'])))
+            books.append((text, divs, not parts))
         out.append((grade['title'], books))
     return out
 
