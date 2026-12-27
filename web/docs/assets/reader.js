@@ -840,6 +840,11 @@
       last = n;
       free = i + 1;
     }
+    /* A heading that keeps coming back (stanza 1, 2, 3 in every canto) says
+       nothing about where one is, so it stays inside the section around it. */
+    var times = {};
+    starts.forEach(function (s) { times['=' + s.name] = (times['=' + s.name] || 0) + 1; });
+    starts = starts.filter(function (s) { return !s.at || times['=' + s.name] < 3; });
     starts.forEach(function (s, k) {
       var end = k + 1 < starts.length ? starts[k + 1].at : flow.length;
       var part = flow.slice(s.at, end);
