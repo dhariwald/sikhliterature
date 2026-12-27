@@ -108,7 +108,8 @@ turns it off.
 The strip at the foot of a reading names the section before, the section being read and the
 section after, under a progress line cut into the same sections. Hover over the line for the
 section and verse; click it, or a name, to go there. The **V** key goes to a verse by number.
-The switches are in the **More** tab.
+The switches are in the **More** tab. **Footer and progress bar** hides the whole strip; in the
+slideshow the screen button above the gear then leaves it, and a swipe or the arrow keys turn slides.
 
 The names come from **The story** in the question block, so keep this form:
 

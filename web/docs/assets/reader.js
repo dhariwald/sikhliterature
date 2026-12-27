@@ -134,7 +134,7 @@
     notesize: 72,    // their size, per cent of the text size
     before: false,   // slideshow: show the slide before, faintly, above this one
     place: true,     // the footer: section before, this section, section after
-    track: true,     // the progress bar
+    track: true,     // the whole footer: names, progress line, slideshow buttons
     footsize: 100,   // the whole footer's size, per cent
     ahead: true,     // name the section after (off: just "Next section")
     scale: 100,      // per cent
@@ -232,7 +232,7 @@
     document.body.classList.toggle('rdr-layout-para', laid && S.layout === 'para');
     document.body.classList.toggle('rdr-layout-flow', flowing());
     document.body.classList.toggle('rdr-one-line', S.layout === 'para' || (S.layout === 'lines' && S.perslide === 'line'));
-    document.body.classList.toggle('rdr-no-track', !S.track);
+    document.body.classList.toggle('rdr-no-foot', !S.track);
     root.style.setProperty('--rdr-foot', (S.footsize / 100).toFixed(2));
     document.body.classList.toggle('rdr-foot-big', S.footsize > 110);
     ['--md-accent-fg-color', '--md-typeset-a-color'].forEach(function (v) {
@@ -1078,6 +1078,11 @@
     if (on && !paraAvailable()) on = false;
     para = on;
     document.body.classList.toggle('rdr-para', on);
+    var b = document.querySelector('.rdr-showbtn');
+    if (b) {
+      b.title = on ? 'Leave the slideshow' : 'Slideshow';
+      b.setAttribute('aria-label', on ? 'Leave the slideshow' : 'Start the slideshow');
+    }
     if (on) {
       var start = 0;
       try { start = parseInt(localStorage.getItem(POS + location.pathname) || '0', 10) || 0; } catch (e) {}
@@ -1381,12 +1386,12 @@
     }
     showBtn.addEventListener('click', function () {
       showBtn.blur();                        /* or the space bar would press it again */
-      slideshow(true);
+      slideshow(!para);                      /* in a slideshow it shows only while the footer is off */
     });
     var wheelSw = sw('Mouse wheel changes slide', function () { return S.wheel; },
       function (v) { S.wheel = v; save(); });
     wheelSw.classList.add('rdr-desktop');
-    var note = el('<p class="rdr-note">Move with &#8592; &#8594;, space, a presenter clicker or a swipe. Esc leaves.</p>');
+    var note = el('<p class="rdr-note">Move with &#8592; &#8594;, space, a presenter clicker or a swipe. Esc leaves; with the footer off, so does the screen button above the gear.</p>');
     var beforeSw = sw('Show the verse before, faintly', function () { return S.before; },
       function (v) { S.before = v; save(); if (para) show(at); });
 
@@ -1394,6 +1399,8 @@
     var hasPlace = sections.length > 0;
     var aheadSw = plainSw('Name the next section too', 'ahead');
     aheadSw.classList.add('rdr-sub');
+    /* Settings that mean nothing while the footer is off. */
+    function footPart(n) { n.classList.add('rdr-footpart'); return n; }
 
     /* Go to verse: in the panel, and by itself with the V key. */
     function goBox(title, done) {
@@ -1682,9 +1689,9 @@
     var home = document.querySelector('.idx-home');
     tab('More', [
       verses.length > 1 && goBox('Go to verse <kbd>V</kbd>'),
-      hasPlace && plainSw('Section names at the foot', 'place'), hasPlace && aheadSw,
-      hasPlace && plainSw('Progress bar', 'track'),
-      (hasPlace || canShow) && slideRow('Footer size', 'footsize', 60, 200, 10, pct),
+      (hasPlace || canShow) && plainSw('Footer and progress bar', 'track'),
+      hasPlace && footPart(plainSw('Section names in the footer', 'place')), hasPlace && footPart(aheadSw),
+      (hasPlace || canShow) && footPart(slideRow('Footer size', 'footsize', 60, 200, 10, pct)),
       !home && navSw, !home && tocSw,
       hasQuotes && plainSw('Transliteration in Gurbani quotes', 'translit'),
       hasQuotes && plainSw('Centre Gurbani quotes', 'center'),

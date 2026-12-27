@@ -677,8 +677,8 @@ body.rdr-opening .md-typeset.md-content__inner > blockquote.rdr-open-cols {
 body:not(.rdr-para) .rdr-ctl,
 body:not(.rdr-para) .rdr-exit,
 body.rdr-no-place .rdr-place,
-body.rdr-no-track .rdr-track,
-body.rdr-no-place.rdr-no-track:not(.rdr-para) .rdr-bar { display: none; }
+body.rdr-no-foot .rdr-bar,
+body.rdr-no-foot .rdr-footpart { display: none; }
 /* The line by itself, with no names under it. */
 body.rdr-no-place:not(.rdr-para) .rdr-bar { padding: 0 0 env(safe-area-inset-bottom); height: calc(var(--rdr-track) / 2); border-top: 0; }
 
@@ -831,7 +831,9 @@ body.rdr-para.rdr-one-line .md-typeset.md-content__inner > .rdr-unit-prev:has(.r
 .rdr-fab { bottom: calc(var(--rdr-bar-h) + max(.8rem, env(safe-area-inset-bottom))); }
 .rdr-panel { bottom: var(--panel-foot); }
 body.rdr-para .rdr-fab .rdr-navbtn,
-body.rdr-para .rdr-fab .rdr-showbtn { display: none; }
+body.rdr-para:not(.rdr-no-foot) .rdr-fab .rdr-showbtn { display: none; }
+/* With no footer there is no Exit, so the screen button leaves the slideshow. */
+body.rdr-para .rdr-fab .rdr-showbtn { color: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); }
 
 @media print {
   .rdr-fab, .rdr-panel, .rdr-bar, .rdr-quick { display: none !important; }
@@ -1470,8 +1472,8 @@ body.rdr-mt.rdr-mt .md-typeset.md-content__inner.md-content__inner { padding-top
 body.rdr-mb.rdr-mb .md-typeset.md-content__inner.md-content__inner { padding-bottom: var(--rdr-mb); }
 body.rdr-mb.rdr-para:not(.rdr-opening) .md-typeset.md-content__inner.md-content__inner { padding-bottom: calc(var(--rdr-bar-h) + var(--rdr-mb)); }
 body.has-audio.rdr-mb.rdr-para:not(.rdr-opening) .md-typeset.md-content__inner.md-content__inner { padding-bottom: calc(var(--rdr-bar-h) + var(--aud-h) + var(--rdr-mb)); }
-/* With text running under it, the gear on a slide steps back until wanted. */
-body.rdr-para.rdr-edge .rdr-fab:not(:hover, :focus-within) button:not([aria-expanded="true"]) { opacity: .35; }
+/* With text running under them, the buttons on a slide step back until wanted. */
+body.rdr-para:is(.rdr-edge, .rdr-no-foot) .rdr-fab:not(:hover, :focus-within) button:not([aria-expanded="true"]) { opacity: .35; }
 
 .rdr-more { margin-top: .6rem; }
 .rdr-more > summary { cursor: pointer; color: var(--md-default-fg-color--light); }
