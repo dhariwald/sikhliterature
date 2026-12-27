@@ -1186,8 +1186,6 @@
     var host = article();
     host.querySelectorAll('.rdr-hidden').forEach(function (e) { e.classList.remove('rdr-hidden'); });
     host.querySelectorAll('.rdr-unit-on').forEach(function (e) { e.classList.remove('rdr-unit-on', 'rdr-unit-first'); });
-    var from = at0;
-    at0 = at;
     units[at].forEach(function (e) {
       e.classList.add('rdr-unit-on');
       var v = e.classList.contains('rdr-pair') && e.closest('.rdr-verse');
@@ -1204,7 +1202,7 @@
     step = reveal.length ? (fromEnd ? reveal.length : 1) : 0;
     fitOpening();
     paintNotes();
-    paintBefore(at === from + 1);
+    paintBefore();
     paintReveal();
     paintPlace();
     window.scrollTo(0, fromEnd && running() ? document.documentElement.scrollHeight : 0);
@@ -1216,7 +1214,7 @@
      there is room. When there is not, it moves down a little, then the margins
      close up, then the verse before gives up its first lines, and last of all
      goes, rather than make the slide scroll. */
-  var beforeBox = null, at0 = 0;
+  var beforeBox = null;
 
   function dropBefore() {
     if (beforeBox) beforeBox.remove();
@@ -1224,7 +1222,7 @@
     article().classList.remove('rdr-close');
   }
 
-  function paintBefore(rising) {
+  function paintBefore() {
     dropBefore();
     var host = article(), doc = document.documentElement;
     if (!para || S.before === 'off' || !at || flowing() || !units.length) return;
@@ -1262,7 +1260,6 @@
       beforeBox.classList.add('rdr-cut');
     }
     beforeBox.style.height = tall + 'px';
-    if (rising) beforeBox.classList.add('rdr-rising');
   }
 
   /* A long slide of continuous text turns a screen at a time, keeping a couple of

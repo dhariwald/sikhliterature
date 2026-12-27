@@ -1018,7 +1018,6 @@ body.rdr-para .md-typeset.md-content__inner > .rdr-before {
   font-size: .72em;
   line-height: 1.5;
   color: var(--md-default-fg-color--light);
-  animation: rdr-fade .22s ease;
 }
 body.rdr-para .md-typeset.md-content__inner:is(.rdr-tight, .rdr-close) > .rdr-before { margin: 0 0 .8rem; }
 body.rdr-para .md-typeset.md-content__inner:has(> .rdr-before)::after { flex-basis: var(--before-h, 0px); }
@@ -1026,11 +1025,6 @@ body.rdr-para .md-typeset.md-content__inner:has(> .rdr-before)::after { flex-bas
 .md-typeset .rdr-before p { margin: 0; line-height: inherit; font-weight: 400; }
 /* its first lines are missing */
 .rdr-before.rdr-cut { -webkit-mask-image: linear-gradient(transparent, #000 1.5em); mask-image: linear-gradient(transparent, #000 1.5em); }
-/* Going forward, it moves up from where it was being read. */
-body.rdr-para .md-typeset.md-content__inner > .rdr-before.rdr-rising { animation: rdr-rise .35s ease-out; }
-@keyframes rdr-rise { from { opacity: 0; transform: translateY(3.5rem); } }
-@media (prefers-reduced-motion: reduce) { body.rdr-para .md-typeset.md-content__inner > .rdr-before { animation: none !important; } }
-
 /* What floats, or ends the page, stays clear of the bar. */
 .md-footer { padding-bottom: var(--rdr-bar-h); }
 .rdr-fab { bottom: calc(var(--rdr-bar-h) + max(.8rem, env(safe-area-inset-bottom))); }
