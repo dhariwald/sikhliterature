@@ -1749,7 +1749,7 @@
     THEMES.forEach(function (t) {
       var b = el('<button type="button">' + t.name + '</button>');
       b.dataset.v = t.id;
-      b.style.cssText = 'background:' + t.bg + ';color:' + t.ink + ';--dot:' + t.accent;
+      b.style.cssText = 'background:' + t.bg + ';color:' + t.accent;
       b.addEventListener('click', function () { setTheme(t.id); });
       themeBox.appendChild(b);
     });

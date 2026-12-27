@@ -1,6 +1,6 @@
 /* Index pages (the main page, each text, each division): a zoom that makes the
    titles larger or smaller and, on the pages of a text or division, a choice of
-   list or cards. Both are remembered in the browser and shared by every index page. */
+   list or columns. Both are remembered in the browser and shared by every index page. */
 (function () {
   'use strict';
 
@@ -21,7 +21,7 @@
   bar.innerHTML =
     (!views ? '' : '<div role="group" aria-label="View">' +
       '<button type="button" data-view="list">List</button>' +
-      '<button type="button" data-view="cards">Cards</button></div>') +
+      '<button type="button" data-view="cards">Columns</button></div>') +
     '<div role="group" aria-label="Zoom">' +
       '<button type="button" data-zoom="-1" aria-label="Zoom out">&minus;</button>' +
       '<output></output>' +
