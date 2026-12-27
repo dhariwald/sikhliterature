@@ -2049,7 +2049,7 @@
 
     /* The opening slide is measured, so measure again when the window changes,
        or when its words change size because a typeface has just arrived. */
-    window.addEventListener('resize', function () { if (para) { fitOpening(); paintNotes(); paintReveal(); } });
+    window.addEventListener('resize', function () { if (para) { fitOpening(); paintNotes(); paintBefore(); paintReveal(); } });
     if (window.ResizeObserver) {
       var ro = new ResizeObserver(function () {
         if (document.body.classList.contains('rdr-opening')) fitOpening();
