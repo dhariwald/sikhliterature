@@ -109,15 +109,10 @@
   /* Page, ink and accent colours chosen together. Every ink has a contrast of at
      least 10 with its page, every accent at least 4.5. */
   var THEMES = [
-    { id: 'janamsakhi', name: 'Janamsakhi', bg: '#f7efdc', ink: '#2c2118', accent: '#a12a1c' },
-    { id: 'basanti',    name: 'Basanti',    bg: '#fff5d6', ink: '#33270f', accent: '#a65f00' },
-    { id: 'neem',       name: 'Neem',       bg: '#e8f0e4', ink: '#1f2e22', accent: '#2c6e49' },
-    { id: 'rose',       name: 'Rose',       bg: '#f8e9e6', ink: '#36201f', accent: '#a63a50' },
-    { id: 'sky',        name: 'Sky',        bg: '#e6eef7', ink: '#1b2838', accent: '#2a5fa8' },
-    { id: 'neela',      name: 'Neela',      bg: '#12203b', ink: '#e6e3d8', accent: '#f0a830' },
-    { id: 'charcoal',   name: 'Charcoal',   bg: '#26282b', ink: '#dedcd6', accent: '#e8927c' },
-    { id: 'lamplight',  name: 'Lamplight',  bg: '#241810', ink: '#eadcc6', accent: '#e0a050' },
-    { id: 'forest',     name: 'Forest',     bg: '#12241c', ink: '#dfe6da', accent: '#8fc79a' }
+    { id: 'spring',    name: 'Spring',    bg: '#fdeef2', ink: '#43242f', accent: '#b8326a' },
+    { id: 'neela',     name: 'Neela',     bg: '#0f1d3a', ink: '#c3d7f5', accent: '#6fabff' },
+    { id: 'lamplight', name: 'Lamplight', bg: '#241810', ink: '#eadcc6', accent: '#e0a050' },
+    { id: 'forest',    name: 'Forest',    bg: '#12241c', ink: '#dfe6da', accent: '#8fc79a' }
   ];
 
   function themeById(id) {
@@ -187,6 +182,7 @@
       for (k in DEFAULTS) if (raw[k] !== undefined && raw[k] !== null) out[k] = raw[k];
       /* One slider used to set both spaces. */
       if (raw.gap === undefined) out.gap = out.pspace;
+      if (!/^(auto|day|sepia|night|custom)$/.test(out.theme) && !themeById(out.theme)) out.theme = 'auto';   /* a theme since removed */
       if (typeof raw.before === 'boolean') out.before = raw.before ? 'en' : 'off';   /* it was a switch */
     } catch (e) { /* private mode, blocked storage — defaults are fine */ }
     return out;
