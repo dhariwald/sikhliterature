@@ -910,6 +910,20 @@ body.rdr-rail-one .rdr-listbtn { display: none; }
 .rdr-rail-names .rdr-rail-two span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal; text-wrap: balance; }
 .rdr-rail-names .rdr-rail-dot[aria-current] { color: var(--md-accent-fg-color); font-weight: 600; }
 .rdr-rail-mute span { visibility: hidden; }
+/* The parts inside a section, on one line under its name. */
+.rdr-rail-kids {
+  position: absolute;
+  right: calc(var(--rail-x) + .45rem + .8rem * var(--rail-size));
+  display: flex;
+  height: 1.35em;
+  white-space: nowrap;
+}
+.rdr-rail-kids[hidden] { display: none; }
+.rdr-rail-kids button { padding: 0 .28em; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.rdr-rail-kids button:last-child { padding-right: 0; }
+.rdr-rail-kids button:hover { color: var(--md-default-fg-color); }
+.rdr-rail-kids button[aria-current] { color: var(--md-accent-fg-color); font-weight: 600; }
+.rdr-rail-open .rdr-rail-kids button:not(:last-child) { padding: 0 .42em; }
 .rdr-rail-crowded .rdr-rail-dot::after { width: .3rem; height: .3rem; right: -.15rem; top: calc(.675em - .15rem); box-shadow: none; }
 
 /* Phones and small tablets: the line alone, hard against the edge, in what was

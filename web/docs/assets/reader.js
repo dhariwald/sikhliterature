@@ -757,7 +757,12 @@
      chapter) begins a section too.
 
      sections[i] = { name, opening: nothing but titles and question block,
-                     el: first block, blocks, stops: the blocks that can be read } */
+                     el: first block, blocks, stops: the blocks that can be read,
+                     kids: the parts inside it, [{ name, el }] }
+
+     Kids are headings that keep coming back through the page, such as stanza 1
+     to 8 in each ashtpadi of Sukhmani Sahib. They are not sections. The bar lists
+     them under the section they are in, on one line. */
 
   var sections = [], verses = [];            /* verses: { n, el }, in page order */
   var STORY = /^(?:.*?\s)?(\d+)(?:\s*[\u2013-]\s*(\d+))?$/;   /* "38–58", "Opening 1–3" */
@@ -809,12 +814,14 @@
       top++;
     }
     var starts = [{ at: 0, name: title || document.title }], todo = [];
+    var heads = [];                          /* every heading after the titles: { at, name } */
     var last = 0, free = top;                /* the last verse number, and the first block after it */
     for (var i = top; i < flow.length; i++) {
       var e = flow[i];
       if (isHead(e)) {
         var name = plainText(e);
         if (/^notes?$/i.test(name)) break;
+        if (name) heads.push({ at: i, name: name });
         if (name && !isHead(flow[i - 1])) starts.push({ at: i, name: name });
         free = i;
         continue;
@@ -840,17 +847,24 @@
       last = n;
       free = i + 1;
     }
-    /* A heading that keeps coming back (stanza 1, 2, 3 in every canto) says
-       nothing about where one is, so it stays inside the section around it. */
     var times = {};
-    starts.forEach(function (s) { times['=' + s.name] = (times['=' + s.name] || 0) + 1; });
-    starts = starts.filter(function (s) { return !s.at || times['=' + s.name] < 3; });
+    heads.forEach(function (h) { times['=' + h.name] = (times['=' + h.name] || 0) + 1; });
+    function comesBack(h) { return times['=' + h.name] > 2; }
+    starts = starts.filter(function (s) { return !s.at || !comesBack(s); });
+    var inner = heads.filter(comesBack);
     starts.forEach(function (s, k) {
       var end = k + 1 < starts.length ? starts[k + 1].at : flow.length;
       var part = flow.slice(s.at, end);
       if (!part.length) return;
       var stops = part.filter(function (x) { return !/^H[1-6]$/.test(x.tagName) && !isLabel(x) && !x.matches('.rdr-next'); });
-      sections.push({ name: s.name, opening: s.at === 0 && part[part.length - 1].tagName === 'BLOCKQUOTE', el: part[0], blocks: part, stops: stops.length ? stops : [part[0]] });
+      var had = {}, kids = [];
+      inner.forEach(function (h) {
+        /* a second Shalok inside stanza 1 is part of that stanza */
+        if (h.at < s.at || h.at >= end || had['=' + h.name]) return;
+        had['=' + h.name] = 1;
+        kids.push({ name: h.name, el: flow[h.at] });
+      });
+      sections.push({ name: s.name, kids: kids, opening: s.at === 0 && part[part.length - 1].tagName === 'BLOCKQUOTE', el: part[0], blocks: part, stops: stops.length ? stops : [part[0]] });
     });
   }
 
@@ -860,12 +874,25 @@
     return 0;
   }
 
+  /* Which kid of section i a block is in, or -1. */
+  function kidOf(i, block) {
+    var s = sections[i], n = s.blocks.indexOf(block), j = -1;
+    s.kids.forEach(function (k, x) { if (s.blocks.indexOf(k.el) <= n) j = x; });
+    return j;
+  }
+
+  /* "Canto IV, stanza 3" */
+  function nameOf(i, kid) {
+    var s = sections[i], k = s.kids[kid];
+    return s.name + (k ? ', ' + (/^\d+$/.test(k.name) ? 'stanza ' : '') + k.name : '');
+  }
+
   var track, trackGrip, nowName, prevName, nextName, tip, current = -1;
 
   /* i = which section, part = how much of it has been read, 0 to 1 */
   function paintPlace() {
     if (!sections.length || !track) return;
-    var i, part, k;
+    var i, part, k, kid = -1;
     if (para) {
       i = unitSection[at];
       var first = unitSection.indexOf(i), all = unitSection.filter(function (x) { return x === i; }).length;
@@ -873,6 +900,8 @@
          all at the end of the line. */
       var down = running() ? window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight) : 0;
       part = at === units.length - 1 && !running() ? 1 : (at - first + Math.min(1, down)) / all;
+      var shown = units[at][units[at].length - 1];
+      kid = kidOf(i, shown.closest('.rdr-verse') || shown);
     } else {
       var line = window.innerHeight * 0.22, doc = document.documentElement;
       if (window.scrollY > 0 && window.innerHeight + window.scrollY >= doc.scrollHeight - 2) line = window.innerHeight;
@@ -882,6 +911,7 @@
       var z = blocks[blocks.length - 1].getBoundingClientRect().bottom;
       part = Math.max(0, Math.min(1, (line - a) / Math.max(1, z - a)));
       if (!i && window.scrollY <= 0) part = 0;
+      sections[i].kids.forEach(function (x, j) { if (x.el.getBoundingClientRect().top <= line) kid = j; });
     }
     [].forEach.call(track.children, function (seg, j) {
       seg.firstChild.style.width = (j < i ? 100 : j > i ? 0 : part * 100) + '%';
@@ -892,9 +922,9 @@
       trackGrip.style.left = seg.offsetLeft + part * seg.offsetWidth + 'px';
     }
     current = i;
-    paintRail(i, part);
+    paintRail(i, part, kid);
     var onward = document.querySelector('a.rdr-next'), after = sections[i + 1];
-    label(nowName, sections[i].name);
+    label(nowName, nameOf(i, kid));
     /* The opening (titles and question block) is not a section to go back to. */
     label(prevName, i > 1 || (i && !sections[0].opening) ? sections[i - 1].name : '');
     label(nextName, after ? (S.ahead ? after.name : 'Next section')
@@ -937,10 +967,12 @@
      room for it (reading.css), so it is beside the text and not over it.
        wide screens     every section's name, beside its dot
        narrow screens   the line alone; the contents button slides the names out
+     Under the section being read is a line of the parts inside it (kids), if it has
+     any; slid out, there is one under every section.
      A click on a name or on the line goes there; the handle can be dragged. */
 
   var rail, railIn, railRun, railRead, railGrip, railTip, shade, listBtn;
-  var dots = [], tops = [], railHeld = false, trackHeld = false;
+  var dots = [], rows = [], tops = [], railHeld = false, trackHeld = false;
 
   var CHEVRONS = '<svg viewBox="0 0 24 24"><path d="m12 5.4 4.9 4.9-1.4 1.4L12 8.2l-3.5 3.5-1.4-1.4L12 5.4Zm0 13.2-4.9-4.9 1.4-1.4 3.5 3.5 3.5-3.5 1.4 1.4-4.9 4.9Z"/></svg>';
 
@@ -983,6 +1015,19 @@
       b.addEventListener('click', function (e) { openRail(false); goSection(i); if (e.detail) b.blur(); });
       railIn.appendChild(b);
       return b;
+    });
+    rows = sections.map(function (s, i) {
+      if (!s.kids.length) return null;
+      var row = el('<div class="rdr-rail-kids" hidden></div>');
+      s.kids.forEach(function (k, j) {
+        var b = el('<button type="button"></button>');
+        b.textContent = k.name;
+        b.setAttribute('aria-label', nameOf(i, j));
+        b.addEventListener('click', function (e) { openRail(false); window.SIKHLIT_READER.go(k.el); if (e.detail) b.blur(); });
+        row.appendChild(b);
+      });
+      railIn.appendChild(row);
+      return row;
     });
     railIn.appendChild(railGrip);
     railIn.appendChild(railTip);
@@ -1057,28 +1102,33 @@
       railIn.style.height = '';
       var lineH = parseFloat(getComputedStyle(dots[0]).lineHeight) || 18, high = railIn.clientHeight, all = 0, y = 0;
       var least = names ? lineH * (open ? 1.9 : 1.35) : 6;
-      if (open && n * least > high) { high = n * least; railIn.style.height = high + 'px'; }
-      least = Math.min(least, high / n);
+      /* slid out, a section with a line of parts under it needs room for that too */
+      var extra = open ? lineH * 1.5 : 0, withKids = rows.filter(Boolean).length;
+      if (open && n * least + withKids * extra > high) { high = n * least + withKids * extra; railIn.style.height = high + 'px'; }
+      var spare = high - withKids * extra;
+      least = Math.min(least, spare / n);
       sections.forEach(function (s) { all += s.stops.length; });
-      tops = sections.map(function (s) {
+      tops = sections.map(function (s, i) {
         var t = y;
-        y += least + (high - n * least) * s.stops.length / all;
+        y += least + (rows[i] ? extra : 0) + (spare - n * least) * s.stops.length / all;
         return t;
       });
       tops.push(high);
       rail.classList.toggle('rdr-rail-crowded', names && least < lineH);
       dots.forEach(function (d, i) {
         d.style.top = tops[i] + 'px';
-        d.classList.toggle('rdr-rail-two', tops[i + 1] - tops[i] >= lineH * 2.2);
+        d.classList.toggle('rdr-rail-two', !rows[i] && tops[i + 1] - tops[i] >= lineH * 2.2);
+        if (rows[i]) rows[i].style.top = tops[i] + lineH * .7 + 'px';
       });
     }
     paintPlace();
   }
 
-  function paintRail(i, part) {
+  function paintRail(i, part, kid) {
     if (!rail || !rail.clientHeight || !tops.length) return;
     if (!railHeld) setGrip(tops[i] + part * (tops[i + 1] - tops[i]));
     var lineH = parseFloat(getComputedStyle(dots[0]).lineHeight) || 18, crowded = railHas('crowded');
+    var open = railHas('open'), under = railHas('names') && rows[i] && !open;
     var free = -1e9;
     dots.forEach(function (d, k) {
       var name = S.marks ? sections[k].name : bare(sections[k].name);
@@ -1088,9 +1138,15 @@
       d.setAttribute('aria-label', told ? name : 'Section ' + (k + 1));
       if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
       d.classList.toggle('rdr-past', k < i);
-      var room = !crowded || k === i || (tops[k] - free >= lineH && (k > i || tops[i] - tops[k] >= lineH));
+      var room = (!crowded && !under) || k === i || (tops[k] - free >= lineH * .98 && (k > i || tops[i] - tops[k] >= lineH * .98));
       d.classList.toggle('rdr-rail-mute', !room);
-      if (room) free = tops[k];
+      if (room) free = tops[k] + (under && k === i ? lineH * 1.2 : 0);
+      var row = rows[k];
+      if (!row) return;
+      row.hidden = !(open ? told : under && k === i);
+      [].forEach.call(row.children, function (b, j) {
+        if (k === i && j === kid) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+      });
     });
   }
 
@@ -1099,11 +1155,11 @@
     f = Math.max(0, Math.min(0.9999, f));
     var st = sections[j].stops, stop = st[Math.floor(f * st.length)], n = 0;
     verses.forEach(function (v) { if (v.el === stop) n = v.n; });
-    return { section: j, part: f, stop: stop, n: n };
+    return { section: j, part: f, stop: stop, n: n, kid: kidOf(j, stop) };
   }
 
   function say(node, u, verseOnly) {
-    var name = sections[u.section].name;
+    var name = nameOf(u.section, u.kid);
     if ((u.section > current && !S.ahead) || (verseOnly && u.n)) name = '';
     if (!S.marks) name = bare(name);
     node.textContent = [name, u.n ? 'verse ' + u.n : ''].filter(Boolean).join(', ');

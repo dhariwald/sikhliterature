@@ -122,6 +122,10 @@ stands upright on the right of the text: a dotted line with a dot and a name for
 solid as far as the reader has come, and a round handle that can be dragged. On a phone there is
 only the line; the contents button slides the names out from the right. The page makes room for it, so it never covers the text.
 
+A heading that comes back three times or more in a page, such as stanzas 1 to 8 in each ashtpadi of
+Sukhmani Sahib, is not a section of its own. It is listed on one line under the section it is in, and
+the strip in the slideshow says "Section 5, stanza 6".
+
 Hover over the line for the verse; click it, or a name, to go there. The **V** key goes to a verse
 by number. The switches are in the **Navigate** tab. **Progress bar** hides all of it, in both; in the
 slideshow the screen button above the gear then leaves it, and a swipe or the arrow keys turn slides.
