@@ -27,7 +27,7 @@
 
 ਭਾਈ ਮੋਹਣ ਢਾਕੇ ਹੁੰਦਾ ਸੀ ਤੇ ਸਾਹਿਬ ਛਿਵੀਂ ਪਾਤਿਸਾਹੀ ਦੇ ਪਾਸ ਆਇਆ; ਦਰਸਨੁ ਕੀਤਾ, ਅਰਦਾਸ ਕੀਤੀ: ਸਚੇ ਪਾਤਿਸਾਹ ਜੀ! ਤੁਸਾਡਾ ਔਤਾਰੁ ਅਸਾਂ ਜੀਆਂ ਦੇ ਉਧਾਰੁ ਵਾਸਤੇ ਹੋਇਆ ਹੈ, ਅਸਾਡਾ ਜਨਮੁ ਮਰਨੁ ਕੱਟੀਐ।
 
-Bhai Mohan lived at Dhaka. He came to Guru Sahib, the Sixth Patshah, had darshan, and made his ardās: "True Patshah, Ji! You have come into the world to save us living beings. Cut away our birth and death."
+Bhai Mohan lived at Dhaka. He came to Guru Sahib, the Sixth Patshah, had darshan, and made his ardās: "True Patshah, Ji! You have become an avatar to save us living beings. Cut away our birth and death."
 
 ਤਾਂ ਬਚਨੁ ਹੋਇਆ: ਭਾਈ ਮੋਹਣ! ਤੁਸੀਂ ਆਪਣੇ ਸੂੰਹੇ ਹੋ ਕਿ ਨਹੀਂ? ਗਰੀਬ ਨਿਵਾਜ! ਆਪਣਾ ਸੂੰਹਾ ਤਾਂ ਸਭ ਕੋਈ ਹੈ। ਤਾਂ ਬਚਨੁ ਹੋਇਆ, ਤੁਸਾਂ ਆਪ ਨੂੰ ਕੀਹ ਪਛਾਤਾ ਹੈ? ਸਚੇ ਪਾਤਸ਼ਾਹ ਜੀ! ਤੇਰੇ ਸਿਖ ਹਾਂ।
 
@@ -39,7 +39,7 @@ The Guru said, "This body of yours is of the five elements, and the Guru's body 
 
 ਸੁਧੁ ਮਨੁ ਗੁਰਾਂ ਦਾ ਹੈ, ਅਸੁਧ ਮਨੁ ਸਿਖ ਦਾ ਹੈ। ਤਾਂ ਗੁਰਾਂ ਦਾ ਮਨੁ ਸਬਦ ਹੈ ਤੇ ਸਬਦ ਦੁਆਰਾ ਸਿਖ ਦਾ ਮਨੁ ਉਜਲ ਕਰਦਾ ਹੈ ਤਾਂ ਸਿਖ ਨੂੰ ਆਪਣੇ ਸਰੂਪ ਦੀ ਸੋਝੀ ਪੌਂਦੀ ਹੈ।
 
-"The pure mind is the Guru's; the mind not yet pure is the Sikh's. The Guru's mind is the shabad, and by the shabad he makes the Sikh's mind bright. Then the Sikh comes to understand his own true form.
+"The pure mind is the Guru's; the impure mind is the Sikh's. The Guru's mind is the shabad, and by the shabad he makes the Sikh's mind bright. Then the Sikh comes to understand his own true form.
 
 ਤਾਂ ਤੇ ਲੱਖ ਜੀਵ ਦਾ ਤੇ ਈਸਰ ਦਾ ਸਤਿ ਚਿਤ ਆਨੰਦ ਰੂਪ ਹੈ ਪਰ ਵਾਚ ਭਿੰਨ ਹੈ। ਜੀਵ ਦਾ ਵਾਚ ਅਲਪਗੁ ਹੈ ਤੇ ਈਸ਼੍ਵਰ ਦਾ ਵਾਚ ਸਰਬਗੁ ਹੈ।
 

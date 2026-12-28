@@ -69,5 +69,5 @@ The Guru said, "Build a dharamsal in your city. At amrit velā hold charchā on 
 ### Notes
 
 [^1]: sākhī: an account of a Sikh of the Gurus. The Gurmukhi *Das* here is the *Swami Das* of Bhai Gurdas's verse (7.9).
-[^2]: Charan Kaval, "Lotus Feet": the opening words of verses sung after Āratī.
+[^2]: *Charan kaval*, "lotus feet": it seems to be the name of a hymn read with the Āratī.
 [^3]: amāvas (*umasiā*): the night with no moon. *Sangrānd* is the first day of the Indian month, *Dīpmālā* is Diwali.

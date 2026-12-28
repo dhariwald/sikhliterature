@@ -41,7 +41,7 @@ The Guru said, "Once Maharaj brought all living beings into being, and all thing
 
 ਤਾਂ ਵਿਖਈਆਂ ਨੇ ਰਾਜ ਭੋਗ ਧਨੁ ਲੀਤਾ, ਅਰ ਗਿਆਨੀਆਂ ਨੇ ਗਿਆਨੁ ਲੀਤਾ, ਧਿਆਨੀਆਂ ਨੇ ਧਿਆਨੁ ਲੀਤਾ ਅਰੁ ਯੁਗੀਸਰਾਂ ਨੇ ਸਮਾਧਿ ਲੀਤੀ, ਅਰ ਤਪਸੀਆਂ ਨੇ ਤਪ ਲੀਤਾ, ਅਰ ਤੀਰਥ ਬਾਸੀਆਂ ਨੇ ਤੀਰਥ ਲੀਤੇ ਅਰ ਪੰਡਤਾਂ ਨੇ ਨਿਤ ਨਮਿਤ ਕਰਮ ਲੀਤੇ।
 
-"Those given to pleasures took kingdoms, enjoyments and wealth. The men of knowledge took knowledge, the meditators took meditation, and the great yogis took samadhi. The ascetics took penance, those who live at tīraths took the tīraths, and the pandits took the daily and the yearly rites.[^3]
+"Those given to pleasures took kingdoms, enjoyments and wealth. The men of knowledge took knowledge, the meditators took meditation, and the great yogis took samadhi. The ascetics took penance, those who live at tīraths took the tīraths, and the pandits took the daily and the occasional rites.[^3]
 
 ਮਹਾਰਾਜ ਨੇ ਆਪਣਾ ਨਾਮ ਰੂਪੀ ਚਿੰਤਾਮਣਿ ਪੁਰਾਣੇ ਬਸਤ੍ਰ ਨਿੰਮ੍ਰਤਾ ਮੇਂ ਲਪੇਟ ਰਖਿਆ ਸੀ, ਤਾਂ ਮਹਾਰਾਜ ਦੇ ਭਗਤਾਂ ਜੋ ਚਰਨਾਂ ਦਾ ਧਿਆਨ ਕੀਤਾ, ਤਾਂ ਮਹਾਰਾਜ ਦਾ ਨਾਮੁ ਲੀਤਾ।
 
@@ -49,7 +49,7 @@ The Guru said, "Once Maharaj brought all living beings into being, and all thing
 
 ਤਾਂ ਨਾਮੁ ਬੋਲਿਆ: ਜੇ ਕਹੋ ਤਾਂ ਤੁਸਾਨੂੰ ਸਭ ਪਦਾਰਥ ਪ੍ਰਾਪਤਿ ਕਰਾ ਦੇਵਾਂ। ਤਾਂ ਓਨ੍ਹਾਂ ਕਹਿਆ: ਅਸਾਡਾ ਮਹਾਰਾਜ ਹੋਵੈ, ਤਾਂ ਨਾਮ ਨੇ ਕਹਿਆ: ਜੋ ਗਰੀਬੀ ਰਖਣੀ, ਮਹਾਰਾਜ ਦੇ ਸਰੂਪ ਨੂੰ ਪ੍ਰਾਪਤਿ ਹੋਵੋਗੇ॥੧੧੮॥
 
-"Then the Name spoke: 'If you say so, I will have all things brought to you.' They said, 'Let Maharaj be ours.' The Name said, 'Keep yourselves poor in spirit, and you will come to Maharaj's own form.'"
+"Then the Name spoke: 'If you say so, I will have all things brought to you.' They said, 'Let Maharaj be ours.' The Name said, 'Keep yourselves humble, and you will come to Maharaj's own form.'"
 
 ---
 ### Discussion

@@ -42,7 +42,7 @@ To that same Patshah he said, "Guru Hargobind Ji lays claim to the throne." The 
 
 ਤੇ ਬਚਨੁ ਹੋਇਆ: ਅਜ ਅਸੀਂ ਗੁਰੂ ਹੋਇਕੈ ਦਰਸਨੁ ਦੇਵਾਂਗੇ ਤੇ ਚੰਦੂ ਨੂੰ ਆਪਣੀ ਕਰਣੀ ਦਾ ਫਲੁ ਦੇਵਾਂਗੇ। ਤਾਂ ਸਾਹਿਬ ਛੇਵੀਂ ਪਾਤਿਸਾਹੀ ਜੀ ਜਾਇ ਬਾਦਸਾਹਿ ਨੂੰ ਮਿਲੇ।
 
-The Guru said, "Now we shall give him darshan as the Guru, and we shall give Chandu the fruit of his deeds." Then Guru Sahib, the Sixth Patshah, went and met the Patshah.
+The Guru said, "Today we shall give darshan as the Guru, and we shall give Chandu the fruit of his deeds." Then Guru Sahib, the Sixth Patshah, went and met the Patshah.
 
 ਤਾਂ ਬਾਦਿਸਾਹਿ ਏਨਾਂ ਦਾ ਦਰਸਨੁ ਕਰਕੈ ਬਹੁਤ ਪਰਸੰਨ ਹੋਇਆ, ਕਹਿਆ ਏਨਾਂ ਦਾ ਡੇਰਾ ਬਾਗ ਵਿਚ ਦੇਹੋ। ਤਾਂ ਚੰਦੂ ਦੇ ਮਨ ਚਿੰਤਾ ਆਈ। ਤਾਂ ਜੋਤਕੀਆਂ ਨੂੰ ਸਿਖਾਇਆ, ਓਨ੍ਹਾਂ ਬਾਦਸਾਹਿ ਨੂੰ ਕਹਿਆ:
 

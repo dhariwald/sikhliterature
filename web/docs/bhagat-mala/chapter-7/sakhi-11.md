@@ -97,4 +97,4 @@ When a pahar of the night was left he rose, bathed, and read the Guru's bāṇī
 [^1]: sākhī: an account of a Sikh of the Gurus. In Bhai Gurdas's verse (7.9) he is *Bhava the Dhir*.
 [^2]: pahar: a quarter of the day or of the night, about three hours.
 [^3]: Brahmā: the creator, highest of living beings in the old Indian order, as the ant is lowest.
-[^4]: Twelve, that is, because each of the first six lines names two.
+[^4]: Perhaps because each of the first six lines names two; the text does not list them.
