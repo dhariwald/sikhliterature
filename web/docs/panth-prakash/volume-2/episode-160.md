@@ -149,7 +149,7 @@ they came and settled at Sri Amritsar, and lived by looting the Turks' goods. (1
 ਸ਼ਯਾਮ ਸਿੰਘ ਸੰਗ ਸਿੰਘ ਜੋਊ ਰਲੇ ॥ ਸਭੀ ਸ੍ਰਦਾਰ ਭਏ ਅਤਿ ਭਲੇ ॥੧੫॥
 
 When Kapur Singh was given the nawabi,\
-he made Shyam Singh one of the golden ones.[^6]\
+he took Shyam Singh to eat from one bowl with him.[^6]\
 The Singhs who had joined with Shyam Singh\
 every one became a sardar, and a very good one. (15)
 
@@ -1031,7 +1031,7 @@ Men complete in their word keep their love alive. (119)
 [^3]: Sultanis: followers of the pir Sakhi Sarvar, called Sultan.
 [^4]: the five bhujangīs: the Panj Piare. A bhujangī is a young Singh.
 [^5]: The langar is mast: a Khalsa saying for "there is no food left". Mast means carefree, lost in joy.
-[^6]: golden ones: ਸੁਨਹਿਰੀਆ. Kulwant Singh takes it as one who had a share in the leading of the Panth.
+[^6]: to eat from one bowl: ਸੁਨਹਿਰੀਆ, one who shares the sunahirā, the great iron bowl from which the Singhs ate together. It means a close companion.
 [^7]: Sukha Singh of Mari is the Singh who, with Mehtab Singh, cut off Massa Ranghar's head.
 [^8]: Neither the pir of Chitti nor Khaire Shah is told of anywhere else in this book.
 [^9]: the Kalsias: Singhs from the village of Kalsia, who had belonged to the Bhangi misl. Buria and Chhachhrauli are near the Yamuna.
