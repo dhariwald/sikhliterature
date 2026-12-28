@@ -1,12 +1,12 @@
 # 6.11 Bhai Gangu and Nau Sehgal Etc.
 
-## Rangu, Nau and others (ਰੰਗੂ ਨਾਊ ਆਦਿ)
+## Gangu, Nau and others (ਗੰਗੂ ਨਾਊ ਆਦਿ)
 
 >**Before this:** Guru Arjan Dev Ji is the Guru. This sakhi opens a new group, so Bhai Gurdas Ji's verse naming the Sikhs of the group comes first.
 >
 >**Big question:** Can the limit of the limitless be told?
 >
->**New people:** Rangu (ਰੰਗੂ), Nau Sahgal (ਨਾਊ ਸਹਗਲੁ), Rama (ਰਾਮਾ), Dharma (ਧਰਮਾ) and Uda (ਊਦਾ), Sikhs of Guru Arjan Dev Ji
+>**New people:** Gangu (ਗੰਗੂ), Nau Sahgal (ਨਾਊ ਸਹਗਲੁ), Rama (ਰਾਮਾ), Dharma (ਧਰਮਾ) and Uda (ਊਦਾ), Sikhs of Guru Arjan Dev Ji
 >
 >**The story**
 >
@@ -22,7 +22,7 @@
 
 *Names of Sikhs*
 
-ਰੰਗੂ ਨਾਊ ਸਹਗਲਾ ਰਾਮਾ ਧਰਮਾ ਉਦਾ ਭਾਈ।\
+ਗੰਗੂ ਨਾਊ ਸਹਗਲਾ ਰਾਮਾ ਧਰਮਾ ਉਦਾ ਭਾਈ।\
 ਜਟੂ ਭਟੂ ਵੇਤਿਆ ਫਿਰਣਾ ਸੂਦੁ ਵਡਾ ਸਤ ਭਾਈ।\
 ਭੋਲੂ ਭੱਟੂ ਜਾਣੀਅਨਿ ਸਨਮੁਖ ਤੇਵਾੜੀ ਸੁਖਦਾਈ।\
 ਡਲਾ ਭਾਗੀ ਭਗਤੁ ਹੈ ਜਾਪੂ ਨਿਵਲਾ ਗੁਰ ਸਰਣਾਈ।\
@@ -31,7 +31,7 @@
 ਗੁਰਮੁਖਿ ਬਿਸਨੂ ਬੀਬੜਾ ਮਾਛੀ ਸੁੰਦਰਿ ਗੁਰਮਤਿ ਪਾਈ।\
 ਸਾਧ ਸੰਗਤਿ ਵਡੀ ਵਡਿਆਈ॥੧੯॥
 
-Rangu and Nau, the Sahgals; Rama, Dharma and Bhai Uda;\
+Gangu and Nau, the Sahgals; Rama, Dharma and Bhai Uda;\
 Jattu and Bhattu, the Vetas; Phirna the Sud, a great and true brother;\
 Bholu and Bhattu the Tiwaris, known to face the Guru and to give joy;\
 Dalla, and Bhagi the bhagat; Japu and Nivla, in the Guru's shelter;\
@@ -40,13 +40,13 @@ Ramdas the Bhandari, Bala and Saindas, who meditate;\
 the gurmukh Bisnu Bibra; Sundar the Machhi, who found the Guru's wisdom:\
 great is the greatness of the sādh saṅgat.
 
-ਸਾਖੀ ਹੋਰ ਚਲੀ {ਰੰਗੂ ਨਾਊ ਆਦਿ}
+ਸਾਖੀ ਹੋਰ ਚਲੀ {ਗੰਗੂ ਨਾਊ ਆਦਿ}
 
-*Another sākhī begins (Rangu, Nau and others)*[^2]
+*Another sākhī begins (Gangu, Nau and others)*[^2]
 
-ਰੰਗੂ ਤੇ ਨਾਊ ਸਹਗਲੁ ਰਾਮਾ ਤੇ ਧਰਮਾ ਤੇ ਊਦਾ ਗੁਰੂ ਅਰਜਨ ਜੀ ਦੀ ਸ਼ਰਨਿ ਆਏ ਤੇ ਓਨਾਂ ਪ੍ਰਸ਼ਨ ਕੀਤਾ: ਜੀ ਬੇਦਾਂ ਕਤੇਬਾਂ ਤੇ ਅਉਤਾਰਾਂ ਸਭਨਾਂ ਬ੍ਰਹਮ ਨੂੰ ਬਿਅੰਤ ਕਹਿਆ ਹੈ,
+ਗੰਗੂ ਤੇ ਨਾਊ ਸਹਗਲੁ ਰਾਮਾ ਤੇ ਧਰਮਾ ਤੇ ਊਦਾ ਗੁਰੂ ਅਰਜਨ ਜੀ ਦੀ ਸ਼ਰਨਿ ਆਏ ਤੇ ਓਨਾਂ ਪ੍ਰਸ਼ਨ ਕੀਤਾ: ਜੀ ਬੇਦਾਂ ਕਤੇਬਾਂ ਤੇ ਅਉਤਾਰਾਂ ਸਭਨਾਂ ਬ੍ਰਹਮ ਨੂੰ ਬਿਅੰਤ ਕਹਿਆ ਹੈ,
 
-Rangu and Nau Sahgal, Rama and Dharma and Uda came to Guru Arjan Ji for shelter, and they asked a question: "Ji, the Vedas, the Katebs[^3] and the avatars have all said that Brahm is without end.
+Gangu and Nau Sahgal, Rama and Dharma and Uda came to Guru Arjan Ji for shelter, and they asked a question: "Ji, the Vedas, the Katebs[^3] and the avatars have all said that Brahm is without end.
 
 ਤੇ ਗੁਰੂ ਨਾਨਕ ਜੀ ਤਾਂ ਸਾਖਿਆਤਕਾਰ ਬ੍ਰਹਮ ਕਾ ਰੂਪ ਹੋਏ ਹੈਨ ਤਾਂ ਏਨਾਂ ਨੇ ਕਛੁ ਬ੍ਰਹਮ ਕਾ ਅੰਤੁ ਕਹਿਆ ਹੋਇਗਾ, ਕਿਉਂ ਜੋ ਆਪਣਾ ਅੰਤ ਤਾਂ ਸਭ ਕੋਈ ਜਾਣਦਾ ਹੈ?
 
@@ -74,5 +74,5 @@ The Guru said, "If Brahm had any end, it could be told. To call the endless endl
 ### Notes
 
 [^1]: pauṛī: a stanza. This is the nineteenth pauṛī of Bhai Gurdas's eleventh Vār, naming the Sikhs of sākhīs 6.11 to 6.15.
-[^2]: sākhī: an account of a Sikh of the Gurus. The print has *Rangu*; other copies of Bhai Gurdas's verse read *Gangu*.
+[^2]: sākhī: an account of a Sikh of the Gurus.
 [^3]: Kateb: the scriptures of the Muslims, Christians and Jews, named together with the Vedas to mean all scripture.

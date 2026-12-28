@@ -28,7 +28,7 @@
 ਪੈੜਾ ਛਜਲੁ ਜਾਣੀਐ ਕੰਦੂ ਸੰਘਰੁ ਮਿਲੈ ਹਸੰਦਾ।\
 ਪੁਤ ਸਪੁਤੁ ਕਪੂਰਿ ਦੇਉ ਸਿਖੈ ਮਿਲਿਆ ਮਨਿ ਵਿਗਸੰਦਾ।\
 ਸੰਮਣੁ ਹੈ ਸਾਹਬਾਜ ਪੁਰਿ ਗੁਰ ਸਿਖਾਂ ਦੀ ਸਾਰ ਲਹੰਦਾ।\
-ਜੋਧਾ ਜਲੋ ਤੁਲਸ ਪੁਰਿ ਮੋਹਣ ਆਲਮੁ ਰੰਜਿ ਰਹੰਦਾ।\
+ਜੋਧਾ ਜਲੋ ਤੁਲਸ ਪੁਰਿ ਮੋਹਣ ਆਲਮੁ ਗੰਜਿ ਰਹੰਦਾ।\
 ਗੁਰਮੁਖਿ ਵਡਿਆ ਵਡੇ ਮਸੰਦਾ॥੨੨।
 
 Dipa Kasra is a lamp, a man under orders at the Guru's door;\
@@ -66,7 +66,7 @@ The Guru said, "As from one lighted lamp other lamps are lit, and the darkness g
 ### Notes
 
 [^1]: pauṛī: a stanza. This is the twenty-second pauṛī of Bhai Gurdas's eleventh Vār. masand: a Sikh chosen by the Guru to lead the saṅgat of a district and bring its offerings.
-[^2]: The print has ਆਲਮੁ ਰੰਜਿ; other copies of the verse read ਆਲਮਗੰਜਿ, Alamganj, the name of a place, and that is followed here.
+[^2]: Printed here as two words, ਆਲਮੁ ਗੰਜਿ, which could also mean "Alam, at Ganj"; other copies have ਆਲਮਗੰਜਿ, Alamganj, the name of a place. Sākhī 6.27 takes it the other way.
 [^3]: sākhī: an account of a Sikh of the Gurus.
 [^4]: "thirty-six delicacies" (chhatī ammrit): a set phrase for every kind of fine food.
 [^5]: A play on his name: *dīpā*, from *dīpak*, means a lamp.
