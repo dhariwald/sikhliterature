@@ -2,7 +2,7 @@
 
 ## Bhai Dhiro of Ujjain (ਭਾਈ ਧੀਰੋ ਉਜੈਨੀ)
 
->**Before this:** Guru Hargobind Ji is the Guru. Ujjain lies some six hundred miles from Amritsar, and Bhai Dhiro walks the distance to see him.
+>**Before this:** Guru Hargobind Ji is the Guru. Ujjain lies some six hundred miles from Amritsar, and Bhai Dhiro makes the journey every six months.
 >
 >**Big question:** By what marks can you know a true sadhu?
 >
