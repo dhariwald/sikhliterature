@@ -466,7 +466,7 @@
     v.className = 'rdr-verse';
     /* Prose: several passages, each of one long unbroken line. */
     var words = run.gm.reduce(function (n, l) { return n + G.countWords(txt(l)); }, 0);
-    if (run.els.length > 4 && run.gm.length === run.els.length / 2 && words / run.gm.length >= 15) {
+    if (run.els.length > 2 && run.gm.length === run.els.length / 2 && words / run.gm.length >= 15) {
       v.classList.add('rdr-prose');
     }
     /* line by line: copies */
@@ -484,9 +484,18 @@
     /* split: the original nodes, moved, so footnote anchors keep their ids */
     var split = document.createElement('div');
     split.className = 'rdr-v-split';
-    var gp = fill(document.createElement('p'), run.gm); gp.className = 'rdr-gm';
-    split.appendChild(gp);
-    split.appendChild(fill(document.createElement('p'), run.en));
+    /* A verse is one paragraph to a language. Prose keeps a paragraph for each
+       passage, so that "Between paragraphs" has something to space. */
+    function lay(lines, cls) {
+      (v.classList.contains('rdr-prose') ? lines.map(function (l) { return [l]; }) : [lines]).forEach(function (part) {
+        var p = fill(document.createElement('p'), part);
+        if (cls) p.className = cls;
+        split.appendChild(p);
+        split.appendChild(document.createTextNode(' '));
+      });
+    }
+    lay(run.gm, 'rdr-gm');
+    lay(run.en, '');
     v.appendChild(split);
     v.appendChild(lines);
     /* measured for applyJoin() */

@@ -1118,6 +1118,7 @@ body.rdr-layout-lines .md-typeset .rdr-v-split { display: none; }
 .md-typeset .rdr-pair > .rdr-pg { font-weight: 600; }
 .md-typeset .rdr-pair > .rdr-pe { margin-top: max(0em, .1em + .6em * (var(--reader-gap) - 1)); }
 .md-typeset .rdr-v-split > p.rdr-gm { margin-bottom: 0; }
+.md-typeset .rdr-prose > .rdr-v-split > p.rdr-gm + p.rdr-gm { margin-top: calc(1em * var(--reader-para)); }
 .md-typeset .rdr-v-split > p.rdr-gm + p:not(.rdr-gm) { margin-top: calc(1em * var(--reader-gap)); }
 
 /* Paragraph: a verse's lines run on. Prose keeps each passage with its English. */
