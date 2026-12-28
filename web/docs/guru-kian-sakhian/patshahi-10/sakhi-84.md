@@ -73,11 +73,11 @@ He came and said, "Pir Ji! At Chamkaur Mata Ji and the younger Sahibzade stayed 
 
 ਇਨ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਕੋ ਚਾਰ ਦਿਹੁੰ ਘਨਾ ਕਸ਼ਟ ਦੇ ਕੇ ਪਾਂਚਮੇ ਦਿਨ ਪੋਖ ਮਾਸੇ ਤੇਰਾਂ, ਸੋਮਵਾਰ ਕੇ ਦਿਵਸ ਸੂਬਾ ਸਰਹੰਦ ਕੇ ਹੁਕਮ ਸੇ ਨੀਹਾਂ ਮੇਂ ਚਿਨ ਕੇ ਸ਼ਹੀਦ ਕਰ ਦੀਆ।
 
-"For four days these Sahibzade were cruelly tortured, and on the fifth day, Monday the thirteenth of Poh, by order of the subedar of Sirhind, they were bricked up in the foundations and martyred.
+"For four days these Sahibzade were cruelly tortured, and on the fifth day, Monday the thirteenth of Poh,[^6] by order of the subedar of Sirhind, they were bricked up in the foundations and martyred.
 
 ਦੀਵਾਨ ਟੋਡਰ ਮੱਲ ਨੇ ਸ਼ਹੀਦ ਹੋਇ ਜਾਨੇ ਕੀ ਸਾਰੀ ਬਾਰਤਾ ਮਾਤਾ ਜੀ ਸੇ ਜਾਇ ਸੁਨਾਈ, ਜਿਸ ਤੇ ਮਾਤਾ ਜੀ ਹੀਰਾ ਚਾਟ ਕਰ ਪ੍ਰਾਣ ਤਿਆਗ ਦੀਏ ਸਨ।
 
-"Diwan Todar Mal went and told Mata Ji the whole story of their martyrdom, and at that Mata Ji licked a diamond[^6] and gave up her breath.
+"Diwan Todar Mal went and told Mata Ji the whole story of their martyrdom, and at that Mata Ji licked a diamond[^7] and gave up her breath.
 
 ਇਸ ਘਟਨਾ ਉਪਰੰਤ ਦੀਵਾਨ ਟੋਡਰ ਮੱਲ ਕਪੂਰ ਤੇ ਇਸ ਕੇ ਛੋਟੇ ਭਾਈ ਨੇ ਗੈਲ ਹੋਇ ਬਸਤੀ ਸੇ ਬਾਹਰ ਇਨ ਤੀਨੋਂ ਕੀਆਂ ਲਾਸ਼ਾਂ ਲੈ ਜਾਇ ਕੇ ਸਸਕਾਰ ਕਰ ਦੀਆ ਥਾ।
 
@@ -85,11 +85,11 @@ He came and said, "Pir Ji! At Chamkaur Mata Ji and the younger Sahibzade stayed 
 
 ਸਸਕਾਰ ਕੇ ਪਾਛੇ ਤੀਜੇ ਦਿਹੁੰ ਏਕ ਜੋਧ ਸਿੰਘ ਨਾਮੀ ਸਿੱਖ ਤੀਨੋਂ ਕੀ ਭਸਮ ਉਠਾਇ ਆਪਨੇ ਗਾਮ ਮੇਂ ਲੈ ਆਇਆ। ਬਾਹਰ ਝਿੜੀ ਮੇਂ ਲੈ ਜਾਇ ਏਕ ਸਾਗਰ ਮੇਂ ਪਾਇ ਜ਼ਿਮੀਂ ਮੇਂ ਦਬਾਇ ਦਈ।
 
-"On the third day after the cremation a Sikh named Jodh Singh gathered the ashes of the three and brought them to his own village. He took them out to a grove of trees, put them in a vessel[^7] and buried them in the earth."
+"On the third day after the cremation a Sikh named Jodh Singh gathered the ashes of the three and brought them to his own village. He took them out to a grove of trees, put them in a vessel[^8] and buried them in the earth."
 
 ਸਤਿਗੁਰੂ ਨੂਰੇ ਮਾਹੀ ਸੇ ਯੇਹ ਸਾਰੀ ਬਾਰਤਾ ਸੁਨ ਧੀਰੇ ਧੀਰੇ ਕਰਦ ਕੀ ਨੋਕ ਸੇ ਕਾਹੀ ਕਾ ਬੂਟਾ ਉਖਾੜਨੇ ਲਾਗੇ। ਰਾਇ ਕੱਲ੍ਹੇ ਨੇ ਹਾਥ ਬਾਂਧ ਕੇ ਪੂਛਾ, ਜਗਤ ਕੇ ਸਾਈਆਂ! ਇਹ ਕਿਆ ਕਰ ਰਹੇ ਹੋ?
 
-The Satguru heard all this from Nura Mahi, and slowly, slowly, with the point of his kard,[^8] he began to dig up a clump of kāhī grass. Rai Kalha joined his hands and asked, "Lord of the world! What is this you are doing?"
+The Satguru heard all this from Nura Mahi, and slowly, slowly, with the point of his kard,[^9] he began to dig up a clump of kāhī grass. Rai Kalha joined his hands and asked, "Lord of the world! What is this you are doing?"
 
 ਆਗੇ ਸੇ ਗੁਰੂ ਜੀ ਨੇ ਕਹਾ, ਅਸਾਂ ਤੁਰਕ ਰਾਜ ਕੀਆਂ ਨੀਹਾਂ ਉਖੇੜ ਰਹੇ ਹਾਂ। ਰਾਇ ਜੀ! ਇਹ ਤੁਰਕ-ਰਾਜ ਹੁਣ ਸਦਾ ਕਾਇਮ ਨਹੀਂ ਰਹੇਗਾ। ਸਮਾਂ ਪਾਇ ਕੇ ਇਹ ਰਾਜ ਖਤਮ ਹੋਇ ਜਾਇਗਾ, ਇਸ ਰਾਜ ਮੇਂ ਨਿਆਇ ਨਹੀਂ, ਅਨਿਆਇ ਹੋਇ ਰਹਾ ਹੈ।
 
@@ -121,6 +121,7 @@ The Satguru said, "Alam Khan, Rai Ji's house is a servant at the door of Guru Na
 [^3]: Prohit Daya Singh: not the Bhai Daya Singh of the Five Beloved, who is already with the Guru. Nirban sadhus: an order of wandering holy men.
 [^4]: The year is Sammat 1762 (December 1705 CE). A pahar and a half is four and a half hours after sunrise.
 [^5]: māchhī: a man of the caste of fishermen and water-carriers. In Sakhi 79 the same host is called Kuma the water-carrier.
-[^6]: A diamond, licked or swallowed, was believed to be a deadly poison.
-[^7]: The word in the text is *sāgar*, taken here as the Persian word for a cup or vessel.
-[^8]: kard: a small knife. *Kāhī*: a tall wild grass with deep, spreading roots.
+[^6]: The other dates in these sakhis (the ninth of Poh a Saturday, the twentieth a Wednesday) would make the thirteenth a Wednesday. The text has Monday.
+[^7]: A diamond, licked or swallowed, was believed to be a deadly poison.
+[^8]: The word in the text is *sāgar*, taken here as the Persian word for a cup or vessel.
+[^9]: kard: a small knife. *Kāhī*: a tall wild grass with deep, spreading roots.

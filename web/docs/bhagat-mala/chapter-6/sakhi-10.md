@@ -24,7 +24,7 @@
 
 ਝਾਝੂ ਤੇ ਮੁਕੰਦਾ ਤੇ ਕਿਦਾਰਾ ਗੁਰੂ ਅਰਜਨ ਜੀ ਦੇ ਹਜ਼ੂਰ ਆਏ। ਗਰੀਬ ਨਿਵਾਜ ਜੀ! ਅਸਾਡਾ ਉਧਾਰੁ ਕਿਉਂ ਕਰ ਹੋਵੇ? ਤਾਂ ਬਚਨੁ ਹੋਇਆ: ਤੁਸਾਨੂੰ ਰਾਗਾਂ ਦੀ ਸਮਝ ਹੈ ਤੇ ਕਲਿਜੁਗ ਦੇ ਵਿਚ ਕੀਰਤਨ ਦੇ ਸਮਾਨ ਹੋਰੁ ਕੋਈ ਤਪ ਨਹੀਂ, ਇਹ ਤਾਂ ਸਾਂਤਕੀ ਤਪੁ ਹੈ, ਤੁਸੀਂ ਕੀਰਤਨ ਕੀਤਾ ਕਰੋ।
 
-Jhajhu, Mukanda and Kidara came into Guru Arjan Ji's presence and said, "Cherisher of the humble! How can we be saved?" The Guru said, "You understand the rāgas, and in the Kaliyuga[^2] there is no other penance equal to kīrtan. It is the penance of the pure.[^3] Go on singing kīrtan."
+Jhajhu, Mukanda and Kidara came into Guru Arjan Ji's presence and said, "Cherisher of the humble! How can we be saved?" The Guru said, "You understand the rāgs, and in Kaliyug[^2] there is no other penance equal to kīrtan. It is the penance of the pure.[^3] Go on singing kīrtan."
 
 ਤਾਂ ਓਨ੍ਹਾਂ ਅਰਦਾਸ ਕੀਤੀ: ਜੀ ਬਾਣੀ ਦੇ ਪਾਠ ਦਾ ਤੇ ਕਥਾ ਦਾ ਤੇ ਕੀਰਤਨ ਦਾ ਭਿੰਨ ਭਿੰਨ ਫਲੁ ਕਹੀਐ?
 
@@ -72,6 +72,6 @@ After that they always sang kīrtan in the Guru's presence, and did it without d
 ### Notes
 
 [^1]: sākhī: an account of a Sikh of the Gurus. Bhai Gurdas's verse (6.1) has the names as *Jhanjhu* and *Mukand*.
-[^2]: Kaliyuga: the last and darkest of the four ages.
+[^2]: Kaliyug: the last and darkest of the four ages.
 [^3]: sāntakī (sātvikī) tap: penance of the purest of the three qualities, done calmly and for no reward, as against penance done for show or with cruelty to the body.
 [^4]: parārabadh: the part of one's past deeds that is already bearing fruit in this life, and so one's lot.

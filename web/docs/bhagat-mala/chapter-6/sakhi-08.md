@@ -43,6 +43,11 @@ The Guru said, "Guru Nanak Ji was the very form of the perfect Brahm.[^3] Brahma
 >ਆਦਿ ਅਨਾਦਿ ਅਗਾਧਿ ਅਗੋਚਰ ਨਾਮ ਨਿਰੰਜਨ ਜਾਪ ਜਏ ਹੈਂ।\
 >ਸ੍ਰੀ ਗੁਰਦੇਵ ਸਮੇਵ ਸੁ ਸੰਗਤਿ ਪੈਰੀਂ ਪਏ ਭਾਈ ਪੈਰੀਂ ਪਏ ਹੈਂ।”
 >
+>*ved virañch vichāru na pāvat chakrit sekh sivād bhae haiṃ*\
+>*sidh samādhi arādhat nārad sārad sukra sanāt nae haiṃ*\
+>*ādi anādi agādhi agochar nām nirañjan jāp jae haiṃ*\
+>*srī gurdev samev su saṅgati pairī pae bhāī pairī pae haiṃ*
+>
 >"Brahma, for all his thought on the Vedas, cannot find him; Shesh and Shiva and the rest are struck with wonder.\
 >The Siddhas adore him in samadhi; Narad, Sarasvati, Shukra and Sanatan have bowed to him.\
 >He was before the beginning and has no beginning, past fathoming and past the senses; they repeat his Name, the Stainless One, and are victorious.\
@@ -52,9 +57,9 @@ The Guru said, "Guru Nanak Ji was the very form of the perfect Brahm.[^3] Brahma
 
 *(Bhai Gurdas, Kabitt 556)*
 
--ਤਿਸ ਦਾ ਵੀਚਾਰ-
+**ਤਿਸ ਦਾ ਵੀਚਾਰ**
 
-*Reflection on this*
+**On this**
 
 ਜਿਸ ਨਿਰੰਕਾਰ ਦਾ ਵੀਚਾਰ ਦੇਵਤੇ ਬ੍ਰਹਿਮਾਦਿਕ ਨਹੀਂ ਪਾਇ ਸਕਦੇ ਸੋ ਗੁਰੂ ਨਾਨਕ ਜੀ ਹੈਨਿ॥੪੦॥
 

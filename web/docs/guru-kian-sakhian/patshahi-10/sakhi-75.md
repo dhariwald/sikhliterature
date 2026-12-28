@@ -34,11 +34,11 @@ The Guru heard the cry of this suffering Brahmin and said to Sahib Ajit Singh, "
 
 ਸਾਹਿਬ ਅਜੀਤ ਸਿੰਘ ਨੇ ਸਾਥੀ ਸਿੰਘਾਂ ਸਮੇਤ ਸਾਲ ਸਤਰਾਂ ਸੈ ਉਨਾਹਟ - ਚੇਤਰ ਮਾਸੇ ਸੁਦੀ ਏਕਮ ਕੇ ਦਿਹੁੰ ਬਸੀ ਗਾਮ ਕੋ ਜਾਇ ਘੇਰਾ। ਆਗੇ ਸੌ ਮਮੂਲੀ ਜਿਹੀ ਮੁਠ ਭੇੜ ਹੂਈ, ਜਬਰ ਜੰਗ ਖ਼ਾਂ ਕੋ ਬਮੈ ਬ੍ਰਾਹਮਨੀ ਪਕੜ ਗੁਰੂ ਜੀ ਆਗੇ ਲਿਆਇ ਪੇਸ਼ ਕੀਆ।
 
-On the first of the bright half of Chet, in the year 1759 (1703 CE), Sahib Ajit Singh and the Singhs with him surrounded the village of Bassi. There was only a small clash. They seized Jabar Jang Khan and brought him, with the Brahmin's wife, before the Guru.
+On the first of the bright half of Chet, in the year 1759 (1703 CE),[^2] Sahib Ajit Singh and the Singhs with him surrounded the village of Bassi. There was only a small clash. They seized Jabar Jang Khan and brought him, with the Brahmin's wife, before the Guru.
 
 ਗੁਰੂ ਜੀ ਨੇ ਦੇਵਕੀ ਦਾਸ ਬ੍ਰਾਹਮਨ ਕੋ ਉਸ ਕੀ ਔਰਤ ਦਿਲਾਇ ਜਬਰ ਜੰਗ ਖ਼ਾਂ ਪਠਾਨ ਕੋ ਉਸ ਕੀ ਕਰਨੀ ਕਾ ਫਲ ਭੁਗਤਾਇਆ।
 
-The Guru gave Devki Das the Brahmin his wife back, and made Jabar Jang Khan the Pathan eat the fruit of his deeds.[^2]
+The Guru gave Devki Das the Brahmin his wife back, and made Jabar Jang Khan the Pathan eat the fruit of his deeds.[^3]
 
 ਇਹ ਵਾਕਿਆ—ਅਨੰਦਪੁਰ ਨਗਰੀ ਕੇ ਚਮ੍ਹੀਂ ਪਾਸੀਂ ਸੁਨਾ ਗਿਆ ਜਿਸ ਸੇ ਸਤਿਗੁਰਾਂ ਕਾ ਜਸ ਸਾਰੇ ਪਰਬਤੀ ਤੇ ਮੈਦਾਨੀ ਇਲਾਕਾ ਮੇਂ ਛਾਇ ਗਿਆ।
 
@@ -54,7 +54,7 @@ The three towns of Kiratpur, Chakk Nanaki and Anandpur all stood within the raj 
 
 ਉਪਰੰਤ ਸੰਮਤ ਸਤਰਾਂ ਸੈ ਪੈਂਤਾਲੀਸ ਮੇਂ ਪਾਂਵਟਾ ਗਾਮ ਸੇ ਵਾਪਸੀ ਸਮੇਂ ਰਾਣੀ ਚੰਪਾ ਨੇ ਤਾਰਾਪੁਰ, ਅਗਮਪੁਰਾ ਕੀ ਭੋਇੰ ਦਸਮ ਗੁਰੂ ਜੀ ਕੋ ਭੇਟਾ ਕੀ। ਅਨੰਦਪੁਰ ਨਗਰੀ ਕਾ ਹੁਦੂਦ-ਅਰਬਾ ਰਾਣੀ ਨੇ ਚਾਰ-ਚਾਰ, ਪਾਂਚ-ਪਾਂਚ ਕੋਸ ਤੀਕ ਵਧਾਇ ਦੀਆ ਥਾ।
 
-Then, in Sammat 1745 (1688 CE), when the Tenth Guru was coming back from Paonta, Rani Champa offered him the land of Tarapur and Agampura. The rani had widened the bounds of Anandpur by four or five kos[^3] on every side.
+Then, in Sammat 1745 (1688 CE), when the Tenth Guru was coming back from Paonta, Rani Champa offered him the land of Tarapur and Agampura. The rani had widened the bounds of Anandpur by four or five kos[^4] on every side.
 
 ਰਾਣੀ ਚੰਪਾ ਤੇ ਰਾਜਾ ਭੀਮ ਚੰਦ ਕੀ ਮਿਰਤੂ ਉਪਰੰਤ ਰਾਜਾ ਅਜਮੇਰ ਚੰਦ ਦੀ ਸਤਿਗੁਰਾਂ ਸੇ ਅਣਬਣ ਹੋਇ ਗਈ। ਰਾਜਾ ਅਜਮੇਰ ਚੰਦ, ਹੰਡੂਰੀਏ ਰਾਜੇ ਗੈਲ ਮਿਲ ਕੇ ਗੁਰੂ ਜੀ ਕੋ ਈਨ ਮਨਾਨਾ ਚਾਹਤਾ ਥਾ ਪਰ ਰਾਜਾ ਆਪਣੇ ਮਕਸਦ ਮੇਂ ਕਾਮਯਾਬ ਨਾ ਹੋਇ ਸਕਿਆ।
 
@@ -66,7 +66,7 @@ The old raja of Basali, Salahi Chand, had brought about an agreement between the
 
 ਰਾਜਾ ਅਜਮੇਰ ਚੰਦ—ਕਹਿਲੂਰੀ ਰਾਜੇ ਕੀ ਸ਼ਹ ਤੇ ਅਨੰਦਪੁਰ ਸੇ ਘੋੜਿਆਂ ਲਈ ਘਾਸ ਪੱਠਾ ਲੈਨ ਗਿਆ ਸਿਖਾਂ ਗੈਲ ਛੇੜਖਾਨੀ ਕਰਨੇ ਲਾਗ ਗਿਆ।
 
-When Sikhs went out from Anandpur for grass and fodder for the horses, they began to be harassed; Raja Ajmer Chand, the raja of Kahlur, was egging it on.[^4]
+When Sikhs went out from Anandpur for grass and fodder for the horses, they began to be harassed; Raja Ajmer Chand, the raja of Kahlur, was egging it on.[^5]
 
 ਗੁਰੂ ਜੀ ਪਾਸ ਨਿਤ ਨਵੇਂ ਸੂਰਜ ਇਸ ਕੀਆਂ ਸ਼ਿਕਾਇਤਾਂ ਆਨੇ ਲਾਗ ਗਈਆਂ। ਇਹ ਰੋਜ਼ ਕੀ ਧੁਖ ਰਹੀ ਅਗਨੀ ਪੂਰੇ ਰੂਪ ਮੇਂ ਪਰਚੰਡ ਹੋਇ ਕੇ ਬਾਹਰ ਆਇ ਗਈ।
 
@@ -86,7 +86,7 @@ At the Satguru's command Man Singh the standard-bearer went to the front, plante
 
 ਇਸ ਘਟਨਾ ਕੀ ਖਬਰ ਕਿਸੇ ਸਿਖ ਨੇ ਤਖਤ ਸ੍ਰੀ ਕੇਸ ਗੜ੍ਹ ਮੇਂ ਆਇ ਦਈ। ਗੁਰੂ ਜੀ ਨੇ ਉਸੀ ਵਕਤ ਬੜੀ ਦਸਤਾਰ ਕੋ ਉਤਾਰ ਨੀਚੇ ਕੇਸਗੀ ਮੇਂ ਸੇ ਨੀਲੇ ਰਾਗ ਕਾ ਫਰਰਾ ਨਿਕਾਲ ਕੇ ਬਚਨ ਕੀਆ, ਇਹ ਖਾਲਸਈ ਨਿਸ਼ਾਨ ਕਭੀ ਆਗੇ ਸੇ ਟੂਟੇਗਾ ਨਹੀਂ।
 
-A Sikh brought the news to Takht Sri Kesgarh. At that very moment the Guru took off his large turban, drew out a blue farrā from the keskī[^5] beneath it, and said, "From now on this standard of the Khalsa will never be broken."
+A Sikh brought the news to Takht Sri Kesgarh. At that very moment the Guru took off his large turban, drew out a blue farrā from the keskī[^6] beneath it, and said, "From now on this standard of the Khalsa will never be broken."
 
 ਉਪਰੰਤ ਨਿਕਟ ਬੈਠੇ ਭਾਈ ਉਦੈ ਸਿੰਘ, ਹਿੰਮਤ ਸਿੰਘ, ਸਾਹਿਬ ਸਿੰਘ, ਮੋਹਕਮ ਸਿੰਘ ਤੇ ਆਲਮ ਸਿੰਘ ਕੀਆਂ ਨੀਲੀਆਂ ਕੇਸਕੀਆਂ ਮੇਂ ਸੇ ਫ਼ਰਰਾ ਨਿਕਾਲਾ ਗਿਆ।
 
@@ -98,11 +98,11 @@ Sahib Fateh Singh, who was only about six years old, looked at the Guru, his fat
 
 ਗੁਰੂ ਜੀ ਮੁਸਕਰਾਏ, ਬਚਨ ਹੋਆ—ਬੇਟਾ! ਇਹ ਅਕਾਲੀ ਫਰਰਾ ਪੰਥ ਮੇਂ ਸਦੀਵ ਰਹੇਗਾ। ਇਹ ਸਰਗੁਨ ਸਰੂਪ ਸ੍ਰੀ ਮਹਾਂਕਾਲ ਕਾ ਬਾਣਾ ਹੈ, ਇਸ ਕਾ ਸਤਿਕਾਰ ਨਿਸ਼ਾਨ ਸਾਹਿਬ ਕੇ ਸਮਾਨ ਕਰਨਾ।
 
-The Guru smiled and said, "Son! This Akali farrā will remain in the Panth for ever. It is the bāṇā[^6] of Sri Mahakal in visible form. Honour it as you honour the Nishan Sahib."
+The Guru smiled and said, "Son! This Akali farrā will remain in the Panth for ever. It is the bāṇā[^7] of Sri Mahakal in visible form. Honour it as you honour the Nishan Sahib."
 
 ਸੂਰਜ ਅਸਤ ਹੋਇ ਜਾਨੇ ਕੇ ਉਪਰੰਤ ਜੰਗ ਬੰਦ ਹੋਇ ਗਈ, ਰਾਜੇ ਮੂੰਹ ਕੀ ਖਾਇ ਕੇ ਭਾਗ ਗਏ। ਅਗਲੇ ਦਿਹੁੰ ਕਿਸੀ ਕੋ ਹਮਲਾ ਕਰਨੇ ਕਾ ਹੀਆ ਨ ਪਿਆ। 75।
 
-After the sun had set, the battle ceased. The rajas, beaten to their faces, fled, and the next day no one had the heart to attack.
+After the sun had set, the battle ceased. The rajas took a humiliating beating and fled, and the next day no one had the heart to attack.
 
 ---
 ### Discussion
@@ -114,8 +114,9 @@ After the sun had set, the battle ceased. The rajas, beaten to their faces, fled
 ### Notes
 
 [^1]: Doaba: the land between two rivers, here between the Satluj and the Beas.
-[^2]: Bhai Sukha Singh's Gurbilas (1797) says that the Guru seated the Brahmin's wife near him with honour before giving her back, and that the Pathan was shot through with arrows after oil had been poured on his head.
-[^3]: kos: about three kilometres.
-[^4]: The grammar of this sentence is broken in the text, which makes the raja himself seem to do the harassing "at the raja of Kahlur's prompting". The sense given is the likely one.
-[^5]: keskī: the small turban worn under the large one. *Farrā* here is the end of its cloth, left loose like a flag.
-[^6]: bāṇā: the dress that shows whose one is. *Sarguṇ*, "in visible form", is the Divine with qualities that can be seen.
+[^2]: The text gives the year as Sammat 1759. In the story this is the spring that follows Magghar of 1759 (Sakhi 74), so March 1703 CE. By the usual count a new year, 1760, begins on this very day.
+[^3]: Bhai Sukha Singh's Gurbilas (1797) says that the Guru seated the Brahmin's wife near him with honour before giving her back, and that the Pathan was shot through with arrows after oil had been poured on his head.
+[^4]: kos: about three kilometres.
+[^5]: The grammar of this sentence is broken in the text, which makes the raja himself seem to do the harassing "at the raja of Kahlur's prompting". The sense given is the likely one.
+[^6]: keskī: the small turban worn under the large one. *Farrā* here is the end of its cloth, left loose like a flag.
+[^7]: bāṇā: the dress that shows whose one is. *Sarguṇ*, "in visible form", is the Divine with qualities that can be seen.
