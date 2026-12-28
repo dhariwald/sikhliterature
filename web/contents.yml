@@ -43,6 +43,7 @@ grades:
     books:
       - {text: dasam-granth}
       - {text: suraj-prakash, parts: [rut-1, rut-2, rut-3, rut-4, rut-5, rut-6, ayan-1, ayan-2]}
+      - {text: guru-kian-sakhian}
       - {text: the-sikh-religion}
 
   - title: Grade 12
@@ -111,6 +112,14 @@ texts:
     divisions:
       - {slug: volume-1, gm: ਜਿਲਦ ੧, title: "Volume 1", from: 1, to: 81}
       - {slug: volume-2, gm: ਜਿਲਦ ੨, title: "Volume 2", from: 82, to: 169}
+
+  - slug: guru-kian-sakhian
+    gm: ਗੁਰੂ ਕੀਆਂ ਸਾਖੀਆਂ
+    title: "Guru Kian Sakhian"
+    subtitle: Bhai Sarup Singh Kaushish, 1790
+    unit: Sakhi
+    divisions:
+      - {slug: patshahi-10, gm: ਪਾਤਸ਼ਾਹੀ ੧੦, title: "Patshahi 10", from: 34, to: 112, guru: "Sri Guru Gobind Singh Ji"}
 
   - slug: bhagat-mala
     gm: ਸਿੱਖਾਂ ਦੀ ਭਗਤ ਮਾਲਾ
