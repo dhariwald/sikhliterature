@@ -201,7 +201,7 @@ Love had overpowered him. (22)
 
 Then the Guru came into the house\
 and brought Bidhi Chand and Gurdas with him.\
-Baba Buddha seemed some great jogi who sat there,\
+Baba Buddha seemed some great yogi who sat there,\
 and had not moved from his samadhi for a long time. (23)
 
 ਦੇਖਤਿ ਰਹਿ ਗਏ ਠਾਂਢੇ ਸ੍ਵਾਮੀ। ਲਖੀ ਰਿਦੈ ਗਤਿ ਅੰਤਰਜਾਮੀ।\
@@ -321,7 +321,7 @@ You have taken on this sixth lovely form. (37)
 
 "For the crowds of Sikhs, for cows and Brahmins and the earth,\
 you took a body, to keep them safe.\
-The jogis worship you in their meditation.\
+The yogis worship you in their meditation.\
 The lovers of pleasure serve you for their pleasures. (38)
 
 ਬ੍ਰਹਮ ਆਤਮਾਨੰਦ ਸਰੂਪੁ। ਠਾਨਤਿ ਅਚਰਜ ਚਲਿਤ ਅਨੂਪ।\
@@ -392,7 +392,7 @@ Then sit, and sing the shabads. (46)
 ਦੀਪਕ ਬ੍ਰਿੰਦ ਬਾਰ ਕਰਿ ਧਰੀਅਹਿ। ਸੰਗਤਿ ਸਗਲ ਇਕੱਤਰ ਕਰੀਅਹਿ" ॥੪੭॥
 
 "Sprinkle sweet scents over everything.\
-Remember Satinam, and be happy.\
+Remember Satnam, and be happy.\
 Light many lamps, and set them out,\
 and bring all the saṅgat together." (47)
 

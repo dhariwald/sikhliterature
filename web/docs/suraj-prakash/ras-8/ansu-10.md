@@ -282,7 +282,7 @@ Bidhi Chand went in, and he came close, and he saw all of the things, and was de
 ਆਡੇ ਪਰ ਤੇ ਬਾਜ਼ ਗਹਯੋ ਤਬਿ, ਨਿਕਸਯੋ ਸ਼ੀਘ੍ਰ ਬਿਸਾਲ ਪ੍ਰਬੀਨ।\
 ਕਿਸੂ ਨ ਦੇਖਯੋ ਅਦਭੁਤ ਕਰਮਾ, ਆਯੋ ਪੁਰਿ ਕਰਤਾਰ ਸੁ ਲੀਨਿ ॥੨੭॥
 
-The clothes had been taken off, and hung on a peg. The turban was still tied, and he took it.\
+He took the clothes that were hung on a peg, and the turban, which was still tied.\
 The sword and the shield had been laid at his head, and in a moment he had picked them both up.\
 Then he took hold of the hawk from its perch, and went out fast, for he was a great master.\
 No one saw him do this wonderful thing, and he brought it all, and came to Kartarpur. (27)

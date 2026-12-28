@@ -20,7 +20,7 @@
 
 ਦੋਹਰਾ *Dohra*
 
-੨ ਕੂਰ ਆਨ ਕੋ ਜਾਨਿ ਮਨ, ਸ਼੍ਰੀ ਗੁਰ ਕੀਨਿ ਬਖਾਨ।\
+ਕੂਰ ਆਨ ਕੋ ਜਾਨਿ ਮਨ, ਸ਼੍ਰੀ ਗੁਰ ਕੀਨਿ ਬਖਾਨ।\
 'ਬਿਧੀਚੰਦ ਸਭਿ ਆਨਿ ਕਰਿ, ਦਿਹੁ ਦਿਖਾਇ ਲੇ ਮਾਨ' ॥੧॥
 
 Sri Guru knew in his heart that the oath was false, and he spoke.\
@@ -152,7 +152,7 @@ As he went on the road he was thinking, *I will fight a battle with the Guru, fa
 There had been very great love between those two, and fate had made such hatred of it.\
 He went into the house, and he was silent, and his son-in-law met him, and he was upset.\
 He said, amazed, "Who has stolen the hawk? He took the clothes, and the sword along with it.\
-There is no such man in this house. Who is the thief? Who was it who came, and stole them?" (14)
+They are not in the house. What man is the thief? Who was it who came, and stole them?" (14)
 
 ਸੁਨਿ ਦਮਾਦ ਤੇ ਦੁਖੀ ਅਧਿਕ ਮਨ ਤਾੜਿ ਬਿਲੋਚਨ ਬੋਲਤਿ ਬਾਤ।\
 'ਪਤਿ ਮੇਰੀ ਮਹਿਂ ਰਖ਼ਨਾ ਪਾਇਵ, ਕਰੀ ਹਟਾਵਨ ਰੋਜ਼ੀ ਖਾਤਿ।\
@@ -250,7 +250,7 @@ They were greedy for money, and all of them agreed. "You begin it, and we will h
 ਪੁਨ ਅਸਮਾਨ ਖਾਨ ਸੋਂ ਬੋਲਯੋ 'ਸੁਨਹੁ ਪੁੱਤ੍ਰ! ਅਬਿ ਬਿਲਮਹੁ ਨਾਂਹਿ ॥੨੪॥
 
 There were Afghans, Khans, and chief men, and five hundred of them met, and took counsel.\
-Some of them said, "He is untrue to his salt. The man raised him, and he goes to fight him."\
+Some of them said, "He is untrue to his salt. He is going to fight the man who raised him."\
 The fool was swollen up, and he thought, *I will take the Guru*, and he was planning how to do it.\
 Then he spoke to Asman Khan. "Listen, my son! Do not delay any more now. (24)
 

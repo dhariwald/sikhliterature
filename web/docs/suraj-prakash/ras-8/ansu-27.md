@@ -385,7 +385,7 @@ and got down, for the Guru knew the dharam of war. (42)
 ਗੁਰ ਕੇਰ ਸੁ ਅੰਤਹਿਪੁਰ ਬਿਸਾਲ।\
 ਚਢਿ ਤੁੰਗ ਅਟਾਰਨਿ ਤਾਤਕਾਲ ॥੪੩॥
 
-Then his faint left him, and he knew his own body.\
+Then his faint left him, and he came to his senses.\
 The heroes of the armies on both sides were watching.\
 All of the women of the Guru's great household\
 had gone up at once to the high upper rooms. (43)
@@ -471,7 +471,7 @@ Then Painda Khan had this wish in his heart.\
 *The great army is standing there, and all will come running.* (51)
 
 ਇਵ ਚਿਤਵਿ ਰੋਕਿਬੇ ਢਾਲ ਤਯਾਗਿ।\
-ਕਰਿ ਫੁਰਤਿ ਤੁਰਤ ਗੁਰ ਗਹਿਨ ਲਾਗ੩।\
+ਕਰਿ ਫੁਰਤਿ ਤੁਰਤ ਗੁਰ ਗਹਿਨ ਲਾਗ।\
 ਅਵਕਾਸ਼ ਪਾਇ ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦ।\
 ਖਰ ਖਗ ਪ੍ਰਚੰਡ ਤੜਿਤਾ ਮਨਿੰਦ ॥੫੨॥
 

@@ -354,7 +354,7 @@ The hearts of the brave were heavy, and dark. (41)
 They met a load of wood in front of them.\
 A donkey brayed, and it told them of many deaths.\
 The drums gave a small and gloomy sound.\
-To anyone who looked, they were all carrying a corpse. (42)
+And all of them saw a dead man being carried by. (42)
 
 ਰਤਨ ਚੰਦ ਢਿਗ ਅਬਦੁਲ ਖਾਨ। ਕਰਮ ਚੰਦ ਚੰਦੂ ਸੁਤ ਜਾਨ।\
 ਬੂਝਤਿ "ਕਿਤਿਕ ਕੋਟ ਕਰਿ ਲੀਨਿ? ਸੰਗ ਕਿਤਿਕ ਦਲ ਦੇਖਨਿ ਕੀਨਿ?" ॥੪੩॥

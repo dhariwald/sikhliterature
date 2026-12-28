@@ -191,7 +191,7 @@ and this is why he has given away the takht. (21)
 ਪਰਮੇਸੁਰ ਕੀ ਅਚਰਜ ਬਾਤ। ਦੇਖਹੁ ਕਹਾਂ ਭਈ ਬੱਖਯਾਤ।\
 ਗੁਰਤਾ ਉਚਿਤੈ ਸ਼੍ਰੀ ਗੁਰਦਿੱਤਾ। ਪ੍ਰਥਮ ਪ੍ਰਲੋਕ ਪੰਥ ਕੋ ਲਿੱਤਾ ॥੨੨॥
 
-"How strange a thing the Parmesur has done!\
+"How strange a thing the Parmeshur has done!\
 Look where it is that the story has come to.\
 Sri Gurditta was fit to be the Guru,\
 and he took the road to the next world before this. (22)

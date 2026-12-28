@@ -268,7 +268,7 @@ Know me for your servant, and let me have honour." (30)
 
 He said this, and he put his head to the ground,\
 and then he bowed at the feet of the horse.\
-He put his foot in the stirrup, and remembered Satinam,\
+He put his foot in the stirrup, and remembered Satnam,\
 and he mounted that beautiful horse. (31)
 
 ਇਤ ਉਤ ਫੇਰਯੋ ਕੀਨਸਿ ਤੁੰਦ। ਉਠਿ ਪਾਇਨਿ ਤੇ ਸ਼ਬਦ ਬਿਲੰਦ।\

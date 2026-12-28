@@ -328,7 +328,7 @@ turned his look of kindness on all four sides. (32)
 He comforted every one of his family.\
 "Do not grieve, and let your joy be seen."\
 On all four sides every one of them bowed,\
-and he went, and came to go into the room. (33)
+and then he went into the room. (33)
 
 ਜੋਧ ਰੁ ਸਾਹਿਬ ਭਾਣਾ ਨੇਰੇ। ਤਿਨ ਸੋਂ ਹੁਕਮ ਕਰਯੋ ਤਿਸ ਬੇਰੇ।\
 'ਸਪਤ ਦਿਵਸ ਮਹਿਂ ਸ਼੍ਰੀ ਹਰਿਰਾਇ। ਕੋਸ਼ਠ ਕੋ ਦਰ ਖੋਲਹਿ ਆਇ ॥੩੪॥
@@ -359,7 +359,7 @@ and the Lord was alone, and he sat down. (36)
 
 He sat, and took the posture of the lotus,\
 as a yogi does who has mastered yoga.\
-As Sri Krishan went away into the forest,\
+As Sri Krishna went away into the forest,\
 where there was no second one to be seen, (37)
 
 ਕਰਿ ਸਮਾਧਿ ਤਨ ਤਯਾਗਿ ਸਿਧਾਰੇ। ਸ਼੍ਰੀ ਹਰਿਗੋਵਿੰਦ ਤਿਸੀ ਪ੍ਰਕਾਰੇ।\

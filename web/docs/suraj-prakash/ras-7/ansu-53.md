@@ -483,7 +483,7 @@ He wanted to save himself from the low stroke,\
 and he put his shield down, and he planted his feet. (46)
 
 ਗੁਰੂ ਸ਼ੀਘ੍ਰ ਤੇ ਹਾਥ ਉਚੇ ਉਭਾਰਾ।\
-੨ ਕਰਾਚੋਲ ਬਾਹਯੋ, ਲਗੀ ਜਾਇ ਧਾਰਾ।\
+ਕਰਾਚੋਲ ਬਾਹਯੋ, ਲਗੀ ਜਾਇ ਧਾਰਾ।\
 ਬਹੀ ਕੰਠ ਮੈਂ ਪਾਰ ਭੀ ਰੀਤਿ ਐਸੇ।\
 ਕਰੇ ਕਾਟ ਸਾਂਬੂਣ ਕੋ ਤਾਰ ਜੈਸੇ ॥੪੭॥
 

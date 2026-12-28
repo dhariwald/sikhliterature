@@ -6,7 +6,7 @@
 >
 >**Big question:** Is this quarrel really about a hawk?
 >
->**Key words:** surkhab (ਸੁਰਕਾਬ), the ruddy duck that the hawk is sent after
+>**Key words:** surkhab (ਸੁਰਕਾਬ), the ruddy goose that the hawk is sent after
 >
 >**The story**
 >

@@ -298,7 +298,7 @@ as a man who wants nothing drops a straw from his hand. (34)
 Easily he left it, and went to Baikunth,\
 where there is no pride, or lust, or anger.\
 He went, and was one with that highest place\
-that jogis are always thinking of. (35)
+that yogis are always thinking of. (35)
 
 ਦਾਸ ਰਹਯੋ ਦੇਖਤਿ ਤਿਸ ਥਾਨ। ਨਾਂਹਿਨ ਜਾਨੀ ਤਯਾਗਤਿ ਪ੍ਰਾਨ।\
 ਜਬਿ ਮ੍ਰਿਤੁ ਭਯੋ ਦੇਖਿ ਬਿਸਮਾਯੋ। ਦੌਰਤਿ ਗੁਰੂ ਸੋਂ ਜਾਇ ਬਤਾਯੋ ॥੩੬॥

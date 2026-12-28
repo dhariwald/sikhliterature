@@ -63,7 +63,7 @@ and he let them hang down on both sides. (5)
 
 He slipped the crupper under the tail,\
 and quickly he freed the hind feet.\
-He fixed his mind on the Guru, and remembered Satinam.\
+He fixed his mind on the Guru, and remembered Satnam.\
 "Bring this work of yours to its end. (6)
 
 ਹੋਤਿ ਬਿਅਦਬੀ ਮੋ ਤੇ ਜੋਇ। ਦਿਹੁਂ ਤਨਖਾਹ ਬੰਦਿ ਕਰ ਦੋਇ।\
@@ -85,7 +85,7 @@ and he bowed down beside its feet. (8)
 ਲੇ ਸਤਿਨਾਮ ਤੁਰੰਗ ਅਰੂੜਾ। ਹੁਤੋ ਜ਼ੀਨ ਮਹਿਂ ਚਾਬੁਕ ਰੂੜਾ।\
 ਕੰਚਨ ਦੰਡ ਜਵਾਹਰ ਜਰਿਓ। ਸੋ ਬਿਧੀਏ ਕਰ ਧਾਰਨ ਕਰਿਓ ॥੯॥
 
-He said Satinam, and he mounted.\
+He said Satnam, and he mounted.\
 There was a beautiful whip in the saddle,\
 with a handle of gold, all set with jewels,\
 and Bidhi Chand took it up in his hand. (9)
@@ -308,7 +308,7 @@ They were steeped in the sweetness of doing it. (34)
 
 He asked if he was well, as Ram had asked,\
 and Bidhi Chand told him all, like Hanuman.\
-He whom the holy men and the jogis worship,\
+He whom the holy men and the yogis worship,\
 and try in many ways to hold in their hearts, (35)
 
 ਕ੍ਰਿਪਾ ਦ੍ਰਿਸ਼ਟਿ ਕਰਿ ਅੰਕ ਭਰੇ ਜੋ। ਤਿਨ ਕੀ ਸਮਤਾ ਕੌਨ ਕਰੈ ਜੋ।\

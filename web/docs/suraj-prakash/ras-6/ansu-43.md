@@ -219,7 +219,7 @@ Karam Chand came back to his senses,\
 and he heard the Guru's words with his own ears. (25)
 
 ਚਿਤਵਤਿ -ਮ੍ਰਿਤੁ ਨਬਾਬ ਕੀ ਕਹੀਯਤਿ। ਰਤਨ ਚੰਦ ਕੀ ਸੁਧਿ ਨਹਿਂ ਲਹੀਯਤਿ।\
-੫ ਮੈਂ ਢਿਗ ਪਰਯੋ, ਆਇਂ ਸਿਖ ਇਸ ਕੇ । ਹੇਰਤਿ ਹਤਹਿਂ ਸ਼ੱਤ੍ਰੂ ਲਖਿ, ਰਿਸ ਕੇ ॥੨੬॥
+ਮੈਂ ਢਿਗ ਪਰਯੋ, ਆਇਂ ਸਿਖ ਇਸ ਕੇ । ਹੇਰਤਿ ਹਤਹਿਂ ਸ਼ੱਤ੍ਰੂ ਲਖਿ, ਰਿਸ ਕੇ ॥੨੬॥
 
 He thought, *They are speaking of the nawab's death.*\
 *There is no news of Ratan Chand.*\

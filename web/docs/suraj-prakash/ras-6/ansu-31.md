@@ -352,8 +352,8 @@ Even so, we forgive you. (41)
 ਕਹਹੁ ਦੂਤਿ! ਇਮ ਅਬਦੁਲਖਾਨ। -ਜੇ ਮਿਲਿਬੋ ਚਹਿ ਮੁਗਲਸਖਾਨ ॥੪੨॥
 
 "Go away, if you want to keep your honour.\
-If not, know that death has come close."\
-"Messenger, say this to Abdul Khan.\
+If not, know that death has come close.\
+Messenger, say this to Abdul Khan.\
 'If you want to meet Mughlas Khan, (42)
 
 ਤੌ ਚਲਿ ਆਉ ਨ ਰੋਕਹਿ ਕੋਈ। ਜੇ ਹਟਿ ਜਾਹੁ ਤ ਜੀਵਨ ਹੋਈ।\

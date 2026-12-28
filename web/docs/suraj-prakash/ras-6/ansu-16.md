@@ -228,7 +228,7 @@ I have seen before now how hard you hit." (20)
 The Guru heard, and he knew the rule of a dharam yudh.\
 He left his horse, and got down.\
 He took his sword, a lion with a sword in his hand.[^2]\
-It was heavy, and of steel, and it had a fearful edge. (21)
+It was heavy, and it had an edge of steel. (21)
 
 ਜਹਿਂ ਲਗਤਿ ਲੋਹ ਕੋ ਕਾਟਿ ਜਾਇ।\
 ਹਯ ਨਰਨਿ ਕਟਨਿ ਕਯਾ ਕਹਿ ਬਨਾਇ।\

@@ -93,7 +93,7 @@ we saved our honour, and ran. (8)
 
 "He will fight you, and he will not give the hawk.\
 The Guru has collected the gear of war.\
-If some of you had gone on against him there,\
+If any of your men had pressed on against him,\
 he would not have drawn back. He would have fought hard with steel." (9)
 
 -ਬਹੁ ਪ੍ਰਿਯ ਬਾਜ਼- ਸੁਨਯੋ -ਗੁਰ ਛੀਨਾ। ਰਹੇ ਜਾਚਿ ਪੁਨ ਕਯੋਂਹੁ ਨ ਦੀਨਾ-।\
@@ -200,7 +200,7 @@ Or else take him by surprise.\
 If you bring him here by any means,\
 I will give you a higher rank than before." (22)
 
-ਸੁਨਿ ਮੁਗ਼ਲਸਖਾਂ੩ ਉਰ ਹਰਖਾਯੋ। ਸ਼ਾਹੁ ਸਾਥਿ ਕਰ ਬੰਦਿ ਅਲਾਯੋ।\
+ਸੁਨਿ ਮੁਗ਼ਲਸਖਾਂ ਉਰ ਹਰਖਾਯੋ। ਸ਼ਾਹੁ ਸਾਥਿ ਕਰ ਬੰਦਿ ਅਲਾਯੋ।\
 "ਕਯਾ ਮਮ ਆਗੈ ਕਰਹਿ ਸੁ ਜੰਗ। ਪਹੁੰਚਤਿ ਹੀ ਗਹਿ ਲੇਉਂ ਨਿਸੰਗ ॥੨੩॥
 
 Mughlas Khan heard this, and was glad at heart.\

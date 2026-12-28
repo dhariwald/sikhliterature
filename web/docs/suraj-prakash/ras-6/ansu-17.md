@@ -6,7 +6,7 @@
 >
 >**Big question:** What does the Guru do on the day of his victory?
 >
->**Key words:** biman (ਬਿਮਾਨ), a chariot of the gods that carries the dead to heaven
+>**Key words:** vimān (ਬਿਮਾਨ), a chariot of the gods that carries the dead to heaven
 >
 >**The story**
 >
@@ -186,7 +186,7 @@ and "Jai! Jai!" was the sound on every tongue. (20)
 
 They brought sandalwood and ghee from his house,\
 and put all of it on that great pyre.\
-Then hosts of bimans came down out of the sky,\
+Then hosts of vimāns came down out of the sky,\
 and with honour they took up the Guru's Sikhs. (21)
 
 ਪਹੁਂਚਾਏ ਸਤਿਗੁਰੁ ਕੇ ਲੋਕ। ਜਹਿਂ ਮਦ ਮਾਨ ਮੋਹ ਨਹਿਂ ਸ਼ੋਕ।\
@@ -208,8 +208,8 @@ They came to the sarovar of Amritsar, and bathed. (23)
 ਤਖਤ ਅਕਾਲ ਬੰਦਨਾ ਕੀਨਿ। ਬਹੁਰ ਦਰਸ਼ਨੀ ਪੌਰ ਪ੍ਰਬੀਨ।\
 ਹਰਿ ਮੰਦਿਰ ਕੇ ਆਗੇ ਖਰੇ। ਬਾਰੰਬਾਰ ਨਮੋਂ ਬਹੁ ਕਰੇ ॥੨੪॥
 
-He bowed before the Akal Takht,\
-and then at the Darshani gate, the wise one.\
+The wise one bowed before the Akal Takht,\
+and then at the Darshani gate.\
 He stood in front of Harimandar,\
 and bowed there, over and over again. (24)
 
@@ -258,8 +258,8 @@ and quantities of ghee, and many sweet things. (29)
 
 They all began to make the wedding food.\
 Many bolts of silk were brought.\
-There was money for many thousands,\
-and they brought it, and paid the merchants. (30)
+They took out money, many thousands,\
+and brought it, and paid the merchants. (30)
 
 ਜਥਾਜੋਗ ਸਾਮਿੱਗ੍ਰੀ ਤਯਾਰਿ। ਤੁਰਤ ਕਰਾਈ ਗੁਰੂ ਉਦਾਰ।\
 ਸੁਨੀ ਜਨੇਤ ਜਬਹਿ ਨਿਯਰਾਈ। ਪਠੇ ਮਸੰਦ ਸਿੱਖ ਅਗਵਾਈ ॥੩੧॥
