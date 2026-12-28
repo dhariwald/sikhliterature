@@ -242,7 +242,7 @@ He was always thinking of the Guru with love.\
 ਨਹੀਂ ਕੋਸ ਭਰ ਛੋਰਿ ਸਿਧਾਵਹੁ। ਨਿਜ ਦਰਮਾਹਾ ਬੈਠੇ ਪਾਵਹੁ।\
 ਨਹੀਂ ਦੁਰਗ ਤਜਿ ਜਾਯਹੁ ਜਾਵੈ-। ਸਿਮਰਹਿ ਸਤਿਗੁਰੁ -ਦਰਸ ਦਿਖਾਵੈਂ- ॥੨੮॥
 
-*'Do not leave it, or go even two miles away.*\
+*'Do not leave it, or go even one kos away.*\
 *Sit where you are, and take your pay each month.*\
 *You must not leave the fort and go.'*\
 So he remembered the Satguru. *Let him show me his darshan.* (28)

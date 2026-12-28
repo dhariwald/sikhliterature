@@ -105,7 +105,7 @@ Their hearts were full of love, longing for his darshan. (10)
 "ਕੋਸ ਸੈਂਕਰੇ ਜਿਨ ਹਿਤ ਜਾਤੇ। ਆਏ ਘਰ ਮਹਿਂ ਸੋ ਸੁਖ ਦਾਤੇ।\
 ਕੋ ਅਸ ਮੰਦ ਭਾਗ ਹ੍ਵੈ ਭਾਰੇ। ਜਾਇ ਨਹੀਂ ਗੁਰ ਦਰਸ ਨਿਹਾਰੇ" ॥੧੧॥
 
-"We used to go hundreds of miles for his sake,\
+"We used to go hundreds of kos for his sake,\
 and now the giver of joy has come to our home.\
 Who could be so very unlucky\
 that he does not go to see the Guru?" (11)

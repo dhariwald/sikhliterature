@@ -24,7 +24,7 @@
 ਸੁਧਿ ਖਡੂਰ ਪਹੁਂਚਾਇਕੈ, ਪੁਨ ਪਠਿ ਗੋਇੰਦਵਾਲ।\
 ਮਉ ਡੱਲੇ ਸੁਨਿ ਕਰਿ ਅਏ, ਧਾਰਤਿ ਸ਼ੋਕ ਬਿਸਾਲ ॥੧॥
 
-News was taken to Khadur, and then sent on to Goindwal.\
+News was taken to Khadur, and then sent on to Goindval.\
 In Mau and in Dalla[^1] they heard of it, and they came in their great grief. (1)
 
 ਚੌਪਈ *Chaupai*

@@ -331,7 +331,7 @@ Then Sri Hargobind said to them,\
 "What command did he give at the end?\
 What did he tell you to make known to me?\
 Give me his words now.\
-When I hear them, great peace will come to me, and make me pure." (39)
+When I hear them, a great and pure peace will come to me." (39)
 
 ਇਮ ਪ੍ਰਸੰਗ ਬੂਝਤਿ ਬਹੁ ਰੋਏ। ਨਹੀਂ ਧੀਰ ਮਨ ਸ਼ੋਕ ਪਰੋਏ।\
 ਅੱਸ਼੍ਰੂ ਬਿਮੋਚਤਿ ਗਰ ਲਗਿ ਜਾਈ। ਗਦਗਦ ਗਿਰਾ ਮਹਾਂ ਅਕੁਲਾਈ ॥੪੦॥

@@ -81,7 +81,7 @@ and they crossed that long road, looking about them. (7)
 They had all come there from Agra,\
 and now they saw the city of Delhi.\
 They heard that there was plenty of grass,\
-and they left the city, and went ten miles out. (8)
+and they left the city, and went five kos out. (8)
 
 ਹਰਿਤ ਤ੍ਰਿਣਤਿ ਦੇਖਤਿ ਹਰਖਾਏ। ਕਰਯੋ ਸਿਵਰ ਉਤਰੇ ਸਮੁਦਾਏ।\
 ਲਈ ਸਭਿਨਿ ਕੀ ਸੁਧਿ ਬ੍ਰਿਧ ਤਬੈ। ਜੋ ਚਹਿਯਤਿ ਸੋ ਲੇ ਭਟ ਸਬੈ ॥੯॥
@@ -288,7 +288,7 @@ and in your anger you wished to kill me. (33)
 
 "'You were not angry like this with Salem Shah,\
 who fought a great war, and drove you out.\
-If you had not laid your hand on the sword, foolish man,\
+If you had not laid your hand on the sword, wicked man,\
 you would have had your great kingdom back this very day. (34)
 
 ਤਊ ਆਸ ਧਰਿ ਚਲਿ ਢਿਗ ਆਵਾ। ਗਮਨਹੁ ਅਬਹਿ ਵਲਾਇਤ ਥਾਵਾ।\

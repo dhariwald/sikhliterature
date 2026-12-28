@@ -105,13 +105,13 @@ I will find one in whatever city it is, and bring it." (10)
 
 Chandu said this, and he was silent.\
 Then the Shah looked at the face of the Guru,\
-and he spoke with some anger. "Why do you look at me?\
+and the Guru said, with some anger, "Why do you look at me?\
 In the court of Prabhu, where all are the same, (11)
 
 ਬਦਲਾ ਪਿਤ ਕੋ ਲੇਵੈਂ ਤਹਾਂ। ਨਰਕ ਸਜ਼ਾਇ ਪਾਪੀਅਨਿ ਮਹਾਂ।"\
 ਕਹੀ ਪੀਰ ਕੀ ਇਕ ਉਰ ਬੀਚ। ਕਰਯੋ ਕੁਕਰਮ ਜਥਾ ਇਹ ਨੀਚ ॥੧੨॥
 
-"there I will have justice for my father,\
+"there I will take revenge for my father,\
 where great sinners are punished in hell."\
 One thing in the Shah's heart was the word of the pīr,\
 who had told him of the evil this low man had done. (12)
@@ -272,7 +272,7 @@ He called Bidhi Chand and Jetha to him. (31)
 ਸੁਨਤਿ ਸ਼ੀਘ੍ਰ ਹੀ ਗਹਿ ਦ੍ਵੈ ਬਾਹੂ। ਵਹਿਰ ਦੁਰਗ ਤੇ ਆਨਯੋ ਤਾਂਹੂ ॥੩੨॥
 
 "Hold this gurdrohī tight," he said.\
-"Take back what this traitor owes us."\
+"Take your revenge on this traitor."\
 They heard him, and at once took hold of his two arms,\
 and brought him outside the fort. (32)
 
@@ -290,7 +290,7 @@ They took the shoes off their feet, and beat him. (33)
 The nobles who had been his friends\
 could do nothing, and their minds were full of worry.\
 Some said, "This is the Shah's own dīvān.\
-How have these Jats laid hands on him? (34)
+How have these Jatts laid hands on him? (34)
 
 ਭਈ ਸ਼ਾਹੁ ਕੀ ਖਫਗੀ ਕੈਸੇ? ਜਿਸ ਤੇ ਕਰੀ ਦਸ਼ਾ ਇਸ ਐਸੇ।"\
 ਕੋ ਆਛੋ ਮਾਨੈ, ਕੋ ਬੁਰੋ। ਨਰ ਸਮੁਦਾਇ ਆਨਿ ਕਰਿ ਜੁਰੋ ॥੩੫॥

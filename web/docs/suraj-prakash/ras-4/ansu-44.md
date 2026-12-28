@@ -410,7 +410,7 @@ and gave them weapons, and horses without number. (46)
 [^4]: the Majha and the Doaba: the Majha is the land round Amritsar, between the Ravi and the Beas; the Doaba lies between the Beas and the Satluj.
 [^5]: in the laṅgar: the poet's word is degh, the Guru's great cooking pot.
 [^6]: khandas: straight swords with two edges.
-[^7]: hawks of every kind: the poet names seven, bāz, kuhī, jurrā, lagaṛ, jhagaṛ and shikrā among them.
+[^7]: hawks of every kind: the poet names six, bāz, kuhī, jurrā, lagaṛ, jhagaṛ and shikrā.
 [^8]: caracals: wild cats with black ears, trained to hunt. The poet's word is siyāhgosh, "black ears".
 [^9]: vars: long poems sung in stanzas, telling of battles.
 [^10]: worship of its own: the offerings at the Harimandar and those at the Akal Takht were kept apart.
