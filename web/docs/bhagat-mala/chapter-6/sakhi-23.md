@@ -27,7 +27,7 @@ Bhai Lala and Langah were chaudharis[^2] of Patti, Dhillons by caste. They came 
 
 ਤਾਂ ਬਚਨੁ ਹੋਇਆ ਜੋ ਇਕੁ ਪੋਟ ਕਾਰ ਦੀ ਕਢੈਗਾ ਓਸਦੇ ਸਭ ਕੁਲਾਂ ਦਾ ਉਧਾਰੁ ਹੋਵੇਗਾ। ਜੋ ਗਡਾ ਮਾਤ੍ਰ ਕਢੇਗਾ ਤਿਸਦੇ ਪਿਛੇ ਸਭਸ ਦਾ ਉਧਾਰੁ ਹੋਵੈਗਾ। ਜੋ ਪੌੜੀਆਂ ਦੇ ਉਸਾਰਣ ਦਾ ਉਦਮੁ ਕਰੈਗਾ, ਓਸਦੀ ਗੁਰਾਂ ਦੇ ਦਰਬਾਰਿ ਅਬਿਚਲ ਨੀਵ ਉਸਰੇਗੀ।
 
-The Guru said, "Whoever carries out one load of earth, all his family line will be saved. Whoever carries out a cartload, all who come after him will be saved. Whoever makes the effort to build the steps, his foundation will be raised, never to be shaken, in the Guru's court.
+The Guru said, "Whoever carries out one load of earth, all his family lines will be saved. Whoever carries out a cartload, all who come after him will be saved. Whoever makes the effort to build the steps, his foundation will be raised, never to be shaken, in the Guru's court.
 
 ਏਹ ਅੰਮ੍ਰਿਤਸਰੁ ਮੈਂ ਮਾਨਸਰੋਵਰ ਕੀਤਾ ਹੈ ਤੇ ਹਰਿਮੰਦਰ ਜੀ ਮੈਂ ਜਹਾਜੁ ਕੀਤਾ ਹੈ। ਜੋ ਇਸਨਾਨ ਕਰੇਗਾ ਓਸਦੇ ਪਿਛਲੇ ਪਾਪ ਕਟੀਅਨਗੇ
 
