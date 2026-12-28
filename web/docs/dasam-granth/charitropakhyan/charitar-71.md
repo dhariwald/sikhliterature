@@ -110,7 +110,7 @@ and the fools never grasped the secret of what the Raja[^13] had done. (10)
 ### Discussion
 
 1. Whose turbans were taken, and why were those people chosen? (6–7) What were they doing at a holy place?
-2. Was the Guru's plan fair? Give one reason for and one against.
+2. The tale ends by saying that the fools "never grasped the secret" (10). What do you think they should have learned?
 
 ---
 ### Notes
