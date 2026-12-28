@@ -46,7 +46,7 @@ that is how I searched it out and came to know of him.[^1] (2)
 ਸੰਧੂ ਮਾਲੀ ਜਟ ਨਾਰਲੇ ਮਾਂਹਿ ॥ ਸਯਾਮੂ ਮਿਹਰੋ ਭਯੋ ਸੁਤ ਤਾਂਹਿ ॥\
 ਤਬ ਹੁਤੇ ਸੁਲਤਾਨੀ ਜੱਗ ਬਹੁ ਲੋਕ ॥ ਜੰਮਯੋ ਸ਼ਾਮੂ ਥੋ ਕਿਤ ਸੁਭ ਜੋਗ ॥੩॥
 
-Among the Narla folk was Mali, a Sandhu Jat;[^2]\
+Among the Narla folk was Mali, a Sandhu Jatt;[^2]\
 Shyamu and Mehro were his sons.\
 Many people in the world were Sultanis then,[^3]\
 but Shyamu had been born at some blessed hour. (3)
@@ -183,7 +183,7 @@ and when he died he took Khaire Shah with him. (18)
 ਜਾਤ ਜੱਟ ਸੰਧੂ ਹੁਤੋ ਬਸਤਿ ਬਾਸੀ ਮਾਝੈ ਮੰਝਾਰ ॥੧੯॥
 
 After him Shyam Singh put Karora Singh in charge,\
-a Sandhu Jat by birth, who lived in the heart of Majha. (19)
+a Sandhu Jatt by birth, who lived in the heart of Majha. (19)
 
 ਚੌਪਈ *Chaupai*
 

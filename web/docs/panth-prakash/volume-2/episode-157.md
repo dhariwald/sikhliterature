@@ -4,13 +4,13 @@
 
 ### His fame spread over the world: Jawahar Mal was a worthy son (ਰਹਯੋ ਜੱਸ ਜਗ ਛਾਇ ਸਪੂਤ ਜਵਾਹਰ ਮਲ ਭਯੋ)
 
->**Before this:** Jawahar, the Jat of Bharatpur, has shut Najib Khan the Rohilla inside Delhi, to avenge his father. Najib has called Ahmad Shah from Kabul. On the way the Shah has come to Amritsar, where Gurbakhsh Singh fell.
+>**Before this:** Jawahar, the Jatt of Bharatpur, has shut Najib Khan the Rohilla inside Delhi, to avenge his father. Najib has called Ahmad Shah from Kabul. On the way the Shah has come to Amritsar, where Gurbakhsh Singh fell.
 >
 >**Big question:** What would be a fair price for a father's blood?
 >
 >**The story**
 >
->- **1–10** The Jat calls the Khalsa
+>- **1–10** The Jatt calls the Khalsa
 >- **11–20** The Shah goes slowly
 >- **21–31** Najib is afraid
 >- **32–41** Malhar goes between them
@@ -42,7 +42,7 @@ Tell me the way of it, both the one and the other." (2)
 What answer it was that I gave to him,\
 in that same way I set it down in writing.\
 When the word went round that the Shah was coming,\
-the Jat resolved to take on more troops. (3)
+the Jatt resolved to take on more troops. (3)
 
 ਸਿੰਘਨ ਵਲ ਉਸ ਅਏ ਵਕੀਲ ॥ ਲੱਦ ਮਾਇਆ ਬਹੁ ਗੱਡੇ ਫੀਲ ॥\
 ਨਾਮ ਬ੍ਰਿੰਦਾਬਨ ਮਥਰਾ ਦਾਸ ॥ ਆਇ ਕਹਯੋ ਉਨ ਖਾਲਸੈ ਪਾਸ ॥੪॥
@@ -181,7 +181,7 @@ the more the Shah feared for his own life. (19)
 
 The Shah came to Ambala, and made his camp;\
 "I will make one dash!" So he threatened.\
-The Jat on his side made ready as well:\
+The Jatt on his side made ready as well:\
 "Let us go out ahead, and fight the Shah." (20)
 
 ਦੋਹਰਾ *Dohra*
@@ -206,7 +206,7 @@ then I will come back and strike down Delhi." (22)
 ਸਿੰਘਨ ਕੋ ਭੀ ਦਰਬ ਘਲਾਈ ॥ ਅਪਨੀ ਗਿਣਤੀ ਸਭਹੁਂ ਪੁਚਾਈ ॥੨੩॥
 
 All of the sardars settled it that way,\
-just as the Jat had reckoned it and told them.\
+just as the Jatt had reckoned it and told them.\
 To the Singhs also he had money sent;\
 all of them sent in the count of their men. (23)
 
@@ -239,15 +239,15 @@ This one's father too was killed, and the Shah took his victory and went home. (
 ਇਨ੍ਹੈ ਜੱਟ ਨੇ ਤਖਤ ਭਿੜਾਏ ॥ ਇਨ੍ਹੈ ਜੱਟ ਹਥ ਸ਼ਾਹਿ ਘਰ ਪਾਏ ॥\
 ਜੌਰਾ ਭੌਰਾ ਇਨ ਕੱਢ ਲਯੋ ॥ ਮਾਲ ਪਤਿਸ਼ਾਹੀ ਇਨ ਜੱਟ ਪਚਯੋ ॥੨੭॥
 
-*This is the Jat who has set thrones to clash;\
-this Jat has laid his hand on the Shah's own house.\
+*This is the Jatt who has set thrones to clash;\
+this Jatt has laid his hand on the Shah's own house.\
 Jaura and Bhaura, this is the one who took them;\
-the patshahi's wealth, this Jat has digested it. (27)
+the patshahi's wealth, this Jatt has digested it. (27)
 
 ਯਹੀ ਜੱਟ ਹੈ ਬੁਰੀ ਬਲਾਇ ॥ ਮਤ ਕਤ ਆਵੈ ਸ਼ਾਹ ਭਜਾਇ ॥\
 ਫਿਰ ਦਿੱਲੀ ਲਯੋਗੁ ਤੁਰਤਹਿ ਮਾਰ ॥ ਦੇਵੈਂ ਹਿੰਦੋ ਯਹ ਦੀਨ ਉਠਾਰ ॥੨੮॥
 
-*This very Jat is an evil thing let loose!\
+*This very Jatt is an evil thing let loose!\
 He may yet make the Shah run, and come back here.\
 Then he will strike at once, and take Delhi,\
 and lift this dīn clean out of Hind. (28)
@@ -266,7 +266,7 @@ and with him were sixty thousand horse. (29)
 He had once called the Rohilla his brother;\
 in the time of Bhau they had even exchanged turbans.[^6]\
 So to him he sent off his vakils:\
-"The Jat has grown big, and he will be your enemy. (30)
+"The Jatt has grown big, and he will be your enemy. (30)
 
 ਦੋਹਰਾ *Dohra*
 
@@ -297,7 +297,7 @@ on both the sides they had their own work done. (33)
 ਲਗਯੋ ਸਮਝਾਵਨ ਜੱਟੈ ਸੋਇ ॥ ਹਮ ਤੁਮ ਭਈ ਪਤ ਇਕੱਠੀ ਹੋਇ ॥\
 ਉਤ ਤੇ ਆਵਤ ਅਹਿਮਦ ਸ਼ਾਹਿ ॥ ਮਤ ਕਤ ਜਾਵੈ ਪਤ ਗਵਾਹਿ ॥੩੪॥
 
-He set about persuading the Jat:\
+He set about persuading the Jatt:\
 "You and I have but one honour between us.\
 From over there Ahmad Shah is coming;\
 let it not be that we go and lose our honour. (34)
@@ -315,7 +315,7 @@ you will have great fame, and honour in the world. (35)
 
 "With an axe at his neck and with grass in his mouth[^7]\
 I will bring him, and seat him here by you."\
-The Jat said, "Let him give me his daughter;\
+The Jatt said, "Let him give me his daughter;\
 let him have her walk the pheras with me." (36)
 
 ਦੋਹਰਾ *Dohra*
@@ -332,7 +332,7 @@ In place of the daughter I will have him write you a crore of rupees." (37)
 ਕਈ ਕ੍ਰੋੜ ਖਰਚ ਆਯੋ ਮੋਰਾ ॥ ਔਰ ਕਰੂੰ ਮੈਂ ਖਰਚ ਘਨੇਰਾ ॥੩੮॥
 
 Jawahar would not agree to that:\
-"I will not sell my father for a hundred lakh crore!\
+"I will not sell my father, not for a padam![^8]\
 Many crores of my own have been spent on this,\
 and I will spend a great deal more besides. (38)
 
@@ -349,7 +349,7 @@ Then Malhar Rai thought the matter over:\
 
 "As it has been done from the first to this day,\
 get the matter settled in that same way.\
-First he will send a ḍolā[^8] here to you;\
+First he will send a ḍolā[^9] here to you;\
 for this purpose he will make some girl his daughter. (40)
 
 ਜੇਵਰ ਸਹਿਤ ਔ ਖਿਜਮਤਦਾਰ ॥ ਹੋਤ ਆਦਿ ਜਿਮ ਜਗ ਬਿਵਹਾਰ ॥\
@@ -381,7 +381,7 @@ in his own home too he held rejoicing. (43)
 ਬਜਵਾਇ ਸ਼ਾਦਿਆਨੋ ਛਲਕੈਂ ਛੋਰੀ ॥ ਬਡੀ ਤੋਪ ਸੋਊ ਘਰ ਕੋ ਮੋੜੀ ॥\
 ਦਏ ਨਿਸ਼ਾਨ ਗਡਵਾਇ ਪਿਛਾਹਿ ॥ ਮਲ੍ਹਾਰ ਰਾਇ ਕੀ ਲਗਯੋ ਸਲਾਹਿ ॥੪੪॥
 
-The Jat had the shehnais played, and volleys fired off;\
+The Jatt had the shehnais played, and volleys fired off;\
 the great cannon he turned round towards his home.\
 He had his flags planted farther behind,\
 for he had taken the advice of Malhar Rai. (44)
@@ -427,4 +427,5 @@ His fame spread over the world: Jawahar Mal was a worthy son. (47)
 [^5]: Ragho Malhar: the poet seems to join two Maratha chiefs, Raghunath Rao and Malhar Rao Holkar, into one.
 [^6]: exchanged turbans: two men who do this become brothers.
 [^7]: With an axe at his neck and with grass in his mouth: the signs of a man who gives himself up. The axe says "cut off my head", and the grass says "I am your cow; spare me."
-[^8]: a ḍolā: ਡੋਲਾ, the litter that carries a bride. To send one to an enemy was a way to make peace.
+[^8]: padam: ਪਦਮ, a number past counting.
+[^9]: a ḍolā: ਡੋਲਾ, the litter that carries a bride. To send one to an enemy was a way to make peace.

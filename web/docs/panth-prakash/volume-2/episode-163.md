@@ -4,7 +4,7 @@
 
 ### So the Guru had the Gilja melted away by the Panth (ਤਿਮੈ ਪੰਥ ਗੁਰ ਗਿਲਜੈ ਗਲਵਾਯੋ)
 
->**Before this:** The Panth has fought in Delhi and across the Jamna. Suraj Mal, the Jat raja of Bharatpur, has taken Agra and grown strong to the south of them.
+>**Before this:** The Panth has fought in Delhi and across the Jamna. Suraj Mal, the Jatt raja of Bharatpur, has taken Agra and grown strong to the south of them.
 >
 >**Big question:** How does a people with no king divide what it wins?
 >
@@ -130,13 +130,13 @@ they built and adorned again, the Akal Bunga and the Darbar, (13)
 and the steps on every side, and the places of the Guru.\
 They gave the Guru's places over to masands, and saw them cared for.[^5]\
 Of the rest, the Buddha Dal kept half the money,\
-and half was given to the Majhails, the Tarna Dal. (14)
+and half was given to the Majhails, the Taruna Dal. (14)
 
 ਤਿਨ ਮੱਧ ਤੀਨ ਮਿਸਲ ਸਮ ਭਈ ॥ ਸੁਕ੍ਰਚਕੀਏ ਰਾਮਗੜ੍ਹੀਏ ਕਨ੍ਹਈ ॥\
 ਚੌਥੇ ਭੰਗੀ ਸਵਾਏ ਠਏ ॥ ਪੰਜਮ ਪੌਣੇ ਨਕਈ ਠਹਿਰਏ ॥੧੫॥
 
 Among those, three misls were counted equal:\
-the Shukarchakias, the Ramgarhias and the Kanhaiyas.\
+the Sukkarchakias, the Ramgarhias and the Kanhaiyas.[^6]\
 Fourth, the Bhangis were set at one and a quarter;\
 fifth, the Nakais were put at three quarters. (15)
 
@@ -145,7 +145,7 @@ fifth, the Nakais were put at three quarters. (15)
 
 In the same way Shyam Singh's army stood at one and a quarter;\
 its number came to twelve thousand.\
-The Sangat Singhias were given three quarters, out of the three lakhs.[^6] (16)
+The Sangat Singhias were given three quarters, out of the three lakhs.[^7] (16)
 
 ਦੋਹਰਾ *Dohra*
 
@@ -169,9 +169,9 @@ they were known as the Amritsaria Singhs. (18)
 ਇਮ ਦਸ ਮਿਸਲਨ ਟਕੇ ਬ੍ਰਤਾਏ ॥ ਦਸ ਮਿਸਲੋ ਜਿਮ ਜਾਦਵਨ ਰਾਏ ॥੧੯॥
 
 And there were the Nihangs, the bhujangīs, the shahīds, fighting men,\
-Sodhis, Bedis, Trehans and Bhallas.[^7]\
+Sodhis, Bedis, Trehans and Bhallas.[^8]\
 So the takas were given out to ten misls,\
-ten misls like those of the Jadav kings.[^8] (19)
+ten misls like those of the Jadav kings.[^9] (19)
 
 ਦੋਹਰਾ *Dohra*
 
@@ -186,7 +186,7 @@ The tenth Guru was like Sri Krishan, and set them to play the same game. (20)
 ਜਿਮ ਕਾਲ ਜਮਨੇ ਜਾਦਵ ਨਠਾਹਿ ॥ ਤਿਮ ਗਿਲਜੇ ਤੇ ਸਿੰਘ ਨਠ ਜਾਹਿਂ ॥\
 ਜਿਤਨਕ ਵਾਰ ਜਮਨ ਕਾਲ ਆਯਾ ॥ ਤਿਤਨਕ ਵਾਰ ਉਨ ਪੰਥ ਨਿਕਲਾਯਾ ॥੨੧॥
 
-As the Jadavs fled from Kaljaman,[^9]\
+As the Jadavs fled from Kaljaman,[^10]\
 so the Singhs would flee from the Gilja.\
 As many times as Jaman Kal came,\
 so many times did that one drive out the Panth. (21)
@@ -210,12 +210,13 @@ and the Khalsa cried out the Guru's fateh. (22)
 ---
 ### Notes
 
-[^1]: Dig (ਡੀਕ) and Kumher (ਕੁਮੇਰ, or ਘੁਮੇਰ in the title) were the two great forts of the Jats, near Mathura and Bharatpur.
+[^1]: Dig (ਡੀਕ) and Kumher (ਕੁਮੇਰ, or ਘੁਮੇਰ in the title) were the two great forts of the Jatts, near Mathura and Bharatpur.
 [^2]: tankhāh: the penance a Sikh takes for breaking the rule, after which the sangat forgives him.
 [^3]: A brother-in-law gives a present to a new sister. By the embrace, says Baba Santa Singh, Suraj Mal had become a brother, and so his rani was a sister-in-law to the Panth.
 [^4]: Kulwant Singh says they quarrelled over the two lakhs. The words can also mean that the two lakhs were never collected, and verse 12 says that they were lost.
 [^5]: masands: here only the men who look after a gurdwara. Guru Gobind Singh had ended the old masands.
-[^6]: This verse has three half-lines in the source, not four. "Three quarters" is a share, like the others here, not three quarters of the whole sum.
-[^7]: Families of the Gurus: Guru Nanak was a Bedi, Guru Angad a Trehan, Guru Amar Das a Bhalla, and the Gurus after him were Sodhis.
-[^8]: The poet's list does not come out at a clear ten, and other writers name the misls differently.
-[^9]: Kaljaman, or Jaman Kal: Kalyavan, a foreign king who drove Krishan and his people, the Jadavs, out of Mathura. In the old story Krishan led him into a cave, where the sleeper Muchkund woke and burned him with a look.
+[^6]: Kanhaiyas: ਕਨ੍ਹਈ, the misl the poet elsewhere calls the Ghanaiyas.
+[^7]: This verse has three half-lines in the source, not four. "Three quarters" is a share, like the others here, not three quarters of the whole sum.
+[^8]: Families of the Gurus: Guru Nanak was a Bedi, Guru Angad a Trehan, Guru Amar Das a Bhalla, and the Gurus after him were Sodhis.
+[^9]: The poet's list does not come out at a clear ten, and other writers name the misls differently.
+[^10]: Kaljaman, or Jaman Kal: Kalyavan, a foreign king who drove Krishan and his people, the Jadavs, out of Mathura. In the old story Krishan led him into a cave, where the sleeper Muchkund woke and burned him with a look.

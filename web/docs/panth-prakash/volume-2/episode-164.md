@@ -52,7 +52,7 @@ the fifty-two of Hisar lie along its edge.[^2] (3)
 
 The Tur Rajputs had the raj at Delhi;\
 the Chauhans held the fifty-two of Hisar.\
-In the Jungle lived the Jats, their raiyat,\
+In the Jungle lived the Jatts, their raiyat,\
 of so many clans that no one could count them. (4)
 
 ਤਿਨ ਮਧ ਸਿੰਧੂ ਬਹੁ ਵਧ ਭਏ ॥ ਭਲੇ ਕਰਮ ਕਿਨ ਉਨ ਬਡ ਕਏ ॥\
@@ -420,7 +420,7 @@ By then the raja had fallen upon the others. (47)
 ਲਏ ਲੂਟ ਤਿਨ ਜਟ ਬਿਚਲਾਇ ॥ ਕਰੀ ਖਬਰ ਉਨ ਮਹਿਰਾਜਨ ਆਇ ॥\
 ਕੀਓ ਉਪਰਾਲੋ ਮਹਿਰਾਜਨ ਧਾਇ ॥ ਪੜੇ ਉਨੈਂ ਪਰ ਢੋਲ ਬਜਵਾਇ ॥੪੮॥
 
-He looted those Jats and scattered them,\
+He looted those Jatts and scattered them,\
 and they came with the news to the Mehrajis.\
 The Mehrajis ran to their help\
 and fell on him with their drums beating. (48)

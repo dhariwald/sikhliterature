@@ -8,7 +8,7 @@
 >
 >**Big question:** Why would a man go to his death as if to his wedding?
 >
->**New people:** Gurbakhsh Singh (ਗੁਰਬਖ਼ਸ਼ ਸਿੰਘ), a Nihang; Suraj Mal (ਸੂਰਜ ਮੱਲ), the Jat chief of Bharatpur; Jawahar (ਜਵਾਹਰ), his son
+>**New people:** Gurbakhsh Singh (ਗੁਰਬਖ਼ਸ਼ ਸਿੰਘ), a Nihang; Suraj Mal (ਸੂਰਜ ਮੱਲ), the Jatt chief of Bharatpur; Jawahar (ਜਵਾਹਰ), his son
 >
 >**New places:** Bharatpur (ਭਰਤਪੁਰ); Lil (ਲੀਲ), a village near Khemkaran
 >
@@ -163,7 +163,7 @@ Marathas, Firangis and Rajputs: he paid out three lakh a day. (16)
 ਜੱਟ ਜਵਾਹਰ ਦਿੱਲੀ ਘੇਰੀ ॥ ਨਜੀਬੀ ਰੁਹੇਲੇ ਥੋ ਅੰਦਰ ਕੇਰੀ ॥\
 ਬਹੁਤ ਤੰਗੀ ਜਬ ਉਸਕੋ ਭਈ ॥ ਉਸ ਕੀ ਫਿਰਯਾਦ ਫਿਰ ਕਾਬਲ ਗਈ ॥੧੭॥
 
-Jawahar the Jat laid siege to Delhi;\
+Jawahar the Jatt laid siege to Delhi;\
 Najiba the Rohilla was shut up inside.\
 When he was in very great straits,\
 his cry for help went once more to Kabul. (17)
@@ -887,7 +887,7 @@ Kaṛāh was made there, and they shared it out among everyone. (101)
 
 The Singh's elements were mingled with the elements;\
 he left the solid body, and took the subtle.\
-Or else the Singh Ji put on a single body,\
+The Singh Ji put on the body that bears the soul on,[^18]\
 and went and was mingled in among the shahīds. (102)
 
 ਧੰਨ ਧੰਨ ਪੰਥ ਸਭੋ ਉਸ ਆਖੈ ॥ ਮਾਤ ਪਿਤਾ ਸਬ ਧੰਨ ਉਸ ਭਾਖੈਂ ॥\
@@ -979,7 +979,7 @@ Then Gurbakhsh Singh spoke these words again:\
 
 Then the Satguru showed him the greatest mercy:\
 "I have put my own power into you.\
-Those I made patshahs, saddle by saddle,[^18]\
+Those I made patshahs, saddle by saddle,[^19]\
 you are the shah who is over those shahs. (113)
 
 ਤੁਹ ਅਗੈ ਸਭ ਦੀਨੇ ਡਾਰ ॥ ਤੁਹਿ ਸੋਂ ਲਰੈ ਸੁ ਜਾਵੈ ਹਾਰ ॥੧੧੪॥
@@ -1018,7 +1018,7 @@ who has done the work of others for the Panth's sake." (117)
 
 Then the Satguru asked those disciples\
 who had become shahīds in the ghallūghārā.\
-All of them named the name of Charat Singh,[^19]\
+All of them named the name of Charat Singh,[^20]\
 and the Satguru gave his word for that house. (118)
 
 ਸਈ ਅਠਾਰਾਂ ਬਾਈਏ ਸਾਲ ॥ ਬੀਤੇ ਬਿੱਕ੍ਰਮ ਰਾਇ ਭੂਆਲ ॥\
@@ -1027,7 +1027,7 @@ and the Satguru gave his word for that house. (118)
 Eighteen hundred and twenty-two years (1765 CE)\
 had passed since Bikram Rai, lord of the earth.\
 So has Rattan Singh told this sākhī,\
-part of it heard, and part found by anubhav.[^20] (119)
+part of it heard, and part found by anubhav.[^21] (119)
 
 ਦੋਹਰਾ *Dohra*
 
@@ -1035,7 +1035,7 @@ part of it heard, and part found by anubhav.[^20] (119)
 ਅਨੁਭਵ ਪਾਰਸ ਕੀ ਕਨੀ ਤਾਂ ਮੈਂ ਲਾਖ ਸੁਮੇਰ ॥੧੨੦॥
 
 The Simritis, the Shastras and the Vedas, all these are the servants of gold.\
-Anubhav is a chip of the philosopher's stone; in it are a hundred thousand Sumers.[^21] (120)
+Anubhav is a chip of the philosopher's stone; in it are a hundred thousand Sumers.[^22] (120)
 
 ---
 ### Discussion
@@ -1065,7 +1065,8 @@ Anubhav is a chip of the philosopher's stone; in it are a hundred thousand Sumer
 [^15]: Bharat and Lachhman: brothers of Ram in the Ramayan, who met again after fourteen years.
 [^16]: as Banda was: this is how Baba Santa Singh reads it. Kulwant Singh reads "as Banda destroyed the Mughals".
 [^17]: Ahmad Shah in fact died in 1772.
-[^18]: saddle by saddle: the promise that every Singh who rides will rule.
-[^19]: Charat Singh: his grandson was Maharaja Ranjit Singh, born in 1780.
-[^20]: anubhav: ਅਨੁਭਵ, what is known from inside, without being told.
-[^21]: Sumers: Sumer is the mountain of gold in the old stories. The philosopher's stone turns whatever it touches to gold.
+[^18]: the body that bears the soul on: ਅਥਵਾਹਿਕ ਦੇਹ, the fine body in which, the old teaching says, a soul travels on after death.
+[^19]: saddle by saddle: the promise that every Singh who rides will rule.
+[^20]: Charat Singh: his grandson was Maharaja Ranjit Singh, born in 1780.
+[^21]: anubhav: ਅਨੁਭਵ, what is known from inside, without being told.
+[^22]: Sumers: Sumer is the mountain of gold in the old stories. The philosopher's stone turns whatever it touches to gold.

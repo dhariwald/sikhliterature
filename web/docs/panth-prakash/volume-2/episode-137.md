@@ -302,7 +302,7 @@ now they hid in the bushes, and could not be found.\
 This is how it went with the Brars,\
 and those who were saved were saved by the coming of night.\
 Fifteen hundred mares came to the dal,\
-and a great many of the Jats were caught. (33)
+and a great many of the Jatts were caught. (33)
 
 ਦੋਹਰਾ *Dohra*
 
@@ -364,11 +364,11 @@ What came before and what came after, he has set in order. (39)
 ---
 ### Notes
 
-[^1]: Brars: ਬਿਰਾੜ, a great Jat clan of the southern Malwa.
+[^1]: Brars: ਬਿਰਾੜ, a great Jatt clan of the southern Malwa.
 [^2]: the Satguru's curse: Episodes 22 to 24 tell how the Brars failed Guru Gobind Singh.
 [^3]: half their names: they left out "Singh". Rattan Singh, for example, would be called "Ratna".
 [^4]: andrāhul: ਅੰਦ੍ਰਾਹੁਲ, the fluid that comes out of an animal when it gives birth (Baba Santa Singh). Kulwant Singh reads it as a jeer about the backside. The Brars pick it because it rhymes with pāhul.
 [^5]: gone off with the Majhails: the line is very short. This follows Kulwant Singh.
-[^6]: the Gills: ਗਿੱਲ, another Jat clan, neighbours of the Brars.
+[^6]: the Gills: ਗਿੱਲ, another Jatt clan, neighbours of the Brars.
 [^7]: sukkhā: ਸੁੱਖਾ, a drink made with cannabis leaves, taken by the Singhs of that time before battle.
 [^8]: the Chandi: Chandi di Vaar, the vaar of war in the Dasam Granth.

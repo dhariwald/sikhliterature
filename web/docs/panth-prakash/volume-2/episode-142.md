@@ -536,7 +536,7 @@ wherever they saw good wealth inside. (59)
 
 The leaders of the tummans[^11] took the bazaars;\
 there were houses past counting, packed full.\
-The Chuhras, Chamars and Jats who had come along\
+The Chuhras, Chamars and Jatts who had come along\
 carried off what they won by their own effort. (60)
 
 ਅਕੈ ਸੁਇਨੋ ਅਕੈ ਚਾਂਦੀ ਚੱਕੈਂ ॥ ਮੋਤੀ ਚੂਨੀ ਡਾਰੈਂ ਕਚ ਸ਼ੱਕੈਂ ॥\
@@ -551,7 +551,7 @@ they tossed them out, and the townspeople took them. (61)
 ਜਿਸਕੈ ਹਾਥ ਔਰ ਕੰਮ ਪਇਆ ॥ ਪਕੜ ਘੋੜਾ ਕਪੜੋ ਲਦ ਲਇਆ ॥੬੨॥
 
 The sardars ringed the stables;\
-the Jats took off the buffaloes and oxen on every side.\
+the Jatts took off the buffaloes and oxen on every side.\
 Whoever's hand fell on some other useful thing\
 caught a horse, and loaded it with cloth. (62)
 

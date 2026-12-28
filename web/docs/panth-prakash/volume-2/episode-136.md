@@ -602,7 +602,7 @@ and so the enemy's mind left the bahīr a while. (66)
 Then once again the Shah made his rush,\
 and broke off another part of the bahīr.\
 On the heads of the bahīr fell the sharp swords,\
-as when a Jat goes quickly, cutting leaves. (67)
+as when a Jatt goes quickly, cutting leaves. (67)
 
 ਜਿਮ ਕ੍ਰਿਸਾਨ ਇਕ ਖੇਤ ਕਟਾਵੈ ॥ ਉਪਰ ਦੂਏ ਕੈ ਘੇਰੋ ਪਾਵੈ ॥\
 ਤਿਮ ਵੜ ਵਿਚ ਗਿਲਜੇ ਲੇਵੈਂ ਚੀਰ ॥ ਕੋਈ ਨੱਠ ਮਿਲ ਬਚੈ ਬਹੀਰ ॥੬੮॥
@@ -794,7 +794,7 @@ all the sardars heard it, and beat their heads. (89)
 ਨਕੱਈ ਨਿਸ਼ਾਨਚੀ ਡੱਲੇ ਵਾਰ ॥ ਕਪੂਰ ਸਿੰਘੀ ਔ ਆਲੂ ਜੁ ਵਾਲ ॥੯੦॥
 
 They all came and stood in the main body:\
-the Bhangis, the Ghanieke, the Ramgarhias,\
+the Bhangis, the Ghanaiyas, the Ramgarhias,\
 the Nakais, the Nishanchis, the Dallewalias,\
 Kapur Singh's men and the Ahluwalias, (90)
 
@@ -1026,7 +1026,7 @@ the people pulled them out and put them outside. (117)
 Corpse lay upon corpse;\
 some fell beneath them, and so stayed alive.\
 Then came those who searched the dead for goods,\
-and many of these, too, were killed. (118)
+and they killed many of these as well. (118)
 
 ਦੋਹਰਾ *Dohra*
 
@@ -1383,7 +1383,7 @@ and it was to him first that the nazrana was sent. (155)
 [^26]: Patshah: ਪਤਿਸ਼ਾਹ. The Khalsa gave Jassa Singh the title Sultan-ul-Qaum, ruler of the people.
 [^27]: the Ramdasias, the Rangretas: Singhs from the families of Chamars and of Chuhras.
 [^28]: the masands: ਮਸੰਦ. The old masands had been put out by Guru Gobind Singh; BSS takes these as men who served the Khalsa.
-[^29]: Bedis, Sodhis, Trehans and Bhallas: the families of the first ten Gurus.
+[^29]: Bedis, Sodhis, Trehans and Bhallas: the families of the ten Gurus.
 [^30]: to some cover: ਬੇਲੇ, a thicket by water. It could also mean that he put them in someone's care.
 [^31]: Phag: ਫਾਗ, the spring festival in which people throw red dye.
 [^32]: two gunners and a half: that is, Charat Singh was worth all the rest together.

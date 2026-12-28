@@ -80,7 +80,7 @@ and there came to be more and more of them.\
 Children were born in their houses too,\
 and they wanted more land to take for themselves. (7)
 
-ਝੂਲਨਾ *Pauri*
+ਝੂਲਨਾ *Jhulna*
 
 ਸਤਾਰਾਂ ਸੈ ਸਤਾਸੀਏ ਮੈਂ ਜੰਗਲ ਪੜੇ ਤ੍ਰਿਣ ਕਾਲ ॥\
 ਰਲ ਫੂਲ ਪੌਤ੍ਰਨ ਗਲ ਕਰੀ ਕੋਊ ਮੁਲਖ ਬਸਾਈਏ ਪਾਨੀਵਾਲ ॥\

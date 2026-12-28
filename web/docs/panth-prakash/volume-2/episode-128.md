@@ -13,7 +13,7 @@
 >- **1–2** Ahmad Shah comes back
 >- **3** The Marathas are driven off
 >- **4–5** One oath
->- **6** War on the Jat
+>- **6** War on the Jatt
 >
 >**Key lines:** 5
 
@@ -41,7 +41,7 @@ he rode in in eighteen hundred and fifteen (1758 CE).[^4] (2)
 He beat the Marathas and drove them before him;\
 wherever they fought, he beat them and put them to flight.\
 But for Delhi not one post was left to them,\
-and Jhunku[^5] went into hiding with the Jat. (3)
+and Jhunku[^5] went into hiding with the Jatt. (3)
 
 ਸਭ ਮੁਸਲਮਾਨੀ ਇਕਠੀ ਭਈ ॥ ਮੁਗਲ ਪਠਾਣਨ ਇਮ ਮਤ ਠਈ ॥\
 ਦਯੈ ਮ੍ਰਹਟਨ ਦੇਸੋਂ ਕਢਾਇ ॥ ਹੈਂ ਮੁਸਲਮਾਨਨ ਏ ਦੁਖਦਾਇ ॥੪॥
@@ -64,7 +64,7 @@ three wazirs for Hindustan, and the Kandahari[^6] for Patshah. (5)
 ਮਤੋ ਪਕਾਇ ਜੱਟ ਪੈ ਚੜ੍ਹੇ ॥ ਮਥਰੋ ਮਾਰ ਹਿੰਦੂ ਬਹੁ ਫੜੇ ॥\
 ਕੋਇਲ ਕੋ ਗੜ ਲਯੋ ਛੁਡਾਇ ॥ ਮ੍ਰਹੱਟਨ ਕੀ ਦਈ ਪੱਤਿ ਗਵਾਇ ॥੬॥
 
-When the plan was made they rode against the Jat.\
+When the plan was made they rode against the Jatt.\
 They struck Mathura[^7] and seized many Hindus.\
 They took back the fort of Koil,[^8]\
 and the honour of the Marathas was lost. (6)
@@ -82,7 +82,7 @@ and the honour of the Marathas was lost. (6)
 [^2]: the Shah: Ahmad Shah Abdali. His rule in Hind now reached only to Attock, on the river Indus, and Kashmir.
 [^3]: three lakh: 300,000.
 [^4]: 1758 CE: this is the poet's year. Other histories put Ahmad Shah's return in the autumn of 1759.
-[^5]: Jhunku: ਝੁਨਕੂ, who seems to be the Maratha sardar Jhunkar of Episode 125; Episode 135 also calls Jhunku a Maratha. BSS reads the line differently: Gajdin the Mughal hid with a Jat named Jhunku. The Jat is the raja of Bharatpur.
+[^5]: Jhunku: ਝੁਨਕੂ, who seems to be the Maratha sardar Jhunkar of Episode 125; Episode 135 also calls Jhunku a Maratha. BSS reads the line differently: Gajdin the Mughal hid with a Jatt named Jhunku. The Jatt is the raja of Bharatpur.
 [^6]: the Kandahari: Ahmad Shah, from Kandahar.
 [^7]: Mathura: the holy city of Krishan, on the Jamuna south of Delhi.
 [^8]: Koil: ਕੋਇਲ, now called Aligarh.

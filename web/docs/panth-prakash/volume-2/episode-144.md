@@ -406,13 +406,13 @@ that in Dile Ram's house so great a curse was lying." (45)
 Jassa Singh reasoned with him at length:\
 "This Maya is a thing that comes and goes.\
 The Ghanaiyas have large armies of their own,\
-and all the Jats will join and be one. (46)
+and all the Jatts will join and be one. (46)
 
 ਹਮ ਤ੍ਰਖਾਣ ਇਕ ਹਿੱਸੇ ਸਾਰੇ ॥ ਸੌ ਹਿੱਸੇ ਜਟ ਹਮ ਤੇ ਭਾਰੇ ॥\
 ਏਹ ਹਮ ਕੋ ਬਡ ਕਰੈਂ ਖੁਆਰੀ ॥ ਭਾਈ ਖੁਸ਼ਾਲ ਸਿੰਘ ਦੀਓ ਇਨ ਮਾਰੀ ॥੪੭॥
 
 "We Tarkhans are one part, all told;\
-the Jats are a hundred parts, heavier than we are.\
+the Jatts are a hundred parts, heavier than we are.\
 These men will bring us to great misery.\
 They have already killed our brother Khushal Singh."[^9] (47)
 

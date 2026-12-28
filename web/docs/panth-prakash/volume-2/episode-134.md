@@ -186,7 +186,7 @@ and galloped off with the runners before him. (19)
 ਇਆਣੇ ਸਯਾਣੇ ਬਾਲ ਬ੍ਰਿਧ ਘੇਰ ਲਏ ਗਿਰਦ ਤਾਂਹਿ ॥੨੦॥
 
 Near by was a great field of sugar cane, and many Singhs were in it.\
-Simple and wise, children and old, they were ringed on every side. (20)
+Young and grown, children and old, they were ringed on every side. (20)
 
 ਚੌਪਈ *Chaupai*
 

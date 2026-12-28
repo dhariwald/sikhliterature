@@ -77,7 +77,7 @@ now I too will give my life. (6)
 ਝਾਂਟ ਨ ਖੁੱਸੀ ਜਾਟ ਕੀ ਇਮ ਲੂਟ ਖਾਯੋ ਸੰਸਾਰ ॥੭॥
 
 "The Bridegroom has become a bride, and taken Malhar[^3] for a husband.\
-You never plucked one hair from the Jat's[^4] crotch; you only looted and ate up the world." (7)
+You never plucked one hair from the Jatt's[^4] crotch; you only looted and ate up the world." (7)
 
 ਯੌ ਸੁਨ ਤਿਸਕੋ ਅਗ ਲਗੀ ਅਗੈ ਗਯੰਦ ਦਯੋ ਡਾਰ ॥\
 ਮਰਤਾ ਹੂਆ ਕਹਿ ਮੁਯੌ ਸੋ ਫੈਲ ਗਯੋ ਸੰਸਾਰ ॥੮॥
@@ -113,7 +113,7 @@ what befell Biswas Rai[^7] and Bhau. (10)
 [^1]: the Shah of Kabul: Ahmad Shah Abdali. It was his son Timur Shah who was driven from Lahore, in Episode 125.
 [^2]: Gajdin: ਗਾਜਦੀਂ, Ghazi-ud-Din, wazir at Delhi. As in Episode 125, the verses play on his name and *gāj*, "roar".
 [^3]: Malhar: Malhar Rao Holkar, the Maratha commander on whose army Gajdin depended.
-[^4]: the Jat: the Jat raja of Bharatpur, south of Delhi.
+[^4]: the Jatt: the Jatt raja of Bharatpur, south of Delhi.
 [^5]: arse-giver: ਗਾਂਡੂ, abuse for a man who lets other men use him; also said of a coward.
 [^6]: Gang takes his leave: the same death, and almost the same couplet, are told of the poet Gang of Akbar's court, who lived more than 150 years earlier.
 [^7]: Biswas Rai and Bhau: Vishwas Rao, the Peshwa's son, and Sadashiv Rao Bhau, who led the great Maratha army north.

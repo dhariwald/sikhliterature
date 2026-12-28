@@ -124,7 +124,7 @@ and no want and no pain will be left to him. (11)
 ਟਹਿਲ ਰਤਨ ਸਿੰਘ ਨੈ ਕਰੀ ਗੁਰ ਇਤ ਉਤ ਰਖੈ ਸਹਾਇ ॥੧੨॥
 
 Beside the Darbar of Sri Ramdas, with mind and body, wealth and heart,\
-Ratan Singh did this service. May the Guru be his helper here and there. (12)
+Rattan Singh did this service. May the Guru be his helper here and there. (12)
 
 ਦੋਹਰਾ *Dohra*
 
@@ -139,7 +139,7 @@ Read it there every day, and be happy, happy, happy. (13)
 ਸ਼ਯਾਮ ਸਿੰਘ ਕੋ ਦੋਹਤ੍ਰੋ ਰਤਨ ਸਿੰਘ ਜਿਸ ਨਾਮ ॥\
 ਸ੍ਰੀ ਸੁਧਾਸਰ ਢਿਗ ਜਿਸੈ ਮੀਰਾਂ ਕੋਟ ਗਿਰਾਮ ॥੧੪॥
 
-The daughter's son of Shyam Singh, whose name is Ratan Singh:\
+The daughter's son of Shyam Singh, whose name is Rattan Singh:\
 near the holy Sudhasar is his village, Mirankot.[^6] (14)
 
 ---

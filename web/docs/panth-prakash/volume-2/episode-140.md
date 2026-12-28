@@ -182,7 +182,7 @@ and we go about ready to kill you. (19)
 ਤੁਮ ਹੋ ਜੱਟ ਹਮ ਹੈਂ ਰਜਪੂਤ ॥ ਹਮਰੋ ਤੁਮਰੋ ਆਦਿ ਨ ਸੂਤ ॥\
 ਘੜੂਅਨ ਵਾਲਨ ਯੌ ਸੁਨ ਲਈ ॥ ਅਗਯੋਂ ਉਨ੍ਹੈਂ ਭੀ ਗਾਲੀ ਦਈ ॥੨੦॥
 
-"You are Jats and we are Rajputs.\
+"You are Jatts and we are Rajputs.\
 Between us and you the thread never ran straight."\
 The men of Gharuan heard this,\
 and they in their turn gave them abuse. (20)
@@ -256,7 +256,7 @@ and the Mazhabis[^6] turned, who kept together. (28)
 ਆਯੋ ਘਨੱਯੋ ਸੁਨ ਸੋ ਵਾਜ ॥ ਸਿੰਘ ਪੁਰੀਏ ਭੀ ਕਰੈਂ ਸੁ ਕਾਜ ॥\
 ਡੱਲੇਵਾਲੀਏ ਥੇਊ ਜੋਊ ॥ ਤਾਰਾ ਸਿੰਘ ਤੇ ਬਾਹਰ ਨ ਕੋਊ ॥੨੯॥
 
-The Ghanieke heard the call and came;\
+The Ghanaiyas heard the call and came;\
 the Singhpurias too were at the work.\
 As for those who were Dallewalias,\
 not one of them stood outside Tara Singh's word. (29)

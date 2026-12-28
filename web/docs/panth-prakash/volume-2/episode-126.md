@@ -202,7 +202,7 @@ He reached Daroli[^18] and made his camp, and there he was healed. (21)
 ਉਧਾਰ ਉਤਾਰਯੋ ਤੁਰਤ ਅਬ ਹਮ ਤੁਮ ਵਹੀ ਭਰਾਇ ॥੨੨॥
 
 Afterwards Sadik Beg sent money there for the wounds.\
-"I have paid my debt at once. Now let us and you be as we were. (22)
+"I have paid my debt at once. Now we and you are brothers as before. (22)
 
 ਚੌਪਈ *Chaupai*
 

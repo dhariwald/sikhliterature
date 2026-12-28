@@ -38,7 +38,7 @@ all four corners of the earth are in the patshahs' hands." (2)
 ਸਵਾ ਸੈ ਰੁਪਏ ਕੀ ਸੁਖਨੋ ਠਹਿਰਾਈ ॥ ਜੋੜ ਹੱਥ ਅਰਦਾਸ ਕਰਾਈ ॥੩॥
 
 Mohan said, "I will go to Delhi\
-and try some Jat's trick there."\
+and try some Jatt's trick there."\
 He vowed a hundred and twenty-five rupees,\
 and with joined hands had an ardās made. (3)
 
@@ -140,7 +140,7 @@ so Mohan and his son were glad. (14)
 ---
 ### Discussion
 
-1. Mohan calls his plan "a Jat's trick" (3–6). What is the trick, and is what he tells the patshah true?
+1. Mohan calls his plan "a Jatt's trick" (3–6). What is the trick, and is what he tells the patshah true?
 2. The gift that is meant to save them almost kills them (7–9). How does Mohan answer the danger?
 3. The Guru had said, "I want to make you one who can give land." Read the last verse again. Who gave the land?
 

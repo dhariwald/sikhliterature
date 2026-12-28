@@ -8,7 +8,7 @@
 >
 >**Big question:** Which wins a war: strength, or knowledge?
 >
->**New people:** Suraj Mal (ਸੂਰਜ ਮਲ), the Jat raja of Bharatpur; his kinsman Rai Mal (ਰਾਇ ਮੱਲ), who holds the fort of Koil; Zain Khan (ਜੈਨਾ), whom Ahmad Shah sets over Sirhind
+>**New people:** Suraj Mal (ਸੂਰਜ ਮਲ), the Jatt raja of Bharatpur; his kinsman Rai Mal (ਰਾਇ ਮੱਲ), who holds the fort of Koil; Zain Khan (ਜੈਨਾ), whom Ahmad Shah sets over Sirhind
 >
 >**The story**
 >
@@ -77,15 +77,15 @@ and Mughal and Pathan had lost their wits. (6)
 ਡੀਕ ਮਾਂਹਿ ਬਹੁਤੇ ਜਟ ਵਰੇ ॥ ਮਰਹਟੇ ਝੁਨਕੂ ਘੁਮੇਰਹਿ ਅੜੇ ॥\
 ਔਰ ਹੁਤੋ ਇਕ ਗੜ੍ਹ ਵਡ ਭਾਰੀ ॥ ਜਿਸ ਪਰ ਜਟ ਉਮੈਦ ਬਹੁ ਸਾਰੀ ॥੭॥
 
-Many Jats went into Deeg,\
+Many Jatts went into Deeg,\
 and Jhunku's Marathas held out at Kumher.[^7]\
 And there was one more fort, a mighty one,\
-in which the Jats had set all their hopes. (7)
+in which the Jatts had set all their hopes. (7)
 
 ਜੱਟ ਫੌਜ ਨਿਜ ਖਾਸੀ ਭਰੀ ॥ ਤੋਪ ਜੰਬੂਰੇ ਬਹੁ ਜੰਜਾਇਲ ਵਰੀ ॥\
 ਖਾਈ ਕੰਧ ਥੀ ਬੇਸ਼ ਬਨਾਈ ॥ ਸੁਰੰਗ ਹੱਲੇ ਕੀ ਭੈ ਨਹਿਂ ਕਾਈ ॥੮॥
 
-The Jats had filled it with their own best army,\
+The Jatts had filled it with their own best army,\
 with cannon, swivel guns and many long wall guns.[^8]\
 Moat and wall had been well made;\
 there was no fear of mine or assault. (8)
@@ -111,7 +111,7 @@ Twelve years' provisions were laid up in it. (10)
 ਬਹੁ ਗੁਮਰਾਹੀ ਜਟਨ ਮਨ ਰਹੈ ॥ ਜਾਤ ਬਨਜਾਰੋ ਫੌਜਨ ਕਹੈਂ ॥\
 ਮਧ ਧੌਂਸ ਉਨ ਦਈ ਬਜਾਈ ॥ ਅਹਮਦ ਸਾਹਿ ਸੋਊ ਸੁਨ ਪਾਈ ॥੧੧॥
 
-Great pride there was in the minds of the Jats.\
+Great pride there was in the minds of the Jatts.\
 "There go the Banjaras!"[^10] they said of armies passing by.\
 Inside the fort they beat the kettledrum,\
 and Ahmad Shah came to hear of it. (11)
@@ -135,8 +135,8 @@ so for one day he turned the Shah away. (13)
 ਮੌਤ ਜਟਨ ਕੀ ਨੇੜੈ ਆਈ ॥ ਜੱਟ ਨ ਟਲੈਂ ਸੁ ਜਾਂਹਿ ਬਜਾਈ ॥\
 ਫਿਰ ਸੁਨਯੋ ਸ਼ਾਹਿ ਮਨ ਕਰਯੋ ਕ੍ਰੋਧ ॥ ਅਗੈ ਨ ਜਾਵੈਂ ਇਨ ਬਿਨ ਸੋਧ ॥੧੪॥
 
-But the death of the Jats had drawn near.\
-The Jats would not stop; they went on beating it.\
+But the death of the Jatts had drawn near.\
+The Jatts would not stop; they went on beating it.\
 The Shah heard it again, and anger filled his mind:\
 "We go no further till these have been put right." (14)
 
@@ -238,7 +238,7 @@ He shared out the trenches on all four sides, and pitched his own camp on one. (
 ਮੱਧ ਕਿਲੇ ਬੇਗ਼ਮ ਹੁਇ ਸੋਵੈ ॥ ਚਾਰੋਂ ਤਰਫ਼ ਲੜਾਈ ਹੋਵੈ ॥੨੬॥
 
 In the fort was the raja's mother's brother,[^13]\
-a Jat by the name of Rai Mal.\
+a Jatt by the name of Rai Mal.\
 In the fort he slept without a care\
 while there was fighting on all four sides. (26)
 
@@ -439,7 +439,7 @@ he was the brother of Suraj Mal's wife. (49)
 ਤਬੈ ਆਗਰੋ ਛੁਟ ਗਯੋ ਜੱਟ ਭਯੋ ਬਹੁ ਥਰਥੱਲ ॥\
 ਕਾਬਲੀ ਹਿੰਦ ਸੁ ਆ ਵੜਯੋ ਦੱਖਨ ਗਈ ਸੁ ਗੱਲ ॥੫੦॥
 
-Then Agra too was given up, and there was great turmoil among the Jats.\
+Then Agra too was given up, and there was great turmoil among the Jatts.\
 The man of Kabul had come into Hind; the word of it went to the Deccan. (50)
 
 ਚੌਪਈ *Chaupai*
@@ -456,8 +456,8 @@ and could not shift the Marathas at all. (51)
 ਜੱਟ ਫਟਯੋ ਜਦ ਮਰਹਟੇ ਮਾਰੇ ॥ ਇਸ ਬਿਧ ਸਭਨ ਸੁ ਮਰਹਟੇ ਮਾਰੇ ॥੫੨॥
 
 Then the Turks made a scheme:\
-by oaths on their faith they split the Jat away.\
-When the Jat had split off, the Marathas were beaten;\
+by oaths on their faith they split the Jatt away.\
+When the Jatt had split off, the Marathas were beaten;\
 in this way they all struck the Marathas down.[^17] (52)
 
 ਦਿੱਲੀ ਲੀਨੀ ਸ਼ਾਹਿ ਛੁਡਾਈ ॥ ਨਜੀਬ ਖਾਨ ਰੁਹੇਲੋ ਦੀਓ ਵੜਾਈ ॥\
@@ -495,9 +495,9 @@ This is how it went till then. Hear now what came next. (56)
 ---
 ### Discussion
 
-1. The Jats beat their drum although Ahmad Shah's great army is passing by (11–14). Why do they do it? What does it cost them?
+1. The Jatts beat their drum although Ahmad Shah's great army is passing by (11–14). Why do they do it? What does it cost them?
 2. What does Ahmad Shah do that the Nawabs did not think of (18–20, 32–37)?
-3. At Panipat the Marathas lose because the Jats leave them (51–52). Compare this with the Khalsa. How have the Singhs managed, till now, to stay together?
+3. At Panipat the Marathas lose because the Jatts leave them (51–52). Compare this with the Khalsa. How have the Singhs managed, till now, to stay together?
 
 ---
 ### Notes
@@ -506,12 +506,12 @@ This is how it went till then. Hear now what came next. (56)
 [^2]: the Rohilla: Najib Khan, whose lands lay east of Delhi.
 [^3]: Bhau: Sadashiv Rao Bhau, who led the Marathas at Panipat.
 [^4]: Mathura: the holy city of Krishan, on the Jamuna south of Delhi.
-[^5]: Bharatpur: the capital of the Jat raja, west of Agra.
+[^5]: Bharatpur: the capital of the Jatt raja, west of Agra.
 [^6]: the Giljas: ਗਿਲਜੇ, the Afghans of Ahmad Shah.
-[^7]: Deeg and Kumher: ਡੀਕ, ਘੁਮੇਰ, forts of the Jat raja near Bharatpur. For Jhunku, see Episodes 125 and 128.
+[^7]: Deeg and Kumher: ਡੀਕ, ਘੁਮੇਰ, forts of the Jatt raja near Bharatpur. For Jhunku, see Episodes 125 and 128.
 [^8]: wall guns: ਜੰਜਾਇਲ, long heavy muskets fired from a rest.
 [^9]: Koil: ਕੋਇਲ, now called Aligarh.
-[^10]: Banjaras: ਬਨਜਾਰੇ, wandering traders who travelled in long trains with their pack animals. The Jats are mocking the armies.
+[^10]: Banjaras: ਬਨਜਾਰੇ, wandering traders who travelled in long trains with their pack animals. The Jatts are mocking the armies.
 [^11]: in his book: ਜੰਤ੍ਰ, a device or diagram, here the plans in the book on forts. This follows BSS.
 [^12]: the eight metals: ਅਸ੍ਟਧਾਤੀ, the hardest alloy men knew.
 [^13]: the raja's mother's brother: ਮਾਮਾ. In verse 49 he is the brother of Suraj Mal's wife, so he would be uncle to the raja's son.
