@@ -421,7 +421,7 @@ To this day his place has great glory. (49)
 ### Discussion
 
 1. Everyone else is overjoyed when Mohan wakes. Why is the Guru angry? Put his reasons in your own words. (14, 20–26, 29)
-2. Atal Rai does not argue or explain. How do you read his silence? What do you make of the Guru's words to him, and then of the boon? (30–34, 42–45)
+2. Atal Rai does not argue or explain. What does his silence show about him? How does the boon show the Guru's love for his son? (30–34, 42–45)
 
 ---
 ### Notes

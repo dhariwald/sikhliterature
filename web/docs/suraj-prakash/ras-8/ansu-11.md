@@ -349,7 +349,7 @@ He saw that evil would come to him. He saw what an ungrateful man he was. (34)
 ### Discussion
 
 1. Painda Khan is shown to be a liar in front of everyone. What are the ways in which he explains it to himself and to others? Who does he blame? (4, 9, 15, 28)
-2. The Guru says, "You ought to be in prison, and still we let you go." Was the punishment fair? Was letting him go wise? (5–12)
+2. The Guru says, "You ought to be in prison, and still we let you go" (10). What had Painda Khan done, and what does this show about the Guru? (5–12)
 
 ---
 ### Notes

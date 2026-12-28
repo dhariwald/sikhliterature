@@ -378,7 +378,7 @@ the Khalsa let disaster fall. (42)
 ---
 ### Discussion
 
-1. How does the Guru tell the Khalsa to treat a village that meets them, and one that does not? Is that fair? (24–26)
+1. How does the Guru tell the Khalsa to treat a village that meets them, and one that does not? How does he justify this? (22–26)
 2. What did the Khalsa gain in these raids besides fodder? What did the villagers lose? (28, 33–35, 40–42)
 
 ---

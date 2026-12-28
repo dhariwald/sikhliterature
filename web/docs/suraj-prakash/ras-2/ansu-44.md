@@ -512,7 +512,7 @@ and at the end he reached the highest and most beautiful state. (60)
 ### Discussion
 
 1. The Guru says that Manjh's food "becomes like a labourer's wage" (19). How does Manjh change what he does? (20–22)
-2. Manjh asks the Guru not to test other Sikhs so hard (52). What is the Guru's answer? (53–54) Do you agree with it?
+2. Manjh asks the Guru not to test other Sikhs so hard (52). What is the Guru's answer? (53–54)
 
 ---
 ### Notes

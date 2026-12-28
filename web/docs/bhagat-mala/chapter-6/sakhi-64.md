@@ -75,7 +75,7 @@ and wrote in the Granth Ji the bāṇī of undivided devotion.[^4] Whoever hears
 ---
 ### Discussion
 
-1. Paira crosses the sea to fetch the book, and the Guru tears it up. Was the journey wasted?
+1. Paira crosses the sea to fetch the book, and the Guru tears it up. What was the point of the journey?
 2. Compare what the pandit takes with him and what Paira takes. What does each one rely on?
 
 ---

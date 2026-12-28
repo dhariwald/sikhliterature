@@ -328,7 +328,7 @@ without a lord, and wounded, and without spirit, with their clothes torn, and wi
 ### Discussion
 
 1. The Guru gives several orders about the enemy, both the living and the dead. What are they? What picture of him do they add up to? (2, 5, 12–14, 28)
-2. The sword is worth a great deal, and the owner is dead. Why does the Guru care so much about it? Is the curse just? (17–22)
+2. The sword is worth a great deal, and the owner is dead. Why does the Guru care so much about it? (17–22)
 
 ---
 ### Notes

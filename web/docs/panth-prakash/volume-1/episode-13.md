@@ -103,7 +103,7 @@ where grass, the earth's own son,[^11] springs up, no grain grows in that field.
 ### Discussion
 
 1. Ram and Krishna left their kingdoms to their sons. What did the Guru do, and why does the poet call it greater? (8–9)
-2. Murray says that the Guru planned it, so the Turks are not to blame (6). How does Rattan Singh answer? Are you convinced?
+2. Murray says that the Guru planned it, so the Turks are not to blame (6). How does Rattan Singh answer? Is this convincing?
 
 ---
 ### Notes

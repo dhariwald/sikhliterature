@@ -116,7 +116,7 @@ and now I wish to sing its praise again. (11)
 ### Discussion
 
 1. Who are the father, the mother and the guru in verse 5? What does it mean to call your own mind a guru?
-2. "I go about with my head high, as king over all" (9). Is this pride? Read the rest of verses 8–9 before you answer.
+2. "I go about with my head high, as king over all" (9). Is this pride or something else? Read the rest of verses 8–9 before you answer.
 
 ---
 ### Notes

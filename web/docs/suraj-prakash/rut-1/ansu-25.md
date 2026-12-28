@@ -240,7 +240,7 @@ Nand Chand went and had it made ready, and had the liquor and all the spices wor
 ---
 ### Discussion
 
-1. The Guru says, "We shall be to the lords of the hills just what they are to us" (15). Is this a good rule for peace?
+1. The Guru says, "We shall be to the lords of the hills just what they are to us" (15). What will he never do first, and what will he do if he is attacked?
 2. What does the picture of the mirror mean? (16)
 
 ---

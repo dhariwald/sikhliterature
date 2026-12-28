@@ -1031,7 +1031,7 @@ They listened to the talk of mullahs and qazis and forgot the agreement. (118)
 ---
 ### Discussion
 
-1. Guru Nanak says that miracles carry a person away from Khuda (36–41). Why? What do you think of his answer?
+1. Guru Nanak says that miracles carry a person away from Khuda (36–41). What reasons does he give?
 2. On what terms does the Guru give the Patshahi, and how do the Mughals after Akbar break them? (101–113)
 
 ---

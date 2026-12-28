@@ -420,7 +420,7 @@ this was how it looked, in all its show.[^3] (49)
 ---
 ### Discussion
 
-1. "Yours is the seat of faqirs. Why have you taken up the ways of kings?" How does the Guru answer this? Do you find his answer convincing? (32, 37–39)
+1. "Yours is the seat of faqirs. Why have you taken up the ways of kings?" How does the Guru answer this? What does he teach about mīrī and pīrī? (32, 37–39)
 2. The Guru is ready to fight, and he also offers Abdul Khan a way out. Why do you think he does both? (39–43)
 
 ---

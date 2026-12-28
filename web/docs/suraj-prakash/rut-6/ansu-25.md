@@ -397,7 +397,7 @@ It is their own lies that will destroy them." (46)
 ---
 ### Discussion
 
-1. Mata Gujri says, "There is nothing as good as life." The Guru will not agree to go. Is one of them wrong, or are they looking at different things? (14–18, 36–46)
+1. Mata Gujri says, "There is nothing as good as life." The Guru will not trust the oaths. What does he see that the others do not? (14–18, 36–46)
 2. The Guru has wealth in his house, and hungry Singhs before him. Why does he not spend it on food for them? (19–23)
 
 ---

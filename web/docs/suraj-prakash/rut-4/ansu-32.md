@@ -261,7 +261,7 @@ It was a festival that brought happiness to all. They ate and drank, and went to
 ---
 ### Discussion
 
-1. The Marwari follows the Guru's words exactly, and no work gets done (9–15). What do he and the Guru each teach the other?
+1. The Marwari follows the Guru's words exactly, and no work gets done (9–15). What does this teach?
 2. What does the Khalsa do at Dussehra that is prayer, and what is training for war? (23–28)
 
 ---

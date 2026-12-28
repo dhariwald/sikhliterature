@@ -398,7 +398,7 @@ That would be the best thing now." (46)
 ### Discussion
 
 1. The siddhs and the pīrs both offer to destroy Chandu. What reasons does the Guru give each of them? (5–8, 10–13)
-2. The Sikhs of Lahore wish that the Guru would accept the match. Would it have been "the best thing"? What would have been lost? (28–29, 44–46)
+2. The Sikhs of Lahore wish that the Guru would accept the match (44–46). What would have been lost if he had? (28–29)
 
 ---
 ### Notes

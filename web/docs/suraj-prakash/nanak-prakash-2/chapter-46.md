@@ -633,7 +633,7 @@ and praised Bala greatly.\
 ### Discussion
 
 1. The Guru calls the boy over and then gives him no work. What was he looking for? (9–11)
-2. "Bodies meet and then must part; but those whose minds have met are never parted" (53). What does the Guru mean? Do you agree?
+2. "Bodies meet and then must part; but those whose minds have met are never parted" (53). What does the Guru mean? Whom does it make you think of?
 
 ---
 ### Notes
