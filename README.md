@@ -78,7 +78,8 @@ for leftovers, on purpose. The tabs are listed near the end of `build()` in
 - **Split view**: all of a verse's Gurmukhi lines, then all its English.
 - **Line by line**: a Gurmukhi line, its English, the next Gurmukhi line...
 - **Paragraph**: a verse's lines run on as a paragraph, then its English. In prose (Bhagat
-  Mala) each passage has its English under it, and is a slide of its own.
+  Mala, Guru Kian Sakhian) each passage has its English under it, and is a slide of its own.
+  Prose pages open this way until the reader picks a layout; the rest open in split view.
 - **Continuous**: the Gurmukhi alone with no breaks, as in a manuscript. In a slideshow each
   section is one slide, and the arrows turn it a screen at a time.
 

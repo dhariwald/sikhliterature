@@ -1122,7 +1122,8 @@ body.rdr-layout-lines .md-typeset .rdr-v-split { display: none; }
 .md-typeset .rdr-v-split > p.rdr-gm + p:not(.rdr-gm) { margin-top: calc(1em * var(--reader-gap)); }
 
 /* Paragraph: a verse's lines run on. Prose keeps each passage with its English. */
-body.rdr-layout-para .md-typeset .rdr-v-split br.rdr-br { display: none; }
+/* Set so by itself, on a prose page, it leaves any verses quoted there line by line. */
+body.rdr-layout-para:not(.rdr-layout-auto) .md-typeset .rdr-v-split br.rdr-br { display: none; }
 body.rdr-layout-para .md-typeset .rdr-prose .rdr-v-split { display: none; }
 body.rdr-layout-para .md-typeset .rdr-prose .rdr-v-lines { display: block; }
 body.rdr-layout-para .md-typeset .rdr-pair > .rdr-pg { font-weight: inherit; }

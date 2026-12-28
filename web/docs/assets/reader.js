@@ -141,6 +141,8 @@
     wrap: 0,         // slideshow: a chhand averaging more words a line than this
                      // has its Gurmukhi lines broken (0 = never)
     layout: 'split', // split | lines | para | flow   -- how a verse is laid out
+    picked: false,   // the reader has chosen a layout; until then prose is set
+                     // in paragraphs and everything else in split view
     perslide: 'verse', // verse | line  -- slideshow, line-by-line layout only
     build: false,    // slideshow, 1 verse per slide: reveal the lines one at a time
     wheel: false,    // slideshow: the mouse wheel changes slide
@@ -182,6 +184,8 @@
       for (k in DEFAULTS) if (raw[k] !== undefined && raw[k] !== null) out[k] = raw[k];
       /* One slider used to set both spaces. */
       if (raw.gap === undefined) out.gap = out.pspace;
+      /* Saved before "picked" was: only split view may never have been a choice. */
+      if (raw.picked === undefined) out.picked = out.layout !== 'split';
       if (!/^(auto|day|sepia|night|custom)$/.test(out.theme) && !themeById(out.theme)) out.theme = 'auto';   /* a theme since removed */
       if (typeof raw.before === 'boolean') out.before = raw.before ? 'en' : 'off';   /* it was a switch */
     } catch (e) { /* private mode, blocked storage — defaults are fine */ }
@@ -189,7 +193,10 @@
   }
 
   function save() {
-    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+    var out = {};
+    for (var k in S) out[k] = S[k];
+    if (!S.picked) out.layout = DEFAULTS.layout;     /* this page's own, not a setting */
+    try { localStorage.setItem(KEY, JSON.stringify(out)); } catch (e) {}
   }
 
   /* Is a page of this colour dark enough to want light text? */
@@ -261,6 +268,7 @@
     document.body.classList.toggle('rdr-layout-lines', S.layout === 'lines');
     var laid = !!document.querySelector('.rdr-verse');
     document.body.classList.toggle('rdr-layout-para', laid && S.layout === 'para');
+    document.body.classList.toggle('rdr-layout-auto', !S.picked);
     document.body.classList.toggle('rdr-layout-flow', flowing());
     document.body.classList.toggle('rdr-one-line', S.layout === 'para' || (S.layout === 'lines' && S.perslide === 'line'));
     document.body.classList.toggle('rdr-no-foot', !S.track);
@@ -1583,6 +1591,7 @@
   function build() {
     if (document.querySelector('.rdr-fab')) return;
     buildVerses();
+    if (!S.picked && document.querySelector('.rdr-prose')) S.layout = 'para';
     markGurmukhi();
     markGurbani();
     markOpening();
@@ -1883,6 +1892,7 @@
       /* The page changes length: keep the same verse in view. */
       var keep = !para && window.scrollY > 200 && hasBlocks() && window.SIKHLIT_READER.here();
       S.layout = v;
+      S.picked = true;
       if (v === 'flow') S.gurmukhi = true;
       apply(); save();
       paintLayout();

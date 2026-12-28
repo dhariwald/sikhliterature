@@ -446,7 +446,13 @@ def _find_audio(page, files):
     return None
 
 
+# "70. ਸਾਖੀ ..." on a line of its own is a sakhi's number and name. Markdown
+# would make it a list and start it at 1.
+_GM_NUMBERED = re.compile(r'(?m)(?<=\n\n)(\d+)\.(?= [\u0a00-\u0a7f][^\n]*\n\n(?!\d+\. ))')
+
+
 def on_page_markdown(markdown, page, config, files):
+    markdown = _GM_NUMBERED.sub(r'\1\\.', markdown)
     if getattr(page, 'sikhlit_title', None):
         page.meta.setdefault('title', page.sikhlit_title)
     page.meta['_audio'] = _find_audio(page, files)
