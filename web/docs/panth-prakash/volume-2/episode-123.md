@@ -225,7 +225,7 @@ here too the Singhs came to misery. (23)
 ਪਹਿਰ ਤੀਸਰੇ ਪੀ ਸੁਖਾ ਚੜਯੋ ਸੁੱਖਾ ਸਿੰਘ ਤਖਾਣ ॥\
 ਸ਼ਯਾਮ ਸਿੰਘ ਕੋ ਪਾਲਕੋ ਕੰਬੋ ਮਾੜੀਵਾਨ ॥੨੪॥
 
-In the afternoon Sukha Singh the Tarkhan[^21] drank his bhang[^22] and rode out,\
+In the afternoon Sukha Singh the Tarkhan[^21] drank his sukkhā[^22] and rode out,\
 the foster son of Sham Singh, the man of Mari Kamboki. (24)
 
 ਚੌਪਈ *Chaupai*
@@ -486,7 +486,7 @@ and the rule of the Mughals was taken away from Delhi. (5)
 [^19]: Kushal Singh Ramgarhia: brother of Jassa Singh Ramgarhia. BSS: he was killed while out hunting.
 [^20]: the Lahori gate: one of the gates of the walled city.
 [^21]: Tarkhan: the caste of carpenters.
-[^22]: bhang: ਸੁਖਾ, sukkhā, the hemp drink of the Nihangs. The word plays on the name of Sukha Singh.
+[^22]: sukkhā: ਸੁਖਾ, the hemp drink of the Nihangs. The word plays on the name of Sukha Singh.
 [^23]: Nihangs: ਨਿਹੰਗ, warriors of the Khalsa who have no fear of death.
 [^24]: shahīd: ਸ਼ਹੀਦ, one who gives his life for the faith.
 [^25]: from one great bowl: ਸੁਨਹਿਰੋ, sunahirā, the large iron bowl from which the Singhs ate together.

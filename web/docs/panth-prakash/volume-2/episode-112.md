@@ -710,7 +710,7 @@ it is the Khalsa that saves and the Khalsa that kills. (83)
 ਖਾਲਸੇ ਨੁਗਦਨ ਸੋ ਨਵਾਬੈ ਮਾਰੇ ॥ ਅਰਦਾਸਨ ਸੋਂ ਪਤਿਸ਼ਾਹ ਬਹੁ ਗਾਰੇ ॥\
 ਅਪੁਠੇ ਸੋਟੇ ਜਿਮੀਂ ਪਰ ਲਾਵੈਂ ॥ ਸਿਰ ਪਤਿਸ਼ਾਹੋਂ ਛਤ੍ਰ ਗਿਰਾਵੈਂ ॥੮੪॥
 
-"The Khalsa kills nawabs with pellets of bhang,[^34]\
+"The Khalsa kills nawabs with pellets of sukkhā,[^34]\
 and by its ardās has melted many Patshahs away.\
 Its Singhs strike their staves upside down on the ground,\
 and the canopies come down from over the Patshahs' heads." (84)
@@ -833,7 +833,7 @@ and alms were given to the poor. (93)
 [^31]: the twelve villages: BSS: the estate given to Kapur Singh with the nawabship, which the Nawab had since taken back.
 [^32]: once had his home: BSS: Kapur Singh's mother and father lived there. Kulwant Singh: his ancestors founded the village.
 [^33]: Satguru: ਸਤਿਗੁਰ, the true Guru.
-[^34]: pellets of bhang: ਨੁਗਦਾ, nugdā, the ball of leaf left when the drink has been ground and strained.
+[^34]: pellets of sukkhā: ਨੁਗਦਾ, nugdā, the ball of leaf left when the drink has been ground and strained.
 [^35]: maund: ਮਣ, maṇ, a weight of about 37 kg.
 [^36]: janeu: ਜਨੇਊ, janeū, the sacred thread worn by Hindus of the upper castes.
 [^37]: kaṛāh: ਕੜਾਹ, the sweet of flour, butter and sugar shared out in the Guru's name.

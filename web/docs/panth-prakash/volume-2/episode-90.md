@@ -216,7 +216,7 @@ where the war drums beat and the banner swayed. (21)
 That wise Singh came up to them,\
 and found the Khalsa seated in a dīvān.[^15]\
 They were singing shabads, the rabāb[^16] was playing,\
-others were grinding bhang and roasting meat.[^17] (22)
+others were grinding sukkhā and roasting meat.[^17] (22)
 
 ਕੋ ਘੋੜੈ ਕੋ ਮਾਲਸ਼ ਕਰੈ ॥ ਕੋ ਸ਼ਸਤ੍ਰ ਮਾਂਜ ਉੱਜਲ ਕਰ ਧਰੈ ॥\
 ਕੋਊ ਤੀਰ ਕੋ ਬੰਦੂਕ ਚਲਾਵਹਿ ॥ ਕੋਊ ਉਂਗਲ ਪਰ ਚੱਕ੍ਰ ਘੁਮਾਵਹਿ ॥੨੩॥
@@ -796,7 +796,7 @@ the Singhs at once plundered the country and lived on it. (87)
 [^14]: written orders: ਪ੍ਰਵਾਨੋ, parwana.
 [^15]: dīvān: the Khalsa's gathering, here an assembly for bāṇī and kīrtan.
 [^16]: rabāb: the stringed instrument of kīrtan.
-[^17]: bhang: ਸੁੱਖਾ, sukkhā, the Nihangs' name for it (Baba Santa Singh: the shahīdī degh, ground and made ready). The poet's ਮਾਜ ਪ੍ਰਸ਼ਾਦਿ is read with Kulwant Singh as meat.
+[^17]: sukkhā: ਸੁੱਖਾ, the hemp drink of the Nihangs (Baba Santa Singh: the shahīdī degh, ground and made ready). The poet's ਮਾਜ ਪ੍ਰਸ਼ਾਦਿ is read with Kulwant Singh as meat.
 [^18]: arrows: tīr; muskets: bandūk; chakra: ਚੱਕ੍ਰ, the steel throwing ring with a sharp edge, spun on the finger before it is thrown. Baba Santa Singh: they were practising.
 [^19]: chaur: the whisk waved over the Guru, here waved over the Singhs. Baba Santa Singh: they had come from far away, and served one another.
 [^20]: twigs: ਦਾਤਨ, dātan, a twig chewed to clean the teeth. Baba Santa Singh: one Singh stood holding the water while another cleaned his teeth.
