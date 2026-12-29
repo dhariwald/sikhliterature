@@ -23,6 +23,15 @@ def _contents():
         return yaml.safe_load(fh)
 
 
+def _questions():
+    '''questions.yml: what the Sikh asks in a reading, by book/part and number.'''
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'questions.yml')
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding='utf-8') as f:
+        return yaml.safe_load(f) or {}
+
+
 def _load():
     return _contents()['texts']
 
@@ -355,6 +364,7 @@ def on_files(files, config):
     generate('index.md', home)
 
     # ---- one index per text, one per division ----------------------------
+    asked = _questions()
     for text in texts:
         index = ['# ' + _titled(text), '']
         if text.get('subtitle'):
@@ -383,9 +393,12 @@ def on_files(files, config):
                 leaf = slug + '-' + str(n).zfill(2) + '.md'
                 tag = ' &middot; *audio*' if voiced(_uri(text, div, n)) else ''
                 head = _header(os.path.join(docs_dir, _uri(text, div, n)))
-                desc = (' <span class="idx-head">' + _gm_first(head) + '</span>') if head else ''
-                index.append('- [' + name + '](' + div['slug'] + '/' + leaf + ')' + desc + tag)
-                division.append('- [' + name + '](' + leaf + ')' + desc + tag)
+                ask = (asked.get(text['slug'] + '/' + div['slug']) or {}).get(n)
+                desc = (' <span class="idx-what">' +
+                        ('<span class="idx-ask">' + _html.escape(ask) + '</span> ' if ask else '') +
+                        ('<span class="idx-head">' + _gm_first(head) + '</span>' if head else '') + tag + '</span>')
+                index.append('- [' + name + '](' + div['slug'] + '/' + leaf + ')' + desc)
+                division.append('- [' + name + '](' + leaf + ')' + desc)
 
             index.append('')
             division += ['', '</div>', '', '[All of ' + text['title'] + '](../index.md)']

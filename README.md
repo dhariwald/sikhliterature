@@ -20,6 +20,12 @@ the reading appears in the index, the sidebar and the search.
 
 To correct a reading already posted, open its file, click the pencil, edit, commit.
 
+## Questions on an index page
+
+`web/questions.yml` holds what the Sikh asks in a reading. The book's index page shows the
+question above the reading's title. To change one, edit its line and commit. Leave a reading
+out when nobody in it asks anything, and only its title shows. So far it covers Bhagat Mala.
+
 ## Adding an audio reading
 
 Put the recording under `web/docs/audio/`, at the same path as the reading, with the same

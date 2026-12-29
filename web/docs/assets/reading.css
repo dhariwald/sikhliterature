@@ -1100,7 +1100,6 @@ body.rdr-para .md-typeset a.rdr-next { margin: 0; }
 
 /* Short header beside each reading on the index pages. */
 .md-typeset .idx-head { color: var(--md-default-fg-color--light); }
-.md-typeset .idx-head { margin-left: .5em; }
 
 /* ---------------------------------------------------------------------------
    Verse layout (reader.js builds both views of every verse it can pair):
@@ -1446,27 +1445,37 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(2.4
 .md-typeset .idx-empty { opacity: .55; }
 .md-typeset .idx .headerlink { display: none; }
 
+/* A plain list with no bullets: the number, then what the Sikh asks, if anyone asks
+   (questions.yml), over the title. The whole row is the link. */
+.md-typeset .idx-text ul { display: grid; grid-template-columns: max-content minmax(0, 1fr); margin: 1em 0; padding: 0; list-style: none; }
+.md-typeset .idx-text li { position: relative; display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; column-gap: 1.4em; margin: 0; padding: .4em 0; }
+.md-typeset .idx-text li > a::after { content: ""; position: absolute; inset: 0; }
+[dir] .md-typeset .idx-text ul li { margin-left: 0; }
+.md-typeset .idx-text li:hover > a { text-decoration: underline; text-underline-offset: .2em; }
+.md-typeset .idx-ask { display: block; font-weight: 500; }
+.md-typeset .idx-ask + .idx-head { font-size: .88em; }
+.md-typeset .idx-text li:hover .idx-ask { color: var(--md-accent-fg-color); }
+@media (max-width: 44.9em) {
+  .md-typeset .idx-text li > a .idx-gm { display: block; }
+}
+
 /* Columns, ruled like the main page. They need more room across than a page of
    verse does. (idx-cards: they used to be boxes.) */
 .idx-cards .md-typeset.md-content__inner { max-width: 68rem; }
-.idx-cards .idx-text ul {
+.idx-cards .md-typeset .idx-text ul {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 15em), 1fr));
   gap: 0 2em;
 }
-.idx-cards .md-typeset .idx-text ul { margin: 1em 0; padding: 0; list-style: none; }
 .idx-cards .md-typeset .idx-text li {
-  position: relative;
-  margin: 0;
+  display: block;
+  grid-column: auto;
   padding: .8em 0;
   border-top: 1px solid var(--md-default-fg-color--lightest);
 }
-.idx-cards .md-typeset .idx-text li:hover > a { text-decoration: underline; text-underline-offset: .2em; }
 .idx-cards .md-typeset .idx-text li > a { font-weight: 600; }
 .idx-cards .md-typeset .idx-text li .idx-gm { display: block; }
 .idx-cards .md-typeset .idx-text .idx-head { display: block; margin: .1em 0 0; }
-/* The whole entry is the link. */
-.idx-cards .md-typeset .idx-text li > a::after { content: ""; position: absolute; inset: 0; }
 
 @media print { .idx-tools { display: none; } }
 
