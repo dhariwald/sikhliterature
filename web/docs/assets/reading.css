@@ -1743,6 +1743,7 @@ body.rdr-para:is(.rdr-edge, .rdr-no-foot) .rdr-fab:not(:hover, :focus-within) bu
   .md-typeset .idx-plan tr { display: grid; grid-template-columns: 2.2em auto minmax(0, 1fr); padding: .7em 0; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
   .md-typeset .idx-plan :is(tbody th, td) { padding: 0 1em 0 0; border: 0; }
   .md-typeset .idx-plan .plan-day { color: var(--md-default-fg-color--light); font-size: .82em; line-height: 1.83; }
+  .md-typeset .idx-plan .plan-day:empty { display: none; }
   .md-typeset .idx-plan .plan-day::before { content: attr(data-day) ", "; }
   .md-typeset .idx-plan td:last-child { grid-column: 2 / -1; padding: .2em 0 0; }
 }

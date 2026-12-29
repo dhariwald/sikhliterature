@@ -278,8 +278,9 @@ def _plan_page(plan, days, texts, posted, asked, docs_dir):
     '''One grade's page: a row for each class, with its two dates and its readings.'''
     where = 'plans.yml, ' + plan['title']
     classes = plan['classes']
-    if len(classes) != len(days):
-        raise ValueError(where + ': ' + str(len(classes)) + ' classes for ' + str(len(days)) + ' dates')
+    wanted = sum(1 for d in days if not d.get('text'))
+    if len(classes) != wanted:
+        raise ValueError(where + ': ' + str(len(classes)) + ' classes for ' + str(wanted) + ' dates')
     by_slug = {t['slug']: t for t in texts}
     esc = _html.escape
 
@@ -316,19 +317,22 @@ def _plan_page(plan, days, texts, posted, asked, docs_dir):
            '<div class="idx idx-plan">',
            '<table class="plan"><thead><tr><th scope="col">Class</th><th scope="col">Day 1</th><th scope="col">Day 2</th>'
            '<th scope="col">Reading</th></tr></thead><tbody>']
-    for n, ((two, one), items) in enumerate(zip(days, classes), 1):
+    n = 0
+    for d in days:
+        if d.get('text'):
+            items, label = [{'text': d['text'], 'test': d.get('test')}], ''
+        else:
+            items, label = classes[n], str(n + 1)
+            n += 1
         lines = []
         for item in items:
-            for key, label in (('text', ''), ('day1', 'Day 1: '), ('day2', 'Day 2: ')):
-                if key in item:
-                    body = esc(label + item[key])
-                    break
-            else:
-                body = reading(item)
+            body = esc(item['text']) if 'text' in item else reading(item)
             lines.append('<li>' + ('<strong>' + body + '</strong>' if item.get('test') else body) + '</li>')
-        out.append('<tr id="class-' + str(n) + '" data-last="' + max(one, two).isoformat() + '"><th scope="row">' + str(n) + '</th>'
-                   '<td class="plan-day" data-day="Day 1"><time datetime="' + one.isoformat() + '">' + day(one) + '</time></td>'
-                   '<td class="plan-day" data-day="Day 2"><time datetime="' + two.isoformat() + '">' + day(two) + '</time></td>'
+        dates = [d.get('day1'), d.get('day2')]
+        out.append('<tr' + (' id="class-' + label + '" data-last="' + max(filter(None, dates)).isoformat() + '"' if label else '') +
+                   '><th scope="row">' + label + '</th>' +
+                   ''.join('<td class="plan-day" data-day="' + name + '">' + ('<time datetime="' + x.isoformat() + '">' + day(x) + '</time>' if x else '') + '</td>'
+                           for name, x in zip(('Day 1', 'Day 2'), dates)) +
                    '<td><ul>' + ''.join(lines) + '</ul></td></tr>')
     out += ['</tbody></table>', '</div>', '']
     return out
