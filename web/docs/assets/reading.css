@@ -1452,9 +1452,11 @@ body.has-audio.rdr-para .md-typeset.md-content__inner { padding-bottom: calc(2.4
 .md-typeset .idx-text li > a::after { content: ""; position: absolute; inset: 0; }
 [dir] .md-typeset .idx-text ul li { margin-left: 0; }
 .md-typeset .idx-text li:hover > a { text-decoration: underline; text-underline-offset: .2em; }
-.md-typeset .idx-ask { display: block; font-weight: 500; }
+/* The first line of every row is in full ink, question or title, so no row looks faded. */
+.md-typeset .idx-ask { display: block; }
+.md-typeset .idx-what > .idx-head:first-child { color: inherit; }
 .md-typeset .idx-ask + .idx-head { font-size: .88em; }
-.md-typeset .idx-text li:hover .idx-ask { color: var(--md-accent-fg-color); }
+.md-typeset .idx-text li:hover .idx-what > :first-child { color: var(--md-accent-fg-color); }
 @media (max-width: 44.9em) {
   .md-typeset .idx-text li > a .idx-gm { display: block; }
 }
