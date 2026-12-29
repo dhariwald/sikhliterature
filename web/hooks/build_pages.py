@@ -8,6 +8,7 @@ the sidebar -- nothing empty to click into.
 Nothing in here needs editing to add readings; edit contents.yml instead.
 '''
 
+import hashlib
 import html as _html
 import os
 import re
@@ -704,3 +705,25 @@ def on_nav(nav, config, files):
 
     walk(nav.items)
     return nav
+
+
+_OWN = re.compile(r'((?:href|src)="[^"]*?)(assets/[\w-]+\.(?:css|js))"')
+_STAMP = {}
+
+
+def on_post_page(output, page, config):
+    '''Put a mark of its contents on the address of each of the site's own style
+    and script files. A browser keeps those for a while, so after a change it could
+    show a new page with the old styling; a new mark makes it fetch the new file.'''
+    def stamp(m):
+        name = m.group(2)
+        if name not in _STAMP:
+            path = os.path.join(config['docs_dir'], name)
+            if os.path.exists(path):
+                with open(path, 'rb') as fh:
+                    data = fh.read()
+            else:                                  # gurmukhi-fonts.js, made by the build
+                data = repr(_font_list(config['docs_dir'])).encode()
+            _STAMP[name] = hashlib.sha256(data).hexdigest()[:8]
+        return m.group(1) + name + '?v=' + _STAMP[name] + '"'
+    return _OWN.sub(stamp, output)
