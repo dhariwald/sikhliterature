@@ -93,8 +93,8 @@ to destroy the enemies, the Lord of avatars will come down as an avatar. (140)
 
 To destroy all sins in their multitude, he will be called the Kalki avatar;[^6]\
 on a great winged horse of Turkestan, he will draw his sword and brandish it.[^7]\
-As a lion comes out of a mountain, so he will come in glory from the temple;\
-great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari.[^8] (141)
+As a lion comes out of a mountain,[^8] so he will come in glory from the temple;\
+great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari.[^9] (141)
 
 ਰੂਪ ਅਨੂਪ ਸਰੂਪ ਮਹਾ ਲਖਿ ਦੇਵ ਅਦੇਵ ਲਜਾਵਹਿਗੇ ॥\
 ਅਰਿ ਮਾਰਿ ਸੁਧਾਰ ਕੇ ਟਾਰਿ ਘਣੇ ਬਹੁਰੋ ਕਲਿ ਧਰਮ ਚਲਾਵਹਿਗੇ ॥\
@@ -131,9 +131,9 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 ਨਰ ਨਾਰਦ ਤੁੰਬਰ ਕਿੰਨਰ ਜਛ ਸੁ ਬੀਨ ਪ੍ਰਬੀਨ ਬਜਾਵਹਿਗੇ ॥\
 ਭਲੁ ਭਾਗ ਭਯਾ ਇਹ ਸੰਭਲ ਕੇ ਹਰਿ ਜੂ ਹਰਿ ਮੰਦਰਿ ਆਵਹਿਗੇ ॥੧੪੫॥
 
-Shesh, Indra, Shiva, Ganesh and the Moon will sing his praise well;[^9]\
-ganas, ghosts, wandering spirits, ghouls and fairies will raise the loud cry of victory.[^10]\
-Nar, Narad, Tumbar, Kinnars and Yakshas will play the bīn with skill;[^11]\
+Shesh, Indra, Shiva, Ganesh and the Moon will sing his praise well;[^10]\
+ganas, ghosts, wandering spirits, ghouls and fairies will raise the loud cry of victory.[^11]\
+Nar, Narad, Tumbar, Kinnars and Yakshas will play the bīn with skill;[^12]\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (145)
 
 ਤਾਲ ਮ੍ਰਿਦੰਗ ਮੁਚੰਗ ਉਪੰਗ ਸੁਰੰਗ ਸੇ ਨਾਦ ਸੁਨਾਵਹਿਗੇ ॥\
@@ -141,7 +141,7 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 ਗਣ ਦੁੰਦਭਿ ਢੋਲਨ ਘੋਰ ਘਨੀ ਸੁਨਿ ਸਤ੍ਰੁ ਸਬੈ ਮੁਰਛਾਵਹਿਗੇ ॥\
 ਭਲੁ ਭਾਗ ਭਯਾ ਇਹ ਸੰਭਲ ਕੇ ਹਰਿ ਜੂ ਹਰਿ ਮੰਦਰਿ ਆਵਹਿਗੇ ॥੧੪੬॥
 
-Cymbals and mridang, muchaṅg and upaṅg will sound their bright notes;[^12]\
+Cymbals and mridang, muchaṅg and upaṅg will sound their bright notes;[^13]\
 tambourines, water chimes, rabābs, trumpets and war conches beyond counting will be played.\
 Hearing the deep thunder of the war drums and the barrel drums, every enemy will fall in a faint;\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (146)
@@ -153,7 +153,7 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 
 He will look splendid with arrows, musket and bow, and a bright two-coloured quiver;\
 spears with their pennants, arrows and banners will flutter as the wind catches the cloth.\
-Ganas, Yakshas, Nagas, Kinnars and the famous Siddhas will all sing his praise;[^13]\
+Ganas, Yakshas, Nagas, Kinnars and the famous Siddhas will all sing his praise;[^14]\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (147)
 
 ਕਉਚ ਕ੍ਰਿਪਾਨ ਕਟਾਰਿ ਕਮਾਨ ਸੁਰੰਗ ਨਿਖੰਗ ਛਕਾਵਹਿਗੇ ॥\
@@ -182,7 +182,7 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 ਭਲੁ ਭਾਗ ਭਯਾ ਇਹ ਸੰਭਲ ਕੇ ਹਰਿ ਜੂ ਹਰਿ ਮੰਦਰਿ ਆਵਹਿਗੇ ॥੧੫੦॥
 
 As the arrows are loosed from the bows, warriors will leave the field and run in panic;\
-ganas, warrior spirits and vetalas, dreadful to look on, will stand in glory at the front of the battle.[^14]\
+ganas, warrior spirits and vetalas, dreadful to look on, will stand in glory at the front of the battle.[^15]\
 Ganas and famous Siddhas, rich in powers, will raise their hands and proclaim his fame;\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (150)
 
@@ -191,8 +191,8 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 ਭਵ ਭਾਰ ਅਪਾਰ ਨਿਵਾਰਨ ਕੌ ਕਲਿਕੀ ਅਵਤਾਰ ਕਹਾਵਹਿਗੇ ॥\
 ਭਲੁ ਭਾਗ ਭਯਾ ਇਹ ਸੰਭਲ ਕੇ ਹਰਿ ਜੂ ਹਰਿ ਮੰਦਰਿ ਆਵਹਿਗੇ ॥੧੫੧॥
 
-Seeing his matchless beauty, his mighty form and limbs, Anang will be put to shame;[^15]\
-the world's past, its future and its present will all be stilled, for ever and in every place.[^16]\
+Seeing his matchless beauty, his mighty form and limbs, Anang will be put to shame;[^16]\
+the world's past, its future and its present will all be stilled, for ever and in every place.[^17]\
 To take away the boundless burden of the world, he will be called the Kalki avatar;\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (151)
 
@@ -203,7 +203,7 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 
 Taking the great burden off the earth, the large-eyed one will shine in great beauty;\
 he will drive out the wicked, those strong and stubborn fighters, and thunder like the storm clouds.\
-Kal, Narad, ghosts, ghouls and fairies will read out his letter of victory across the earth;[^17]\
+Kal, Narad, ghosts, ghouls and fairies will read out his letter of victory across the earth;[^18]\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (152)
 
 ਝਾਰਿ ਕ੍ਰਿਪਾਨ ਜੁਝਾਰ ਬਡੇ ਰਣ ਮਧ ਮਹਾ ਛਬਿ ਪਾਵਹਿਗੇ ॥\
@@ -213,7 +213,7 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 
 Sweeping great fighters down with his sword, he will shine in great beauty in the midst of the battle;\
 he will strew corpse upon corpse thick on the ground, and thunder like a bank of clouds.\
-Brahma, Rudra, and all that moves and all that is still will raise the loud cry of victory;[^18]\
+Brahma, Rudra, and all that moves and all that is still will raise the loud cry of victory;[^19]\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (153)
 
 ਤਾਰ ਪ੍ਰਮਾਨ ਉਚਾਨ ਧੁਜਾ ਲਖਿ ਦੇਵ ਅਦੇਵ ਤ੍ਰਸਾਵਹਿਗੇ ॥\
@@ -222,8 +222,8 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 ਭਲੁ ਭਾਗ ਭਯਾ ਇਹ ਸੰਭਲ ਕੇ ਹਰਿ ਜੂ ਹਰਿ ਮੰਦਰਿ ਆਵਹਿਗੇ ॥੧੫੪॥
 
 Seeing his banner as high as a palm tree, gods and demons will be struck with fear;\
-wearing kalgi and crest jewel, holding mace and spear, he will take his sword in hand and whirl it.[^19]\
-To destroy the sins of the world in their multitude, Kalki will make dharam run in the Kaliyuga;\
+wearing kalgi and crest jewel, holding mace and spear, he will take his sword in hand and whirl it.[^20]\
+To destroy the sins of the world in their multitude, Kalki will make dharam run in the Kaliyuga;[^21]\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (154)
 
 ਪਾਨਿ ਕ੍ਰਿਪਾਨ ਅਜਾਨੁ ਭੁਜਾ ਰਣਿ ਰੂਪ ਮਹਾਨ ਦਿਖਾਵਹਿਗੇ ॥\
@@ -231,7 +231,7 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 ਗਣਿ ਭੂਤ ਪਿਸਾਚ ਪਰੇਤ ਪਰੀ ਮਿਲਿ ਜੀਤ ਕੇ ਗੀਤ ਗਵਾਵਹਿਗੇ ॥\
 ਭਲੁ ਭਾਗ ਭਯਾ ਇਹ ਸੰਭਲ ਕੇ ਹਰਿ ਜੂ ਹਰਿ ਮੰਦਰਿ ਆਵਹਿਗੇ ॥੧੫੫॥
 
-Sword in hand, his arms reaching to his knees, he will show his great form in the battle;[^20]\
+Sword in hand, his arms reaching to his knees, he will show his great form in the battle;[^22]\
 seeing the measureless radiance of that wise one, the gods in their sky chariots will be put to shame.\
 Ganas, ghosts, ghouls, wandering spirits and fairies will gather and sing songs of his victory;\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (155)
@@ -241,7 +241,7 @@ great is the good fortune of this Sambhal, for Hari Ji shall come to the temple 
 ਗਣ ਦੇਵ ਅਦੇਵ ਪਿਸਾਚ ਪਰੀ ਰਣ ਦੇਖਿ ਸਬੈ ਰਹਸਾਵਹਿਗੇ ॥\
 ਭਲੁ ਭਾਗ ਭਯਾ ਇਹ ਸੰਭਲ ਕੇ ਹਰਿ ਜੂ ਹਰਿ ਮੰਦਰਿ ਆਵਹਿਗੇ ॥੧੫੬॥
 
-When the drums beat in the hour of terror, he will make his horse dance on the field of battle;[^21]\
+When the drums beat in the hour of terror, he will make his horse dance on the field of battle;[^23]\
 he will draw arrow on bow, and take mace and spear, lance and trident in hand and whirl them.\
 Ganas, gods, demons, ghouls and fairies will all rejoice to see the battle;\
 great is the good fortune of this Sambhal, for Hari Ji shall come to the temple of Hari. (156)
@@ -259,7 +259,7 @@ and hosts of sages long for him. (157)
 ਕਰ ਅਰਿ ਧਰਮੰ ॥ ਪਰਹਰਿ ਕਰਮੰ ॥\
 ਘਰਿ ਘਰਿ ਵੀਰੰ ॥ ਪਰਹਰਿ ਧੀਰੰ ॥੧੫੮॥
 
-They took up the dharam of the enemy[^22]\
+They took up the dharam of the enemy[^24]\
 and cast off good deeds.\
 In house after house, brave men\
 cast off their steadfastness. (158)
@@ -275,10 +275,10 @@ there it was to be seen. (159)
 ਘਰਿ ਘਰਿ ਪੇਖੈ ॥ ਦਰ ਦਰ ਲੇਖੈ ॥\
 ਕਹੂੰ ਨ ਅਰਚਾ ॥ ਕਹੂੰ ਨ ਚਰਚਾ ॥੧੬੦॥
 
-One might look in house after house\
+One might look in house after house[^25]\
 and keep count at door after door:\
 nowhere was there worship,\
-nowhere any talk of the Lord.[^23] (160)
+nowhere any talk of the Lord.[^26] (160)
 
 ਮਧੁਭਾਰ ਛੰਦ ॥ *Madhubhar Chhand*
 
@@ -301,17 +301,17 @@ on every side there was injustice. (162)
 ਛਿਤ ਭਈ ਸੁਦ੍ਰ ॥ ਕ੍ਰਿਤ ਕਰਤ ਛੁਦ੍ਰ ॥\
 ਤਹ ਬਿਪ੍ਰ ਏਕ ॥ ਜਿਹ ਗੁਨ ਅਨੇਕ ॥੧੬੩॥
 
-The earth became Sudra[^24]\
+The earth became Sudra[^27]\
 and did base deeds.\
 In that place there was one Brahmin\
-who had many virtues. (163)
+who had many virtues.[^28] (163)
 
 ਪਾਧਰੀ ਛੰਦ ॥ *Padhari Chhand*
 
 ਨਿਤ ਜਪਤ ਬਿਪ੍ਰ ਦੇਬੀ ਪ੍ਰਚੰਡ ॥ ਜਿਹ ਕੀਨ ਧੂਮ੍ਰ ਲੋਚਨ ਦੁਖੰਡ ॥\
 ਜਿਹ ਕੀਨ ਦੇਵ ਦੇਵਿਸ ਸਹਾਇ ॥ ਜਿਹ ਲੀਨ ਰੁਦ੍ਰ ਕਰਿ ਬਚਾਇ ॥੧੬੪॥
 
-Day after day the Brahmin repeated the name of the mighty Goddess,[^25]\
+Day after day the Brahmin repeated the name of the mighty Goddess,[^29]\
 who cut Dhumar Lochan in two,\
 who came to the aid of the gods and their king,\
 who held out her hand and saved Rudra, (164)
@@ -328,7 +328,7 @@ and Chandika made him king of the gods. (165)
 ਗ੍ਰਿਹ ਹੁਤੀ ਤਾਸੁ ਇਸਤ੍ਰੀ ਕੁਚਾਰ ॥ ਤਿਹ ਗਹਿਓ ਨਾਹ ਦਿਨ ਇਕ ਨਿਹਾਰਿ ॥੧੬੬॥
 
 Night and day the noble Brahmin repeated her name,\
-she who in her fury killed Indra's enemy in battle.[^26]\
+she who in her fury killed Indra's enemy in battle.[^30]\
 In his house was a wife of wicked conduct,\
 and one day she saw her husband (at his worship) and caught him. (166)
 
@@ -353,7 +353,7 @@ and he will bind you and drive you out of the country." (168)
 ਨਹੀ ਲਖਾ ਤਾਹਿ ਬ੍ਰਹਮਾ ਕੁਨਾਰਿ ॥ ਧਰਮਾਰਥ ਆਨਿ ਲਿਨੋ ਵਤਾਰ ॥\
 ਸੂਦ੍ਰੰ ਸਮਸਤ ਨਾਸਾਰਥ ਹੇਤੁ ॥ ਕਲਕੀ ਵਤਾਰ ਕਰਬੇ ਸਚੇਤ ॥੧੬੯॥
 
-The wicked woman did not understand the Brahmin.[^27]\
+The wicked woman did not understand the Brahmin.[^31]\
 For the sake of dharam (the Lord) was to come and take on an avatar,\
 to destroy all the Sudras\
 and to awaken (the people), as the Kalki avatar. (169)
@@ -362,7 +362,7 @@ and to awaken (the people), as the Kalki avatar. (169)
 ਤਬ ਕੁੜ੍ਹੀ ਨਾਰਿ ਚਿਤ ਰੋਸ ਠਾਨਿ ॥ ਸੰਭਲ ਨਰੇਸ ਤਨ ਕਹੀ ਆਨਿ ॥੧੭੦॥
 
 For her own good he tried to stop the wicked woman,\
-but from fear of what people would say, the husband did not speak out.\
+but she had no fear of what people would say, and railed at her husband.[^32]\
 Then the woman seethed, her heart set on anger,\
 and she went and told the raja of Sambhal. (170)
 
@@ -392,15 +392,15 @@ or today I will cut you in two." (172)
 "Cut me in two, but I will not give up her service.\
 Listen, lord, I tell you the truth.\
 Let my body be cut into a thousand pieces:\
-I will not let go of the gracious Goddess's feet." (173)
+I will not let go of the gracious Goddess's feet."[^33] (173)
 
 ਸੁਨ ਭਯੋ ਬੈਨ ਸੂਦਰ ਸੁ ਕ੍ਰੁਧ ॥ ਜਣ ਜੁਟ੍ਰਯੋ ਆਣਿ ਮਕਰਾਛ ਜੁਧ ॥\
 ਦੋਊ ਦ੍ਰਿਗ ਸਕ੍ਰੁਧ ਸ੍ਰੋਣਤ ਚੁਚਾਨ ॥ ਜਨ ਕਾਲ ਤਾਹਿ ਦੀਨੀ ਨਿਸਾਨ ॥੧੭੪॥
 
 When the Sudra heard these words, he was filled with fury,\
-like Makrachh coming to join battle.[^28]\
+like Makrachh coming to join battle.[^34]\
 Both his eyes dripped blood in his rage,\
-as if Kal had beaten the drum for him.[^29] (174)
+as if Kal had beaten the drum for him.[^35] (174)
 
 ਅਤਿ ਗਰਬ ਮੂੜ ਭ੍ਰਿਤਨ ਬੁਲਾਇ ॥ ਉਚਰੇ ਬੈਨ ਇਹ ਹਣੋ ਜਾਇ ॥\
 ਲੈ ਗਏ ਤਾਸੁ ਦ੍ਰੋਹੀ ਦੁਰੰਤ ॥ ਜਹ ਸੰਭ੍ਰ ਸੁਭ ਦੇਵਲ ਸੁਭੰਤ ॥੧੭੫॥
@@ -415,21 +415,21 @@ to where the fair temple of Sambhal stood in its beauty. (175)
 
 They blindfolded him and tied his arms behind his back;\
 they drew a sword and made it dance in the hand.\
-When they raised the tegh to strike him,[^30]\
+When they raised the tegh to strike him,[^36]\
 the Brahmin fixed his mind on Kal. (176)
 
 ਜਬ ਕੀਯੋ ਚਿਤ ਮੋ ਬਿਪ੍ਰ ਧਿਆਨ ॥ ਤਿਹ ਦੀਨ ਦਰਸ ਤਬ ਕਾਲ ਆਨਿ ॥\
 ਨਹੀ ਕਰੋ ਚਿੰਤ ਚਿਤ ਮਾਝਿ ਏਕ ॥ ਤਵ ਹੇਤੁ ਸਤ੍ਰੁ ਹਨਿ ਹੈ ਅਨੇਕ ॥੧੭੭॥
 
 When the Brahmin fixed his mind on him in his heart,\
-Kal came and gave him his darshan.[^31]\
+Kal came and gave him his darshan.[^37]\
 "Do not let one worry into your heart;\
 for your sake I will kill many enemies." (177)
 
 ਤਬ ਪਰੀ ਸੂੰਕ ਭੋਹਰ ਮਝਾਰ ॥ ਉਪਜਿਓ ਆਨਿ ਕਲਕੀ ਵਤਾਰ ॥\
 ਤਾੜ ਪ੍ਰਮਾਨੁ ਕਰਿ ਅਸਿ ਉਤੰਗ ॥ ਤੁਰਕਛ ਸੁਵਛ ਤਾਜੀ ਸੁਰੰਗ ॥੧੭੮॥
 
-Then a great sound was heard in the chamber under the ground,[^32]\
+Then a great sound was heard in the chamber under the ground,[^38]\
 and the Kalki avatar came forth.\
 In his hand was a sword as tall as a palm tree,\
 and with him a splendid, bright-coloured horse of Turkestan. (178)
@@ -442,19 +442,19 @@ and with him a splendid, bright-coloured horse of Turkestan. (178)
 ਸਾਵਨ ਜਾਣ ਉਮੰਗੀ ਘਟਾ ਡਰਾਵਣੀ ॥੧੭੯॥
 
 Bright notes rang out and the war drums thundered,\
-as if Firangis were dancing and their ankle bells ringing.[^33]\
+as if Firangis were dancing and their ankle bells ringing.[^39]\
 Mace, trident, quiver and pennants swung to and fro,\
-as if the dreadful clouds of Savan had come rolling up.[^34] (179)
+as if the dreadful clouds of Savan had come rolling up.[^40] (179)
 
 ਬਾਣੇ ਅੰਗ ਭੁਜੰਗੀ ਸਾਵਲ ਸੋਹਣੇ ॥\
 ਤ੍ਰੈ ਸੈ ਹਥ ਉਤੰਗੀ ਖੰਡਾ ਧੂਹਿਆ ॥\
 ਤਾਜੀ ਭਉਰ ਪਿਲੰਗੀ ਛਾਲਾ ਪਾਈਆ ॥\
 ਭੰਗੀ ਜਾਣ ਭਿੜੰਗੀ ਨਚੇ ਦਾਇਰੀ ॥੧੮੦॥
 
-The clothes on his limbs were dark and beautiful as snakes;[^35]\
-he had drawn his khanda, three hundred hands high.[^36]\
+The clothes on his limbs were dark and beautiful as snakes;[^41]\
+he had drawn his khanda, three hundred hands high.[^42]\
 His horse leapt like a leopard,\
-as if drinkers of bhang were dancing in a ring.[^37] (180)
+as if drinkers of bhang were dancing in a ring.[^43] (180)
 
 ਬਜੇ ਨਾਦ ਸੁਰੰਗੀ ਅਣੀਆਂ ਜੁਟੀਆਂ ॥\
 ਪੈਰੇ ਧਾਰ ਪਵੰਗੀ ਫਉਜਾ ਚੀਰ ਕੈ ॥\
@@ -462,7 +462,7 @@ as if drinkers of bhang were dancing in a ring.[^37] (180)
 ਝਾੜਿ ਝੜਾਕ ਝੜੰਗੀ ਤੇਗਾ ਵਜੀਆਂ ॥੧੮੧॥
 
 The bright drums beat, and the front lines closed.\
-Horsemen cut through the armies and swam across the stream (of battle).\
+Horsemen cut through the armies and swam across the stream[^44] (of battle).\
 Handsome fighters rose with a bound and sprang,\
 and the swords that sever limbs rang out, crash upon crash. (181)
 
@@ -508,13 +508,13 @@ and this is how he thought: (583)
 *Apart from me there is no other,*\
 *and everywhere this is accepted.*\
 *I have conquered the world and made it my slave,*\
-*and I have made it repeat my name.*[^38] (584)
+*and I have made it repeat my name.*[^45] (584)
 
 ਜਗਿ ਐਸ ਰੀਤਿ ਚਲਾਇ ॥ ਸਿਰ ਅਤ੍ਰ ਪਤ੍ਰ ਫਿਰਾਇ ॥\
 ਸਬ ਲੋਗ ਆਪਨ ਮਾਨ ॥ ਤਰਿ ਆਂਖਿ ਅਉਰ ਨ ਆਨਿ ॥੫੮੫॥
 
 Such was the custom he set going in the world,\
-and he had the canopy turned above his head.[^39]\
+and he had the canopy turned above his head.[^46]\
 He counted all people as his own\
 and thought nothing of anyone else. (585)
 
@@ -522,14 +522,14 @@ and thought nothing of anyone else. (585)
 ਤਬ ਕਾਲ ਦੇਵ ਰਿਸਾਇ ॥ ਇਕ ਅਉਰ ਪੁਰਖ ਬਨਾਇ ॥੫੮੬॥
 
 No one repeated the name of Kal Purakh,\
-no one spoke the name of the Goddess.[^40]\
+no one spoke the name of the Goddess.[^47]\
 Then Lord Kal grew angry\
 and made another man. (586)
 
 ਰਚਿਅਸੁ ਮਹਿਦੀ ਮੀਰ ॥ ਰਿਸਵੰਤ ਹਾਠ ਹਮੀਰ ॥\
 ਤਿਹ ਤਉਨ ਕੋ ਬਧੁ ਕੀਨ ॥ ਪੁਨਿ ਆਪ ਮੋ ਕੀਅ ਲੀਨ ॥੫੮੭॥
 
-He created Mehdi Mir,[^41]\
+He created Mehdi Mir,[^48]\
 full of wrath, stubborn and mighty.\
 Mehdi Mir killed Kalki,\
 and (Kal) then merged him back into himself. (587)
@@ -556,7 +556,7 @@ the twenty-four avatars are complete. (588)
 Destroying him in this way,\
 (Kal) made the Satyuga shine forth.\
 The whole of the Kaliyuga had passed away,\
-and his own light merged into the Light.[^42] (1)
+and his own light merged into the Light.[^49] (1)
 
 ਮਹਿਦੀ ਭਰ੍ਯੋ ਤਬ ਗਰਬ ॥ ਜਗ ਜੀਤਯੋ ਜਬ ਸਰਬ ॥\
 ਸਿਰਿ ਅਤ੍ਰ ਪਤ੍ਰ ਫਿਰਾਇ ॥ ਜਗ ਜੇਰ ਕੀਨ ਬਨਾਇ ॥੨॥
@@ -655,42 +655,49 @@ and in this way it killed him. (11)
 [^1]: adharam (ਅਧਰਮ), the opposite of dharam: all that is against what is right.
 [^2]: dharam (ਧਰਮ), what is right; faith and duty.
 [^3]: Kal Purakh (ਕਾਲ ਪੁਰਖ), the Lord as all-conquering Time; also the Great Being (ਮਹਾ ਪੁਰਖ) and, from verse 174, Kal.
-[^4]: ਬਿਨੁ ਰੋਗ, without sickness, read of the Great Being himself. Jaggi reads it of the earth: to take away her burden and free her of her suffering.
+[^4]: ਬਿਨੁ ਰੋਗ, without sickness, read of the Great Being himself. Jaggi reads it of the earth: to take away her burden and free her of her suffering. Narain Singh reads it in the same way: the Lord himself is free of all sickness.
 [^5]: The four ages of the world (yugs) are the Satyuga, the age of truth, then the Treta, the Dvapar and the Kaliyuga, the dark age we live in; after the Kaliyuga the Satyuga begins again.
 [^6]: Kalki (ਕਲਿਕੀ, ਕਲਕੀ), the last of the twenty-four avatars, who comes at the end of the Kaliyuga.
-[^7]: ਤੁਰਕਛਿ, read with Jaggi as Turkestan, here and in verse 178. In verse 178 Kohli reads it as a quiver.
-[^8]: Sambhal (ਸੰਭਲ), the town where the Puranas say Kalki will be born; a town of that name stands in Uttar Pradesh, east of Delhi. ਹਰਿ ਮੰਦਰਿ, the temple of Hari; Jaggi: the temple of the town. This line closes every verse of the song.
-[^9]: Shesh (ਸੇਸ), the thousand-headed serpent who holds up the earth; Shiva and the Moon are the poet's ਮਹੇਸ and ਨਿਸੇਸ.
-[^10]: ganas (ਗਣ), the hosts of spirits who attend Shiva.
-[^11]: Nar (ਨਰ) and Narad (ਨਾਰਦ), sages; Tumbar (ਤੁੰਬਰ), the singer of the gods; Kinnars (ਕਿੰਨਰ) and Yakshas (ਜਛ), beings who attend the gods; the Kinnars are heaven's musicians; bīn (ਬੀਨ), the vina, a stringed instrument.
-[^12]: mridang (ਮ੍ਰਿਦੰਗ), a barrel drum; muchaṅg (ਮੁਚੰਗ), the jaw harp; Jaggi: a sarangi; upaṅg (ਉਪੰਗ), an old instrument. In the next line, water chimes (ਬਾਰ ਤਰੰਗ), bowls of water struck with sticks; rabāb (ਰਬਾਬ), the plucked lute Bhai Mardana played.
-[^13]: Nagas (ਭੁਜੰਗ), the serpent beings; Siddhas (ਸਿਧ), yogis who have won miraculous powers.
-[^14]: warrior spirits (ਬੀਰ; Jaggi: the fifty-two Birs); vetalas (ਬਿਤਾਲ), spirits that live in corpses.
-[^15]: Anang (ਅਨੰਗ), the bodiless one: Kama, the god of love.
-[^16]: The line is unclear. Jaggi: in past, future and present there will be peace in every place in the world. Kohli: past, present and future, seeing him, will stand still where they are.
-[^17]: ਜੈਪਤ੍ਰ, a letter of victory, the written proof of a win.
-[^18]: Brahma is the poet's ਚਤੁਰਾਨਨ, the four-faced; Rudra (ਰੁਦ੍ਰ) is Shiva.
-[^19]: kalgi (ਕਲਗੀ), the plume worn on a royal turban; crest jewel (ਗਜਗਾਹ), read with Jaggi as an ornament of a raja's turban.
-[^20]: ਅਜਾਨੁ ਭੁਜਾ, arms that reach to the knees, an old mark of a great hero.
-[^21]: ਅਤੰਕ, terror; Jaggi: the time of the world's dissolution.
-[^22]: ਕਰ ਅਰਿ ਧਰਮੰ, read with Kohli: the people followed the enemy's dharam, the way of evil. Jaggi reads the line of Kalki, who takes up war. The poem now goes back to tell how things stood before Kalki came.
-[^23]: ਚਰਚਾ, holy talk. Jaggi: of Hari's name; Kohli: of the Vedas.
-[^24]: Sudra (ਸੁਦ੍ਰ, ਸੂਦ੍ਰ), the fourth of the four varnas. In the Puranas the Kaliyuga ends with the order of the varnas overturned and Sudras ruling as kings.
-[^25]: The Goddess is Chandi (Chandika, Durga). Her battles with Dhumar Lochan (ਧੂਮ੍ਰ ਲੋਚਨ), Shumbh and Nishumbh (ਸੁੰਭ, ਨੈਸੁੰਭ) are told in Chandi di Vaar.
-[^26]: ਬਾਸਵਾਰ, the enemy of Vasava (Indra). Jaggi: Mahikhasur.
-[^27]: This verse is unclear. Jaggi: she did not understand the Brahmin's power; Kal Purakh took the avatar for dharam, to destroy all the Sudras and to make people aware. Kohli: she did not know that the Lord had come down as Kalki.
-[^28]: Makrachh (ਮਕਰਾਛ), a demon of Ravan's army who fought Ram in the Ramayana.
-[^29]: ਨਿਸਾਨ, a drum. Jaggi: as if his own death had sounded its drum. Kal is both Time and Death.
-[^30]: tegh (ਤੇਗ), a sword.
-[^31]: darshan (ਦਰਸ), the sight of the Lord.
-[^32]: ਭੋਹਰ, an underground chamber; Jaggi: the one beneath the temple.
-[^33]: Firangis (ਫਿਰੰਗੀ), Europeans.
-[^34]: Savan (ਸਾਵਨ), the month of the rains, July to August.
-[^35]: Read of Kalki; Kohli reads it of his army.
-[^36]: khanda (ਖੰਡਾ), the double-edged sword. A hand (ਹਥ) is about 45 cm, so three hundred hands is about 135 m.
-[^37]: bhang (from ਭੰਗੀ, one who drinks it), a drink made from hemp leaves.
-[^38]: Kalki's thought is read with Kohli and Jaggi as *I*; the Gurmukhi names no speaker after the first line.
-[^39]: The canopy (ਅਤ੍ਰ ਪਤ੍ਰ), the royal umbrella held over a king.
-[^40]: ਦੇਵਿ, read with Kohli as the Goddess; Jaggi: the Lord.
-[^41]: Mehdi Mir (ਮਹਿਦੀ ਮੀਰ): the Mahdi, the guide whom many Muslims expect to come near the end of the world; mīr, a chief.
-[^42]: Jaggi: Kalki's light merged back into the Light it came from.
+[^7]: ਤੁਰਕਛਿ, read with Jaggi as Turkestan, here and in verse 178. In verse 178 Kohli reads it as a quiver. The Shiromani Steek pictures a beautiful winged horse of Turkestan, and Kalki mounted on it.
+[^8]: Shiromani Steek: as Durga's lion came out of Mount Kailash.
+[^9]: Sambhal (ਸੰਭਲ), the town where the Puranas say Kalki will be born; a town of that name stands in Uttar Pradesh, east of Delhi. ਹਰਿ ਮੰਦਰਿ, the temple of Hari; Jaggi: the temple of the town. This line closes every verse of the song. Narain Singh reads ਹਰਿ ਮੰਦਰ as the human body: Hari Ji will come in a human body. Of the town he says that most writers place it in the district of Moradabad, and then gives at length the view of Pandit Raj Narain, who argued that the true Shambhal lies in the Gobi in Mongolia: it was once an island city with sea and mountains on every side, and is now lost in sand. The Shiromani Steek adds a belief of its own: that from Sambhal Kalki will go on to Sri Harimandar Sahib at Amritsar and bow before Guru Granth Sahib.
+[^10]: Shesh (ਸੇਸ), the thousand-headed serpent who holds up the earth; Shiva and the Moon are the poet's ਮਹੇਸ and ਨਿਸੇਸ.
+[^11]: ganas (ਗਣ), the hosts of spirits who attend Shiva.
+[^12]: Nar (ਨਰ) and Narad (ਨਾਰਦ), sages; Tumbar (ਤੁੰਬਰ), the singer of the gods; Kinnars (ਕਿੰਨਰ) and Yakshas (ਜਛ), beings who attend the gods; the Kinnars are heaven's musicians; bīn (ਬੀਨ), the vina, a stringed instrument.
+[^13]: mridang (ਮ੍ਰਿਦੰਗ), a barrel drum; muchaṅg (ਮੁਚੰਗ), the jaw harp; Jaggi: a sarangi; upaṅg (ਉਪੰਗ), an old instrument. In the next line, water chimes (ਬਾਰ ਤਰੰਗ), bowls of water struck with sticks; rabāb (ਰਬਾਬ), the plucked lute Bhai Mardana played.
+[^14]: Nagas (ਭੁਜੰਗ), the serpent beings; Siddhas (ਸਿਧ), yogis who have won miraculous powers.
+[^15]: warrior spirits (ਬੀਰ; Jaggi: the fifty-two Birs); vetalas (ਬਿਤਾਲ), spirits that live in corpses.
+[^16]: Anang (ਅਨੰਗ), the bodiless one: Kama, the god of love.
+[^17]: The line is unclear. Jaggi: in past, future and present there will be peace in every place in the world. Kohli: past, present and future, seeing him, will stand still where they are. Narain Singh: past, future and present will stand still. Shiromani Steek: in all three times, everywhere, he will make dharam firm in all.
+[^18]: ਜੈਪਤ੍ਰ, a letter of victory, the written proof of a win.
+[^19]: Brahma is the poet's ਚਤੁਰਾਨਨ, the four-faced; Rudra (ਰੁਦ੍ਰ) is Shiva.
+[^20]: kalgi (ਕਲਗੀ), the plume worn on a royal turban; crest jewel (ਗਜਗਾਹ), read with Jaggi as an ornament of a raja's turban.
+[^21]: Narain Singh: to destroy the sins of the world, Kalki will set a most beautiful dharam going.
+[^22]: ਅਜਾਨੁ ਭੁਜਾ, arms that reach to the knees, an old mark of a great hero.
+[^23]: ਅਤੰਕ, terror; Jaggi: the time of the world's dissolution. Narain Singh and the Shiromani Steek agree with Jaggi: the drums will thunder as the clouds and the drum of death sound when the world ends.
+[^24]: ਕਰ ਅਰਿ ਧਰਮੰ, read with Kohli: the people followed the enemy's dharam, the way of evil. Jaggi reads the line of Kalki, who takes up war. The poem now goes back to tell how things stood before Kalki came. Narain Singh reads it of the people: they will leave good works and take up a dharam full of enmity. The Shiromani Steek reads it of Kalki: his dharam is to make war on the enemy, and he is beyond the wheel of deeds.
+[^25]: Narain Singh reads ਪੇਖੀਐ as a show: there will be shows in every house.
+[^26]: ਚਰਚਾ, holy talk. Jaggi: of Hari's name; Kohli: of the Vedas.
+[^27]: Sudra (ਸੁਦ੍ਰ, ਸੂਦ੍ਰ), the fourth of the four varnas. In the Puranas the Kaliyuga ends with the order of the varnas overturned and Sudras ruling as kings.
+[^28]: The Shiromani Steek calls him one who knows Brahm, and says that he repeated the name of the light which is the flame of the Timeless One.
+[^29]: The Goddess is Chandi (Chandika, Durga). Her battles with Dhumar Lochan (ਧੂਮ੍ਰ ਲੋਚਨ), Shumbh and Nishumbh (ਸੁੰਭ, ਨੈਸੁੰਭ) are told in Chandi di Vaar.
+[^30]: ਬਾਸਵਾਰ, the enemy of Vasava (Indra). Jaggi: Mahikhasur. Narain Singh: Nishumbh.
+[^31]: This verse is unclear. Jaggi: she did not understand the Brahmin's power; Kal Purakh took the avatar for dharam, to destroy all the Sudras and to make people aware. Kohli: she did not know that the Lord had come down as Kalki. Narain Singh: she did not know the Brahmin's power, that it was to spread dharam that the avatar had come, to destroy the Sudras and to wake Kalki. The Shiromani Steek takes it that a power had come in the form of this Brahmin for the sake of dharam, and that through him the Kalki avatar was brought forth.
+[^32]: Narain Singh and the Shiromani Steek both read the line this way: with no fear even of what people would say, she was shameless and began to quarrel with her husband. It can also be read of the husband: from fear of what people would say, he did not speak out.
+[^33]: The Shiromani Steek ends his answer so: "I will not turn my face from this great and generous power."
+[^34]: Makrachh (ਮਕਰਾਛ), a demon of Ravan's army who fought Ram in the Ramayana.
+[^35]: ਨਿਸਾਨ, a drum. Jaggi: as if his own death had sounded its drum. Kal is both Time and Death. Narain Singh: as if Kal had come and set his mark on him.
+[^36]: tegh (ਤੇਗ), a sword.
+[^37]: darshan (ਦਰਸ), the sight of the Lord.
+[^38]: ਭੋਹਰ, an underground chamber; Jaggi: the one beneath the temple. Narain Singh agrees: a dreadful voice was heard from the cellar of the temple, and with it Kalki came forth.
+[^39]: Firangis (ਫਿਰੰਗੀ), Europeans.
+[^40]: Savan (ਸਾਵਨ), the month of the rains, July to August.
+[^41]: Read of Kalki; Kohli reads it of his army. Narain Singh reads ਭੁਜੰਗ as the warriors, and the line as theirs: there were fine dark clothes on their bodies.
+[^42]: khanda (ਖੰਡਾ), the double-edged sword. A hand (ਹਥ) is about 45 cm, so three hundred hands is about 135 m.
+[^43]: bhang (from ਭੰਗੀ, one who drinks it), a drink made from hemp leaves. Narain Singh sees Shiva here: the warriors fight in a ring as Shiva's ganas, drunk with bhang, dance in a circle.
+[^44]: Narain Singh: the edge of the swords. The riders cut through the armies and passed beyond the edge of the swords.
+[^45]: Kalki's thought is read with Kohli and Jaggi as *I*; the Gurmukhi names no speaker after the first line.
+[^46]: The canopy (ਅਤ੍ਰ ਪਤ੍ਰ), the royal umbrella held over a king.
+[^47]: ਦੇਵਿ, read with Kohli as the Goddess; Jaggi: the Lord. Narain Singh agrees with Jaggi: he does not remember Akal Purakh.
+[^48]: Mehdi Mir (ਮਹਿਦੀ ਮੀਰ): the Mahdi, the guide whom many Muslims expect to come near the end of the world; mīr, a chief.
+[^49]: Jaggi: Kalki's light merged back into the Light it came from. Narain Singh agrees with Jaggi: the light of the Kalki avatar, which is his soul, went back into its own Light.

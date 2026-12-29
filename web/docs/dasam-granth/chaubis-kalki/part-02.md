@@ -37,7 +37,7 @@ and the people longed for the sight of him.[^1] (182)
 His fierce form shines out;\
 the sun looks and is ashamed.\
 His terrible splendour gleams\
-and laughs at the fiercest light. (183)
+and laughs at the fiercest light.[^2] (183)
 
 ਸੁ ਕੋਪਿ ਕੋਪ ਕੈ ਹਠੀ ॥ ਚਪੈ ਚਿਰਾਇ ਜਿਉ ਭਠੀ ॥\
 ਪ੍ਰਚੰਡ ਮੰਡਲੀ ਲਸੈ ॥ ਕਿ ਮਾਰਤੰਡ ਕੋ ਹਸੈ ॥੧੮੪॥
@@ -53,7 +53,7 @@ as if it laughed at the sun. (184)
 Strong men fan their anger to a blaze;\
 the company of the raja has set out.\
 They take weapons and missiles in hand,\
-each with a hero's own pride.[^2] (185)
+each with a hero's own pride.[^3] (185)
 
 ਤੋਮਰ ਛੰਦ ॥ *Tomar Chhand*
 
@@ -63,7 +63,7 @@ each with a hero's own pride.[^2] (185)
 Warriors make weapons and missiles dance\
 and feed the blaze of anger in their hearts.\
 On fine horses of Turkestan,\
-tall and handsome, they join the play of war.[^3] (186)
+tall and handsome, they join the play of war.[^4] (186)
 
 ਕਰਿ ਕ੍ਰੋਧ ਪੀਸਤ ਦਾਤ ॥ ਕਹਿ ਆਪੁ ਆਪਨ ਬਾਤ ॥\
 ਭਟ ਭੈਰਹਵ ਹੈ ਧੀਰ ॥ ਕਰਿ ਕੋਪ ਛਾਡਤ ਤੀਰ ॥੧੮੭॥
@@ -76,10 +76,10 @@ and in fury let their arrows go. (187)
 ਕਰ ਕੋਪ ਕਲਿ ਅਵਤਾਰ ॥ ਗਹਿ ਪਾਨਿ ਅਜਾਨ ਕੁਠਾਰ ॥\
 ਤਨਕੇਕ ਕੀਨ ਪ੍ਰਹਾਰ ॥ ਭਟ ਜੂਝ ਗਯੋ ਸੈ ਚਾਰ ॥੧੮੮॥
 
-The Kali avatar was enraged;[^4]\
+The Kali avatar was enraged;[^5]\
 in his long-armed hand he took the axe.\
 He struck one light blow,\
-and four hundred warriors fell in the fight. (188)
+and four hundred warriors fell in the fight.[^6] (188)
 
 ਭੜਥੂਆ ਛੰਦ ॥ *Bharthua Chhand*
 
@@ -89,7 +89,7 @@ and four hundred warriors fell in the fight. (188)
 Drums pound,\
 voices roar,\
 Arab horses leap,\
-ghazis bellow.[^5] (189)
+ghazis bellow.[^7] (189)
 
 ਛੁਟਕੰਤ ਤੀਰੰ ॥ ਬਬਕੰਤ ਬੀਰੰ ॥\
 ਢਲਕੰਤ ਢਾਲੰ ॥ ਉਠਕੰਤ ਤਾਲੰ ॥੧੯੦॥
@@ -113,7 +113,7 @@ and flames leap up. (191)
 Wounds stream,\
 and zeal shines through.\
 Heroes fall;\
-cowards are drenched with fear.[^6] (192)
+cowards are drenched with fear.[^8] (192)
 
 ਟੁਟੰਤੰਤ ਖੋਲੰ ॥ ਢਮੰਕੰਤ ਢੋਲੰ ॥\
 ਟਟੰਕੰਤ ਤਾਲੰ ॥ ਨਚੰਤੰਤ ਬਾਲੰ ॥੧੯੩॥
@@ -145,7 +145,7 @@ men brim with wrath. (195)
 They let fly their arrows,\
 and cowards run.\
 Wounds stream\
-and glisten where they are.[^7] (196)
+and glisten where they are.[^9] (196)
 
 ਤਤਕੰਤ ਅੰਗੰ ॥ ਜੁਟਕੰਤ ਜੰਗੰ ॥\
 ਉਲਥਥ ਲੁਥੰ ॥ ਪਲੁਥਤ ਜੁਥੰ ॥੧੯੭॥
@@ -161,7 +161,7 @@ whole bands lie tangled. (197)
 Shields swing,\
 garlands are strung.\
 Shiva dances;\
-heads are cut away.[^8] (198)
+heads are cut away.[^10] (198)
 
 ਉਛੰਕੰਤ ਤਾਜੀ ॥ ਬਹੰਤੰਤ ਗਾਜੀ ॥\
 ਲੁਟੰਤੰਤ ਲੁਥੰ ॥ ਕਟੰਤੰਤ ਮੁਖੰ ॥੧੯੯॥
@@ -185,7 +185,7 @@ and Kali laughs. (200)
 Heroes close,\
 arrows fly.\
 Maidens choose their men,\
-and shields sink down.[^9] (201)
+and shields sink down.[^11] (201)
 
 ਸੁਮਤੰਤ ਮਦੰ ॥ ਉਠੈ ਸਦ ਗਦੰ ॥\
 ਕਟੰਤੰਤ ਅੰਗੰ ॥ ਗਿਰੰਤੰਤ ਜੰਗੰ ॥੨੦੨॥
@@ -233,7 +233,7 @@ cowards run. (206)
 Shiva dances\
 and strings the heads.\
 The little drum beats\
-and Bhairav roams.[^10] (207)
+and Bhairav roams.[^12] (207)
 
 ਨਚੰਤੰਤ ਬਾਲੰ ॥ ਤੁਟੰਤੰਤ ਤਾਲੰ ॥\
 ਮਚੰਤੰਤ ਵੀਰੰ ॥ ਭਜੰਤੰਤ ਭੀਰੰ ॥੨੦੮॥
@@ -281,7 +281,7 @@ they reel up again. (212)
 They cry for water;\
 young men are cut down.\
 One arrow flies,\
-and many are pierced.[^11] (213)
+and many are pierced.[^13] (213)
 
 ਅਨੂਪ ਨਿਰਾਜ ਛੰਦ ॥ *Anup Niraj Chhand*
 
@@ -290,9 +290,9 @@ and many are pierced.[^11] (213)
 ਚਹੰਤ ਜੈਤ ਪਤ੍ਰਣੰ ਕਰੰਤ ਘਾਵ ਦੁਧਰੰ ॥\
 ਤੁਟੰਤ ਅਸਤ੍ਰ ਸਸਤ੍ਰਣੋ ਲਸੰਤ ਉਜਲੋ ਫਲੰ ॥੨੧੪॥
 
-His matchless form is seen, and the best of warriors are angry;[^12]\
+His matchless form is seen, and the best of warriors are angry;[^14]\
 armed and girded they rise up, men who fan their fury to a blaze.\
-They want the letter of victory, and deal wounds hard to bear;[^13]\
+They want the letter of victory, and deal wounds hard to bear;[^15]\
 weapons and missiles break, and the bright blades gleam. (214)
 
 ਉਠੰਤ ਭਉਰ ਭੂਰਣੋ ਕਢੰਤ ਭੈਕਰੀ ਸੁਰੰ ॥\
@@ -303,7 +303,7 @@ weapons and missiles break, and the bright blades gleam. (214)
 Shapes of dread rise whirling and utter terrible cries;\
 cowards run in terror, and heroes of fine splendour roar.\
 Shiva dances on the field till the beat of the dance breaks;\
-the swords of Kshatriyas clash, and maces ring with bells. (215)
+the swords of Kshatriyas clash, and maces ring with bells.[^16] (215)
 
 ਭਜੰਤ ਆਸੁਰੀ ਸੁਤੰ ਉਠੰਤ ਭੈਕਰੀ ਧੁਣੰ ॥\
 ਚਲੰਤ ਤੀਛਣੋ ਸਰੰ ਸਿਲੇਣ ਉਜਲੀ ਕ੍ਰਿਤੰ ॥\
@@ -312,8 +312,8 @@ the swords of Kshatriyas clash, and maces ring with bells. (215)
 
 The sons of demons flee, and a dreadful sound rises;\
 sharp arrows go, whetted bright on stone.\
-Yoginis dance on the field, and it flashes in the fourteen directions;[^14]\
-the mountain of gold trembles, and every direction is afraid.[^15] (216)
+Yoginis dance on the field, and it flashes in the fourteen directions;[^17]\
+the mountain of gold trembles, and every direction is afraid.[^18] (216)
 
 ਨਚੰਤ ਬੀਰ ਬਾਵਰੰ ਖਹੰਤ ਬਾਹਣੀ ਧੁਜੰ ॥\
 ਬਰੰਤ ਅਛ੍ਰਣੋ ਭਟੰ ਪ੍ਰਬੀਨ ਚੀਨ ਸੁਪ੍ਰਭੰ ॥\
@@ -321,9 +321,9 @@ the mountain of gold trembles, and every direction is afraid.[^15] (216)
 ਹਸੰਤ ਜਛ ਗੰਧ੍ਰਬੰ ਪਿਸਾਚ ਭੂਤ ਪ੍ਰੇਤਨੰ ॥੨੧੭॥
 
 Mad warrior spirits dance, and the banners of armies brush together;\
-apsaras know the skilled and splendid warriors, and choose them.\
+apsaras know the skilled and splendid warriors, and choose them.[^19]\
 Witches babble in their rage with spells beyond number;\
-Yakshas, Gandharvas, pishachas, ghosts and spirits laugh.[^16] (217)
+Yakshas, Gandharvas, pishachas, ghosts and spirits laugh.[^20] (217)
 
 ਭਰੰਤ ਚੁਚ ਚਾਵਡੀ ਭਛੰਤ ਫਿਕ੍ਰਣੀ ਤਨੰ ॥\
 ਡਕੰਤ ਡਾਕਣੀ ਡੁਲੰ ਭਰੰਤ ਪਤ੍ਰ ਸ੍ਰੋਣਤੰ ॥\
@@ -331,8 +331,8 @@ Yakshas, Gandharvas, pishachas, ghosts and spirits laugh.[^16] (217)
 ਅਟੁਟ ਹਾਸਣੋ ਹਸੰ ਖਿਮੰਤ ਉਜਲੋ ਅਸੰ ॥੨੧੮॥
 
 Vultures fill their beaks, and jackals eat the bodies;\
-dakinis belch and sway, and fill their bowls with blood.[^17]\
-The Goddess and Shiva drink the good wine, and laugh;[^18]\
+dakinis belch and sway, and fill their bowls with blood.[^21]\
+The Goddess and Shiva drink the good wine, and laugh;[^22]\
 they laugh without stopping, and bright swords flash. (218)
 
 ਅਕਵਾ ਛੰਦ ॥ *Akva Chhand*
@@ -409,7 +409,7 @@ they strike. (226)
 On Arab horses,\
 Shirazi horses,\
 men of honour\
-sit in splendour.[^19] (227)
+sit in splendour.[^23] (227)
 
 ਉਠਾਵੈ ॥ ਦਿਖਾਵੈ ॥\
 ਭ੍ਰਮਾਵੈ ॥ ਚਖਾਵੈ ॥੨੨੮॥
@@ -441,7 +441,7 @@ and choose the best of heroes. (230)
 ਰਣ ਭੂਮਿ ਤਜਤ ॥ ਮਨ ਮਾਝ ਲਜਤ ॥੨੩੧॥
 
 The horn of war sounds;\
-cowards hear it and run.\
+cowards hear it and run.[^24]\
 They leave the field of battle\
 with shame in their hearts. (231)
 
@@ -457,7 +457,7 @@ and they swim across the ocean of the world. (232)
 ਸਰਬੰਗ ਲਟਤ ॥ ਮਨਿ ਮਾਨ ਘਟਤ ॥੨੩੩॥
 
 They blaze with the colour of war;\
-the four-limbed army is torn.[^20]\
+the four-limbed army is torn.[^25]\
 It reels in every part,\
 and the pride in its heart sinks. (233)
 
@@ -497,7 +497,7 @@ and do not run two steps. (237)
 ਗਿਰਿ ਮੇਰੁ ਹਲਤ ॥ ਭਟ ਸ੍ਰੋਣ ਪਲਤ ॥੨੩੮॥
 
 Chakras go round on the field\
-and crush the pride of light.\
+and crush the pride of light.[^26]\
 Mount Meru shakes;\
 warriors are drenched in blood. (238)
 
@@ -507,7 +507,7 @@ warriors are drenched in blood. (238)
 They blaze with the colour of war;\
 great drums sound.\
 They stand like posts driven into the field,\
-and swordsmen make their war.[^21] (239)
+and swordsmen make their war.[^27] (239)
 
 ਕ੍ਰਿਪਾਨ ਕਿਰਤ ॥ ਕਰਿ ਕੋਪ ਭਿਰਤ ॥\
 ਨਹੀ ਫਿਰੈ ਫਿਰਤ ॥ ਅਤਿ ਚਿਤ ਚਿਰਤ ॥੨੪੦॥
@@ -557,7 +557,7 @@ unyielding. (244)
 They came close\
 and shouted,\
 flames of fire\
-newly fed.[^22] (245)
+newly fed.[^28] (245)
 
 ਸੁ ਬਾਣੰ ॥ ਸੁਧਾਣੰ ॥\
 ਅਚਾਣੰ ॥ ਜੁਆਣੰ ॥੨੪੬॥
@@ -613,7 +613,7 @@ with sharp arrows. (251)
 They overturn,\
 they are thrown down,\
 they do not let go,\
-they tear up.[^23] (252)
+they tear up.[^29] (252)
 
 ਬਬਕੈ ॥ ਨ ਥਕੈ ॥\
 ਧਸਕੈ ॥ ਝਝਕੈ ॥੨੫੩॥
@@ -629,7 +629,7 @@ and shake the foe. (253)
 Good swords in hand,\
 unmarked,\
 wonderful,\
-not to be broken. (254)
+not to be broken.[^30] (254)
 
 ਝਮਕੈ ॥ ਖਿਮਕੈ ॥\
 ਬਬਕੈ ॥ ਉਥਕੈ ॥੨੫੫॥
@@ -679,7 +679,7 @@ here they sway and sway. (259)
 Here they groan aloud,\
 here the ranks are splendid;\
 here they fall and lose their senses,\
-here ghosts dance.[^24] (260)
+here ghosts dance.[^31] (260)
 
 ਕਿ ਬੁਠੇਤਿ ਬਾਣੰ ॥ ਕਿ ਜੁਝੇਤਿ ਜੁਆਣੰ ॥\
 ਕਿ ਮਥੇਤਿ ਨੂਰੰ ॥ ਕਿ ਤਕੇਤਿ ਹੂਰੰ ॥੨੬੧॥
@@ -687,7 +687,7 @@ here ghosts dance.[^24] (260)
 Here arrows rain,\
 here young men fight and die;\
 here brows are full of light,\
-here houris gaze. (261)
+here houris gaze.[^32] (261)
 
 ਕਿ ਜੁਜੇਤਿ ਹਾਥੀ ॥ ਕਿ ਸਿਝੇਤਿ ਸਾਥੀ ॥\
 ਕਿ ਭਗੇਤਿ ਵੀਰੰ ॥ ਕਿ ਲਗੇਤਿ ਤੀਰੰ ॥੨੬੨॥
@@ -733,7 +733,7 @@ like quick lightning in the sky. (266)
 ਕਿ ਗਜੈਤਿ ਗਾਜੀ ॥ ਕਿ ਪੇਲੇਤਿ ਤਾਜੀ ॥੨੬੭॥
 
 Here shot flies,\
-here it falls like hail;[^25]\
+here it falls like hail;[^33]\
 here ghazis bellow,\
 here they push their horses on. (267)
 
@@ -757,7 +757,7 @@ and never give their backs. (269)
 ਕਿ ਮੁਛੇਤਿ ਬੰਕੀ ॥ ਕਿ ਹਠੇਤਿ ਹੰਕੀ ॥੨੭੦॥
 
 Here they hurl javelins,\
-here they roar out loud;\
+here they roar out loud;[^34]\
 here are men of curling moustache,\
 here are the stubborn and the proud. (270)
 
@@ -832,8 +832,8 @@ their bodies wet with blood. (278)
 ਇਹ ਬਿਧਿ ਮਚਾ ਪ੍ਰਚੰਡ ਰਣ ਅਰਧ ਮਹੂਰਤ ਉਦੰਡ ॥\
 ਬੀਸ ਅਯੁਤ ਦਸ ਸਤ ਸੁਭਟ ਜੁਝਤ ਭਏ ਅਡੰਡ ॥੨੭੯॥
 
-In this way the fierce battle blazed, for half a muhurat, untamed;[^26]\
-two lakh and one thousand warriors, whom none had ever punished, fought and died.[^27] (279)
+In this way the fierce battle blazed, for half a muhurat, untamed;[^35]\
+two lakh and one thousand warriors, whom none had ever punished, fought and died.[^36] (279)
 
 ਰਸਾਵਲ ਛੰਦ ॥ *Rasaval Chhand*
 
@@ -841,7 +841,7 @@ two lakh and one thousand warriors, whom none had ever punished, fought and died
 ਉਡੀ ਬੰਬ ਰੈਣੰ ॥ ਛੁਹੀ ਸੀਸ ਗੈਣੰ ॥੨੮੦॥
 
 The raja of Sambhal heard it\
-and came into his own.[^28]\
+and came into his own.[^37]\
 The war drum sounded, the dust flew up\
 and touched the head of the sky. (280)
 
@@ -850,7 +850,7 @@ and touched the head of the sky. (280)
 
 Helmets shone on heads\
 and looked like many suns.\
-His body was like the Moon's own lord;[^29]\
+His body was like the Moon's own lord;[^38]\
 what words could tell of it? (281)
 
 ਮਨੋ ਸਿਧ ਸੁਧੰ ॥ ਸੁਭੀ ਜ੍ਵਾਲ ਉਧੰ ॥\
@@ -859,7 +859,7 @@ what words could tell of it? (281)
 He was like the purest of Siddhas,\
 like a tall flame, beautiful.\
 He had girded on weapons and quiver;\
-you would take him for the teacher Drona.[^30] (282)
+you would take him for the teacher Drona.[^39] (282)
 
 ਮਹਾ ਢੀਠ ਢੂਕੇ ॥ ਮੁਖੰ ਮਾਰ ਕੂਕੇ ॥\
 ਕਰੈ ਸਸਤ੍ਰ ਪਾਤੰ ॥ ਉਠੈ ਅਸਤ੍ਰ ਘਾਤੰ ॥੨੮੩॥
@@ -873,7 +873,7 @@ and missiles rise and wound. (283)
 ਉਠੈ ਛਿਛ ਇਛੰ ॥ ਬਹੈ ਬਾਣ ਤਿਛੰ ॥੨੮੪॥
 
 Sword rings on sword;\
-the fish of the river are put to shame.\
+the fish of the river are put to shame.[^40]\
 Spurts of blood leap up,\
 and sharp arrows fly. (284)
 
@@ -899,7 +899,7 @@ and still the battle goes on. (286)
 The eaters of flesh danced;\
 those who roam the sky laugh.\
 Shiva strings the heads,\
-like one tricked by wine.[^31] (287)
+like one tricked by wine.[^41] (287)
 
 ਛੁਟੈ ਸਸਤ੍ਰ ਧਾਰੰ ॥ ਕਟੈ ਅਸਤ੍ਰ ਝਾਰੰ ॥\
 ਗਿਰੇ ਰਤ ਖੇਤੰ ॥ ਕਟੇ ਬੀਰ ਅਚੇਤੰ ॥੨੮੮॥
@@ -921,7 +921,7 @@ and zeal climbs to double. (289)
 ਅਟਾ ਅਟ ਹਾਸੰ ॥ ਸੁ ਜੋਤੰ ਪ੍ਰਕਾਸੰ ॥੨੯੦॥
 
 The Goddess drinks blood\
-and laughs like a flash of light.[^32]\
+and laughs like a flash of light.[^42]\
 Peal upon peal of laughter:\
 her light shines out. (290)
 
@@ -961,7 +961,7 @@ and the great heroes bear them. (294)
 ਅਪੋ ਆਪ ਬਾਹੈ ॥ ਉਭੈ ਜੀਤ ਚਾਹੈ ॥੨੯੫॥
 
 Heroes took the field in earnest\
-and fight as wrestlers fight.\
+and fight as wrestlers fight.[^43]\
 Each strikes for himself,\
 and both want victory. (295)
 
@@ -995,7 +995,7 @@ and swift Arab horses run. (298)
 ਬੈਰਕ ਬਾਣ ਗਗਨ ਗਇਓ ਛਾਈ ॥ ਜਾਨੁਕ ਰੈਨ ਦਿਨਹਿ ਹੁਇ ਆਈ ॥੨੯੯॥
 
 A dreadful battle was fought, a horror;\
-ghosts, spirits and vetalas danced.[^33]\
+ghosts, spirits and vetalas danced.[^44]\
 Banners and arrows covered the sky\
 as if night had come in the day. (299)
 
@@ -1011,7 +1011,7 @@ and fearful crows and vultures fly. (300)
 ਮੁਰਲੀ ਨਾਦ ਨਫੀਰੀ ਬਾਜੇ ॥ ਭੀਰ ਭਯਾਨਕ ਹੁਐ ਤਜਿ ਭਾਜੇ ॥੩੦੧॥
 
 Dhol, mridang and nagara play,\
-cymbals, upaṅg and the twisting horn;[^34]\
+cymbals, upaṅg and the twisting horn;[^45]\
 flute, conch and war pipe sounded,\
 and cowards, terrified, left all and ran. (301)
 
@@ -1045,9 +1045,9 @@ somewhere fine lances and coats of mail. (304)
 ਇਕ ਐਸ ਜੂਝ ਮਰੰਤ ॥ ਜਨੁ ਖੇਲਿ ਫਾਗੁ ਬਸੰਤ ॥੩੦੫॥
 
 Limbs on the battlefield are coloured\
-like the flowers of the flame tree.[^35]\
+like the flowers of the flame tree.[^46]\
 Some fight and die in such a way\
-as if they had played Phag in spring.[^36] (305)
+as if they had played Phag in spring.[^47] (305)
 
 ਇਕ ਧਾਇ ਆਇ ਪਰੰਤ ॥ ਪਗ ਦ੍ਵੈ ਨ ਭਾਗਿ ਚਲੰਤ ॥\
 ਤਜਿ ਤ੍ਰਾਸ ਕਰਤ ਪ੍ਰਹਾਰ ॥ ਜਨੁ ਖੇਲ ਫਾਗਿ ਧਮਾਰ ॥੩੦੬॥
@@ -1066,39 +1066,51 @@ as if they were at the revels of Phag. (306)
 
 ---
 ### Notes
+
 [^1]: ਲੋਭ, longing, is read of the sight of Kalki. The first two verses are about him: some run, some cannot look away.
-[^2]: weapons (ਸਸਤ੍ਰ) are held in the hand, like the sword; missiles (ਅਸਤ੍ਰ) are thrown or shot, like the arrow.
-[^3]: ਰੰਗ is play, delight, colour, and also a field of show. ਰਣ ਰੰਗ, the play of war, runs all through these verses, often with the thought of the colour of blood.
-[^4]: ਕਲਿ ਅਵਤਾਰ, the avatar of the Kaliyuga: Kalki.
-[^5]: ghazi (ਗਾਜੀ), a brave fighter; first the Muslim word for one who fights for the faith.
-[^6]: ਭਿਗਤੰਤ, are wet. Jaggi: with sweat; or they tremble.
-[^7]: The line is unclear. Jaggi: the place itself shines with blood.
-[^8]: Shiva wears a garland of skulls and strings on it the heads of those who fall. He is called he of the skull garland in later verses.
-[^9]: houris (ਹੂਰ), the maidens of heaven. In the poetry of war they come down to the field and wed the heroes who die facing the foe.
-[^10]: Bhairav (ਭੈਰਵ), a fearful form of Shiva. The little drum (ਡਉਰੂ) is the one Shiva shakes as he dances.
-[^11]: ਪਾਨੰ, read with Jaggi as water. Kohli: hands fight with hands.
-[^12]: Read of Kalki, whose form the warriors see. Jaggi: warriors of great beauty are angry.
-[^13]: ਜੈਤ ਪਤ੍ਰ, a letter of victory, the written proof of a win.
-[^14]: yoginis (ਜੋਗਣੀ), wild spirits who attend the Goddess and drink blood on the field. The fourteen directions, or fourteen worlds, are the whole of creation.
-[^15]: The mountain of gold is Meru (Sumer), which in the old books stands at the centre of the world.
-[^16]: Yakshas (ਜਛ) and Gandharvas (ਗੰਧ੍ਰਬ) attend the gods; pishachas (ਪਿਸਾਚ) are demons that eat flesh.
-[^17]: dakinis (ਡਾਕਣੀ), witches who follow Kali and drink blood.
-[^18]: The Goddess (Kalika) and Shiva, read with Jaggi. Their wine is the blood of the field.
-[^19]: Shiraz, a city of Persia famous for its horses. ਸਲਾਜੀ, those who have a sense of honour. Kohli: feeling shy.
-[^20]: The old army had four limbs: elephants, chariots, horsemen and foot soldiers.
-[^21]: ਅਸਿਵਾਰ, read with Jaggi as swordsmen. Kohli: horsemen.
-[^22]: Read with Jaggi: as if fuel had been thrown into a furnace. Kohli: they fall and bow down.
-[^23]: This verse has only a few words. Jaggi: they pull out the arrows that have not passed through. Kohli: they grapple with one another.
-[^24]: Read with Kohli. Jaggi: the fallen regain their senses.
-[^25]: ਗੋਰੰ, read with Jaggi as shot. Kohli: ghosts rise from their graves.
-[^26]: A muhurat (ਮਹੂਰਤ) is about 48 minutes, so half of one is about 24.
-[^27]: A lakh (ਲਛ) is 100,000; the dead are 201,000.
-[^28]: This is the raja who ordered the Brahmin's death.
-[^29]: The Moon's lord is Shiva, who wears the crescent moon in his hair.
-[^30]: Drona (ਦ੍ਰੋਣ), the teacher who taught the Pandavas and the Kauravas the use of arms in the Mahabharat.
-[^31]: ਬਾਰੁਣੀਸੰ is unclear. It is read here of wine (ਬਾਰੁਣੀ), as Kohli reads it. Jaggi: as if he were playing a trick on Vishnu.
-[^32]: ਅੰਸੁ ਭੇਵੀ, read with Jaggi as lightning.
-[^33]: vetalas (ਬਿਤਾਲ), spirits that live in corpses.
-[^34]: mridang (ਮ੍ਰਿਦੰਗ), a barrel drum; nagara (ਨਗਾਰਾ), the great war drum; upaṅg (ਉਪੰਗ), an old instrument. The twisting horn is ਬੰਕਾਰਾ; Jaggi: vinas.
-[^35]: The flame tree is ਕਿੰਸਕ, also called dhak, palah or kesu. Its flowers cover the bare tree in bright red in spring.
-[^36]: Phag (ਫਾਗ), the play with colour at the spring festival, Holi.
+[^2]: Narain Singh: his splendour flashes as if a flame of fierce light were laughing.
+[^3]: weapons (ਸਸਤ੍ਰ) are held in the hand, like the sword; missiles (ਅਸਤ੍ਰ) are thrown or shot, like the arrow.
+[^4]: ਰੰਗ is play, delight, colour, and also a field of show. ਰਣ ਰੰਗ, the play of war, runs all through these verses, often with the thought of the colour of blood.
+[^5]: ਕਲਿ ਅਵਤਾਰ, the avatar of the Kaliyuga: Kalki.
+[^6]: ਤਨਕੇਕ, a little. Narain Singh reads the line the other way: he raised the axe with great force and struck.
+[^7]: ghazi (ਗਾਜੀ), a brave fighter; first the Muslim word for one who fights for the faith.
+[^8]: ਭਿਗਤੰਤ, are wet. Jaggi: with sweat; or they tremble. Narain Singh too reads it as to tremble.
+[^9]: The line is unclear. Jaggi: the place itself shines with blood.
+[^10]: Shiva wears a garland of skulls and strings on it the heads of those who fall. He is called he of the skull garland in later verses.
+[^11]: houris (ਹੂਰ), the maidens of heaven. In the poetry of war they come down to the field and wed the heroes who die facing the foe. Narain Singh: the warriors shelter behind their shields.
+[^12]: Bhairav (ਭੈਰਵ), a fearful form of Shiva. The little drum (ਡਉਰੂ) is the one Shiva shakes as he dances.
+[^13]: ਪਾਨੰ, read with Jaggi as water. Kohli: hands fight with hands. Narain Singh reads the last two lines of one man: a single warrior leaps and goes in among many, and throws them all into confusion.
+[^14]: Read of Kalki, whose form the warriors see. Jaggi: warriors of great beauty are angry. Narain Singh reads it as Jaggi does.
+[^15]: ਜੈਤ ਪਤ੍ਰ, a letter of victory, the written proof of a win.
+[^16]: Narain Singh: a dancer wears bells on the feet, and so the ring of sword on sword is here the sound of the bells on the feet of Shiva as he dances.
+[^17]: yoginis (ਜੋਗਣੀ), wild spirits who attend the Goddess and drink blood on the field. The fourteen directions, or fourteen worlds, are the whole of creation.
+[^18]: The mountain of gold is Meru (Sumer), which in the old books stands at the centre of the world.
+[^19]: Narain Singh: the apsaras wed those whom they know as skilled warriors of fine splendour.
+[^20]: Yakshas (ਜਛ) and Gandharvas (ਗੰਧ੍ਰਬ) attend the gods; pishachas (ਪਿਸਾਚ) are demons that eat flesh.
+[^21]: dakinis (ਡਾਕਣੀ), witches who follow Kali and drink blood.
+[^22]: The Goddess (Kalika) and Shiva, read with Jaggi. Their wine is the blood of the field. Narain Singh: she drinks from the full bowl, taking the blood for fine wine, and as she laughs out loud the white teeth in her mouth shine. He reads ਅਸੰ as the mouth, not the sword.
+[^23]: Shiraz, a city of Persia famous for its horses. ਸਲਾਜੀ, those who have a sense of honour. Kohli: feeling shy.
+[^24]: Narain Singh reads the first half of the verse of brave men: hearing the war drums, they run eagerly into the battle. Those who leave the field are ashamed.
+[^25]: The old army had four limbs: elephants, chariots, horsemen and foot soldiers.
+[^26]: Narain Singh: the flash of the chakras is such that light itself is put to shame. The chakra is a steel ring with a sharp outer edge, spun on the finger and thrown.
+[^27]: ਅਸਿਵਾਰ, read with Jaggi as swordsmen. Kohli: horsemen.
+[^28]: Read with Jaggi: as if fuel had been thrown into a furnace. Kohli: they fall and bow down.
+[^29]: This verse has only a few words. Jaggi: they pull out the arrows that have not passed through. Kohli: they grapple with one another. Narain Singh: they do not let the foe go alive, but pull him up out of life.
+[^30]: Narain Singh reads the verse of the men: with the fine sword they leave their mark, and they do not run from the field.
+[^31]: Read with Kohli. Jaggi: the fallen regain their senses. Narain Singh: some fall and lose their senses, and some come to and stand up again.
+[^32]: Narain Singh: some are splendid in their own fair light, and the houris keep looking at them, waiting for them to die in the battle so that they may take them as husbands.
+[^33]: ਗੋਰੰ, read with Jaggi as shot. Kohli: ghosts rise from their graves. Narain Singh: the cannon balls that fly are themselves like falling hail.
+[^34]: Narain Singh: their voices are as loud as the call to prayer (ਬਾਗ).
+[^35]: A muhurat (ਮਹੂਰਤ) is about 48 minutes, so half of one is about 24.
+[^36]: A lakh (ਲਛ) is 100,000; the dead are 201,000. Narain Singh takes ਅਯੁਤ as a lakh, and counts 20 lakh and one thousand. ਅਯੁਤ in the old reckoning is 10,000, and twenty of these make two lakh.
+[^37]: This is the raja who ordered the Brahmin's death. Narain Singh: when the raja heard that so many warriors were dead, he came himself in anger to fight.
+[^38]: The Moon's lord is Shiva, who wears the crescent moon in his hair. Narain Singh: the raja's body was like the moon.
+[^39]: Drona (ਦ੍ਰੋਣ), the teacher who taught the Pandavas and the Kauravas the use of arms in the Mahabharat.
+[^40]: Narain Singh: seeing how swiftly the swords dart, even the fish in the river are put to shame.
+[^41]: ਬਾਰੁਣੀਸੰ is unclear. It is read here of wine (ਬਾਰੁਣੀ), as Kohli reads it. Jaggi: as if he were playing a trick on Vishnu. Narain Singh takes ਬਾਰੁਣੀਸੰ as an elephant: Shiva strips off an elephant's skin to wear.
+[^42]: ਅੰਸੁ ਭੇਵੀ, read with Jaggi as lightning. Narain Singh reads it otherwise: she is a part of the Lord whose secret no one knows.
+[^43]: Narain Singh: their hearts are filled wholly with the heroic mood, ਬੀਰ ਰਸ.
+[^44]: vetalas (ਬਿਤਾਲ), spirits that live in corpses.
+[^45]: mridang (ਮ੍ਰਿਦੰਗ), a barrel drum; nagara (ਨਗਾਰਾ), the great war drum; upaṅg (ਉਪੰਗ), an old instrument. The twisting horn is ਬੰਕਾਰਾ; Jaggi: vinas.
+[^46]: The flame tree is ਕਿੰਸਕ, also called dhak, palah or kesu. Its flowers cover the bare tree in bright red in spring.
+[^47]: Phag (ਫਾਗ), the play with colour at the spring festival, Holi. Narain Singh: they die as if they had dropped down, tired out from playing Holi in the spring.

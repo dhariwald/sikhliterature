@@ -52,7 +52,7 @@ and the heroes seized their weapons, steeped in fury. (3)
 At once the muskets[^5] began to fire,\
 and all of them took up their weapons and blazed with fury;\
 they raised a terrible cry,\
-and the uproar was heard across the river. (4)
+and the uproar was heard across the river.[^6] (4)
 
 ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥ *Bhujang Prayat Chhand*
 
@@ -61,17 +61,17 @@ and the uproar was heard across the river. (4)
 ਭਏ ਬਾਹੁ ਆਘਾਤ ਨੱਚੇ ਮਰਾਲੰ ॥\
 ਕ੍ਰਿਪਾ ਸਿੰਧ ਕਾਲੀ ਗਰੱਜੀ ਕਰਾਲੰ ॥੫॥
 
-The war horns blared and the war drums boomed;[^6]\
+The war horns blared and the war drums boomed;[^7]\
 the great heroes, bold bowmen, roared their challenge;\
 arms struck blow on blow, and the horses danced;\
-Kali,[^7] the Ocean of Mercy, thundered terribly. (5)
+Kali,[^8] the Ocean of Mercy, thundered terribly. (5)
 
 ਨਦੀਯੰ ਲਖਿਯੋ ਕਾਲ ਰਾਤ੍ਰੰ ਸਮਾਨੰ ॥\
 ਕਰੇ ਸੂਰਮਾ ਸੀਤ ਪਿੰਗੰ ਪ੍ਰਮਾਨੰ ॥\
 ਇਤੇ ਬੀਰ ਗੱਜੇ ਭਏ ਨਾਦ ਭਾਰੇ ॥\
 ਭਜੇ ਖਾਨ ਖੂਨੀ ਬਿਨਾ ਸਸਤ੍ਰ ਝਾਰੇ ॥੬॥
 
-The river looked to them like the night of death,[^8]\
+The river looked to them like the night of death,[^9]\
 and the cold left their warriors as numb as cripples;\
 on this side the heroes roared, and the din was heavy,\
 and the murderous Khans fled without striking a blow. (6)
@@ -103,14 +103,14 @@ and women who saw them felt shame. (8)
 ਬਰਵਾ ਗਾਉਂ ਉਜਾਰ ਕੈ ਕਰੇ ਮੁਕਾਮ ਭਲਾਨ ॥\
 ਪ੍ਰਭ ਬਲ ਹਮੈ ਨ ਛੁਇ ਸਕੈ ਭਾਜਤ ਭਏ ਨਿਦਾਨ ॥੯॥
 
-They laid waste the village of Barwa and made camp at Bhalan;[^9]\
-by the might of Prabhu[^10] they could not touch us, and in the end they fled. (9)
+They laid waste the village of Barwa and made camp at Bhalan;[^10]\
+by the might of Prabhu[^11] they could not touch us, and in the end they fled. (9)
 
 ਤਬ ਬਲ ਈਹਾ ਨ ਪਰ ਸਕੈ ਬਰਵਾ ਹਨਾ ਰਿਸਾਇ ॥\
 ਸਾਲਿਨ ਰਸ ਜਿਮ ਬਾਨੀਯੋ ਰੋਰਨ ਖਾਤ ਬਨਾਇ ॥੧੦॥
 
-Then, since their strength could not fall on us here, they struck Barwa in their rage,[^11]\
-as a bania who craves the taste of meat curry makes it of stones and eats that.[^12] (10)
+Then, since their strength could not fall on us here, they struck Barwa in their rage,[^12]\
+as a bania who craves the taste of meat curry makes it of stones and eats that.[^13] (10)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਬਚਿਤ੍ਰ ਨਾਟਕ ਗ੍ਰੰਥੇ ਖਾਨਜਾਦੇ ਕੋ ਆਗਮਨ ਤ੍ਰਾਸਿਤ ਉਠ ਜੈਬੋ ਬਰਨਨੰ ਨਾਮ ਦਸਮੋ ਧਿਆਇ ਸਮਾਪਤਮ ਸਤੁ ਸੁਭਮ ਸਤੁ ॥੧੦॥ ਅਫਜੂ ॥੩੫੪॥
@@ -131,10 +131,11 @@ as a bania who craves the taste of meat curry makes it of stones and eats that.[
 [^3]: ਦ੍ਵੈਕ ਘਰੀ, one or two gharis, the ghari being 24 minutes.
 [^4]: Alam Singh, the Guru's doorkeeper (Shiromani Steek, Narain Singh). Shiromani Steek: the Guru at once ordered the Singhs to make ready; the great drums were struck, the muskets fired blank, and the jaikaras rang out, and the Khan's army, already numb with the cold of the dark night, was driven by dread of the Guru's Singhs to run.
 [^5]: ਤੁਫ਼ੰਗ *tufaṅg*, musket.
-[^6]: ਭੇਰ *bher*, the war horn; ਨਗਾਰੇ *nagāre*, the great war drums.
-[^7]: Kali, the dark goddess of death and war.
-[^8]: Shiromani Steek: as the enemy came over the river, the Singhs took up their weapons and roared, and to the enemy the river itself took on the form of death.
-[^9]: Shiromani Steek: Barwa and Bhalan are villages of the Nurpur police station in the Una tehsil of the Hoshiarpur district (Una is now in Himachal Pradesh).
-[^10]: Prabhu, the Lord.
-[^11]: The Shabad OS text prints ਤਬ, then; Narain Singh prints ਤਵ, your: by your might, Lord, they could not fall on us here.
-[^12]: ਸਾਲਿਨ *sālan*, a meat curry; bania, the merchant caste, who keep from meat. Narain Singh: a bania who longs for meat but may not eat it makes his curry of stones; so they could not touch us, and plundered poor villagers instead.
+[^6]: Narain Singh: the Khanzada was amazed. How had word of his coming reached the Guru? The cold of that night had numbed his whole army, and he lost heart and ran without a battle.
+[^7]: ਭੇਰ *bher*, the war horn; ਨਗਾਰੇ *nagāre*, the great war drums.
+[^8]: Kali, the dark goddess of death and war.
+[^9]: Shiromani Steek: as the enemy came over the river, the Singhs took up their weapons and roared, and to the enemy the river itself took on the form of death.
+[^10]: Shiromani Steek: Barwa and Bhalan are villages of the Nurpur police station in the Una tehsil of the Hoshiarpur district (Una is now in Himachal Pradesh).
+[^11]: Prabhu, the Lord.
+[^12]: The Shabad OS text prints ਤਬ, then; Narain Singh prints ਤਵ, your: by your might, Lord, they could not fall on us here.
+[^13]: ਸਾਲਿਨ *sālan*, a meat curry; bania, the merchant caste, who keep from meat. Narain Singh: a bania who longs for meat but may not eat it makes his curry of stones; so they could not touch us, and plundered poor villagers instead.

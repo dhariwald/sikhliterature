@@ -105,7 +105,7 @@ I first told the deeds of the Goddess. (10)
 First I made the Chandi Charitra[^9]\
 and told it in order, from head to toe;\
 at first I told the story in short,\
-and now I wish to sing its praise again. (11)
+and now I wish to sing its praise again.[^10] (11)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਬਚਿਤ੍ਰ ਨਾਟਕ ਗ੍ਰੰਥੇ ਸਰਬ ਕਾਲ ਕੀ ਬੇਨਤੀ ਬਰਨਨੰ ਨਾਮ ਚੌਦਸਮੋ ਧਿਆਇ ਸਮਾਪਤ ਮਸਤੁ ਸੁਭ ਮਸਤੁ ॥੧੪॥ ਅਫਜੂ ॥੪੭੧॥
@@ -122,11 +122,12 @@ and now I wish to sing its praise again. (11)
 ### Notes
 
 [^1]: Sarab Kal (ਸਰਬ ਕਾਲ), Kal over all: the Lord as all-conquering Time, the death of all, the name the Bachittar Natak gives the Supreme Being; Narain Singh reads Vahiguru.
-[^2]: Kalika (ਕਾਲਿਕਾ), the goddess Kali. Shiromani Steek: Prabhu has no body or form; he is pure Name and power, the god of gods and the death of death, and that power is the mother. Narain Singh: the great power of Akal Purakh.
+[^2]: Kalika (ਕਾਲਿਕਾ), the goddess Kali. Shiromani Steek: Prabhu has no body or form; he is pure Name and power, the god of gods and the death of death, and that power is the mother. Narain Singh: the great power of Akal Purakh. Shiromani Steek, in its line-by-line meaning: the power of Mahakal, his creation (kudrat).
 [^3]: Mansa (ਮਨਸਾ), intention, the will of the mind. Narain Singh reads the pure mind as the guru and good understanding as the mother.
 [^4]: Shiromani Steek: when the will runs after things it becomes a bond, but when it turns to thoughts of mercy, it sets the mind straight as a guru does. The Shiromani Steek cites Gurbani to the same effect: hope and desire bind the self-willed, while for the one who follows the Guru they become a way to awakening.
 [^5]: Shiromani Steek: this shows that Guru Gobind Singh saw past, present and future, and knew earlier and later births.
 [^6]: The Iron (ਲੋਹ), the Lord in the form of iron and the sword, as in the name Sarab Loh; Narain Singh reads the Lord of light.
 [^7]: Narain Singh: by your mercy I have become so fearless that I go about unafraid, as king over all.
-[^8]: Satyuga, the first and truest of the four ages.
+[^8]: Satyuga, the first and truest of the four ages. The Shiromani Steek reads the Goddess in the last line as kudrat, the divine power, whose praise the Guru first sang.
 [^9]: Chandi Charitra, the Dasam Granth's account of the goddess Chandi; Narain Singh reads that others had told the story before, and the Guru tells it from beginning to end. The Dasam Granth holds two Chandi Charitras, the shorter and the longer.
+[^10]: Narain Singh closes the book with its meaning: "In this Bachittar Natak Sri Guru Gobind Singh Ji has told of the making of creation, of demons, gods and avatars, of Sri Ram, Lav and Kush, of many kings, and of the rise of the Bedi line. He has told of his former birth, of coming into this world by the command of Akal Purakh, and, at length, of the battles of Bhangani, Nadaun and Husaini. He did not write what came later in his life; it seems that, caught up in affairs of state, he found no time for it. The first chapter of this bani is the praise of Akal Purakh, and the last chapter, too, ends it with the praise of Prabhu."

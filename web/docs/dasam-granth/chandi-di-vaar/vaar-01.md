@@ -180,8 +180,8 @@ The mighty demons charged in fury from all four sides;\
 gripping teghs in their hands, they fought hard on the field.\
 These warriors, who fought to the death, never ran from battle;\
 their hearts swelling with fury, they shouted, "Kill, kill."\
-Fierce Chandi struck the warriors down and laid them on the field;\
-they looked like minarets[^29] struck by lightning and thrown down head first. (9)
+Fierce Chandi struck the warriors down and laid them on the field;[^29]\
+they looked like minarets[^30] struck by lightning and thrown down head first. (9)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -193,11 +193,11 @@ they looked like minarets[^29] struck by lightning and thrown down head first. (
 ਚੋਟੀ ਜਾਣ ਦਿਖਾਈ ਤਾਰੇ ਧੂਮਕੇਤ ॥੧੦॥
 
 The war drum was struck, and the armies met.\
-The goddess made her lioness of steel dance in her hand,[^30]\
-and drove it into the belly of Mahikha, the boasting demon.[^31]\
+The goddess made her lioness of steel dance in her hand,[^31]\
+and drove it into the belly of Mahikha, the boasting demon.[^32]\
 It devoured his kidneys and his guts, and his ribs as well.\
 What came into my heart I tell you now:\
-it was as if the comet[^32] had shown its tail. (10)
+it was as if the comet[^33] had shown its tail. (10)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -211,9 +211,9 @@ it was as if the comet[^32] had shown its tail. (10)
 The war drums were beaten, and the front ranks clashed.\
 Gods and demons drew their swords,\
 and the heroes struck blow after blow in the battle.\
-Blood poured down in streams, like water red with ochre.[^33]\
+Blood poured down in streams, like water red with ochre.[^34]\
 The demons' women sat in the upper rooms to watch.\
-Durga's mount[^34] stirred up an uproar among the demons. (11)
+Durga's mount[^35] stirred up an uproar among the demons. (11)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -225,7 +225,7 @@ Durga's mount[^34] stirred up an uproar among the demons. (11)
 A hundred thousand war drums sounded, face to face.\
 The demons, raging in their fury, did not run from the field.\
 All the warriors roared like lions;\
-drawing their bows to the full, they loosed arrows[^35] straight at Durga. (12)
+drawing their bows to the full, they loosed arrows[^36] straight at Durga. (12)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -236,7 +236,7 @@ drawing their bows to the full, they loosed arrows[^35] straight at Durga. (12)
 ਸੁਰਪਤ ਜੇਹੇ ਲੜ ਹਟੇ ਬੀਰ ਟਲੇ ਨ ਟਾਲੇ ॥\
 ਗਜੇ ਦੁਰਗਾ ਘੇਰਿ ਕੈ ਜਣੁ ਘਣੀਅਰ ਕਾਲੇ ॥੧੩॥
 
-The double war drums, bound with chains, rumbled on the field.[^36]\
+The double war drums, bound with chains, rumbled on the field.[^37]\
 The chiefs with matted hair were wrapped in clouds of dust;\
 their nostrils were like mortars, and their mouths looked like niches in a wall.\
 These warriors with great moustaches charged at the goddess.\
@@ -250,9 +250,9 @@ They closed round Durga and thundered like black storm clouds. (13)
 ਰਾਕਸ ਵਡੇ ਅਲਾਮੀ ਭਜ ਨ ਜਾਣਦੇ ॥\
 ਅੰਤ ਹੋਏ ਸੁਰਗਾਮੀ ਮਾਰੇ ਦੇਵਤਾ ॥੧੪॥
 
-The drum of donkey hide was struck, and the armies met.[^37]\
+The drum of donkey hide was struck, and the armies met.[^38]\
 The brave ones came and surrounded Durga.\
-The demons were great and skilful warriors, who did not know how to run;[^38]\
+The demons were great and skilful warriors, who did not know how to run;[^39]\
 in the end, slain by the goddess, they went to heaven. (14)
 
 ਪਉੜੀ ॥ *Pauri*
@@ -267,13 +267,13 @@ in the end, slain by the goddess, they went to heaven. (14)
 ਦੁਰਗਾ ਸਭ ਸੰਘਾਰੇ ਰਾਕਸਿ ਖੜਗ ਲੈ ॥੧੫॥
 
 As the armies clashed, countless war drums rumbled.\
-Gods and demons raised a mighty uproar, like bull buffaloes.[^39]\
+Gods and demons raised a mighty uproar, like bull buffaloes.[^40]\
 The furious demons dealt deep wounds;\
 the teghs drawn from their sheaths looked like saws.\
 The warriors looked like great minarets on the field.\
 The goddess herself cut down these demons as big as mountains.\
 They never once said they were beaten, and charged straight at her.\
-Durga took her sword[^40] and slaughtered all the demons. (15)
+Durga took her sword[^41] and slaughtered all the demons.[^42] (15)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -282,7 +282,7 @@ Durga took her sword[^40] and slaughtered all the demons. (15)
 ਇੰਦ੍ਰ ਜੇਹਾ ਜੋਧਾ ਮੈਥਉ ਭਜਿਆ ॥\
 ਕਉਣ ਵਿਚਾਰੀ ਦੁਰਗਾ ਜਿਨ ਰਣੁ ਸਜਿਆ ॥੧੬॥
 
-The battle drum sounded, and the warriors poured eagerly onto the field.[^41]\
+The battle drum sounded, and the warriors poured eagerly onto the field.[^43]\
 Mahikhasur thundered on the field like a cloud:\
 "A warrior like Indra ran from me;\
 who is this wretched Durga, who has made ready for battle?" (16)
@@ -295,11 +295,11 @@ who is this wretched Durga, who has made ready for battle?" (16)
 ਸੁਤੇ ਜਾਣਿ ਜਟਾਲੇ ਭੰਗਾਂ ਖਾਇ ਕੈ ॥੧੭॥
 
 Drums and war drums sounded, and the armies met.\
-Arrows sped back and forth between them, as though leading the way.[^42]\
+Arrows sped back and forth between them, as though leading the way.[^44]\
 As the arrows struck, countless warriors were slaughtered;\
 they fell like minarets struck by lightning.\
 All the demon warriors cried out, their hair hanging loose;\
-they lay like matted-haired ascetics asleep after eating bhang.[^43] (17)
+they lay like matted-haired ascetics asleep after eating bhang.[^45] (17)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -312,10 +312,10 @@ they lay like matted-haired ascetics asleep after eating bhang.[^43] (17)
 
 The two armies came face to face to the boom of the great drum.\
 The great proud one roared out from his army;\
-he marched out with his warriors and great commanders of thousands.[^44]\
+he marched out with his warriors and great commanders of thousands.[^46]\
 Mighty Mahikhasur drew his khanda from its sheath.\
 The warriors poured eagerly onto the field, and a fierce slaughter broke out.\
-The blood ran in streams, like the waters that flow from Shiva's matted hair.[^45] (18)
+The blood ran in streams, like the waters that flow from Shiva's matted hair.[^47] (18)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -331,15 +331,15 @@ The blood ran in streams, like the waters that flow from Shiva's matted hair.[^4
 ਚਾਰੇ ਜੁਗ ਕਹਾਣੀ ਚਲਗ ਤੇਗ ਦੀ ॥\
 ਬਿਧਣ ਖੇਤ ਵਿਹਾਣੀ ਮਹਖੇ ਦੈਤ ਨੂੰ ॥੧੯॥
 
-The drum of Yama's buffalo hide was struck, and the armies met.[^46]\
+The drum of Yama's buffalo hide was struck, and the armies met.[^48]\
 Durga drew her sword from its sheath.\
 Chandi, the devourer of demons, brought it down on the demon.\
 It smashed his skull and his face and went down through his skeleton;\
-through the horse's armour, the horse and the saddle, it went grinding into the earth.[^47]\
+through the horse's armour, the horse and the saddle, it went grinding into the earth.[^49]\
 Going on, it reached the horns of the Bull,\
-and having killed the enemy, it flashed on the head of the Tortoise.[^48]\
-The slain lay on the field like timber a Tarkhan[^49] has sawn.\
-She made the field an oil press for blood and marrow.[^50]\
+and having killed the enemy, it flashed on the head of the Tortoise.[^50]\
+The slain lay on the field like timber a Tarkhan[^51] has sawn.\
+She made the field an oil press for blood and marrow.[^52]\
 The story of that tegh will be told through all four ages.\
 On that field a dreadful hour came upon the demon Mahikha. (19)
 
@@ -351,21 +351,21 @@ On that field a dreadful hour came upon the demon Mahikha. (19)
 ਰਤੂ ਦੇ ਹੜਵਾਣੀ ਚਲੇ ਬੀਰ ਖੇਤ ॥\
 ਪੀਤਾ ਫੁਲੁ ਇਆਣੀ ਘੁਮਨ ਸੂਰਮੇ ॥੨੦॥
 
-So the demon Mahikhasur was killed when Durga came.[^51]\
-The queen of the fourteen worlds made her lion dance.[^52]\
+So the demon Mahikhasur was killed when Durga came.[^53]\
+The queen of the fourteen worlds made her lion dance.[^54]\
 She killed great numbers of matted-haired warriors in the army;\
-challenging the ranks, they never even asked for water.\
-They were like Pathans lost in ecstasy at the sound of music.[^53]\
+challenging the ranks, they never even asked for water.[^55]\
+They were like Pathans lost in ecstasy at the sound of music.[^56]\
 Floods of the warriors' blood ran over the field,\
-and the warriors reeled like a simple fellow who has drunk poppy.[^54] (20)
+and the warriors reeled like a simple fellow who has drunk poppy.[^57] (20)
 
 ਹੋਈ ਅਲੋਪ ਭਵਾਨੀ ਦੇਵਾਂ ਨੂੰ ਰਾਜ ਦੇ ॥\
 ਈਸਰ ਦੀ ਬਰਦਾਨੀ ਹੋਈ ਜਿਤ ਦਿਨ ॥\
 ਸੁੰਭ ਨਿਸੁੰਭ ਗੁਮਾਨੀ ਜਨਮੇ ਸੂਰਮੇ ॥\
 ਇੰਦ੍ਰ ਦੀ ਰਾਜਧਾਨੀ ਤਕੀ ਜਿਤਨੀ ॥੨੧॥
 
-Bhavani gave the kingdom to the gods and vanished.[^55]\
-On the day that Shiva's boon came to pass,[^56]\
+Bhavani gave the kingdom to the gods and vanished.[^58]\
+On the day that Shiva's boon came to pass,[^59]\
 the proud warriors Shumbh and Nishumbh were born.\
 They set their eyes on Indra's capital, to conquer it. (21)
 
@@ -375,8 +375,8 @@ They set their eyes on Indra's capital, to conquer it. (21)
 ਰੋਹ ਸੁੰਭ ਨਿਸੁੰਭ ਸਿਧਾਇਆ ॥੨੨॥
 
 The great warriors resolved to march on Indra's city.\
-With armour, face guards and horse armour, they made ready the gear of battle.[^57]\
-Armies of whole akshauhiṇīs gathered, and the dust covered the sky.[^58]\
+With armour, face guards and horse armour, they made ready the gear of battle.[^60]\
+Armies of whole akshauhiṇīs gathered, and the dust covered the sky.[^61]\
 Shumbh and Nishumbh set out in fury. (22)
 
 ਪਉੜੀ ॥ *Pauri*
@@ -425,7 +425,7 @@ and brought Chandi out to march against the demons. (25)
 
 The news spread that Bhavani had come again.\
 The proud demons gathered together.\
-King Shumbh summoned the proud Lochan Dhum,[^59]\
+King Shumbh summoned the proud Lochan Dhum,[^62]\
 who had himself called the greatest demon in the world.\
 The drum of donkey hide was struck: Durga was to be brought in. (26)
 
@@ -439,7 +439,7 @@ The drum of donkey hide was struck: Durga was to be brought in. (26)
 Seeing the armies, Chandi roared out on the field.\
 She drew her khanda from its sheath and stood to face them.\
 She slaughtered every one of Dhumar Nain's warriors,\
-as Badhis[^60] take up their saws and cut down trees. (27)
+as Badhis[^63] take up their saws and cut down trees. (27)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -459,7 +459,7 @@ and drove it through many bodies until it came out bright with colour.\
 Brothers killed brothers, taking them for Durga.\
 In fury she brought it down on the demon king\
 and sent Lochan Dhum off to the city of Yama.\
-It was as if she had paid the earnest money[^61] for the killing of Shumbh. (28)
+It was as if she had paid the earnest money[^64] for the killing of Shumbh. (28)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -477,7 +477,7 @@ she picked out the warriors one by one and killed them on the field.\
 The warriors fell like stars from the sky;\
 they fell like great mountains struck by lightning.\
 Terror seized the demon armies, and they were beaten;\
-the only ones left alive are the wretches[^62] who stayed back with the king." (29)
+the only ones left alive are the wretches[^65] who stayed back with the king." (29)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -490,8 +490,8 @@ the only ones left alive are the wretches[^62] who stayed back with the king." (
 
 In fury the demon king called his men together.\
 They sat down and resolved that Durga must be brought in.\
-He sent Chand and Mund with a great army.[^63]\
-Their swords stood so close that they looked like thatched roofs spread out.[^64]\
+He sent Chand and Mund with a great army.[^66]\
+Their swords stood so close that they looked like thatched roofs spread out.[^67]\
 All whom the king had called marched off to battle,\
 as if every one of them had been seized and driven to the city of Yama to be killed. (30)
 
@@ -504,7 +504,7 @@ as if every one of them had been seized and driven to the city of Yama to be kil
 ਤੀਰੀ ਛਹਬਰ ਲਾਈ ਬੁਠੀ ਦੇਵਤਾ ॥੩੧॥
 
 Drums and war drums were beaten, and the armies met.\
-The demons came on, raging with fury.[^65]\
+The demons came on, raging with fury.[^68]\
 All of them gripped their spears and made their horses dance.\
 She struck many of them down on the field;\
 the goddess let fly a downpour of arrows, and they rained down on them. (31)
@@ -514,7 +514,7 @@ the goddess let fly a downpour of arrows, and they rained down on them. (31)
 ਜਿਨੀ ਦਸਤ ਉਠਾਏ ਰਹੇ ਨ ਜੀਵਦੇ ॥\
 ਚੰਡ ਅਰ ਮੁੰਡ ਖਪਾਏ ਦੋਨੋ ਦੇਵਤਾ ॥੩੨॥
 
-War horns and conches sounded, and the battle was joined.[^66]\
+War horns and conches sounded, and the battle was joined.[^69]\
 Durga took up her bow, and drawing it hard again and again, she shot her arrows.\
 Not one who raised a hand (against her) was left alive.\
 The goddess destroyed both Chand and Mund. (32)
@@ -533,9 +533,9 @@ The goddess destroyed both Chand and Mund. (32)
 When Shumbh and Nishumbh heard that the demons had been killed, they flared with fury.\
 They called together all the warriors of their council.\
 Chand and Mund had put to flight gods as great as Indra,\
-yet the goddess struck them down in a moment.[^67]\
-Thinking of them, the warriors struck their hands together in grief.\
-Then the king gave Sranvat Bij the betel roll and sent him out.[^68]\
+yet the goddess struck them down in a moment.[^70]\
+Thinking of them, the warriors struck their hands together in grief.[^71]\
+Then the king gave Sranvat Bij the betel roll and sent him out.[^72]\
 They put on armour, face guards and shining helmets;\
 the furious demons bellowed for a fight.\
 No one had ever turned them back once they had stirred up a battle.\
@@ -555,9 +555,9 @@ The demons came close and raised an uproar.\
 Hearing the din, Durga mounted her lion.\
 She whirled her mace and raised it in her left hand,\
 and slaughtered the whole army of Sranvat Bij.\
-The warriors reeled like addicts who have taken their drug.[^69]\
+The warriors reeled like addicts who have taken their drug.[^73]\
 Countless lay sprawled about the battle with their legs stretched out,\
-like players asleep after the games of Phag.[^70] (34)
+like players asleep after the games of Phag.[^74] (34)
 
 ਸ੍ਰਣਵਤ ਬੀਜ ਹਕਾਰੇ ਰਹਿੰਦੇ ਸੂਰਮੇ ॥\
 ਜੋਧੇ ਜੇਡ ਮੁਨਾਰੇ ਦਿਸਨ ਖੇਤ ਵਿਚਿ ॥\
@@ -571,7 +571,7 @@ Warriors as tall as minarets stood out on the field.\
 All of them drew their teghs and raised their arms;\
 shouting "Kill, kill," they came to face her.\
 The teghs rang out as they struck on the armour,\
-like Thathiars[^71] hammering out their pots. (35)
+like Thathiars[^75] hammering out their pots. (35)
 
 ਸਟ ਪਈ ਜਮਧਾਣੀ ਦਲਾਂ ਮੁਕਾਬਲਾ ॥\
 ਘੂਮਰ ਬਰਗ ਸਤਾਣੀ ਦਲ ਵਿਚਿ ਘਤੀਓ ॥\
@@ -581,7 +581,7 @@ like Thathiars[^71] hammering out their pots. (35)
 ਬਿਜਲ ਜਿਉ ਝਰਲਾਣੀ ਉਠੀ ਦੇਵਤਾ ॥੩੬॥
 
 The drum of Yama's buffalo hide was struck, and the armies met.\
-She stirred up a whirl of panic in their ranks.[^72]\
+She stirred up a whirl of panic in their ranks.[^76]\
 Warriors fell with their horses and saddles.\
 The wounded rose again and again, staggering, and begged for water.\
 Such a slaughter fell upon the demons,\
@@ -611,7 +611,7 @@ Warriors as tall as minarets on the field\
 roared their challenges at Durga and came to face her.\
 Durga slaughtered all the demons as they came.\
 Spouts of blood poured from them onto the ground,\
-and (from the blood) fighting[^73] demons rose up, roaring with laughter. (38)
+and (from the blood) fighting[^77] demons rose up, roaring with laughter. (38)
 
 ਧਗਾ ਸੰਗਲੀਆਲੀ ਸੰਘਰ ਵਾਇਆ ॥\
 ਬਰਛੀ ਬੰਬਲੀਆਲੀ ਸੂਰੇ ਸੰਘਰੇ ॥\
@@ -622,14 +622,14 @@ and (from the blood) fighting[^73] demons rose up, roaring with laughter. (38)
 ਘਣ ਵਿਚਿ ਜਿਉ ਛੰਛਾਲੀ ਤੇਗਾਂ ਹਸੀਆਂ ॥\
 ਘੁਮਰਆਰ ਸਿਆਲੀ ਬਣੀਆਂ ਕੇਜਮਾਂ ॥੩੯॥
 
-The war drums bound with chains sounded for battle.[^74]\
+The war drums bound with chains sounded for battle.[^78]\
 The heroes fought with tasselled spears.\
 A battle of heroes raged between Durga and the demons;\
-a slaughter of the foremost warriors raged on the field,[^75]\
-like acrobats leaping down to the beat of the drum.[^76]\
-The daggers in the corpses were like rohu fish caught in a net.[^77]\
+a slaughter of the foremost warriors raged on the field,[^79]\
+like acrobats leaping down to the beat of the drum.[^80]\
+The daggers in the corpses were like rohu fish caught in a net.[^81]\
 The teghs flashed like lightning flickering in the clouds.\
-The swords spread over the field like the winter mist.[^78] (39)
+The swords spread over the field like the winter mist.[^82] (39)
 
 ਧਗਾ ਸੂਲੀ ਬਜਾਈਆਂ ਦਲਾਂ ਮੁਕਾਬਲਾ ॥\
 ਧੂਹਿ ਮਿਆਨੋ ਲਈਆਂ ਜੁਆਨੀ ਸੂਰਮੀ ॥\
@@ -645,15 +645,15 @@ The swords spread over the field like the winter mist.[^78] (39)
 
 The war drums were beaten with their sticks, and the armies met.\
 The young warriors drew their swords from their sheaths.\
-Sranvat Bij multiplied himself into countless forms,\
+Sranvat Bij multiplied himself into countless forms,[^83]\
 which came at Durga, their fury rising.\
 All of them drew their teghs and came at her with them;\
 Durga took up her shield and turned aside every blow.\
 Then the goddess herself struck out, taking aim at demon after demon,\
 and plunged her bare teghs in their blood.\
-They were like goddesses bathing together in the Saraswati.[^79]\
+They were like goddesses bathing together in the Saraswati.[^84]\
 She struck down every one of the forms on the field;\
-then the forms rose again, a quarter more[^80] than before. (40)
+then the forms rose again, a quarter more[^85] than before. (40)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -671,16 +671,16 @@ then the forms rose again, a quarter more[^80] than before. (40)
 ਰਣ ਕਾਲੀ ਗੁਸਾ ਖਾਇ ਕੈ ॥੪੧॥
 
 The heroes sounded drums, conches and war drums, and joined battle.\
-Chandi's mind swelled with great fury, and she called Kalika to mind.[^81]\
+Chandi's mind swelled with great fury, and she called Kalika to mind.[^86]\
 Kalika burst out from her forehead, as if sounding the war drum of victory.\
-Born of fire for battle, she came on like the mighty one sprung from Shiva.[^82]\
+Born of fire for battle, she came on like the mighty one sprung from Shiva.[^87]\
 She threw a ring round the army and moved like a roaring lion.\
-The demon king himself turned venomous, raging against the three worlds.[^83]\
-Durga and Kalika set out in fury, chakra in hand, raising the sword Nandaka.[^84]\
+The demon king himself turned venomous, raging against the three worlds.[^88]\
+Durga and Kalika set out in fury, chakra in hand, raising the sword Nandaka.[^89]\
 Before them sat the furious demons, keeping up a downpour of arrows and teghs.\
 She went into the demon army, seized demons and dashed them down.\
 Many she seized by the hair and dashed to the ground, raising havoc in their midst.\
-She picked out the greatest warriors, caught them on the end of her bow and flung them away.[^85]\
+She picked out the greatest warriors, caught them on the end of her bow and flung them away.[^90]\
 Kali did all this on the field, in her rage. (41)
 
 ਪਉੜੀ ॥ *Pauri*
@@ -690,9 +690,9 @@ Kali did all this on the field, in her rage. (41)
 ਹੂਰਾਂ ਸ੍ਰਣਤ ਬੀਜ ਨੂੰ ਘਤਿ ਘੇਰਿ ਖਲੋਈਆਂ ॥\
 ਲਾੜਾ ਦੇਖਣ ਲਾੜੀਆਂ ਚਉਗਿਰਦੇ ਹੋਈਆਂ ॥੪੨॥
 
-The two armies came face to face, and the sharp points dripped (with blood).[^86]\
+The two armies came face to face, and the sharp points dripped (with blood).[^91]\
 They drew their sharp swords and washed them in blood.\
-The houris gathered round Sranvat Bij and stood about him,[^87]\
+The houris gathered round Sranvat Bij and stood about him,[^92]\
 like brides crowding round to see the bridegroom. (42)
 
 ਚੋਬੀ ਧਉਸਾ ਪਾਈਆਂ ਦਲਾਂ ਮੁਕਾਬਲਾ ॥\
@@ -710,14 +710,14 @@ like brides crowding round to see the bridegroom. (42)
 The drummers struck the great drums, and the armies met.\
 They drew their bare teghs and made them dance in their hands,\
 and drove the flesh-hungry blades into the warriors' bodies.\
-Nights of grief came upon men and horses.[^88]\
-The yoginis came running together to drink the blood.[^89]\
-The goddess struck the demon armies and drove them back.[^90]\
+Nights of grief came upon men and horses.[^93]\
+The yoginis came running together to drink the blood.[^94]\
+The goddess struck the demon armies and drove them back.[^95]\
 They fled and told the story to King Shumbh:\
-"She did not let one drop of Sranvat Bij's blood fall to the ground;\
+"She did not let one drop of Sranvat Bij's blood fall to the ground;[^96]\
 Kali destroyed every one of his forms on the field."\
-The hour of death passed over many heads.[^91]\
-The warriors fell fighting, as though no mother had ever borne them.[^92] (43)
+The hour of death passed over many heads.[^97]\
+The warriors fell fighting, as though no mother had ever borne them.[^98] (43)
 
 ਸੁੰਭ ਸੁਣੀ ਕਰਹਾਲੀ ਸ੍ਰਣਵਤ ਬੀਜ ਦੀ ॥\
 ਰਣ ਵਿਚਿ ਕਿਨੈ ਨ ਝਾਲੀ ਦੁਰਗਾ ਆਂਵਦੀ ॥\
@@ -728,10 +728,10 @@ The warriors fell fighting, as though no mother had ever borne them.[^92] (43)
 ਧੂੜਿ ਉਤਾਹਾਂ ਘਾਲੀ ਛੜੀ ਤੁਰੰਗਮਾਂ ॥\
 ਜਾਣਿ ਪੁਕਾਰੂ ਚਾਲੀ ਧਰਤੀ ਇੰਦ੍ਰ ਥੈ ॥੪੪॥
 
-Shumbh heard the grim news of Sranvat Bij:[^93]\
-no one on the field had withstood Durga as she came on.[^94]\
+Shumbh heard the grim news of Sranvat Bij:[^99]\
+no one on the field had withstood Durga as she came on.[^100]\
 Many matted-haired warriors rose up, saying,\
-"Let the drummers strike the drums; we shall go to battle."[^95]\
+"Let the drummers strike the drums; we shall go to battle."[^101]\
 As the armies marched, the earth shook and trembled,\
 like a boat rocking in the current of a river.\
 The horses' hooves sent the dust flying upward,\
@@ -749,13 +749,13 @@ as if the earth were going up to Indra with a complaint. (44)
 ਕਦੇ ਨ ਰਜੇ ਜੁਧ ਤੇ ਰਜ ਹੋਏ ਰਾਜੀ ॥੪੫॥
 
 The men of action had found their work, and the warriors made the army ready.\
-They marched straight at Durga Shah, like hajis going to the Kaaba.[^96]\
-On the field, arrows, teghs and daggers were handed out like wedding sweets.[^97]\
-Some wounded warriors swayed like qazis in a maktab.[^98]\
-Some, skewered on spears, bent over like men at namāz.[^99]\
-Some, in their rage, spurred their furious Arab horses straight at Durga.[^100]\
+They marched straight at Durga Shah, like hajis going to the Kaaba.[^102]\
+On the field, arrows, teghs and daggers were handed out like wedding sweets.[^103]\
+Some wounded warriors swayed like qazis in a maktab.[^104]\
+Some, skewered on spears, bent over like men at namāz.[^105]\
+Some, in their rage, spurred their furious Arab horses straight at Durga.[^106]\
 Some rushed at Durga like starving rogues.\
-They had never had their fill of battle; now they had it, and they were content. (45)
+They had never had their fill of battle; now they had it, and they were content.[^107] (45)
 
 ਬਜੇ ਸੰਗਲੀਆਲੇ ਸੰਘਰ ਡੋਹਰੇ ॥\
 ਡਹੇ ਜੁ ਖੇਤ ਜਟਾਲੇ ਹਾਠਾਂ ਜੋੜਿ ਕੈ ॥\
@@ -774,10 +774,10 @@ like matted-haired ascetics setting off to bathe in the Ganges. (46)
 ਧੂਹਿ ਕ੍ਰਿਪਾਣਾ ਤਿਖੀਆਂ ਬਢ ਲਾਹਨਿ ਅੰਗਾਂ ॥\
 ਪਹਲਾ ਦਲਾਂ ਮਿਲੰਦਿਆਂ ਭੇੜ ਪਾਇਆ ਨਿਹੰਗਾ ॥੪੭॥
 
-The ranks of Durga and of the demons pierced each other like thorns.\
-The warriors sent showers of arrows over the field.[^101]\
+The ranks of Durga and of the demons pierced each other like thorns.[^108]\
+The warriors sent showers of arrows over the field.[^109]\
 They drew their sharp swords and hacked off limbs.\
-As the armies first met, the fearless warriors[^102] joined battle. (47)
+As the armies first met, the fearless warriors[^110] joined battle. (47)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -790,7 +790,7 @@ As the armies first met, the fearless warriors[^102] joined battle. (47)
 The armies came surging on, and the warriors advanced in their ranks.\
 With a hiss they drew their sharp swords from their sheaths.\
 The great proud ones roared out, and the battle blazed.\
-Heads, trunks and arms lay about like flowers in a garden.[^103]\
+Heads, trunks and arms lay about like flowers in a garden.[^111]\
 It looked as though Badhis had cut down sandal trees with their saws. (48)
 
 ਦੁਹਾਂ ਕੰਧਾਰਾਂ ਮੁਹਿ ਜੁੜੇ ਜਾ ਸਟ ਪਈ ਖਰਵਾਰ ਕਉ ॥\
@@ -802,14 +802,14 @@ It looked as though Badhis had cut down sandal trees with their saws. (48)
 ਜਿਣ ਇਕਾ ਰਹੀ ਕੰਧਾਰ ਕਉ ॥\
 ਸਦ ਰਹਮਤ ਤੇਰੇ ਵਾਰ ਕਉ ॥੪੯॥
 
-When the drum of donkey hide was struck, the two armies came face to face.[^104]\
+When the drum of donkey hide was struck, the two armies came face to face.[^112]\
 Durga Shah took aim again and again and shot her arrows at the finest fighters.\
 She killed foot soldiers and elephants; chariots fell with their riders.\
-The arrowheads in the armour shone like flowers on a pomegranate tree.[^105]\
+The arrowheads in the armour shone like flowers on a pomegranate tree.[^113]\
 Kalika came on in fury, her sword in her right hand.\
-From this end of the field to that, she cut down many thousand Harnakashes.[^106]\
+From this end of the field to that, she cut down many thousand Harnakashes.[^114]\
 She alone conquered the army.\
-Blessings forever on your stroke. (49)
+Blessings forever on your stroke.[^115] (49)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -827,13 +827,13 @@ Blessings forever on your stroke. (49)
 ਸਦ ਰਹਮਤ ਤੁਰੇ ਨਚਾਣ ਕਉ ॥੫੦॥
 
 The drum of Yama's buffalo hide was struck, and the two armies came face to face.\
-Then Nishumbh put armour on his white horse and made it dance.[^107]\
-He gripped the great bow that he had ordered specially from Multan.[^108]\
+Then Nishumbh put armour on his white horse and made it dance.[^116]\
+He gripped the great bow that he had ordered specially from Multan.[^117]\
 Durga came at him in fury, to make a slaughter on the field.\
-Durga Shah met him with a stroke of her tegh; it cut through Nishumbh and passed through the saddle.[^109]\
+Durga Shah met him with a stroke of her tegh; it cut through Nishumbh and passed through the saddle.[^118]\
 It cut through the horse armour, cut through the horse, and went grinding into the earth.\
-The hero fell from his saddle, bowing low in sajdā to wise Shumbh.[^110]\
-Bravo to the handsome Khan;[^111]\
+The hero fell from his saddle, bowing low in sajdā to wise Shumbh.[^119]\
+Bravo to the handsome Khan;[^120]\
 bravo forever to your strength;\
 praise to the way you chewed your betel;\
 blessings forever on your wine and your drugs;\
@@ -848,8 +848,8 @@ blessings forever on the way you made your horse dance. (50)
 
 Durga and the demons tore through the battle, a fight worth the telling.\
 The warriors surged up and came on, forehead to forehead.\
-Cutting their way with muskets and arrows, they tore through the ranks and out the other side.[^112]\
-The angels[^113] came down from the sky to watch the battle. (51)
+Cutting their way with muskets and arrows, they tore through the ranks and out the other side.[^121]\
+The angels[^122] came down from the sky to watch the battle. (51)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -867,7 +867,7 @@ They took up teghs and spears and raised their weapons high,\
 in helmets, face guards and horse armour, with mail about their throats.\
 Durga Shah took up her spear and killed many demons.\
 She struck riders of chariots, elephants and horses down to the ground,\
-like a Halwai[^114] spearing fritters on his skewer and lifting them out (of the pan). (52)
+like a Halwai[^123] spearing fritters on his skewer and lifting them out (of the pan). (52)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -879,11 +879,11 @@ like a Halwai[^114] spearing fritters on his skewer and lifting them out (of the
 ਜਾਣ ਰਜਾਦੀ ਉਤਰੀ ਪੈਨ ਸੂਹੀ ਸਾਰੀ ॥੫੩॥
 
 The two armies came face to face to the boom of the great drum.\
-Durga Shah took up the bhagauti, blazing like a great fire.[^115]\
+Durga Shah took up the bhagauti, blazing like a great fire.[^124]\
 She drove it into King Shumbh, and the beloved blade drank his blood.\
 Shumbh fell from his saddle, and this is the likeness I thought of:\
 the two-edged spear came out of him dipped in blood,\
-like a princess coming down in a red sari.[^116] (53)
+like a princess coming down in a red sari.[^125] (53)
 
 ਪਉੜੀ ॥ *Pauri*
 
@@ -896,9 +896,9 @@ like a princess coming down in a red sari.[^116] (53)
 
 Battle broke out between Durga and the demons at dawn.\
 Durga Shah gripped her weapons firmly in all her arms.\
-She slaughtered Shumbh and Nishumbh, Shahs who were lords of all things.[^117]\
+She slaughtered Shumbh and Nishumbh, Shahs who were lords of all things.[^126]\
 Seeing this, the helpless demon armies wailed aloud.\
-With blades of grass in their mouths, they left their horses on the road,[^118]\
+With blades of grass in their mouths, they left their horses on the road,[^127]\
 and they were killed as they ran, never once looking back. (54)
 
 ਪਉੜੀ ॥ *Pauri*
@@ -914,7 +914,7 @@ She sent Shumbh and Nishumbh to the house of Yama,\
 and called Indra to be anointed king.\
 She had the royal canopy waved over King Indra's head.\
 The glory of the Mother of the World spread through the fourteen worlds.\
-The Durga Path has been made into all these pauris;[^119]\
+The Durga Path has been made into all these pauris;[^128]\
 whoever sings it will not come into birth again. (55)
 
 ---
@@ -926,122 +926,131 @@ whoever sings it will not come into birth again. (55)
 ---
 ### Notes
 
-[^1]: Ik Oankar (ੴ), the One Lord. *Vahiguru Ji ki Fateh*, the victory belongs to Vahiguru, is the Khalsa's greeting (Fateh).
-[^2]: Bhagauti (ਭਗਉਤੀ; ਭਗੌਤੀ in pauri 1), the sword as the divine power; the word with which the ardās opens. Steek: bhagauti is also a name of the sword; Bhagvati Devi is written for Durga, but here the word stands for the power of Bhagvant, the Lord: Akal Purakh's command in the form of the sword, which cuts down the whole world, the first power, under which every other power stands. In pauri 53 the word is used of a spear.
+[^1]: Ik Oankar (ੴ), the One Lord. *Vahiguru Ji ki Fateh*, the victory belongs to Vahiguru, is the Khalsa's greeting (Fateh). Steek: whoever repeats Vahiguru and trusts in him wins on every side.
+[^2]: Bhagauti (ਭਗਉਤੀ; ਭਗੌਤੀ in pauri 1), the sword as the divine power; the word with which the ardās opens. Steek: bhagauti is also a name of the sword; Bhagvati Devi is written for Durga, but here the word stands for the power of Bhagvant, the Lord: Akal Purakh's command in the form of the sword, which cuts down the whole world, the first power, under which every other power stands. In pauri 53 the word is used of a spear. Narain Singh: bhagauti is the power (shakti) of Akal Purakh.
 [^3]: A vaar (ਵਾਰ) is a heroic poem sung in pauris (ਪਉੜੀ, literally a stair: the stanza of a vaar, its lines running on one end rhyme). This one is also called Chandi di Vaar; it tells in Punjabi the battles of the goddess Durga with the demons, as the Puranas tell them. Steek, citing Bhai Kahn Singh Nabha's Mahan Kosh: the pauri is the Punjabi form of the Sanskrit shreṇī metre, and Kalgidhar uses bhagauti, khaṛag, tegh, sarab loh and Sri Sahib as names of Mahakal (as in *namaskār srī khaṛag kau*, I bow to the holy Sword). The Steek, citing Davinder Jit Kaur (Prakash Jagriti, April 1995): the first authentic long heroic vaar in Punjabi literature.
 [^4]: Patshahi 10, the Tenth Patshah, Guru Gobind Singh, the poem's author.
-[^5]: This pauri, to the words *may they be my help in every place*, opens the Sikh ardās. ShabadOS prints no metre heading over it.
+[^5]: This pauri, to the words *may they be my help in every place*, opens the Sikh ardās. ShabadOS prints no metre heading over it. Narain Singh gives the prayer of the whole pauri: "I pray at the feet of all-powerful Akal Purakh and of all the Satgurus that they help me, so that I may finish this Vaar of Sri Bhagauti Ji without hindrance."
 [^6]: The nine treasures (ਨਉ ਨਿਧਿ, nau nidh), every kind of wealth.
-[^7]: Khanda (ਖੰਡਾ), the double-edged sword.
+[^7]: Khanda (ਖੰਡਾ), the double-edged sword. Narain Singh: the Lord's own power, in the form of a khanda.
 [^8]: Brahma, Vishnu and Mahesh (ਮਹੇਸ, Shiva), the gods who create, keep and destroy the world.
 [^9]: The poet's dāno (ਦਾਨੋ, danava), dait (ਦੈਤ, daitya) and rākas (ਰਾਕਸ, rakshasa) are all *demons* in the English; deo, dev and devtā (ਦੇਉ, ਦੇਵ, ਦੇਵਤਾ) are *gods*.
 [^10]: Durga (ਦੁਰਗਾ), the goddess also called Chandi, Bhavani and Kalika. Steek, citing the Mahan Kosh: here Maha Maya, the great power of illusion, is called the khanda, because from her all the regions and worlds were split out (khaṇḍ); this duality is the cause of creation. Mahakal is Durga's maker, and Durga is his creation, as the Shabad Hazare says: *bin kartār na kirtam māno* (take nothing that is made for the Creator).
 [^11]: The Ten-Headed (ਦਹਸਿਰੁ), Ravan, killed by Ram. Kans (ਕੰਸ), Krishna's uncle, the king of Mathura. ਕੇਸੀ read *by the hair* (Kohli, Jaggi); Jaggi also gives Keshi, the demon wrestler Krishna threw down.
 [^12]: Tapasya (ਤਨੁ ਤਾਇਆ, they heated their bodies), long, hard discipline of body and mind.
-[^13]: Satyuga (ਸਤਜੁਗੁ), the age of truth, and Treta (ਤ੍ਰੇਤਾ), the first and second of the four ages of the world.
-[^14]: The first ਕਲ is read as strife (Jaggi: kalah, quarrelling); the second is named beside Narad (ਨਾਰਦ), the sage who carries tales among the gods and stirs up quarrels (Kohli, Jaggi: Kal and Narad). The little drum (ਡਉਰੂ, ḍaurū), the hand drum shaken to call up a fight.
+[^13]: Satyuga (ਸਤਜੁਗੁ), the age of truth, and Treta (ਤ੍ਰੇਤਾ), the first and second of the four ages of the world. Steek: in Treta half of dharam was left. The gods, lost in their comforts, took the power for their own and grew proud; for this Mahikhasur was made.
+[^14]: The first ਕਲ is read as strife (Jaggi: kalah, quarrelling); the second is named beside Narad (ਨਾਰਦ), the sage who carries tales among the gods and stirs up quarrels (Kohli, Jaggi: Kal and Narad). The little drum (ਡਉਰੂ, ḍaurū), the hand drum shaken to call up a fight. Narain Singh takes Kal as the wife of the sage Narad: she rode on every head and danced, and Narad beat his little drum to quicken the dance. That is, kings sunk in passion began to fight one another.
 [^15]: Mahikhasur (ਮਹਿਖਾਸੁਰ; also ਮਹਖਾਸੁਰ, and ਮਹਖਾ ਦੈਤ, the demon Mahikha), Mahishasura of the Puranas, the buffalo demon. Shumbh (ਸੁੰਭ) and Nishumbh (ਨਿਸੁੰਭ), demon brothers.
 [^16]: Indra (ਇੰਦ੍ਰ), king of the gods. Kailash (ਕੈਲਾਸ), Shiva's mountain in the Himalaya.
 [^17]: Durga Shah (ਦੁਰਗਸਾਹ): the poet gives the goddess the title Shah.
-[^18]: Amaravati (ਅਮਰਾਵਤੀ), Indra's city in heaven.
+[^18]: Amaravati (ਅਮਰਾਵਤੀ), Indra's city in heaven. Narain Singh: also called Indrapuri.
 [^19]: Tegh (ਤੇਗ), the curved sword. Spear (ਬਰਛੀ).
 [^20]: Steek: kandhār (ਕੰਧਾਰ), from the Sanskrit skandhāvāra, an army fully drawn up for battle. Conches (ਸੰਖ). War drums (ਨਗਾਰੇ, nagāre).
 [^21]: Steek: bakhtar (ਬਖਤਰ), a coat of iron mail, or sanjo, kavach and the like.
 [^22]: Jaggi: jang (ਜੰਗ), the bell of war; musāfā, from the Arabic for the battle line. ਚਾਵਲੇ, the drums that raise the warriors' eagerness (Jaggi).
 [^23]: Pennants (ਬੈਰਕਾ; Jaggi: flags or tassels tied to the spears). Spears (ਨੇਜੇ).
-[^24]: Jaggi reads ਜਟਾਵਲੇ as maned lions roaring; Kohli reads ਊਂਘਨ as dozing: like matted-haired men nodding, drunk.
+[^24]: Jaggi reads ਜਟਾਵਲੇ as maned lions roaring; Kohli reads ਊਂਘਨ as dozing: like matted-haired men nodding, drunk. Narain Singh: the warriors swayed at the sound of the drums as drunken sadhus with matted hair sway in gusts of wind.
 [^25]: Amla (ਆਵਲੇ, āṁvlā), the Indian gooseberry, whose fruit grows packed tight along the branch.
-[^26]: Gold washers (ਡਾਵਲੇ; Jaggi: niārīe), who sift gold out of river sand.
+[^26]: Gold washers (ਡਾਵਲੇ; Jaggi: niārīe), who sift gold out of river sand. Narain Singh: these were the cowards who had hidden from the battle behind bushes; Durga searched them out one by one, as gold is picked from sand.
 [^27]: Maces (ਗਦਾ). Tridents (ਤ੍ਰਿਸੂਲ). Arrows (ਤੀਰ).
 [^28]: Chandi (ਚੰਡ, ਚੰਡੀ), the Fierce One, a name of Durga.
-[^29]: Steek: munārā is an Arabic word. Where there was no other light, tall minarets were built to show the way by land and sea, with lights kept burning on them; they also passed news along, from one minaret to the next, like the beat of a drum.
-[^30]: The lioness of steel (ਸੀਹਣ ਸਾਰਦੀ), her sword.
-[^31]: Steek: in Persian, malandā is one who talks much nonsense and boasts. Jaggi: the rebel; Kohli: rubbing his belly.
-[^32]: The comet (ਧੂਮਕੇਤ, dhūmketu, the smoke-bannered star); ਚੋਟੀ, its topknot, the tail.
-[^33]: Red ochre (ਗੇਰੂ). ਬਾਬਤ੍ਰਾ, Jaggi: ba-āb-utrā, running down with water.
-[^34]: Durga's mount (ਸਵਾਰੀ), her lion (Kohli: her carriage). Jaggi reads the mounts of Durga and of the demons together.
-[^35]: Arrows (ਕੈਬਰ, kaibar). ਤਣਿ ਤਣਿ, drawing the string back hard, again and again.
-[^36]: Jaggi: double drums tied together with chains.
-[^37]: Steek: kharchāmī, a drum covered with donkey's hide (khar, donkey; chām, hide). In Persian the word is used for the stick the drum is beaten with; the kharchāṅv is also a drum like the war drum, but pointed underneath rather than round.
-[^38]: Steek: alāmī, great warriors, and clever.
-[^39]: Bull buffaloes (ਮਹਖਲ; Kohli, Jaggi).
-[^40]: Sword (ਖੜਗ, khaṛag).
-[^41]: The battle drum (ਮਾਰੂ, mārū, the music of war).
-[^42]: ਰੈਬਾਰੇ (rahbar, a guide; Jaggi: the arrows led the way); the sense is not certain.
-[^43]: Cried out (ਅਹਾੜੇ; Jaggi: raised cries of woe; Kohli: shouted in agony). Bhang (ਭੰਗ), hemp, eaten or drunk as an intoxicant.
-[^44]: Commanders of thousands (ਹਜਾਰੀ, hazārī, a captain of a thousand men).
-[^45]: Shiva (ਜਟਧਾਰੀ, the Matted One), from whose matted hair the Ganges flows down to the earth.
-[^46]: Kohli: the drum covered with the hide of the buffalo on which Yama, the lord of death, rides (ਜਮਧਾਣੀ).
-[^47]: Steek: pākhar (ਪਾਖਰ), armour of iron rings or mesh put on a horse to protect it. Saddle (ਪਲਾਣੀ).
-[^48]: Steek: the Guru gives this picture because the Puranas say the earth rests on the back of the Tortoise (ਕੂਰਮ, Kurma), and the Tortoise sits between the horns of the Bull (ਧਉਲ, Dhaul).
-[^49]: Tarkhan (ਤਿਖਾਣ), the caste of carpenters.
-[^50]: Oil press (ਘਾਣੀ, ghāṇī, a load of seed crushed in the oil mill).
-[^51]: Read with Kohli, *killed when Durga came*. Steek: Durga came to kill a demon named Durga, and from this the goddess became known as Durga.
-[^52]: The fourteen worlds (ਚਉਦਹ ਲੋਕ), seven above the earth and seven below.
-[^53]: Ecstasy (ਸਮਾਇ, samā, the Sufi gathering where music carries the listeners away; Jaggi: mast, lost to themselves).
-[^54]: Poppy (ਫੁਲੁ, phul, the poppy head, steeped and drunk as an intoxicant). A simple fellow (ਇਆਣੀ; Jaggi: an ignorant man).
-[^55]: Bhavani (ਭਵਾਨੀ), a name of Durga.
-[^56]: Shiva (ਈਸਰ, Isar). Jaggi: the hour of Shiva's boon arrived.
-[^57]: Armour (ਸੰਜ). Face guards (ਪਟੇਲਾ; Jaggi: iron mesh covering the face). Horse armour (ਪਾਖਰਾ).
-[^58]: Steek: akshauhiṇī (ਅਛੂਹਣੀ), an army of 21,870 elephants, 21,870 chariots, 65,610 horses and 109,350 foot soldiers.
-[^59]: Lochan Dhum (ਲੋਚਨ ਧੂਮ), also Dhumar Nain (ਧੂਮਰਨੈਣ, pauri 27), Dhumralochana of the Puranas, the smoke-eyed. King Shumbh: the line has only ਰਾਇ, the king (Kohli: Sumbh).
-[^60]: Badhis (ਬਾਢੀ), carpenters; the hill name for the carpenters' caste.
-[^61]: Earnest money (ਸਾਈ, sāī), the advance paid to seal a bargain.
-[^62]: Read with Jaggi: the only ones who survived are the wretches (ਮਾਰੇ ਮਾਰੇ) who stayed back with the king. Kohli: those who were left were killed too, and the rest have come to the king.
-[^63]: Chand and Mund (ਚੰਡ, ਮੁੰਡ), Chanda and Munda of the Puranas, two demon generals.
-[^64]: Swords (ਕੇਜਮਾ; Kohli, Jaggi).
-[^65]: Read with Jaggi, who takes the line as the demons coming on; it prints ਉਤੇ ਰਾਕਸਾਂ, against the demons.
-[^66]: War horns (ਭੇਰੀ).
-[^67]: Chand and Mund named from Jaggi; the lines say only *those who*.
-[^68]: The betel roll (ਬੀੜਾ, bīṛā), offered by a king at court; the man who took it up took on the task. Sranvat Bij (ਸ੍ਰਣਵਤ ਬੀਜ; ਸ੍ਰਣਤ ਬੀਜ in pauri 42), Raktabija of the Puranas, the blood-seed: every drop of his blood that touched the ground rose up as another demon.
-[^69]: Addicts (ਮਦਾਰੀ; Jaggi: amlī, a man given to drink or opium).
-[^70]: Phag (ਫਾਗ), the Holi festival, played with coloured powder and water.
-[^71]: Thathiars (ਠਠਿਆਰੇ), the caste of coppersmiths and brass workers.
-[^72]: ਘੂਮਰ ਬਰਗ ਸਤਾਣੀ: Jaggi: a whirl of uproar, and a stampede; Kohli: flight and consternation. The sense is not certain.
-[^73]: Fighting (ਕਾਰਣਿਆਰੇ; Jaggi: fighters; Kohli: active).
-[^74]: War drums (ਧਗਾ). Tasselled (ਬੰਬਲੀਆਲੀ, hung with tassels).
-[^75]: Steek: muhrālī, the foremost warriors.
-[^76]: Acrobats (ਨਟ).
-[^77]: Daggers (ਜਮਧੜ, jamdhaṛ). Steek: as a rohu, a kind of fish, is caught in a net; the line's ਲੋਹੂ (blood) plays on rohū.
-[^78]: Winter mist (ਘੁਮਰਆਰ ਸਿਆਲੀ; Jaggi: the fog of the cold season).
-[^79]: Steek: the water of the river Saraswati is red, so the poet gives bathing in the Saraswati as the likeness.
-[^80]: A quarter more (ਸਵਾਈਆਂ, one and a quarter times as many).
-[^81]: Kalika (ਕਾਲਕਾ; Kali in the last line), the goddess Kali, black and terrible.
-[^82]: ਜਾਗ, ਜਰਵਾਣਾ, ਮਰੜਾਇ: Jaggi: Kalika as fire, setting out as Virbhadra was born from Shiva; Kohli: like Bir Bhadra manifesting from Shiva. Virbhadra, the fierce being Shiva made from a lock of his hair in his rage.
-[^83]: The demon king named from Kohli; the line names no one.
-[^84]: Durga and Kalika named from Jaggi (Kohli: Durga alone). Chakra (ਚਕ੍ਰ), the steel quoit, hurled edge first. Steek: the right reading is ਨੰਦਾ, the name of Vishnu's sword (Nandaka); Jaggi: Nandag.
-[^85]: The end of her bow (ਕੋਟੀ, Kohli); Jaggi reads crores of them (tens of millions).
-[^86]: Points (ਅਣੀਆਰਾਂ; Kohli: of the arrows; Jaggi: of the spears).
-[^87]: Houris (ਹੂਰਾਂ), the maidens of paradise.
-[^88]: Steek: nights of grief (ਬਿਧਣ ਰਾਤਾਂ), as when a woman's husband or someone dear to her dies and that night becomes one of great pain; on the field the warriors and horses met such nights of suffering, and calamity fell on them.
-[^89]: Yoginis (ਜੋਗਣੀਆਂ), the spirits who follow the goddess and drink the blood of the slain.
-[^90]: Read with Jaggi; the line has ਦੇਵਾਂ ਦਾਨਵਾਂ, gods and demons.
-[^91]: The hour of death (ਘੜੀਆਂ ਕਾਲ ਕੀਆਂ).
-[^92]: Read with Jaggi, *as though their mothers had never borne them*; Kohli: their own mothers could not have known them.
-[^93]: Grim news (ਕਰਹਾਲੀ).
-[^94]: Steek: ਆਂਵਦੀ is said āvdī.
-[^95]: The drummers (ਤਬਾਲੀ).
-[^96]: Hajis (ਹਾਜੀ), pilgrims to Mecca; the Kaaba (ਕਾਬਾ), the shrine at Mecca. Steek: people gather to go on the Hajj, and go with great eagerness.
-[^97]: Wedding sweets (ਭਾਜੀ, the sweets sent round to kin at a wedding).
-[^98]: Steek: Muslims of the shariʿa call a school a maktab (ਮਕਤਬ); they read the Quran swaying to and fro, now bowing the head toward the book, now straightening up.
-[^99]: Namaz (ਨਿਵਾਜੀ, men at namāz, the Muslim prayer).
-[^100]: Arab horses (ਤਾਜੀ).
-[^101]: Arrows (ਖਤੰਗ, khataṅg).
-[^102]: Fearless warriors (ਨਿਹੰਗ), not the later Nihang order.
-[^103]: ਗਨ ਲੇ is not translated; its sense is not certain.
-[^104]: The drum of donkey hide (ਖਰਵਾਰ; Kohli; Jaggi: the great drum).
-[^105]: Arrowheads (ਬਾਗੜਾ, Kohli, Jaggi).
-[^106]: Harnakash (ਹਰਨਾਕਸਿ), Hiranyakashipu, the demon king killed by Vishnu as the Man-Lion; Jaggi: thousands of demons like Harnakash.
-[^107]: Steek: khiṅg (ਖਿੰਗ), in Persian nukra ghoṛā, a white horse; bargastāṇ (ਬਰਗਸਤਾਣ), a horse's armour.
-[^108]: Multan (ਮੁਲਤਾਨ), the city in the south-west of the Punjab. The great bow (ਬਿਲੰਦ; Jaggi: a large bow with a broad stave).
-[^109]: Nishumbh named from Jaggi; the line prints ਸੁੰਭਨ.
-[^110]: Sajda (ਸਿਜਦਾ), the Muslim prostration, forehead to the ground.
-[^111]: Khan (ਖਾਣ), the Pathan title, given here to the fallen demon. Handsome (ਸਲੋਣੇ; Jaggi: dark-skinned). Betel (ਪਾਨ). Wine and drugs (ਕੈਫਾਂ, intoxicants). Jaggi: the poet praises the fallen hero as poetic justice asks.
-[^112]: Muskets (ਤੁਫੰਗ).
-[^113]: Angels (ਫਰੇਸਤੇ, farishte).
-[^114]: Halwai (ਹਲਵਾਈ), the caste of sweet makers. Fritters (ਵੜੇ, vaṛe, lentil cakes fried in oil).
-[^115]: Here the bhagauti is the spear (Jaggi; it is the ਬਰਛੀ of the fifth line). Blazing like a great fire (ਵਰ ਜਾਗਨ; Jaggi: like burning fire).
-[^116]: A princess (ਰਜਾਦੀ). A red sari (ਸੂਹੀ ਸਾਰੀ), the bride's colour.
-[^117]: Lords of all things (ਵਥ ਜੇਹੇ ਸਾਹੀਂ; Kohli: masters of all the goods; Jaggi: famous warriors).
-[^118]: Blades of grass in the mouth (ਕੁੜੂਚੇ ਘਾਹ ਦੇ), the old sign of surrender: a man who takes grass in his mouth makes himself a beast and begs for his life.
-[^119]: The Durga Path (ਦੁਰਗਾ ਪਾਠ), the Durga Saptashati, the seven hundred verses of the Devi Mahatmya in the Markandeya Purana, on which the Vaar is built (Jaggi).
+[^29]: Narain Singh: she cut them down in heaps, as a farmer reaps his field.
+[^30]: Steek: munārā is an Arabic word. Where there was no other light, tall minarets were built to show the way by land and sea, with lights kept burning on them; they also passed news along, from one minaret to the next, like the beat of a drum.
+[^31]: The lioness of steel (ਸੀਹਣ ਸਾਰਦੀ), her sword.
+[^32]: Steek: in Persian, malandā is one who talks much nonsense and boasts. Jaggi: the rebel; Kohli: rubbing his belly.
+[^33]: The comet (ਧੂਮਕੇਤ, dhūmketu, the smoke-bannered star); ਚੋਟੀ, its topknot, the tail. Narain Singh: the comet is the star with a top-knot (bodi).
+[^34]: Red ochre (ਗੇਰੂ). ਬਾਬਤ੍ਰਾ, Jaggi: ba-āb-utrā, running down with water. Narain Singh: the blood dyed their clothes the colour of ochre.
+[^35]: Durga's mount (ਸਵਾਰੀ), her lion (Kohli: her carriage). Jaggi reads the mounts of Durga and of the demons together. Narain Singh: the mounts are the chariots and horses of both Durga and the demons.
+[^36]: Arrows (ਕੈਬਰ, kaibar). ਤਣਿ ਤਣਿ, drawing the string back hard, again and again.
+[^37]: Jaggi: double drums tied together with chains.
+[^38]: Steek: kharchāmī, a drum covered with donkey's hide (khar, donkey; chām, hide). In Persian the word is used for the stick the drum is beaten with; the kharchāṅv is also a drum like the war drum, but pointed underneath rather than round.
+[^39]: Steek: alāmī, great warriors, and clever.
+[^40]: Bull buffaloes (ਮਹਖਲ; Kohli, Jaggi).
+[^41]: Sword (ਖੜਗ, khaṛag).
+[^42]: Narain Singh: by killing them with her own hands, she set their lives right.
+[^43]: The battle drum (ਮਾਰੂ, mārū, the music of war).
+[^44]: ਰੈਬਾਰੇ (rahbar, a guide; Jaggi: the arrows led the way); the sense is not certain. Narain Singh: the arrows flew ahead as if they were showing the way.
+[^45]: Cried out (ਅਹਾੜੇ; Jaggi: raised cries of woe; Kohli: shouted in agony). Bhang (ਭੰਗ), hemp, eaten or drunk as an intoxicant. Narain Singh: the demons bellowed like buffaloes.
+[^46]: Commanders of thousands (ਹਜਾਰੀ, hazārī, a captain of a thousand men).
+[^47]: Shiva (ਜਟਧਾਰੀ, the Matted One), from whose matted hair the Ganges flows down to the earth.
+[^48]: Kohli: the drum covered with the hide of the buffalo on which Yama, the lord of death, rides (ਜਮਧਾਣੀ).
+[^49]: Steek: pākhar (ਪਾਖਰ), armour of iron rings or mesh put on a horse to protect it. Saddle (ਪਲਾਣੀ).
+[^50]: Steek: the Guru gives this picture because the Puranas say the earth rests on the back of the Tortoise (ਕੂਰਮ, Kurma), and the Tortoise sits between the horns of the Bull (ਧਉਲ, Dhaul).
+[^51]: Tarkhan (ਤਿਖਾਣ), the caste of carpenters.
+[^52]: Oil press (ਘਾਣੀ, ghāṇī, a load of seed crushed in the oil mill).
+[^53]: Read with Kohli, *killed when Durga came*. Steek: Durga came to kill a demon named Durga, and from this the goddess became known as Durga.
+[^54]: The fourteen worlds (ਚਉਦਹ ਲੋਕ), seven above the earth and seven below.
+[^55]: Narain Singh: such was their pride and their eagerness for the fight.
+[^56]: Ecstasy (ਸਮਾਇ, samā, the Sufi gathering where music carries the listeners away; Jaggi: mast, lost to themselves).
+[^57]: Poppy (ਫੁਲੁ, phul, the poppy head, steeped and drunk as an intoxicant). A simple fellow (ਇਆਣੀ; Jaggi: an ignorant man). Narain Singh: like a child who has drunk poppy.
+[^58]: Bhavani (ਭਵਾਨੀ), a name of Durga.
+[^59]: Shiva (ਈਸਰ, Isar). Jaggi: the hour of Shiva's boon arrived.
+[^60]: Armour (ਸੰਜ). Face guards (ਪਟੇਲਾ; Jaggi: iron mesh covering the face). Horse armour (ਪਾਖਰਾ).
+[^61]: Steek: akshauhiṇī (ਅਛੂਹਣੀ), an army of 21,870 elephants, 21,870 chariots, 65,610 horses and 109,350 foot soldiers.
+[^62]: Lochan Dhum (ਲੋਚਨ ਧੂਮ), also Dhumar Nain (ਧੂਮਰਨੈਣ, pauri 27), Dhumralochana of the Puranas, the smoke-eyed. King Shumbh: the line has only ਰਾਇ, the king (Kohli: Sumbh).
+[^63]: Badhis (ਬਾਢੀ), carpenters; the hill name for the carpenters' caste.
+[^64]: Earnest money (ਸਾਈ, sāī), the advance paid to seal a bargain. Narain Singh: the death of Lochan Dhum was advance notice sent to Shumbh. In the confusion the demons had killed their own fellow soldiers.
+[^65]: Read with Jaggi: the only ones who survived are the wretches (ਮਾਰੇ ਮਾਰੇ) who stayed back with the king. Kohli: those who were left were killed too, and the rest have come to the king.
+[^66]: Chand and Mund (ਚੰਡ, ਮੁੰਡ), Chanda and Munda of the Puranas, two demon generals.
+[^67]: Swords (ਕੇਜਮਾ; Kohli, Jaggi).
+[^68]: Read with Jaggi, who takes the line as the demons coming on; it prints ਉਤੇ ਰਾਕਸਾਂ, against the demons.
+[^69]: War horns (ਭੇਰੀ).
+[^70]: Chand and Mund named from Jaggi; the lines say only *those who*.
+[^71]: Narain Singh: they rubbed their hands in regret.
+[^72]: The betel roll (ਬੀੜਾ, bīṛā), offered by a king at court; the man who took it up took on the task. Sranvat Bij (ਸ੍ਰਣਵਤ ਬੀਜ; ਸ੍ਰਣਤ ਬੀਜ in pauri 42), Raktabija of the Puranas, the blood-seed: every drop of his blood that touched the ground rose up as another demon.
+[^73]: Addicts (ਮਦਾਰੀ; Jaggi: amlī, a man given to drink or opium).
+[^74]: Phag (ਫਾਗ), the Holi festival, played with coloured powder and water.
+[^75]: Thathiars (ਠਠਿਆਰੇ), the caste of coppersmiths and brass workers.
+[^76]: ਘੂਮਰ ਬਰਗ ਸਤਾਣੀ: Jaggi: a whirl of uproar, and a stampede; Kohli: flight and consternation. The sense is not certain.
+[^77]: Fighting (ਕਾਰਣਿਆਰੇ; Jaggi: fighters; Kohli: active).
+[^78]: War drums (ਧਗਾ). Tasselled (ਬੰਬਲੀਆਲੀ, hung with tassels). Narain Singh reads shining spears.
+[^79]: Steek: muhrālī, the foremost warriors.
+[^80]: Acrobats (ਨਟ).
+[^81]: Daggers (ਜਮਧੜ, jamdhaṛ). Steek: as a rohu, a kind of fish, is caught in a net; the line's ਲੋਹੂ (blood) plays on rohū. Narain Singh: they lay like red fish caught in a net.
+[^82]: Winter mist (ਘੁਮਰਆਰ ਸਿਆਲੀ; Jaggi: the fog of the cold season).
+[^83]: Narain Singh: from every drop of his blood that fell, one more demon rose.
+[^84]: Steek: the water of the river Saraswati is red, so the poet gives bathing in the Saraswati as the likeness.
+[^85]: A quarter more (ਸਵਾਈਆਂ, one and a quarter times as many).
+[^86]: Kalika (ਕਾਲਕਾ; Kali in the last line), the goddess Kali, black and terrible.
+[^87]: ਜਾਗ, ਜਰਵਾਣਾ, ਮਰੜਾਇ: Jaggi: Kalika as fire, setting out as Virbhadra was born from Shiva; Kohli: like Bir Bhadra manifesting from Shiva. Virbhadra, the fierce being Shiva made from a lock of his hair in his rage. Narain Singh: Kali came out roaring, as Virbhadra came from Shiva's matted hair.
+[^88]: The demon king named from Kohli; the line names no one. Narain Singh reads the line of the Lord: it was as though Prabhu himself had come down in wrath on the three worlds.
+[^89]: Durga and Kalika named from Jaggi (Kohli: Durga alone). Chakra (ਚਕ੍ਰ), the steel quoit, hurled edge first. Steek: the right reading is ਨੰਦਾ, the name of Vishnu's sword (Nandaka); Jaggi: Nandag. Narain Singh: it is Kali who sets out, a chakra in one hand and a sword in the other.
+[^90]: The end of her bow (ਕੋਟੀ, Kohli); Jaggi reads crores of them (tens of millions).
+[^91]: Points (ਅਣੀਆਰਾਂ; Kohli: of the arrows; Jaggi: of the spears).
+[^92]: Houris (ਹੂਰਾਂ), the maidens of paradise. Narain Singh takes the likeness of the sharp swords themselves: they crowded round Sranvat Bij like apsaras of heaven come to wed him, or like women pressing in to see the bridegroom.
+[^93]: Steek: nights of grief (ਬਿਧਣ ਰਾਤਾਂ), as when a woman's husband or someone dear to her dies and that night becomes one of great pain; on the field the warriors and horses met such nights of suffering, and calamity fell on them.
+[^94]: Yoginis (ਜੋਗਣੀਆਂ), the spirits who follow the goddess and drink the blood of the slain.
+[^95]: Read with Jaggi; the line has ਦੇਵਾਂ ਦਾਨਵਾਂ, gods and demons.
+[^96]: Narain Singh: Kali drank each drop before it could reach the earth.
+[^97]: The hour of death (ਘੜੀਆਂ ਕਾਲ ਕੀਆਂ).
+[^98]: Read with Jaggi, *as though their mothers had never borne them*; Kohli: their own mothers could not have known them.
+[^99]: Grim news (ਕਰਹਾਲੀ).
+[^100]: Steek: ਆਂਵਦੀ is said āvdī.
+[^101]: The drummers (ਤਬਾਲੀ).
+[^102]: Hajis (ਹਾਜੀ), pilgrims to Mecca; the Kaaba (ਕਾਬਾ), the shrine at Mecca. Steek: people gather to go on the Hajj, and go with great eagerness.
+[^103]: Wedding sweets (ਭਾਜੀ, the sweets sent round to kin at a wedding).
+[^104]: Steek: Muslims of the shariʿa call a school a maktab (ਮਕਤਬ); they read the Quran swaying to and fro, now bowing the head toward the book, now straightening up. Narain Singh: like a qazi, a teacher, teaching the Quran.
+[^105]: Namaz (ਨਿਵਾਜੀ, men at namāz, the Muslim prayer).
+[^106]: Arab horses (ਤਾਜੀ).
+[^107]: Narain Singh: those who had never had enough of battle had enough of it that day; that is, they were tired out.
+[^108]: ਕੰਡਿਆਏ. Narain Singh reads that both armies were filled with anxious thought, planning how to fight.
+[^109]: Arrows (ਖਤੰਗ, khataṅg).
+[^110]: Fearless warriors (ਨਿਹੰਗ), not the later Nihang order.
+[^111]: ਗਨ ਲੇ is not translated; its sense is not certain. Narain Singh: they lay in heaps, like flowers a gardener has picked.
+[^112]: The drum of donkey hide (ਖਰਵਾਰ; Kohli; Jaggi: the great drum).
+[^113]: Arrowheads (ਬਾਗੜਾ, Kohli, Jaggi). Narain Singh: the feathered ends of the arrows stood in the armour like red flowers on a pomegranate tree.
+[^114]: Harnakash (ਹਰਨਾਕਸਿ), Hiranyakashipu, the demon king killed by Vishnu as the Man-Lion; Jaggi: thousands of demons like Harnakash.
+[^115]: Narain Singh: O Durga, a hundred bravos on the stroke of your sword.
+[^116]: Steek: khiṅg (ਖਿੰਗ), in Persian nukra ghoṛā, a white horse; bargastāṇ (ਬਰਗਸਤਾਣ), a horse's armour.
+[^117]: Multan (ਮੁਲਤਾਨ), the city in the south-west of the Punjab. The great bow (ਬਿਲੰਦ; Jaggi: a large bow with a broad stave).
+[^118]: Nishumbh named from Jaggi; the line prints ਸੁੰਭਨ.
+[^119]: Sajda (ਸਿਜਦਾ), the Muslim prostration, forehead to the ground. Narain Singh: Nishumbh fell as if he were bowing to Shumbh.
+[^120]: Khan (ਖਾਣ), the Pathan title, given here to the fallen demon. Handsome (ਸਲੋਣੇ; Jaggi: dark-skinned). Betel (ਪਾਨ). Wine and drugs (ਕੈਫਾਂ, intoxicants). Jaggi: the poet praises the fallen hero as poetic justice asks. Narain Singh: "Sahib Sri Kalgidhar Ji says, well done to such a handsome warrior." The praise of his betel means that his fighting was worthy of praise, and that every deed of his deserves it.
+[^121]: Muskets (ਤੁਫੰਗ).
+[^122]: Angels (ਫਰੇਸਤੇ, farishte).
+[^123]: Halwai (ਹਲਵਾਈ), the caste of sweet makers. Fritters (ਵੜੇ, vaṛe, lentil cakes fried in oil).
+[^124]: Here the bhagauti is the spear (Jaggi; it is the ਬਰਛੀ of the fifth line). Blazing like a great fire (ਵਰ ਜਾਗਨ; Jaggi: like burning fire). Narain Singh takes the bhagauti here as the bright, sharp sword, and the weapon of the fifth line as Durga's spear.
+[^125]: A princess (ਰਜਾਦੀ). A red sari (ਸੂਹੀ ਸਾਰੀ), the bride's colour. Narain Singh: it was as if a princess were coming down from the sky in a red sari.
+[^126]: Lords of all things (ਵਥ ਜੇਹੇ ਸਾਹੀਂ; Kohli: masters of all the goods; Jaggi: famous warriors). Narain Singh: Shumbh and Nishumbh, lords of countless goods and of great splendour.
+[^127]: Blades of grass in the mouth (ਕੁੜੂਚੇ ਘਾਹ ਦੇ), the old sign of surrender: a man who takes grass in his mouth makes himself a beast and begs for his life. Narain Singh: they put grass in their mouths, left their horses and fled.
+[^128]: The Durga Path (ਦੁਰਗਾ ਪਾਠ), the Durga Saptashati, the seven hundred verses of the Devi Mahatmya in the Markandeya Purana, on which the Vaar is built (Jaggi). Narain Singh: "This praise of Durga's victory I have composed in pauris. Whoever sings it is freed from the ocean of the world." Steek: the poet has set it in pauris fit for path; whoever reads it every day, with faith and by rule, is set free and is not born again.

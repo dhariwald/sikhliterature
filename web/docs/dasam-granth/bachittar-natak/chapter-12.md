@@ -119,7 +119,7 @@ he trampled through great warriors and swung his weapons. (11)
 In this way he brought ruin on many households,\
 wielding weapons of every kind;\
 he picked off heroes on armoured horses one by one,\
-and at the last went himself to the city of the gods. (12)
+and at the last went himself to the city of the gods.[^15] (12)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਬਚਿਤ੍ਰ ਨਾਟਕ ਗ੍ਰੰਥੇ ਜੁਝਾਰ ਸਿੰਘ ਜੁਧ ਬਰਨਨੰ ਨਾਮ ਦ੍ਵਾਦਸਮੋ ਧਿਆਇ ਸਮਾਪਤਮ ਸਤੁ ਸੁਭਮ ਸਤੁ ॥੧੨॥ ਅਫਜੂ ॥੪੩੫॥
@@ -149,3 +149,4 @@ and at the last went himself to the city of the gods. (12)
 [^12]: ਬਰੰਗਨ, the maidens of heaven (apsaras), who in the old poetry wed the warriors who fall.
 [^13]: Chand Narain, on Jujhar Singh's side (Narain Singh).
 [^14]: ਦਸੋ ਦਿਸ, the ten directions: the eight points of the compass, above and below.
+[^15]: Narain Singh: when Chand Narain and Jujhar Singh had both been killed, the Patshah's army turned back to Lahore.

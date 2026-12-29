@@ -44,7 +44,7 @@ and worshipped Mahakal and Kalika.[^4] (2)
 ਤਾਤ ਮਾਤ ਮੁਰ ਅਲਖ ਅਰਾਧਾ ॥ ਬਹੁ ਬਿਧਿ ਜੋਗ ਸਾਧਨਾ ਸਾਧਾ ॥੩॥
 
 So deep did my tapasya go\
-that from two I became one form;\
+that from two I became one form;[^5]\
 my father and mother worshipped the Unseen One\
 and practised the disciplines of yoga in many ways. (3)
 
@@ -52,9 +52,9 @@ and practised the disciplines of yoga in many ways. (3)
 ਤਿਨ ਪ੍ਰਭ ਜਬ ਆਇਸ ਮੁਹਿ ਦੀਆ ॥ ਤਬ ਹਮ ਜਨਮ ਕਲੂ ਮਹਿ ਲੀਆ ॥੪॥
 
 The service they gave the Unseen One\
-pleased the Gurdev;[^5]\
-when that Prabhu[^6] gave me the command,\
-I took birth in the Kaliyuga.[^7] (4)
+pleased the Gurdev;[^6]\
+when that Prabhu[^7] gave me the command,\
+I took birth in the Kaliyuga.[^8] (4)
 
 ਚਿਤ ਨ ਭਯੋ ਹਮਰੋ ਆਵਨ ਕਹ ॥ ਚੁਭੀ ਰਹੀ ਸ੍ਰੁਤਿ ਪ੍ਰਭੁ ਚਰਨਨ ਮਹ ॥\
 ਜਿਉ ਤਿਉ ਪ੍ਰਭ ਹਮ ਕੋ ਸਮਝਾਯੋ ॥ ਇਮ ਕਹਿ ਕੈ ਇਹ ਲੋਕ ਪਠਾਯੋ ॥੫॥
@@ -71,7 +71,7 @@ and with these words he sent me into this world. (5)
 ਜਬ ਪਹਿਲੇ ਹਮ ਸ੍ਰਿਸਟਿ ਬਨਾਈ ॥ ਦਈਤ ਰਚੇ ਦੁਸਟ ਦੁਖਦਾਈ ॥\
 ਤੇ ਭੁਜ ਬਲ ਬਵਰੇ ਹ੍ਵੈ ਗਏ ॥ ਪੂਜਤ ਪਰਮ ਪੁਰਖ ਰਹਿ ਗਏ ॥੬॥
 
-"When first I made the world,[^8]\
+"When first I made the world,[^9]\
 I made the demons, wicked and cruel;\
 they went mad with the strength of their arms\
 and stopped worshipping the Supreme Being. (6)
@@ -87,15 +87,15 @@ and called themselves the Supreme Lord. (7)
 ਮਹਾਦੇਵ ਅਚੁੱਤ ਕਹਾਯੋ ॥ ਬਿਸਨ ਆਪ ਹੀ ਕੋ ਠਹਿਰਾਯੋ ॥\
 ਬ੍ਰਹਮਾ ਆਪ ਪਾਰਬ੍ਰਹਮ ਬਖਾਨਾ ॥ ਪ੍ਰਭ ਕੋ ਪ੍ਰਭੂ ਨ ਕਿਨਹੂੰ ਜਾਨਾ ॥੮॥
 
-"Mahadev called himself the Imperishable;[^9]\
+"Mahadev called himself the Imperishable;[^10]\
 Vishnu set himself up as the Lord;\
-Brahma proclaimed himself Parbrahm:[^10]\
+Brahma proclaimed himself Parbrahm:[^11]\
 no one knew Prabhu as Prabhu. (8)
 
 ਤਬ ਸਾਖੀ ਪ੍ਰਭ ਅਸਟ ਬਨਾਏ ॥ ਸਾਖ ਨਮਿਤ ਦੇਬੇ ਠਹਿਰਾਏ ॥\
 ਤੇ ਕਹੈ ਕਰੋ ਹਮਾਰੀ ਪੂਜਾ ॥ ਹਮ ਬਿਨ ਅਵਰੁ ਨ ਠਾਕੁਰੁ ਦੂਜਾ ॥੯॥
 
-"Then Prabhu made eight witnesses[^11]\
+"Then Prabhu made eight witnesses[^12]\
 and set them up to bear witness;\
 they said, 'Worship us;\
 there is no other Master but us.' (9)
@@ -106,7 +106,7 @@ there is no other Master but us.' (9)
 "Those who did not recognise the Supreme Essence\
 took these witnesses for the Lord;\
 many worshipped the sun and the moon,\
-and many held to the fire offering[^12] and the wind. (10)
+and many held to the fire offering[^13] and the wind.[^14] (10)
 
 ਕਿਨਹੂੰ ਪ੍ਰਭੁ ਪਾਹਨ ਪਹਿਚਾਨਾ ॥ ਨ੍ਹਾਤ ਕਿਤੇ ਜਲ ਕਰਤ ਬਿਧਾਨਾ ॥\
 ਕੇਤਕ ਕਰਮ ਕਰਤ ਡਰਪਾਨਾ ॥ ਧਰਮ ਰਾਜ ਕੋ ਧਰਮ ਪਛਾਨਾ ॥੧੧॥
@@ -114,7 +114,7 @@ and many held to the fire offering[^12] and the wind. (10)
 "Some took a stone for Prabhu;\
 many bathed in water by the rites;\
 many went through rituals in fear,\
-and took Dharamraj for dharam itself.[^13] (11)
+and took Dharamraj for dharam itself.[^15] (11)
 
 ਜੋ ਪ੍ਰਭ ਸਾਖ ਨਮਿਤ ਠਹਿਰਾਏ ॥ ਤੇ ਹਿਆਂ ਆਇ ਪ੍ਰਭੂ ਕਹਵਾਏ ॥\
 ਤਾ ਕੀ ਬਾਤ ਬਿਸਰ ਜਾਤੀ ਭੀ ॥ ਅਪਨੀ ਅਪਨੀ ਪਰਤ ਸੋਭ ਭੀ ॥੧੨॥
@@ -145,7 +145,7 @@ set going a path of his own. (14)
 
 "No one found the Supreme Being;\
 they only fed hostility, quarrels and pride;\
-like a tree they burned by their own fire, trunk and leaf,\
+like a tree they burned by their own fire, trunk and leaf,[^16]\
 and no one walked the path of Prabhu. (15)
 
 ਜਿਨਿ ਜਿਨਿ ਤਨਿਕ ਸਿੱਧ ਕੋ ਪਾਯੋ ॥ ਤਿਨ ਤਿਨ ਅਪਨਾ ਰਾਹੁ ਚਲਾਯੋ ॥\
@@ -162,13 +162,13 @@ and each went mad crying 'Mine.' (16)
 "No one recognised the Supreme Essence;\
 each was tangled up in himself.\
 Then," said Akal Purakh, "all the great sages who were made\
-set going smritis[^14] of their own in their turn. (17)
+set going smritis[^17] of their own in their turn. (17)
 
 ਜੇ ਸਿੰਮ੍ਰਿਤਨ ਕੇ ਭਏ ਅਨੁਰਾਗੀ ॥ ਤਿਨਿ ਤਿਨਿ ਕ੍ਰਿਆ ਬ੍ਰਹਮ ਕੀ ਤਿਆਗੀ ॥\
 ਜਿਨ ਮਨ ਹਰਿ ਚਰਨਨ ਠਹਿਰਾਯੋ ॥ ਸੋ ਸਿੰਮ੍ਰਿਤਨ ਕੇ ਰਾਹ ਨ ਆਯੋ ॥੧੮॥
 
 "Those who grew devoted to the smritis\
-all gave up the way of Brahm;[^15]\
+all gave up the way of Brahm;[^18]\
 whoever fixed his mind on Hari's feet\
 never took the road of the smritis. (18)
 
@@ -183,7 +183,7 @@ turned away from the Vedas. (19)
 ਜਿਨ ਮਤ ਬੇਦ ਕਤੇਬਨ ਤਿਆਗੀ ॥ ਪਾਰਬ੍ਰਹਮ ਕੇ ਭਏ ਅਨੁਰਾਗੀ ॥\
 ਤਿਨ ਕੇ ਗੂੜ ਮੱਤ ਜੇ ਚਲਹੀ ॥ ਭਾਂਤਿ ਅਨੇਕ ਦੁਖਨ ਸੋ ਦਲਹੀ ॥੨੦॥
 
-"Some gave up the teaching of the Vedas and the Katebs[^16]\
+"Some gave up the teaching of the Vedas and the Katebs[^19]\
 and became lovers of Parbrahm;\
 those who walk by their deep teaching\
 crush sorrows of every kind. (20)
@@ -193,21 +193,21 @@ crush sorrows of every kind. (20)
 
 "All who bear torments in the body\
 yet never let go of their love for Prabhu\
-go on to the Supreme City,[^17]\
+go on to the Supreme City,[^20]\
 and nothing stands between them and Hari. (21)
 
 ਜੇ ਜੇ ਜੀਯ ਜਾਤਨ ਤੇ ਡਰੈ ॥ ਪਰਮ ਪੁਰਖ ਤਜਿ ਤਿਨ ਮਗ ਪਰੈ ॥\
 ਤੇ ਤੇ ਨਰਕ ਕੁੰਡ ਮੋ ਪਰਹੀ ॥ ਬਾਰ ਬਾਰ ਜਗ ਮੋ ਬਪੁ ਧਰਹੀ ॥੨੨॥
 
 "All living beings who shrink from torment,\
-leave the Supreme Being and take those other roads,[^18]\
+leave the Supreme Being and take those other roads,[^21]\
 fall into the pit of hell\
 and take on a body in the world again and again. (22)
 
 ਤਬ ਹਰਿ ਬਹੁਰ ਦੱਤ ਉਪਜਾਇਓ ॥ ਤਿਨ ਭੀ ਅਪਨਾ ਪੰਥੁ ਚਲਾਇਓ ॥\
 ਕਰ ਮੋ ਨਖ ਸਿਰ ਜਟਾਂ ਸਵਾਰੀ ॥ ਪ੍ਰਭ ਕੀ ਕ੍ਰਿਆ ਨ ਕਛੂ ਬਿਚਾਰੀ ॥੨੩॥
 
-"Then Hari brought forth Datt,[^19]\
+"Then Hari brought forth Datt,[^22]\
 and he too set going a path of his own;\
 he grew long nails on his hands and dressed his hair in matted locks,\
 but gave no thought at all to the way of Prabhu. (23)
@@ -215,7 +215,7 @@ but gave no thought at all to the way of Prabhu. (23)
 ਪੁਨਿ ਹਰਿ ਗੋਰਖ ਕੌ ਉਪਰਾਜਾ ॥ ਸਿੱਖ ਕਰੇ ਤਿਨਹੂੰ ਬਡ ਰਾਜਾ ॥\
 ਸ੍ਰਵਨ ਫਾਰਿ ਮੁਦ੍ਰਾ ਦੁਐ ਡਾਰੀ ॥ ਹਰਿ ਕੀ ਪ੍ਰੀਤ ਰੀਤਿ ਨ ਬਿਚਾਰੀ ॥੨੪॥
 
-"Then Hari created Gorakh,[^20]\
+"Then Hari created Gorakh,[^23]\
 who made great rajas his disciples;\
 he split their ears and hung two rings in them,\
 but gave no thought to the ways of Hari's love. (24)
@@ -223,7 +223,7 @@ but gave no thought to the ways of Hari's love. (24)
 ਪੁਨਿ ਹਰਿ ਰਾਮਾਨੰਦ ਕੋ ਕਰਾ ॥ ਭੇਸ ਬੈਰਾਗੀ ਕੋ ਜਿਨ ਧਰਾ ॥\
 ਕੰਠੀ ਕੰਠਿ ਕਾਠ ਕੀ ਡਾਰੀ ॥ ਪ੍ਰਭ ਕੀ ਕ੍ਰਿਆ ਨ ਕਛੂ ਬਿਚਾਰੀ ॥੨੫॥
 
-"Then Hari made Ramanand,[^21]\
+"Then Hari made Ramanand,[^24]\
 who put on the dress of a Bairagi;\
 he hung a string of wooden beads at his throat,\
 but gave no thought at all to the way of Prabhu. (25)
@@ -233,7 +233,7 @@ but gave no thought at all to the way of Prabhu. (25)
 
 "Every great man Prabhu brought forth\
 set going a road of his own;\
-then Prabhu created Mahadin[^22]\
+then Prabhu created Mahadin[^25]\
 and made him raja of the land of Arabia. (26)
 
 ਤਿਨ ਭੀ ਏਕ ਪੰਥ ਉਪਰਾਜਾ ॥ ਲਿੰਗ ਬਿਨਾ ਕੀਨੇ ਸਭ ਰਾਜਾ ॥\
@@ -242,7 +242,7 @@ and made him raja of the land of Arabia. (26)
 "He too founded a path of his own\
 and had all the rajas circumcised;\
 he made everyone repeat his own name,\
-and made no one hold fast to Satnam.[^23] (27)
+and made no one hold fast to Satnam.[^26] (27)
 
 ਸਭ ਅਪਨੀ ਅਪਨੀ ਉਰਝਾਨਾ ॥ ਪਾਰਬ੍ਰਹਮ ਕਾਹੂ ਨ ਪਛਾਨਾ ॥\
 ਤਪ ਸਾਧਤ ਹਰਿ ਮੋਹਿ ਬੁਲਾਯੋ ॥ ਇਮ ਕਹਿ ਕੈ ਇਹ ਲੋਕ ਪਠਾਯੋ ॥੨੮॥
@@ -269,7 +269,7 @@ and turn the people back from wicked deeds." (29)
 ਠਾਢ ਭਯੋ ਮੈ ਜੋਰਿ ਕਰ ਬਚਨ ਕਹਾ ਸਿਰ ਨਿਆਇ ॥\
 ਪੰਥ ਚਲੈ ਤਬ ਜਗਤ ਮੈ ਜਬ ਤੁਮ ਕਰਹੁ ਸਹਾਇ ॥੩੦॥
 
-I stood with my palms joined, bowed my head and spoke:[^24]\
+I stood with my palms joined, bowed my head and spoke:[^27]\
 "The Panth will go forward in the world only when you give your help." (30)
 
 ਚੌਪਈ ॥ *Chaupai*
@@ -296,7 +296,7 @@ and have no doubt of it at all. (32)
 I am the servant of the Supreme Being;\
 I have come to see the show of the world;\
 what Prabhu said for the world, I shall say,\
-and I shall not keep silent in this world of the dying. (33)
+and I shall not keep silent in this world of the dying.[^28] (33)
 
 ਨਰਾਜ ਛੰਦ ॥ *Naraj Chhand*
 
@@ -308,7 +308,7 @@ and I shall not keep silent in this world of the dying. (33)
 What Prabhu said, I shall speak;\
 I shall bow to no one's wishes;\
 I shall be won over by no one's holy dress;\
-I shall sow the seed of the Indescribable. (34)
+I shall sow the seed of the Indescribable.[^29] (34)
 
 ਪਖਾਣ ਪੂਜ ਹੋਂ ਨਹੀਂ ॥\
 ਨ ਭੇਖ ਭੀਜ ਹੋ ਕਹੀਂ ॥\
@@ -400,14 +400,14 @@ and to tear up all the wicked by the root. (43)
 ਪ੍ਰਭ ਦੋਖੀ ਕੋਈ ਨ ਬਿਦਾਰਾ ॥ ਧਰਮ ਕਰਨ ਕੋ ਰਾਹੁ ਨ ਡਾਰਾ ॥੪੪॥
 
 All the avatars who came before\
-had the world chant their own names;\
+had the world chant their own names;[^30]\
 not one of them struck down the enemies of Prabhu,\
 or laid down a road for doing dharam. (44)
 
 ਜੇ ਜੇ ਗਉਸ ਅੰਬੀਆ ਭਏ ॥ ਮੈ ਮੈ ਕਰਤ ਜਗਤ ਤੇ ਗਏ ॥\
 ਮਹਾਪੁਰਖ ਕਾਹੂ ਨ ਪਛਾਨਾ ॥ ਕਰਮ ਧਰਮ ਕੋ ਕਛੂ ਨ ਜਾਨਾ ॥੪੫॥
 
-All the great pirs and prophets[^25] who came\
+All the great pirs and prophets[^31] who came\
 left the world crying "I, I";\
 none of them recognised the Great Being,\
 and they knew nothing of the deeds of dharam. (45)
@@ -418,15 +418,15 @@ and they knew nothing of the deeds of dharam. (45)
 Hope in others is worth nothing;\
 hold one hope alone in your mind;\
 hope in another brings nothing forth:\
-I hold my hope in him alone. (46)
+I hold my hope in him alone.[^32] (46)
 
 ਦੋਹਰਾ ॥ *Dohra*
 
 ਕੋਈ ਪੜ੍ਹਤ ਕੁਰਾਨ ਕੋ ਕੋਈ ਪੜ੍ਹਤ ਪੁਰਾਨ ॥\
 ਕਾਲ ਨ ਸਕਤ ਬਚਾਇ ਕੈ ਫੋਕਟ ਧਰਮ ਨਿਦਾਨ ॥੪੭॥
 
-Some read the Quran, and some read the Puranas;[^26]\
-none of it can save them from Kal:[^27] in the end it is empty dharam. (47)
+Some read the Quran, and some read the Puranas;[^33]\
+none of it can save them from Kal:[^34] in the end it is empty dharam. (47)
 
 ਚੌਪਈ ॥ *Chaupai*
 
@@ -548,7 +548,7 @@ as a wave rises out of the water and sinks back into the water. (60)
 All who wrangle in their pride,\
 Kartar keeps apart from them;\
 Hari is not in the Vedas or the Katebs:\
-know this in your minds, servants of Hari. (61)
+know this in your minds, servants of Hari.[^35] (61)
 
 ਆਂਖ ਮੂੰਦਿ ਕੋਊ ਡਿੰਭ ਦਿਖਾਵੈ ॥ ਆਂਧਰ ਕੀ ਪਦਵੀ ਕਹਿ ਪਾਵੈ ॥\
 ਆਂਖਿ ਮੀਚ ਮਗ ਸੂਝ ਨ ਜਾਈ ॥ ਤਾਹਿ ਅਨੰਤ ਮਿਲੈ ਕਿਮ ਭਾਈ ॥੬੨॥
@@ -572,7 +572,7 @@ still, counting, he would fall short. (63)
 ਅਬ ਮੈ ਕਥਾ ਸੰਛੇਪ ਤੇ ਸਭਹੂੰ ਕਹਤ ਸੁਨਾਇ ॥੬੪॥
 
 When Prabhu's command came, I took birth and came into the world;\
-now I tell the story to all, in brief. (64)
+now I tell the story to all, in brief.[^36] (64)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਬਚਿਤ੍ਰ ਨਾਟਕ ਗ੍ਰੰਥੇ ਮਮ ਆਗਿਆ ਕਾਲ ਜਗ ਪ੍ਰਵੇਸ ਕਰਨ ਨਾਮ ਖਸਟਮੋ ਧਿਆਇ ਸਮਾਪਤ ਮਸਤੁ ਸੁਭ ਮਸਤੁ ॥੬॥ ਅਫਜੂ ॥੨੭੯॥
@@ -592,26 +592,35 @@ now I tell the story to all, in brief. (64)
 [^2]: Hemkunt (ਹੇਮ ਕੁੰਟ), a mountain of the Himalaya, where the Guru did tapasya in an earlier life. The place was identified in the 1930s with a lake in the Garhwal Himalaya (Chamoli, Uttarakhand), where Gurdwara Hemkunt Sahib now stands.
 [^3]: Sapt Sring (ਸਪਤ ਸ੍ਰਿੰਗ), the Seven Peaks. King Pandu (ਪੰਡੁ ਰਾਜ), father of the five Pandavas of the Mahabharata, gave up his throne and lived as a hermit in the mountains.
 [^4]: Mahakal (ਮਹਾਕਾਲ), Great Kal, the Lord as all-conquering Time; Kalika (ਕਾਲਿਕਾ), the goddess Kali. Narain Singh reads the pair as one: Mahakal Prabhu.
-[^5]: Gurdev (ਗੁਰਦੇਵ), the Divine Guru, the Lord; Narain Singh: Vahiguru.
-[^6]: Prabhu (ਪ੍ਰਭ), Hari (ਹਰਿ), Kartar (ਕਰਤਾਰ, the Creator): names of the Lord.
-[^7]: Kaliyuga (ਕਲੂ), the fourth and darkest age of the world, the present one.
-[^8]: The heading, Akal Purakh Bach Is Kit Prati: the words of Akal Purakh (the Timeless Being) to this worm, the Guru's word for himself.
-[^9]: Mahadev, Shiva. The Imperishable (ਅਚੁੱਤ, Achyut), a name of Vishnu.
-[^10]: Parbrahm (ਪਾਰਬ੍ਰਹਮ), the Supreme Lord beyond all.
-[^11]: Narain Singh names the eight witnesses (ਸਾਖੀ) as the earth, the Pole Star, the moon, the sun, fire, wind, Pratyush and Prabhas, set up to bear witness to the deeds of living beings.
-[^12]: The fire offering (ਅਗਨਿ ਹੋਤ੍ਰ, agnihotra), the Vedic offering poured into the sacred fire.
-[^13]: Dharamraj (ਧਰਮ ਰਾਜ), Yama as the judge of the dead. Narain Singh: some took Dharamraj for the Supreme Lord.
-[^14]: Smritis (ਸਿੰਮ੍ਰਿਤ), the Hindu law books, each ascribed to a sage.
-[^15]: Brahm (ਬ੍ਰਹਮ), the Absolute; Narain Singh: the worship of Prabhu.
-[^16]: Katebs (ਕਤੇਬ), the books of the Semitic faiths: the Torah, the Psalms, the Gospel and the Quran.
-[^17]: The Supreme City (ਪਰਮ ਪੁਰੀ); Narain Singh: Baikunth.
-[^18]: Narain Singh: the roads of the Vedas and the shastras.
-[^19]: Datt (ਦੱਤ), Dattatreya, founder of an order of ascetics who wear long nails and matted hair.
-[^20]: Gorakh (ਗੋਰਖ), Gorakhnath, founder of the Nath yogis, whose disciples split their ears for great rings (the Kanphata, "split-eared").
-[^21]: Ramanand (ਰਾਮਾਨੰਦ), the Vaishnava teacher of Banaras; Bairagi (ਬੈਰਾਗੀ), the Vaishnava order of ascetics.
-[^22]: Mahadin (ਮਹਾਦੀਨ), as printed; Narain Singh: Muhammad.
-[^23]: Satnam (ਸਤਿ ਨਾਮੁ), the True Name.
-[^24]: The heading Kabi Bach (ਕਬਿਬਾਚ): the poet speaks.
-[^25]: Great pirs (ਗਉਸ, ghaus), the highest rank of Sufi saint; prophets (ਅੰਬੀਆ, ambiya).
-[^26]: The Puranas (ਪੁਰਾਨ), the Hindu books of ancient lore.
-[^27]: Kal (ਕਾਲ), Time and Death; in the Bachittar Natak also the Lord as all-conquering Time.
+[^5]: Narain Singh: I and Prabhu became one form, and no difference was left between us.
+[^6]: Gurdev (ਗੁਰਦੇਵ), the Divine Guru, the Lord; Narain Singh: Vahiguru.
+[^7]: Prabhu (ਪ੍ਰਭ), Hari (ਹਰਿ), Kartar (ਕਰਤਾਰ, the Creator): names of the Lord.
+[^8]: Kaliyuga (ਕਲੂ), the fourth and darkest age of the world, the present one.
+[^9]: The heading, Akal Purakh Bach Is Kit Prati: the words of Akal Purakh (the Timeless Being) to this worm, the Guru's word for himself.
+[^10]: Mahadev, Shiva. The Imperishable (ਅਚੁੱਤ, Achyut), a name of Vishnu.
+[^11]: Parbrahm (ਪਾਰਬ੍ਰਹਮ), the Supreme Lord beyond all.
+[^12]: Narain Singh names the eight witnesses (ਸਾਖੀ) as the earth, the Pole Star, the moon, the sun, fire, wind, Pratyush and Prabhas, set up to bear witness to the deeds of living beings.
+[^13]: The fire offering (ਅਗਨਿ ਹੋਤ੍ਰ, agnihotra), the Vedic offering poured into the sacred fire.
+[^14]: Shiromani Steek: in the same way some worship Gugga, the lord of snakes, or Sitla, the goddess of smallpox, out of fear of illness.
+[^15]: Dharamraj (ਧਰਮ ਰਾਜ), Yama as the judge of the dead. Narain Singh: some took Dharamraj for the Supreme Lord.
+[^16]: Narain Singh: as a tree is burned by its own leaves.
+[^17]: Smritis (ਸਿੰਮ੍ਰਿਤ), the Hindu law books, each ascribed to a sage.
+[^18]: Brahm (ਬ੍ਰਹਮ), the Absolute; Narain Singh: the worship of Prabhu.
+[^19]: Katebs (ਕਤੇਬ), the books of the Semitic faiths: the Torah, the Psalms, the Gospel and the Quran.
+[^20]: The Supreme City (ਪਰਮ ਪੁਰੀ); Narain Singh: Baikunth.
+[^21]: Narain Singh: the roads of the Vedas and the shastras.
+[^22]: Datt (ਦੱਤ), Dattatreya, founder of an order of ascetics who wear long nails and matted hair.
+[^23]: Gorakh (ਗੋਰਖ), Gorakhnath, founder of the Nath yogis, whose disciples split their ears for great rings (the Kanphata, "split-eared").
+[^24]: Ramanand (ਰਾਮਾਨੰਦ), the Vaishnava teacher of Banaras; Bairagi (ਬੈਰਾਗੀ), the Vaishnava order of ascetics.
+[^25]: Mahadin (ਮਹਾਦੀਨ), as printed; Narain Singh: Muhammad.
+[^26]: Satnam (ਸਤਿ ਨਾਮੁ), the True Name.
+[^27]: The heading Kabi Bach (ਕਬਿਬਾਚ): the poet speaks.
+[^28]: Shiromani Steek: I shall not sit silent out of fear of anyone.
+[^29]: Shiromani Steek: the seed is the remembering of the Name of him whom no writing can contain. It says that these verses, 34 to 37, set out the Guru's ideal, his belief and his programme in a few words.
+[^30]: Shiromani Steek: so people repeat names like Radhe Shyam and Sita Ram.
+[^31]: Great pirs (ਗਉਸ, ghaus), the highest rank of Sufi saint; prophets (ਅੰਬੀਆ, ambiya).
+[^32]: Shiromani Steek: O Sikhs, keep one hope alone in your hearts.
+[^33]: The Puranas (ਪੁਰਾਨ), the Hindu books of ancient lore.
+[^34]: Kal (ਕਾਲ), Time and Death; in the Bachittar Natak also the Lord as all-conquering Time.
+[^35]: Shiromani Steek sets beside this Kabir's words in Sri Guru Granth Sahib (ang 1350): do not call the Vedas and the Katebs false; false is the one who does not reflect on them.
+[^36]: Narain Singh closes the chapter with its meaning: "I was doing tapasya in my former birth when Akal Purakh gave me his sight and commanded me: leave this tapasya, go to the world of the dying, and put the creatures who have forgotten Nirankar on the true path. Before this I sent many gods, rishis, munis, siddhas, yogis and other great men into the world, but all of them were caught up in having themselves worshipped, and they all forgot the Name of the Supreme Lord. So by the command of Akal Purakh I have come into this world with this purpose: to set dharam going, to save the saints, and to tear up all the wicked by the root. All that I say, and all that I shall do, is by the command of Nirankar."

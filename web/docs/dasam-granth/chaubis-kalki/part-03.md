@@ -46,7 +46,7 @@ they will shout "Kill!", and dare, and strike. (308)
 They will draw daggers and swords;\
 in fury gods and demons will hew.[^2]\
 On the field they will throw corpse on corpse,\
-and spirits and fairies will see it and be glad. (309)
+and spirits and fairies will see it and be glad.[^3] (309)
 
 ਰਣਿ ਗੂੜ ਅਗੂੜਣਿ ਗਜਹਿਗੇ ॥ ਲਖਿ ਭੀਰ ਭਯਾਹਵ ਭਜਹਿਗੇ ॥\
 ਸਰ ਬਿੰਦ ਪ੍ਰਬਿੰਦ ਪ੍ਰਹਾਰਹਿਗੇ ॥ ਰਣਰੰਗਿ ਅਭੀਤ ਬਿਹਾਰਹਿਗੇ ॥੩੧੦॥
@@ -126,21 +126,21 @@ and on the field tear out teeth and hair. (318)
 The lords of the earth will put their armies in order\
 and take arrow and sword in hand.\
 In rage they will charge from both sides\
-and, winning in battle, reach the house of the gods. (319)
+and, winning in battle, reach the house of the gods.[^4] (319)
 
 ਛਣਣੰਕਿ ਕ੍ਰਿਪਾਣ ਛਣਕਹਿਗੀ ॥ ਝਣਣਕਿ ਸੰਜੋਅ ਝਣਕਹਿਗੀ ॥\
 ਕਣਣੰਛਿ ਕੰਧਾਰਿ ਕਣਛਹਿਗੇ ॥ ਰਣਰੰਗਿ ਸੁ ਚਾਚਰ ਮਚਹਿਗੇ ॥੩੨੦॥
 
 Clang, the sword will clang;\
 clash, the mail will clash.\
-Blades, screaming, will scream,[^3]\
+Blades, screaming, will scream,[^5]\
 and they will play the revels of war. (320)
 
 ਦੁਹੂੰ ਓਰ ਤੇ ਸਾਗ ਅਨਚਹਿਗੀ ॥ ਜਟਿ ਧੂਰਿ ਧਰਾਰੰਗਿ ਰਚਹਿਗੀ ॥\
 ਕਰਵਾਰਿ ਕਟਾਰੀਆ ਬਜਹਿਗੀ ॥ ਘਟ ਸਾਵਣਿ ਜਾਣੁ ਸੁ ਗਜਹਿਗੀ ॥੩੨੧॥
 
 From both sides javelins will be raised;\
-matted locks will be coloured with dust and earth.[^4]\
+matted locks will be coloured with dust and earth.[^6]\
 Swords and daggers will ring\
 as if the clouds of Savan thundered. (321)
 
@@ -180,7 +180,7 @@ and in ten directions they will cry "Kill!" (325)
 ਰਣਿ ਬੈਰਖ ਬਾਨ ਝਮਕਹਿਗੇ ॥ ਭਟ ਭੂਤ ਪਰੇਤ ਭਭਕਹਿਗੇ ॥੩੨੬॥
 
 Armour will fly in pieces;\
-those who drive the shaft will drive it home.[^5]\
+those who drive the shaft will drive it home.[^7]\
 On the field banners and arrows will glint;\
 warriors, ghosts and spirits will roar. (326)
 
@@ -188,7 +188,7 @@ warriors, ghosts and spirits will roar. (326)
 ਗਹਿ ਕੇਸਨ ਤੇ ਭ੍ਰਮਾਵਹਿਗੇ ॥ ਦਸਹੂੰ ਦਿਸਿ ਤਾਕਿ ਚਲਾਵਹਿਗੇ ॥੩੨੭॥
 
 Somewhere fine banners, arrows and swords;\
-those on the field say such a war was never till now.[^6]\
+those on the field say such a war was never till now.[^8]\
 They will take men by the hair and whirl them,\
 and aim and shoot in all ten directions. (327)
 
@@ -211,7 +211,7 @@ and sing that fame through the four ages. (329)
 ਅਚਲੇਸ ਦੁਹੂੰ ਦਿਸਿ ਧਾਵਹਿਗੇ ॥ ਮੁਖਿ ਮਾਰੁ ਸੁ ਮਾਰੁ ਉਘਾਵਹਿਗੇ ॥\
 ਹਥਿਯਾਰ ਦੁਹੂੰ ਦਿਸਿ ਛੂਟਹਿਗੇ ॥ ਸਰ ਓਘ ਰਣੰ ਧਨੁ ਟੂਟਹਿਗੇ ॥੩੩੦॥
 
-Firm as mountains, they will charge from both sides[^7]\
+Firm as mountains, they will charge from both sides[^9]\
 and shout "Kill! Kill!" with their mouths.\
 From both sides weapons will fly;\
 in a flood of arrows bows will break on the field. (330)
@@ -293,7 +293,7 @@ and keep it in their hearts. (339)
 ਜਯ ਕਾਰਣ ਹੈਂ ॥ ਅਰਿ ਹਾਰਣ ਹੈਂ ॥\
 ਖਲ ਖੰਡਨੁ ਹੈਂ ॥ ਮਹਿ ਮੰਡਨੁ ਹੈਂ ॥੩੪੦॥
 
-He is the maker of victory;[^8]\
+He is the maker of victory;[^10]\
 he is the foe's defeat.\
 He is the breaker of the wicked;\
 he is the beauty of the earth. (340)
@@ -312,7 +312,7 @@ he is the punisher of the foe. (341)
 He treads armies down;\
 he swings the sword.\
 He is the maker of the world;\
-he is the bearer of steel.[^9] (342)
+he is the bearer of steel.[^11] (342)
 
 ਮਨ ਮੋਹਨ ਹੈਂ ॥ ਸੁਭ ਸੋਹਨ ਹੈਂ ॥\
 ਅਰਿ ਤਾਪਨ ਹੈਂ ॥ ਜਗ ਜਾਪਨ ਹੈਂ ॥੩੪੩॥
@@ -352,7 +352,7 @@ he is like the sun. (346)
 He wounds the foe;\
 he gives joy.\
 He thunders like a cloud;\
-he is like the peacock.[^10] (347)
+he is like the peacock.[^12] (347)
 
 ਜਗਤੇਸ੍ਵਰ ਹੈਂ ॥ ਕਰੁਨਾਕਰ ਹੈਂ ॥\
 ਭਵ ਭੂਖਨ ਹੈਂ ॥ ਅਰਿ ਦੂਖਨ ਹੈਂ ॥੩੪੮॥
@@ -373,7 +373,7 @@ the deer are ashamed. (349)
 ਹਰਣੀ ਪਤਿ ਸੇ ॥ ਨਲਣੀ ਧਰ ਸੇ ॥\
 ਕਰੁਨਾਬੁਦ ਹੈਂ ॥ ਸੁ ਪ੍ਰਭਾ ਧਰ ਹੈਂ ॥੩੫੦॥
 
-He is like the lord of the does,\
+He is like the lord of the does,[^13]\
 like the pool that holds the lotus.\
 He is an ocean of mercy;\
 he is the bearer of fair light. (350)
@@ -381,7 +381,7 @@ he is the bearer of fair light. (350)
 ਕਲਿ ਕਾਰਣ ਹੈ ॥ ਭਵ ਉਧਾਰਣ ਹੈ ॥\
 ਛਬਿ ਛਾਜਤ ਹੈ ॥ ਸੁਰ ਲਾਜਤ ਹੈ ॥੩੫੧॥
 
-He is the maker of the Kaliyuga;\
+He is the maker of the Kaliyuga;[^14]\
 he is the saving of the world.\
 His beauty shines;\
 the gods are ashamed. (351)
@@ -423,7 +423,7 @@ it charms women. (355)
 
 Crimson his colour;\
 he holds up the earth.\
-His rays are like the sun's;\
+His rays are like the sun's;[^15]\
 his fair light is lovely. (356)
 
 ਸਰਣਾਲਯ ਹੈ ॥ ਅਰਿ ਘਾਲਯ ਹੈ ॥\
@@ -456,14 +456,14 @@ that he robs the moon of its glory. (359)
 He worships the sword;\
 he destroys the foe.\
 He gives boons;\
-he is the Lord's own messenger.[^11] (360)
+he is the Lord's own messenger.[^16] (360)
 
 ਸੰਗੀਤ ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥ *Sangit Bhujang Prayat Chhand*
 
 ਬਾਗੜਦੰ ਬੀਰੰ ਜਾਗੜਦੰ ਜੂਟੇ ॥ ਤਾਗੜਦੰ ਤੀਰੰ ਛਾਗੜਦੰ ਛੂਟੇ ॥\
 ਸਾਗੜਦੰ ਸੁਆਰੰ ਜਾਗੜਦੰ ਜੂਝੇ ॥ ਕਾਗੜਦੰ ਕੋਪੇ ਰਾਗੜਦੰ ਰੁਝੈ ॥੩੬੧॥
 
-Bold, the bold ones close;[^12]\
+Bold, the bold ones close;[^17]\
 twang, the arrows fly.\
 Down, the riders go down fighting;\
 rage on rage, they are lost in it. (361)
@@ -495,7 +495,7 @@ and slash with long straight swords. (364)
 ਨਾਗੜਦੰ ਨਾਚੇ ਰਾਗੜਦੰ ਰੁਦ੍ਰੰ ॥ ਭਾਗੜਦੰ ਭਾਜੇ ਛਾਗੜਦੰ ਛੁਦ੍ਰੰ ॥\
 ਜਾਗੜਦੰ ਜੁਝੇ ਵਾਗੜਦੰ ਵੀਰੰ ॥ ਲਾਗੜਦੰ ਲਾਗੇ ਤਾਗੜਦੰ ਤੀਰੰ ॥੩੬੫॥
 
-Round and round Rudra danced;[^13]\
+Round and round Rudra danced;[^18]\
 away and away the base ones ran.\
 Hero on hero fights and dies;\
 arrow on arrow strikes home. (365)
@@ -628,7 +628,7 @@ their limbs break and they fall, but they do not leave the battle. (379)
 ਛਾਡਿ ਰਣਿ ਖਾਇ ਬ੍ਰਿਣ ਬੀਰ ਬਰ ਭਾਗ ਹੀਂ ॥੩੮੦॥
 
 They bring the arrow and draw it, and proudly let it go;\
-at their ease, in that very place, they are swift to set another.[^14]\
+at their ease, in that very place, they are swift to set another.[^19]\
 They deal the wound, they grow eager, they come and lay on again;\
 and some great heroes, taking wounds, leave the field and run. (380)
 
@@ -637,7 +637,7 @@ and some great heroes, taking wounds, leave the field and run. (380)
 ਅੰਗ ਭਟ ਭੰਗ ਹੁਐ ਜੰਗ ਤਿਹ ਡਿਗਹੀਂ ॥\
 ਸੰਗਿ ਬਿਨੁ ਰੰਗਿ ਰਣ ਸ੍ਰੋਣ ਤਨ ਭਿਗਹੀਂ ॥੩੮੧॥
 
-In anger that robs them of sense, they hunt out the foe and charge;[^15]\
+In anger that robs them of sense, they hunt out the foe and charge;[^20]\
 the best of warriors, wrathful, strike the enemy with arrows.\
 Warriors break in their limbs and fall there in the battle;\
 without a doubt, in the play of war, their bodies are wet with blood. (381)
@@ -699,9 +699,9 @@ there was such blind darkness that no direction could be seen. (386)
 ਸੰਘਾਰਿ ਬਾਹਣੀਸ ਕੋ ਅਨੀਸ ਤੀਰ ਗਾਜ ਹੈਂ ॥\
 ਬਿਸੇਖ ਜੁਧ ਮੰਡ ਹੈ ਅਸੇਖ ਸਸਤ੍ਰ ਬਾਜ ਹੈਂ ॥੩੮੭॥
 
-The furious lion of Kali charges, destroying the army;[^16]\
-as Agast drank the ocean, he goes on swallowing the army.[^17]\
-Slaying the commander, he thunders near the king;[^18]\
+The furious lion of Kali charges, destroying the army;[^21]\
+as Agast drank the ocean, he goes on swallowing the army.[^22]\
+Slaying the commander, he thunders near the king;[^23]\
 he fights a rare fight, and weapons without end ring out. (387)
 
 ਸਵੈਯਾ ਛੰਦ ॥ *Savaiya Chhand*
@@ -711,7 +711,7 @@ he fights a rare fight, and weapons without end ring out. (387)
 ਤਾਜ ਕਹੂੰ ਗਜਰਾਜ ਰਣੰ ਭਟ ਕੇਸਨ ਤੇ ਗਹਿ ਕੇਸਨ ਜੂਟੇ ॥\
 ਪਉਨ ਸਮਾਨ ਬਹੈ ਕਲਿ ਬਾਨ ਸਬੈ ਅਰਿ ਬਾਦਲ ਸੇ ਚਲਿ ਫੂਟੇ ॥੩੮੮॥
 
-As soon as he came, Hari beat down crores of horses, elephants and chariots from the raja's force;[^19]\
+As soon as he came, Hari beat down crores of horses, elephants and chariots from the raja's force;[^24]\
 somewhere the gear of great kings lay fallen, and fine horses ran loose, neighing.\
 Somewhere were crowns, somewhere great elephants, and warriors on the field locked with each other by the hair;\
 Kalki's arrows blew like the wind, and all the foe went to pieces like clouds. (388)
@@ -722,19 +722,19 @@ Kalki's arrows blew like the wind, and all the foe went to pieces like clouds. (
 ਰਾਵਣ ਰਾਮ ਸਮੈ ਰਣ ਕੇ ਗਿਰਿਰਾਜ ਨੋ ਹਨਵੰਤਿ ਉਖਾਰੇ ॥੩੮੯॥
 
 Great warriors fell on in anger, arrow and bow and sword in hand;\
-with pikes, iron-handled spears and axes they struck in fury on all four sides.[^20]\
+with pikes, iron-handled spears and axes they struck in fury on all four sides.[^25]\
 Crowds of elephants fell headlong on the field, splendid in their towering bulk,\
-like the great mountains Hanuman tore up in the war of Ram and Ravan.[^21] (389)
+like the great mountains Hanuman tore up in the war of Ram and Ravan.[^26] (389)
 
 ਚਓਪੁ ਚਰੀ ਚਤੁਰੰਗ ਚਮੂੰ ਕਰੁਣਾਲਯ ਕੇ ਪਰ ਸਿੰਧੁਰ ਪੇਲੇ ॥\
 ਧਾਇ ਪਰੇ ਕਰਿ ਕੋਪ ਹਠੀ ਕਰ ਕਾਟਿ ਸਬੈ ਪਗ ਦ੍ਵੈ ਨ ਪਿਛੇਲੇ ॥\
 ਬਾਨ ਕਮਾਨ ਕ੍ਰਿਪਾਨਨ ਕੇ ਘਨ ਸ੍ਯਾਮ ਘਨੇ ਤਨਿ ਆਯੁਧ ਝੇਲੇ ॥\
 ਸ੍ਰੋਨ ਰੰਗੇ ਰਮਣੀਅ ਰਮਾਪਤਿ ਫਾਗੁਨ ਅੰਤਿ ਬਸੰਤ ਸੇ ਖੇਲੇ ॥੩੯੦॥
 
-The four-limbed army rose, eager, and drove its elephants at the home of mercy;[^22]\
+The four-limbed army rose, eager, and drove its elephants at the home of mercy;[^27]\
 stubborn men charged in anger and cut down all with their hands, and did not go two steps back.\
 On his body the dark-hued one bore blow on blow of arrows, bows and swords;\
-dyed in blood, the lord of Lakshmi was lovely, as if he had played Holi at the end of Phagun.[^23] (390)
+dyed in blood, the lord of Lakshmi was lovely, as if he had played Holi at the end of Phagun.[^28] (390)
 
 ਘਾਇ ਸਬੈ ਸਹਿ ਕੈ ਕਮਲਾਪਤਿ ਕੋਪਿ ਭਰ੍ਯੋ ਕਰਿ ਆਯੁਧ ਲੀਨੇ ॥\
 ਦੁਜਨ ਸੈਨ ਬਿਖੈ ਧਸਿ ਕੈ ਛਿਨ ਮੈ ਬਿਨ ਪ੍ਰਾਣ ਸਬੈ ਅਰਿ ਕੀਨੇ ॥\
@@ -743,7 +743,7 @@ dyed in blood, the lord of Lakshmi was lovely, as if he had played Holi at the e
 
 Bearing every wound, the lord of Lakshmi filled with anger and took his weapons in hand;\
 he drove into the army of the wicked and in a moment left every foe without breath.\
-Women's fine jewels, so it seemed, had broken and dropped there; mighty heroes saw how lovely they were,[^24]\
+Women's fine jewels, so it seemed, had broken and dropped there; mighty heroes saw how lovely they were,[^29]\
 and this likeness rose in the mind: as if the field of war had been given ornaments to wear. (391)
 
 ਚਉਪਿ ਚੜਿਓ ਕਰਿ ਕੋਪ ਕਲੀ ਕ੍ਰਿਤ ਆਯੁਧ ਅੰਗ ਅਨੇਕਨ ਸਾਜੇ ॥\
@@ -753,7 +753,7 @@ and this likeness rose in the mind: as if the field of war had been given orname
 
 Eager and angry, Kalki went up, weapons of every make set upon his body;\
 cymbal, mridang, upaṅg and muchaṅg played well and in many ways.\
-The sound filled all and burst; Shiva's matted locks came loose; gods and demons both rose up and fled,[^25]\
+The sound filled all and burst; Shiva's matted locks came loose; gods and demons both rose up and fled,[^30]\
 when the Kalki avatar, with a little anger in his heart, thundered on the field. (392)
 
 ਬਾਜ ਹਨੇ ਗਜਰਾਜ ਹਨੇ ਨ੍ਰਿਪਰਾਜ ਹਨੇ ਰਣ ਭੂਮਿ ਗਿਰਾਏ ॥\
@@ -764,7 +764,7 @@ when the Kalki avatar, with a little anger in his heart, thundered on the field.
 He killed horses, killed great elephants, killed kings of kings, and threw them down on the field;\
 Mount Meru shook and fell to the world below, and gods and demons all lost heart.\
 The seven seas dried up, and every river; this world and the one beyond it trembled;\
-the guardians of the directions started in wonder: "At whom is Kalki so enraged?"[^26] (393)
+the guardians of the directions started in wonder: "At whom is Kalki so enraged?"[^31] (393)
 
 ਬਾਨ ਕਮਾਨ ਸੰਭਾਰਿ ਹਠੀ ਹਠ ਠਾਨਿ ਹਠੀ ਰਣਿ ਕੋਟਿਕੁ ਮਾਰੇ ॥\
 ਜਾਘ ਕਹੂੰ ਸਿਰ ਬਾਹ ਕਹੂੰ ਅਸਿ ਰੇਣੁ ਪ੍ਰਮਾਣ ਸਬੈ ਕਰਿ ਡਾਰੇ ॥\
@@ -774,17 +774,17 @@ the guardians of the directions started in wonder: "At whom is Kalki so enraged?
 Stubborn, taking up arrow and bow, he set his will and killed stubborn men by the crore;\
 here a leg, there a head, there an arm: the sword had made them all like grains of dust.\
 Here horses, there great elephants, banners, chariots and camels lay on the field with torn backs;\
-it was as if the field had become a garden, and the one of matted locks had come to see it. (394)
+it was as if the field had become a garden, and the one of matted locks had come to see it.[^32] (394)
 
 ਲਾਜ ਭਰੇ ਅਰਿਰਾਜ ਚਹੂੰ ਦਿਸ ਭਾਜਿ ਚਲੇ ਨਹੀ ਆਨਿ ਘਿਰੇ ॥\
 ਗਹਿ ਬਾਨ ਕ੍ਰਿਪਾਨ ਗਦਾ ਬਰਛੀ ਛਟ ਛੈਲ ਛਕੇ ਚਿਤ ਚੌਪ ਚਿਰੇ ॥\
 ਪ੍ਰਤਿਮਾਨ ਸੁਜਾਨ ਅਜਾਨੁ ਭੁਜਾ ਕਰਿ ਪੈਜ ਪਰੇ ਨਹੀ ਫੇਰਿ ਫਿਰੇ ॥\
 ਰਣ ਮੋ ਮਰਿ ਕੈ ਜਸ ਕੋ ਕਰਿ ਕੈ ਹਰਿ ਸੋ ਲਰਿ ਕੈ ਭਵ ਸਿੰਧੁ ਤਰੇ ॥੩੯੫॥
 
-Full of shame, the enemy kings ran off on all four sides, and would not be herded back;[^27]\
+Full of shame, the enemy kings ran off on all four sides, and would not be herded back;[^33]\
 then the young bloods took up arrow, sword, mace and lance, drunk with eagerness of heart.\
-At the wise one, whose arms reach to his knees, they flung themselves on their honour and did not turn again;[^28]\
-dying on the field, winning fame, fighting with Hari, they swam across the ocean of the world.[^29] (395)
+At the wise one, whose arms reach to his knees, they flung themselves on their honour and did not turn again;[^34]\
+dying on the field, winning fame, fighting with Hari, they swam across the ocean of the world.[^35] (395)
 
 ਰੰਗ ਸੋ ਜਾਨੁ ਸੁਰੰਗੇ ਹੈ ਸਿੰਧੁਰ ਛੂਟੀ ਹੈ ਸੀਸ ਪੈ ਸ੍ਰੋਨ ਅਲੇਲੈ ॥\
 ਬਾਜ ਗਿਰੇ ਭਟ ਰਾਜ ਕਹੂੰ ਬਿਚਲੇ ਕੁਪ ਕੈ ਕਲ ਕੇ ਅਸਿ ਕੇਲੈ ॥\
@@ -793,8 +793,8 @@ dying on the field, winning fame, fighting with Hari, they swam across the ocean
 
 Elephants seem dyed in bright colour, so freely the blood pours from their heads;\
 here horses fall, there the king's warriors break, when Kalki in anger plays with the sword.\
-As if they danced the chachar on the earth, they fight and fall and do not go two steps back;[^30]\
-like malangs who have drunk their bhang, they play the spring at Phagun's end.[^31] (396)
+As if they danced the chachar on the earth, they fight and fall and do not go two steps back;[^36]\
+like malangs who have drunk their bhang, they play the spring[^37] at Phagun's end.[^38] (396)
 
 ਜੇਤਕ ਜੀਤਿ ਬਚੇ ਸੁ ਸਬੈ ਭਟ ਚਓਪ ਚੜੇ ਚਹੁੰ ਓਰਨ ਧਾਏ ॥\
 ਬਾਨ ਕਮਾਨ ਗਦਾ ਬਰਛੀ ਅਸਿ ਕਾਢਿ ਲਏ ਕਰ ਮੋ ਚਮਕਾਏ ॥\
@@ -824,7 +824,7 @@ that earth and sky and the world below were amazed, and gods and demons saw his 
 Seeing the enemy's army in flight, the Kalki avatar took up his weapons;\
 with arrow, bow, sword and mace, in one moment he ground them all to powder.\
 The warriors went as leaves are seen to go from a tree when the wind blows;\
-no foothold was left them, nor any pride; they threw their arrows down and in the end were gone.[^32] (399)
+no foothold was left them, nor any pride; they threw their arrows down and in the end were gone.[^39] (399)
 
 ਸੁਪ੍ਰਿਆ ਛੰਦ ॥ *Supriya Chhand*
 
@@ -856,7 +856,7 @@ come through the test of battle and win the house of the gods. (402)
 ਕੇਈਕੁ ਆਨਿ ਪ੍ਰਹਾਰਤ ਸਾਗੈ ॥ ਕੇਤਕ ਭੰਗ ਗਿਰਤ ਹੁਇ ਆਂਗੈ ॥੪੦੩॥
 
 How many fight and die on the ring of the field;\
-some have pierced the sphere of the world and gone.[^33]\
+some have pierced the sphere of the world and gone.[^40]\
 Some come and strike with their javelins;\
 how many fall with limbs broken. (403)
 
@@ -870,7 +870,7 @@ how many fall with limbs broken. (403)
 The warriors run without shame, all their gear left behind;\
 there the king of ghosts, pishachas and night-demons dances.\
 Gods and demons look on that great battle, and who could tell it?\
-It was such a fight as Arjan had with Karan.[^34] (404)
+It was such a fight as Arjan had with Karan.[^41] (404)
 
 ਦਾਵ ਕਰੈ ਰਿਸ ਖਾਇ ਮਹਾ ਹਠ ਠਾਨ ਹਠੀ ॥\
 ਕੋਪ ਭਰੇ ਇਹ ਭਾਤ ਸੁ ਪਾਵਕ ਜਾਨੁ ਭਠੀ ॥\
@@ -899,7 +899,7 @@ the wives of Yakshas and Nagas see their beauty and are ashamed. (406)
 
 With great shouts of anger the heroes charge to that place\
 where the war is waged, hideous and full of dread.\
-Those who fight and fall face to face win the women of the gods;\
+Those who fight and fall face to face win the women of the gods;[^42]\
 gods, demons and Gandharvas all see what they have done. (407)
 
 ਚੰਚਲਾ ਛੰਦ ॥ *Chanchla Chhand*
@@ -911,7 +911,7 @@ gods, demons and Gandharvas all see what they have done. (407)
 
 To kill him the heroes took aim and charged, watchful;\
 here and there all the ways of war began.\
-Like Bhim they run in without fear and deal their wounds;[^35]\
+Like Bhim they run in without fear and deal their wounds;[^43]\
 those who fight and fight and die go to live in the world of the gods. (408)
 
 ਤਾਨਿ ਤਾਨਿ ਬਾਨ ਕੋ ਅਜਾਨੁ ਬਾਹ ਧਾਵਹੀ ॥\
@@ -921,7 +921,7 @@ those who fight and fight and die go to live in the world of the gods. (408)
 
 Drawing and drawing the arrow, men of long arms charge;\
 those who fight and fight and die gain a world not of this world.\
-In the play of war limbs are laid bare, limbs are broken and fall;[^36]\
+In the play of war limbs are laid bare, limbs are broken and fall;[^44]\
 they drop piece by piece, and the lovely ones of the gods wed them. (409)
 
 ਤ੍ਰਿੜਕਾ ਛੰਦ ॥ *Trirka Chhand*
@@ -929,7 +929,7 @@ they drop piece by piece, and the lovely ones of the gods wed them. (409)
 ਤ੍ਰਿੜਰਿੜ ਤੀਰੰ ॥ ਬ੍ਰਿੜਰਿੜ ਬੀਰੰ ॥\
 ਦ੍ਰਿੜਰਿੜ ਢੋਲੰ ॥ ਬ੍ਰਿੜਰਿੜ ਬੋਲੰ ॥੪੧੦॥
 
-Whirr, the arrows whirr;[^37]\
+Whirr, the arrows whirr;[^45]\
 roar, the heroes roar;\
 boom, the dhols boom,\
 loud, their voices loud. (410)
@@ -1004,7 +1004,7 @@ is ashamed, ashamed. (418)
 Khanda, khanda on khanda\
 hew, they hew;\
 limb, limb after limb\
-falls in the war, the war.[^38] (419)
+falls in the war, the war.[^46] (419)
 
 ਪਾਧੜੀ ਛੰਦ ॥ *Padhari Chhand*
 
@@ -1022,12 +1022,12 @@ the sound goes up, and cowards run. (420)
 Warriors of fine build charge in anger;\
 they draw the sword and lay about with long straight swords.\
 Heroes past number fight and fall,\
-like the mountains seen at the bridge to Lanka.[^39] (421)
+like the mountains seen at the bridge to Lanka.[^47] (421)
 
 ਕਟੰਤ ਅੰਗ ਭਭਕੰਤ ਘਾਵ ॥ ਸਿਝੰਤ ਸੂਰ ਜੁਝੰਤ ਚਾਵ ॥\
 ਨਿਰਖੰਤ ਸਿਧ ਚਾਰਣ ਅਨੰਤ ॥ ਉਚਰੰਤ ਕ੍ਰਿਤ ਜੋਧਨ ਬਿਅੰਤ ॥੪੨੨॥
 
-Limbs are cut; wounds gush;\
+Limbs are cut; wounds gush;[^48]\
 heroes win through, and fight, and are eager.\
 Siddhas look on, and bards without end,\
 and sing the endless praise of the fighters. (422)
@@ -1064,7 +1064,7 @@ and eagerness is doubled. (425)
 It was a dreadful battle;\
 who could keep count of it?\
 He who has the form of Kal won,\
-and all the kings ran.[^40] (426)
+and all the kings ran.[^49] (426)
 
 ਸਬੈ ਸੈਣ ਭਾਜਾ ॥ ਫਿਰ੍ਯੋ ਆਪ ਰਾਜਾ ॥\
 ਠਟ੍ਰਯੋ ਆਣਿ ਜੁਧੰ ॥ ਭਇਓ ਨਾਦ ਉਧੰ ॥੪੨੭॥
@@ -1103,7 +1103,7 @@ as many as the hairs on a body. (430)
 
 Gold-feathered arrows flew,\
 their heads of pure steel,\
-with the plumes of herons,[^41]\
+with the plumes of herons,[^50]\
 loosed, it seemed, by Kshatriyas. (431)
 
 ਗਿਰੈ ਰੇਤ ਖੇਤੰ ॥ ਨਚੈ ਭੂਤ ਪ੍ਰੇਤੰ ॥\
@@ -1126,7 +1126,7 @@ and sparks of fire go up. (433)
 ਹਸੇ ਪ੍ਰੇਤ ਨਾਚੈ ॥ ਰਣੰ ਰੰਗਿ ਰਾਚੈ ॥੪੩੪॥
 
 Horses in mail dance,\
-and riders go to the maidens' home.\
+and riders go to the maidens' home.[^51]\
 Spirits laugh and dance,\
 lost in the play of the field. (434)
 
@@ -1136,7 +1136,7 @@ lost in the play of the field. (434)
 Parvati's lord dances;\
 the great lord has joined the battle.\
 For ten days, in fury,\
-the dreadful battle went on.[^42] (435)
+the dreadful battle went on.[^52] (435)
 
 ਪੁਨਰ ਬੀਰ ਤ੍ਯਾਗ੍ਰਯੋ ॥ ਪਗੰ ਦ੍ਵੈਕੁ ਭਾਗ੍ਯੋ ॥\
 ਫਿਰ੍ਯੋ ਫੇਰਿ ਐਸੇ ॥ ਕ੍ਰੋਧੀ ਸਾਪ ਜੈਸੇ ॥੪੩੬॥
@@ -1152,7 +1152,7 @@ like an angry snake. (436)
 Again he joined battle\
 and loosed a flood of arrows.\
 The hero shoots his arrows,\
-and death comes as release.[^43] (437)
+and death comes as release.[^53] (437)
 
 ਸਭੈ ਸਿਧ ਦੇਖੈ ॥ ਕਲੰਕ੍ਰਿਤ ਲੇਖੈ ॥\
 ਧਨੰ ਧੰਨਿ ਜੰਪੈ ॥ ਲਖੈ ਭੀਰ ਕੰਪੈ ॥੪੩੮॥
@@ -1171,7 +1171,7 @@ Cowards see, and tremble. (438)
 
 Heroes come and come, set the arrow and charge;\
 those lost in the fight, who fight and die, win the women of the gods.\
-Charmed and charmed again, the apsaras wed heroes seldom seen;[^44]\
+Charmed and charmed again, the apsaras wed heroes seldom seen;[^54]\
 with a skilled eye they pick and pick, and take the good man by the hand. (439)
 
 ਸਨਧ ਬਧ ਅਧ ਹ੍ਵੈ ਬਿਰੁਧਿ ਸੂਰ ਧਾਵਹੀਂ ॥\
@@ -1182,7 +1182,7 @@ with a skilled eye they pick and pick, and take the good man by the hand. (439)
 Armed and belted, the heroes charge to meet the foe,\
 and in anger take aim and drive the sharp javelin home.\
 They fight and fight and fall, stubborn men who grapple free;\
-they gather the army into one and charge where none can tell. (440)
+they gather the army into one and charge where none can tell.[^55] (440)
 
 ਸੰਗੀਤ ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥ *Sangit Bhujang Prayat Chhand*
 
@@ -1229,7 +1229,7 @@ shamed in the heart, shamed. (445)
 ਛਾਗੜਦੰ ਛੋਰਿਓ ਰਾਗੜਦੰ ਰਾਜੰ ॥ ਸਾਗੜਦੰ ਸੈਣੰ ਭਾਗੜਦੰ ਭਾਜਾ ॥\
 ਛਾਗੜਦੰ ਛੂਟੇ ਬਾਗੜਦੰ ਬਾਣੰ ॥ ਰਾਗੜਦੰ ਰੋਕੀ ਦਾਗੜਦੰ ਦਿਸਾਣੰ ॥੪੪੬॥
 
-Let go, the raja is let go;[^45]\
+Let go, the raja is let go;[^56]\
 fled, his army is fled.\
 Loosed, the arrows are loosed;\
 closed, every direction is closed. (446)
@@ -1248,7 +1248,7 @@ thrown, they are swept off and thrown. (447)
 Raining, the flowers are raining;\
 gone, the thorn of grief is gone.\
 Slain, the king is slain;\
-angry, that face is still angry.[^46] (448)
+angry, that face is still angry.[^57] (448)
 
 ਜਾਗੜਦੰ ਜੰਪੈ ਪਾਗੜਦੰ ਪਾਨੰ ॥ ਦਾਗੜਦੰ ਦੇਵੰ ਆਗੜਦੰ ਆਨੰ ॥\
 ਸਾਗੜਦੰ ਸਿਧੰ ਕਾਗੜਦੰ ਕ੍ਰਿਤ ॥ ਬਾਗੜਦੰ ਬਨਾਏ ਕਾਗੜਦੰ ਕਬਿਤੰ ॥੪੪੯॥
@@ -1296,7 +1296,7 @@ and hom is made as the Vedas teach. (453)
 ਬਾਧੀ ਧੁਜਾਨ ਪਰਮੰ ਪ੍ਰਚੰਡ ॥ ਪ੍ਰਚੁਰਿਓ ਸੁ ਧਰਮ ਖੰਡੇ ਅਖੰਡ ॥੪੫੪॥
 
 They turned to worship the endless Goddess;\
-here and there mahants left all else they did.[^47]\
+here and there mahants left all else they did.[^58]\
 Great and blazing banners were tied,\
 and dharam spread and broke the unbroken. (454)
 
@@ -1313,50 +1313,62 @@ and dharam spread and broke the unbroken. (454)
 
 ---
 ### Notes
+
 [^1]: From here the poem turns to the future: the war is told as a thing foreseen.
 [^2]: The dagger is the jamdhaṛh (ਜਮਡਢ), the tooth of Yama, a short dagger for thrusting.
-[^3]: ਕੰਧਾਰਿ, read of the edge of a blade, with Kohli. Jaggi: horses of Kandahar will neigh.
-[^4]: ਜਟਿ, matted locks. Kohli: the warriors' hair. Jaggi: Shiva, who wears matted locks, grey with dust.
-[^5]: Read with Jaggi. Kohli: they will plant their column of praise.
-[^6]: Read with Jaggi. Kohli leaves the line out.
-[^7]: ਅਚਲੇਸ, read with Kohli as men who stand firm. Jaggi: the hill rajas.
-[^8]: Verses 340 to 360 praise Kalki, mostly in lines of three or four words.
-[^9]: ਅਯ is iron, and so steel, a weapon.
-[^10]: The peacock cries and dances when it hears the thunder of the rains.
-[^11]: ਪਾਇਕ, a messenger or a servant. Kohli reads the line of Kalki as the Lord himself.
-[^12]: Sangit (ਸੰਗੀਤ) is music. Half the words here (ਬਾਗੜਦੰ, ਛਾਗੜਦੰ and so on) are drum syllables with no meaning; each opens with the sound of the word that follows it. The English repeats words to keep the beat.
-[^13]: Rudra (ਰੁਦ੍ਰ), Shiva in his fury.
-[^14]: The line is unclear. Jaggi: the man struck by a true shot lies down in peace, while the archer sets another arrow. Kohli: they set arrow after arrow, swiftly.
-[^15]: ਬੋਧਿ ਹਰਿ, read with Jaggi as losing one's reason. Kohli reads ਹਰਿ as the Lord, Kalki, who hunts out the foe.
-[^16]: The lion of Kali is the lion the Goddess rides. Jaggi gives a second reading: Kalki himself, like a lion.
-[^17]: Agast (ਅਗਸਤ), the sage who once drank the whole sea.
-[^18]: ਬਾਹਣੀਸ is read with Jaggi as the commander of the army, and ਅਨੀਸ as the king.
-[^19]: Hari (ਹਰਿ) here is Kalki, as an avatar of Vishnu.
-[^20]: ਪਟਿਸ, ਲੋਹਹਥੀ and ਪਰਸਾ: a pike, a spear with an iron handle, and an axe.
-[^21]: In the Ramayana, Hanuman carries a whole mountain to the battlefield to bring the herb that saves Lachhman.
-[^22]: The home of mercy (ਕਰੁਣਾਲਯ) is Kalki. In this verse he is also the dark-hued one (ਘਨ ਸ੍ਯਾਮ) and the lord of Lakshmi (ਰਮਾਪਤਿ), names of Vishnu.
-[^23]: Phagun (ਫਾਗੁਨ), February to March. Holi comes at its end.
-[^24]: The line is unclear. Kohli too reads the verse of ornaments given on the field. Jaggi: those whose ornaments were swords fell on the foe, and the strong saw how lovely they were.
-[^25]: ਧੂਰ ਜਟੀ, he of the matted locks: Shiva, shaken out of his meditation.
-[^26]: In the old books each direction of the world has a guardian.
-[^27]: ਲਾਜ is both shame and honour. Jaggi: the kings, full of honour, ran and could not be surrounded.
-[^28]: ਅਜਾਨੁ ਭੁਜਾ, arms that reach to the knees, an old mark of a great hero.
-[^29]: The ocean of the world is the round of birth and death. Even his enemies cross it, by dying face to face with him.
-[^30]: chachar (ਚਾਚਰ), a dance and song of the days of Holi.
-[^31]: malang (ਮਲੰਗ), a wandering fakir; bhang (ਭੰਗ), a drink made from hemp leaves.
-[^32]: ਪੈਨ ਪਰੀ is unclear. Jaggi: so sharp a sword fell on them that no one's pride was left.
-[^33]: They have broken out of this world and gone to the next.
-[^34]: Arjan (ਪਾਰਥ) and Karan are the great rivals of the Mahabharat; their last fight is its most famous duel.
-[^35]: Bhim (ਭੀਮ), the strongest of the five Pandavas.
-[^36]: The line is unclear. Jaggi: any limb left bare is broken and falls.
-[^37]: In this metre half the words (ਤ੍ਰਿੜਰਿੜ, ਬ੍ਰਿੜਰਿੜ and so on) are only the sound of drums and battle. The English repeats words for the beat.
-[^38]: Read with Jaggi, who says that the limbs of the dead have gone stiff.
-[^39]: The mountains are those that Ram's army carried to build the bridge to Lanka.
-[^40]: He who has the form of Kal, Death, is read as Kalki. Jaggi: the kings who had once beaten men like Death itself all ran.
-[^41]: Feathers of the heron or the crow were used to fletch arrows.
-[^42]: ਦਸੰ ਦਿਉਸ, ten days. Jaggi: anger filled the ten directions.
-[^43]: ਤ੍ਰਾਣੰ is protection or rescue. Jaggi: as if death had come by force.
-[^44]: ਅਲਛ, unseen: such as are seldom seen. Jaggi also gives: without a stain.
-[^45]: ਛੋਰਿਓ, let go. Jaggi: Kalki let the raja go. The raja is killed in verse 448.
-[^46]: Read with Jaggi of Kalki, whose face is still angry.
-[^47]: mahant (ਮਹੰਤ), the head of a religious house. Jaggi: they gave up empty rites. ਖੰਡੇ ਅਖੰਡ: those whom none could break were broken.
+[^3]: Narain Singh: the spirits will be glad to get the flesh of warriors, which they love, and the apsaras to get the warriors they love as husbands.
+[^4]: Narain Singh reads ਸੁਰ ਧਾਮ as a fine house: when the war is won, they will build beautiful temples.
+[^5]: ਕੰਧਾਰਿ, read of the edge of a blade, with Kohli. Jaggi: horses of Kandahar will neigh. Narain Singh prints ਧਾਰ, a stream: blood will fall drop upon drop like fine rain, and so they will play their Holi.
+[^6]: ਜਟਿ, matted locks. Kohli: the warriors' hair. Jaggi: Shiva, who wears matted locks, grey with dust. Narain Singh agrees with Jaggi: Shiva will dance for joy as he makes his garland of heads, and the ash of the burning ground, thrown up by his feet, will turn him grey.
+[^7]: Read with Jaggi. Kohli: they will plant their column of praise. Narain Singh: the warriors will plant the banners of their own glory.
+[^8]: Read with Jaggi. Kohli leaves the line out. Narain Singh agrees: all the warriors will say that no such war had been fought anywhere until that day.
+[^9]: ਅਚਲੇਸ, read with Kohli as men who stand firm. Jaggi: the hill rajas. Narain Singh: the hill rajas.
+[^10]: Verses 340 to 360 praise Kalki, mostly in lines of three or four words.
+[^11]: ਅਯ is iron, and so steel, a weapon.
+[^12]: The peacock cries and dances when it hears the thunder of the rains.
+[^13]: Narain Singh reads the two lines of his eyes, which are like those of the deer and like the lotus.
+[^14]: ਕਲਿ ਕਾਰਣ. Narain Singh reads ਕਲਿ as beauty, here and in verse 358: he is the source of beauty.
+[^15]: Narain Singh reads ਹਰਿ as the lion and ਕਰਿ as the waist: his waist is slender like a lion's.
+[^16]: ਪਾਇਕ, a messenger or a servant. Kohli reads the line of Kalki as the Lord himself.
+[^17]: Sangit (ਸੰਗੀਤ) is music. Half the words here (ਬਾਗੜਦੰ, ਛਾਗੜਦੰ and so on) are drum syllables with no meaning; each opens with the sound of the word that follows it. The English repeats words to keep the beat.
+[^18]: Rudra (ਰੁਦ੍ਰ), Shiva in his fury.
+[^19]: The line is unclear. Jaggi: the man struck by a true shot lies down in peace, while the archer sets another arrow. Kohli: they set arrow after arrow, swiftly. Narain Singh reads it as Jaggi does: the one who is struck lies down at rest, and the archer draws a second arrow from the quiver and sets it on the bow.
+[^20]: ਬੋਧਿ ਹਰਿ, read with Jaggi as losing one's reason. Kohli reads ਹਰਿ as the Lord, Kalki, who hunts out the foe. Narain Singh: they forget all wisdom in their anger, and go about hunting for the foe.
+[^21]: The lion of Kali is the lion the Goddess rides. Jaggi gives a second reading: Kalki himself, like a lion. Narain Singh reads it of the Goddess's lion.
+[^22]: Agast (ਅਗਸਤ), the sage who once drank the whole sea.
+[^23]: ਬਾਹਣੀਸ is read with Jaggi as the commander of the army, and ਅਨੀਸ as the king.
+[^24]: Hari (ਹਰਿ) here is Kalki, as an avatar of Vishnu.
+[^25]: ਪਟਿਸ, ਲੋਹਹਥੀ and ਪਰਸਾ: a pike, a spear with an iron handle, and an axe.
+[^26]: In the Ramayana, Hanuman carries a whole mountain to the battlefield to bring the herb that saves Lachhman.
+[^27]: The home of mercy (ਕਰੁਣਾਲਯ) is Kalki. In this verse he is also the dark-hued one (ਘਨ ਸ੍ਯਾਮ) and the lord of Lakshmi (ਰਮਾਪਤਿ), names of Vishnu.
+[^28]: Phagun (ਫਾਗੁਨ), February to March. Holi comes at its end. Narain Singh reads the third line of the enemy: they rain down arrows and swords like dark clouds.
+[^29]: The line is unclear. Kohli too reads the verse of ornaments given on the field. Jaggi: those whose ornaments were swords fell on the foe, and the strong saw how lovely they were. Narain Singh: Kalki, whose ornament is his beautiful sword, fell upon the enemy, and the mighty warriors saw how beautiful he was; it was as if he had given jewels to the battlefield, as to a woman, to wear.
+[^30]: ਧੂਰ ਜਟੀ, he of the matted locks: Shiva, shaken out of his meditation. Narain Singh: the sound of the drums filled the whole universe, and Shiva's meditation was broken.
+[^31]: In the old books each direction of the world has a guardian.
+[^32]: Narain Singh: the dead warriors, horses and elephants are the flowers of many colours that have opened in this garden, and Shiva walks about in it with his army of ghosts and spirits to look at them.
+[^33]: ਲਾਜ is both shame and honour. Jaggi: the kings, full of honour, ran and could not be surrounded. Narain Singh: the enemy kings, full of shame, set out on all four sides, but could not surround him.
+[^34]: ਅਜਾਨੁ ਭੁਜਾ, arms that reach to the knees, an old mark of a great hero.
+[^35]: The ocean of the world is the round of birth and death. Even his enemies cross it, by dying face to face with him.
+[^36]: chachar (ਚਾਚਰ), a dance and song of the days of Holi.
+[^37]: Narain Singh: the dead who lie on the field are like malangs who have played Holi at the end of Phagun, drunk their bhang and gone to sleep.
+[^38]: malang (ਮਲੰਗ), a wandering fakir; bhang (ਭੰਗ), a drink made from hemp leaves.
+[^39]: ਪੈਨ ਪਰੀ is unclear. Jaggi: so sharp a sword fell on them that no one's pride was left. Narain Singh: those who came for shelter were saved, and the rest heard the arrows and fled.
+[^40]: They have broken out of this world and gone to the next. Narain Singh: they broke through the world of Brahma and went to the world of the sun.
+[^41]: Arjan (ਪਾਰਥ) and Karan are the great rivals of the Mahabharat; their last fight is its most famous duel.
+[^42]: Narain Singh: the apsaras come running to win the warrior who dies facing the foe.
+[^43]: Bhim (ਭੀਮ), the strongest of the five Pandavas.
+[^44]: The line is unclear. Jaggi: any limb left bare is broken and falls. Narain Singh agrees with Jaggi: any limb that is bared breaks and falls to the ground.
+[^45]: In this metre half the words (ਤ੍ਰਿੜਰਿੜ, ਬ੍ਰਿੜਰਿੜ and so on) are only the sound of drums and battle. The English repeats words for the beat. Narain Singh explains that these syllables have no meaning of their own. Like the strokes of the mridang, they are used only for the beauty of the metre.
+[^46]: Read with Jaggi, who says that the limbs of the dead have gone stiff.
+[^47]: The mountains are those that Ram's army carried to build the bridge to Lanka.
+[^48]: Narain Singh hears the wounds speak: the cut limbs cry out ਭੱਕ ਭੱਕ.
+[^49]: He who has the form of Kal, Death, is read as Kalki. Jaggi: the kings who had once beaten men like Death itself all ran. Narain Singh reads it as Jaggi does: the kings who had conquered warriors like Death itself all ran.
+[^50]: Feathers of the heron or the crow were used to fletch arrows.
+[^51]: ਬਾਲਆਲੇ is unclear. Narain Singh: they go forward in a ring.
+[^52]: ਦਸੰ ਦਿਉਸ, ten days. Jaggi: anger filled the ten directions. Narain Singh too reads the ten directions.
+[^53]: ਤ੍ਰਾਣੰ is protection or rescue. Jaggi: as if death had come by force. Narain Singh: as if death had come by force.
+[^54]: ਅਲਛ, unseen: such as are seldom seen. Jaggi also gives: without a stain.
+[^55]: Narain Singh: they run off to places they do not know.
+[^56]: ਛੋਰਿਓ, let go. Jaggi: Kalki let the raja go. The raja is killed in verse 448.
+[^57]: Read with Jaggi of Kalki, whose face is still angry.
+[^58]: mahant (ਮਹੰਤ), the head of a religious house. Jaggi: they gave up empty rites. ਖੰਡੇ ਅਖੰਡ: those whom none could break were broken.

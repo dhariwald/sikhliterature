@@ -40,7 +40,7 @@ when the perfect Light wakes in his heart, then he is Khalsa; (without it,) know
 
 [^1]: Savaiye: ਸਵਯੇ, thirty-three verses in the savaiya metre, four long lines to a verse, all ending on one rhyme.
 [^2]: Patshahi 10: the tenth of the Gurus, Guru Gobind Singh.
-[^3]: the waking Light: ਜਾਗਤ ਜੋਤਿ, the Divine, who never sleeps and lights every heart.
-[^4]: cremation shrines (ਮੜ੍ਹੀ): small shrines built where the dead were burned, and worshipped; maṭhs (ਮਠ): the houses of Hindu ascetics.
-[^5]: tīraths (ਤੀਰਥ): holy places of bathing; tapasya (ਤਪ): long and hard discipline of the body.
-[^6]: Khalsa: ਖਾਲਸ, pure, with nothing mixed in, and so also the name of the Guru's Panth. Rattan Singh Jaggi reads the end of the line as "only then know him to be the Khalsa, perfectly pure". Bhai Vir Singh says of this savaiya that a Sikh who repeats the Name, and worships no created thing, is the Khalsa.
+[^3]: the waking Light: ਜਾਗਤ ਜੋਤਿ, the Divine, who never sleeps and lights every heart. Shiromani Steek: repeat day and night the name of that Light which is burning in every heart, and do not give the least room in your mind to anyone but that One.
+[^4]: cremation shrines (ਮੜ੍ਹੀ): small shrines built where the dead were burned, and worshipped; maṭhs (ਮਠ): the houses of Hindu ascetics. Shiromani Steek: trust in the One with full love, and never let the mind waver into keeping fasts or believing in burning places, graves and maṭhs, not even by mistake.
+[^5]: tīraths (ਤੀਰਥ): holy places of bathing; tapasya (ਤਪ): long and hard discipline of the body. Shiromani Steek: without the one Light all these works are of no use. Narain Singh: apart from the name of the one Supreme Lord, he does not recognise any of them.
+[^6]: Khalsa: ਖਾਲਸ, pure, with nothing mixed in, and so also the name of the Guru's Panth. The steeks and Rattan Singh Jaggi read the end of the line without a "not". Narain Singh: when the perfect Light wakes in the heart by living so, then he comes to know the pure essence, the Khalas, in himself. Shiromani Steek: the one in whose heart this Light has fully woken is free of all delusion, and is to be accepted as the pure Khalsa. Jaggi: only then know him to be the Khalsa, perfectly pure. Bhai Vir Singh says of this savaiya that a Sikh who repeats the Name, and worships no created thing, is the Khalsa.

@@ -561,7 +561,7 @@ and those who were left went away. (56)
 ਦਰਸੋ ਸੁਨਿ ਜੂਝੈ ਤਿਨੈ ਬਹੁਤ ਜੁਝਤ ਭਯੋ ਆਇ ॥੫੭॥
 
 With seven horsemen Sangat Rai fell fighting;\
-when Darso heard they had fallen, he came and fought hard, and fell.[^41] (57)
+when Darso heard they had fallen, he came and fought hard, and fell.[^41][^42] (57)
 
 ਹਿੰਮਤ ਹੂੰ ਉਤਰਿਯੋ ਤਹਾ ਬੀਰ ਖੇਤ ਮੰਝਾਰ ॥\
 ਕੇਤਨ ਕੇ ਤਨਿ ਘਾਇ ਸਹਿ ਕੇਤਨਿ ਕੈ ਤਨਿ ਝਾਰ ॥੫੮॥
@@ -629,7 +629,7 @@ the whole army gave up its chief and fled in misery. (65)
 ਭਾਜਿ ਚਲੇ ਜੋਧਾ ਸਬੈ ਜਿਮ ਦੇ ਮੁਕਟ ਮਹੰਤ ॥੬੬॥
 
 With Husain Khan, Kirpal and Himmat struck down in the battle,\
-all the fighters fled, as people scatter once they have given the mahant his crown.[^42] (66)
+all the fighters fled, as people scatter once they have given the mahant his crown.[^43] (66)
 
 ਚੌਪਈ ॥ *Chaupai*
 
@@ -647,7 +647,7 @@ and Ram Singh spoke to Gopal. (67)
 "Himmat, who stirred up all this strife,\
 has fallen into our hands today, wounded."\
 When Gopal heard this,\
-he killed him there and did not let him rise alive. (68)
+he killed him there and did not let him rise alive.[^44] (68)
 
 ਜੀਤ ਭਈ ਰਨ ਭਯੋ ਉਝਾਰਾ ॥ ਸਿਮ੍ਰਿਤਿ ਕਰਿ ਸਭ ਘਰੋ ਸਿਧਾਰਾ ॥\
 ਰਾਖਿ ਲੀਯੋ ਹਮ ਕੋ ਜਗਰਾਈ ॥ ਲੋਹ ਘਟਾ ਅਨਤੈ ਬਰਸਾਈ ॥੬੯॥
@@ -655,7 +655,7 @@ he killed him there and did not let him rise alive. (68)
 The victory was won, and the field was cleared;\
 remembering all of it, everyone went home;\
 the King of the World kept us safe\
-and made the cloud of iron rain somewhere else.[^43] (69)
+and made the cloud of iron rain somewhere else.[^45] (69)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਬਚਿਤ੍ਰ ਨਾਟਕ ਗ੍ਰੰਥੇ ਹੁਸੈਨੀ ਬਧ ਕ੍ਰਿਪਾਲ ਹਿੰਮਤ ਸੰਗਤੀਆ ਬਧ ਬਰਨਨੰ ਨਾਮ ਗਿਆਰਮੋ ਧਿਆਇ ਸਮਾਪਤਮ ਸਤੁ ਸੁਭਮ ਸਤੁ ॥੧੧॥ ਅਫਜੂ ॥੪੨੩॥
@@ -671,7 +671,7 @@ and made the cloud of iron rain somewhere else.[^43] (69)
 ---
 ### Notes
 
-[^1]: The Khanzada, Dilawar Khan's son Rustam Khan. Shiromani Steek: back in Lahore, his father was angry with him but could do nothing now, and said that any bought slave would have done better.
+[^1]: The Khanzada, Dilawar Khan's son Rustam Khan. Shiromani Steek: back in Lahore, his father was angry with him but could do nothing now, and said that any bought slave would have done better. Narain Singh: his father cursed him, and called out in full court for a warrior who would go and punish the hill rajas and Sri Guru Gobind Singh Ji.
 [^2]: Shiromani Steek: Husaini, a slave (ghulam) of Dilawar Khan, came forward and offered to collect the tribute from the hill rajas; he set out with 2,000 armed men, spreading terror and plunder, and by threats and dealing drew Bhim Chand, Kirpal Chand and other rajas to his side. Narain Singh: Dilawar Khan gave Ghulam Husaini Khan a thousand Pathans; when Bhim Chand of Kahlur and Kirpal Chand of Kangra came to him with tribute, he grew bold and planned to plunder Anandpur, and the Guru came to hear of it.
 [^3]: ਅਵਾਨੰ is unclear; read here, with Narain Singh, as the homes of the hill people.
 [^4]: The raja of Dadhwal, Madhukar Shah (Narain Singh).
@@ -712,5 +712,7 @@ and made the cloud of iron rain somewhere else.[^43] (69)
 [^39]: ਪਖਰੀਯਾ, horsemen whose horses wear armour (ਪਾਖਰ).
 [^40]: The Chandel, Ghazi Chand (Narain Singh: on Gopal's side).
 [^41]: Narain Singh: Darso was one of the men the Guru sent with Sangatia; seeing Sangatia fall, he fought and was martyred too.
-[^42]: mahant, the head of a religious house. Narain Singh: as a crowd scatters once it has given a great holy man his robe of honour.
-[^43]: Narain Singh: the cloud of iron that had risen to rain on Anandpur rained somewhere else.
+[^42]: Narain Singh: when Sangatia Singh saw how the rajas had broken their oath, he took up his weapons in anger and went into the field, and was martyred there with his men.
+[^43]: mahant, the head of a religious house. Narain Singh: as a crowd scatters once it has given a great holy man his robe of honour.
+[^44]: Narain Singh: Gopal knew him to be the root of the whole quarrel. Bhim Chand had already left the field and fled.
+[^45]: Narain Singh: the cloud of iron that had risen to rain on Anandpur rained somewhere else.

@@ -331,7 +331,7 @@ and drew and shot. (31)
 ਸਬੈ ਬੀਰ ਧਾਏ ॥ ਸਰੋਘੰ ਚਲਾਏ ॥\
 ਤਬੈ ਤਾਕਿ ਬਾਣੰ ॥ ਹਨ੍ਯੋ ਏਕ ਜੁਆਣੰ ॥੩੨॥
 
-All the heroes charged\
+All the heroes charged[^47]\
 and fired a storm of arrows;\
 then we took aim\
 and struck down a young warrior. (32)
@@ -339,9 +339,9 @@ and struck down a young warrior. (32)
 ਹਰੀਚੰਦ ਮਾਰੇ ॥ ਸੁ ਜੋਧਾ ਲਤਾਰੇ ॥\
 ਸੁ ਕਾਰੋੜਰਾਯੰ ॥ ਵਹੈ ਕਾਲ ਘਾਯੰ ॥੩੩॥
 
-Hari Chand was slain,[^47]\
+Hari Chand was slain,[^48]\
 his fighters were trampled,\
-and as for Karor Rai,[^48]\
+and as for Karor Rai,[^49]\
 Kal struck him down too. (33)
 
 ਰਣੰ ਤਿਆਗਿ ਭਾਗੇ ॥ ਸਬੈ ਤ੍ਰਾਸ ਪਾਗੇ ॥\
@@ -366,7 +366,7 @@ and all the heroes rejoiced. (35)
 ਕਾਹਲੂਰ ਮੈਂ ਬਾਂਧਿਯੋ ਆਨ ਆਨੰਦਪੁਰ ਗਾਂਵ ॥੩੬॥
 
 When we came home, victors in the battle, our feet would not rest in that town;\
-we came to Kahlur[^49] and founded the village of Anandpur.[^50] (36)
+we came to Kahlur[^50] and founded the village of Anandpur.[^51] (36)
 
 ਜੇ ਜੇ ਨਰ ਤਹ ਨ ਭਿਰੇ ਦੀਨੇ ਨਗਰ ਨਿਕਾਰ ॥\
 ਜੇ ਤਿਹ ਠਉਰ ਭਲੇ ਭਿਰੇ ਤਿਨੈ ਕਰੀ ਪ੍ਰਤਿਪਾਰ ॥੩੭॥
@@ -381,7 +381,7 @@ and took into our care all who had fought well in that place. (37)
 
 Many days passed in this way;\
 we saved the saints and slew all the wicked;\
-we strung up those fools[^51] and killed them one by one,\
+we strung up those fools[^52] and killed them one by one,\
 and they gave up their lives like dogs. (38)
 
 ---
@@ -400,17 +400,17 @@ and they gave up their lives like dogs. (38)
 
 [^1]: dharam, ਧਰਮ: what is right, faith and duty in one word; ਸੁਆਮਿ ਧਰਮ (vv. 21, 28) is the dharam a fighting man owes his master.
 [^2]: ਰੋਝ *rojh*, the nilgai or blue bull, the largest antelope of India; ਝੰਖਾਰਾ *jhaṅkhārā*, the barasingha or swamp deer.
-[^3]: Shiromani Steek: Sri Dasmesh Ji took his seat on the Guru's throne in Sammat 1733 (1676 CE), and the move from Anandpur came in Sammat 1743, in September and October 1686 CE.
-[^4]: Paonta, now Paonta Sahib, on the Jamuna in the hill state of Sirmaur (Nahan).
+[^3]: Shiromani Steek: Sri Dasmesh Ji took his seat on the Guru's throne in Sammat 1733 (1676 CE), and the move from Anandpur came in Sammat 1743, in September and October 1686 CE. Narain Singh, on what led to it: "Guru Tegh Bahadur Ji went to Delhi and gave his head to end the suffering of the Hindus. After his martyrdom Sri Guru Gobind Singh Ji, at the age of nine, sat on the Guru's throne. He set aside the way of peaceful bearing and planned to end tyrant rule by strength of arm. He trained the Sikhs as soldiers and kept them ready, and built four forts round Anandpur to guard it. Raja Bhim Chand of Kahlur saw this rising power, and it gave him no rest; he wanted the Guru to leave." Raja Medni Prakash of Nahan, who loved the Guru's house, wrote and asked him to come and live in his state. Narain Singh gives the day of leaving as 17 Vaisakh, Sammat 1742 (1685 CE), a year before the Shiromani Steek's date.
+[^4]: Paonta, now Paonta Sahib, on the Jamuna in the hill state of Sirmaur (Nahan). Narain Singh: the Guru chose a beautiful place on the bank of the Jamuna, and the raja had a fine house built for him there.
 [^5]: The poet's word is ਕਾਲਿੰਦ੍ਰੀ, Kalindri, the Jamuna as the daughter of Mount Kalinda.
-[^6]: Fateh Shah, raja of Srinagar in Garhwal. Shiromani Steek: he led the hill rajas in this battle.
-[^7]: Shiromani Steek: the hill rajas fell on the Guru near the village of Bhangani, where the ground is partly level and partly hill, and at the sound of their war bugles the villagers scattered. A Sikh ran in, out of breath, with news of the hill army while the Guru was at work on the Krishna Avatar of the Dasam Granth; at once everyone in the fort armed and came out, shouting their war cries.
+[^6]: Fateh Shah, raja of Srinagar in Garhwal. Shiromani Steek: he led the hill rajas in this battle. Narain Singh: the Guru had settled a quarrel over borders between Fateh Shah and the raja of Nahan, and made peace between them.
+[^7]: Shiromani Steek: the hill rajas fell on the Guru near the village of Bhangani, where the ground is partly level and partly hill, and at the sound of their war bugles the villagers scattered. A Sikh ran in, out of breath, with news of the hill army while the Guru was at work on the Krishna Avatar of the Dasam Granth; at once everyone in the fort armed and came out, shouting their war cries. Narain Singh gives the cause: "Bhim Chand was to take his son's wedding party to the house of Fateh Shah. The Guru did not give him leave to pass through Paonta, and Bhim Chand was very bitter. Fateh Shah had invited the Guru too, and the Guru sent a wedding gift of a lakh and a quarter of rupees by the hand of Diwan Nand Chand. When the Guru's name was called out with the gift, Bhim Chand told Fateh Shah: return it, or I will have no tie with you; I will take your daughter's palanquin only if you join me after the wedding and make war on the Guru. In the end Fateh Shah had to accept." The Guru learned that they were coming, and took up his position on the open ground at Bhangani, seven miles east of Paonta.
 [^8]: Sri Shah and Shah Sangram are both Sango Shah. Shiromani Steek: Shah Sangram, King of Battle, was the son of Sadhu and Bibi Viro; he fought so bravely in battle that the Guru gave him that title.
 [^9]: Shiromani Steek: the five sons of Bibi Viro, the Guru's father's sister: Shah Sri Shah (Sango Shah), Jit Mall, Gulab Chand, Mahri Chand and Ganga Ram. They drew their swords and stood in the path of the armies, and fell on the enemy with such blows that he could come no further. Jit Mall and Gulab Chand brought riders down by cutting their horses' legs, then hacked them apart as carrots and radishes are cut up for pickle; the ground ran red with blood, and flocks of carrion birds wheeled overhead.
 [^10]: ਤਾਮ *tām*, food. Shiromani Steek: they made the army like roasted mince; Rattan Singh Jaggi: food for the beasts of prey.
 [^11]: Shiromani Steek: red-faced with fury, Lal Chand raised the war cry, calling on his comrades to roar like lions, thunder like clouds and fall on the enemy; he himself roared as Hanuman roared in the war of Ram and Ravan, and as Bhim Sen roared his challenge in the Mahabharata.
 [^12]: ਮਾਹਰੂ as printed. The Shiromani Steek reads Mehar Chand; Rattan Singh Jaggi and Narain Singh read Mahri Chand.
-[^13]: Khan, the Pathan title. Shiromani Steek: some Muslims of the village of Damla, who had left Aurangzeb's service, had been taken into the Guru's army at the request of Pir Buddhu Shah of Sadhaura; these Pathans broke faith with the salt they had eaten and fought for the hill rajas against the Guru.
+[^13]: Khan, the Pathan title. Shiromani Steek: some Muslims of the village of Damla, who had left Aurangzeb's service, had been taken into the Guru's army at the request of Pir Buddhu Shah of Sadhaura; these Pathans broke faith with the salt they had eaten and fought for the hill rajas against the Guru. Narain Singh: there were five hundred of them, under five chiefs, Hayat Khan, Najabat Khan and Bhikhan Khan among them; when war was at hand they went over to the hill rajas, greedy to plunder the Guru's camp.
 [^14]: Shiromani Steek: Daya Ram, a Brahmin, son of Mall, met the enemy at Bhangani with great courage, and the Guru gives him the title of a god (devtā). When the rajas' soldiers struck at him, their blades flashed like lightning and their own hands shook; when the Brahmin struck, the young men went down senseless. He caught the bridle of Raja Fateh Shah's horse and asked whether he was Fateh Shah, and told him to look how many had died: the Guru Maharaj was full of blessings and nothing would happen to him, but nothing would be left of Fateh Shah. Fateh Shah came on, and dread of the field took him as he saw army upon army coming; the Brahmin told him that the Guru Maharaj had himself invited him, that he was a believer in the Guru's house and no enemy, and had joined this war only for a marriage tie, at the bidding of his kinsman by marriage. As Fateh Shah looked at the Brahmin, he seemed a tall soldier with a long bow and arrow; the raja took fright, put his horse to the gallop and fled.
 [^15]: Drona, the teacher of arms to the Pandavas and the Kauravas in the Mahabharata.
 [^16]: Shiromani Steek: Kirpal Das, the Udasi sadhu (in its line-by-line meaning, a Vairagi sadhu). Hayat Khan, a proud Pathan, was roaring and swinging his sword fast, his cap fallen and his shaven head shining. He struck at Kirpal Das, who caught the blow on his club and struck back so hard that the Khan's sword broke in three; at the third blow Hayat Khan lay flat and never rose. Then Khem Chand, a Rajput and a proud player of gatka, came roaring *Jai Deva, Jai Deva* and mocked a sadhu for fighting Rajputs; Kirpal Das called them snakes reared on the scraps of Aurangzeb, whose heads only a sadhu's club could crush, struck him on the head, and with a second blow sent him spinning onto Hayat Khan's body. Seeing Kirpal Das's daring, his companions took heart and beat Rajputs and Pathans with their clubs; but because they fought only with clubs, many sadhus were killed by the arrows of rajas shooting from far off.
@@ -444,8 +444,9 @@ and they gave up their lives like dogs. (38)
 [^44]: ਦਈਵ *daīv*, the Divine. The Shiromani Steek reads Akal Purakh.
 [^45]: ਪੇਟੀ, the belt (Shiromani Steek: the waistband); ਚਿਲਕਤ, read here as the bright cloth; Rattan Singh Jaggi: a silk garment; ਦੁਆਲ, the strap of the belt.
 [^46]: Kal (ਕਲ, ਕਾਲ), the Lord as all-conquering Time, the name the Bachittar Natak gives the Supreme Being; the Shiromani Steek and Narain Singh read Akal Purakh.
-[^47]: Shiromani Steek: the young warrior of v. 32 was Hari Chand. With his death the rout began: all the hill rajas and their allies slipped away, and women whose husbands and sons had not come home went searching for them. The queen of Raja Hari Chand of Handur came, found her husband's body, had her slave women build a pyre, and became sati with the raja, and so went to heaven.
-[^48]: Karor Rai: the chief of Kot Lehar (Shiromani Steek, Narain Singh).
-[^49]: Kahlur, the hill state later called Bilaspur, on the Satluj. Shiromani Steek: after the victory at Bhangani the Sikhs wanted to take Fateh Shah's state and hold the road from Anandpur to Paonta, but the Guru's aim was not to take any land; it was to give courage and daring to the downtrodden. After the battle he cared for the enemy's wounded as well as his own wounded Sikhs, and for this reason Bhim Chand and many other rajas came to Anandpur in Sammat 1746 (1689 CE), asked his pardon and made peace.
-[^50]: Shiromani Steek: Anandpur had first been founded by Guru Tegh Bahadur. In Sammat 1745 (1688 CE) the Guru came back to it and settled it again, for in his three or four years away the town had emptied. The raja of Nahan was devoted to the Guru, but for fear of his own brotherhood he fought on neither side, so the Guru left without meeting him. At the full moon of Sammat 1745 he reached the fair at Kapal Mochan and taught the Sikh way there; at Raipur the rani served him with body and mind and took up his Sikhi, and memorials were built wherever his feet had rested; at Dhakauli the Pathans gave him a great welcome, and he had a stepwell dug there. The hill rajas were brought so low, by weddings and by war, that they spent months in weeping. The Shiromani Steek asks what kind of people they are who call the Bachittar Natak the work of poets.
-[^51]: ਨਿਦਾਨਾ, read as fools by the Shiromani Steek and Rattan Singh Jaggi; Surinder Singh Kohli reads it as in the end. Shiromani Steek: he hanged those fools and evildoers from trees.
+[^47]: Narain Singh reads this verse the other way: when I rained down arrows, all the warriors ran.
+[^48]: Shiromani Steek: the young warrior of v. 32 was Hari Chand. With his death the rout began: all the hill rajas and their allies slipped away, and women whose husbands and sons had not come home went searching for them. The queen of Raja Hari Chand of Handur came, found her husband's body, had her slave women build a pyre, and became sati with the raja, and so went to heaven.
+[^49]: Karor Rai: the chief of Kot Lehar (Shiromani Steek, Narain Singh).
+[^50]: Kahlur, the hill state later called Bilaspur, on the Satluj. Shiromani Steek: after the victory at Bhangani the Sikhs wanted to take Fateh Shah's state and hold the road from Anandpur to Paonta, but the Guru's aim was not to take any land; it was to give courage and daring to the downtrodden. After the battle he cared for the enemy's wounded as well as his own wounded Sikhs, and for this reason Bhim Chand and many other rajas came to Anandpur in Sammat 1746 (1689 CE), asked his pardon and made peace.
+[^51]: Shiromani Steek: Anandpur had first been founded by Guru Tegh Bahadur. In Sammat 1745 (1688 CE) the Guru came back to it and settled it again, for in his three or four years away the town had emptied. The raja of Nahan was devoted to the Guru, but for fear of his own brotherhood he fought on neither side, so the Guru left without meeting him. At the full moon of Sammat 1745 he reached the fair at Kapal Mochan and taught the Sikh way there; at Raipur the rani served him with body and mind and took up his Sikhi, and memorials were built wherever his feet had rested; at Dhakauli the Pathans gave him a great welcome, and he had a stepwell dug there. The hill rajas were brought so low, by weddings and by war, that they spent months in weeping. The Shiromani Steek asks what kind of people they are who call the Bachittar Natak the work of poets.
+[^52]: ਨਿਦਾਨਾ, read as fools by the Shiromani Steek and Rattan Singh Jaggi; Surinder Singh Kohli reads it as in the end. Shiromani Steek: he hanged those fools and evildoers from trees.

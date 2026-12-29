@@ -296,9 +296,9 @@ it shall pass over many, and has passed over many already. (26)
 ਮਹਾਦੀਨ ਕੇਤੇ ਪ੍ਰਿਥੀ ਮਾਂਝ ਹੂਏ ॥\
 ਸਮੈ ਆਪਨੀ ਆਪਨੀ ਅੰਤ ਮੂਏ ॥੨੭॥
 
-How many like Krishna he made by the million, mere worms;\
+How many like Krishna he made by the million, mere worms;[^22]\
 how many like Ram he brought forth and wiped away;\
-how many Mahadins[^22] have lived upon the earth,\
+how many Mahadins[^23] have lived upon the earth,\
 and each, in his own time, has died at last. (27)
 
 ਜਿਤੇ ਅਉਲੀਆ ਅੰਬੀਆ ਹੋਇ ਬੀਤੇ ॥\
@@ -306,7 +306,7 @@ and each, in his own time, has died at last. (27)
 ਜਿਤੇ ਰਾਮ ਸੇ ਕ੍ਰਿਸਨ ਹੁਇ ਬਿਸਨ ਆਏ ॥\
 ਤਿਤਿਓ ਕਾਲ ਖਾਪਿਓ ਨ ਤੇ ਕਾਲ ਘਾਏ ॥੨੮॥
 
-All the saints[^23] and prophets who have come and gone,\
+All the saints[^24] and prophets who have come and gone,\
 Kal has conquered every one; they did not conquer Kal;\
 all who came as Vishnu, like Ram and Krishna,\
 Kal destroyed every one; they did not destroy Kal. (28)
@@ -318,7 +318,7 @@ Kal destroyed every one; they did not destroy Kal. (28)
 
 All who have been like Indra and like the Moon,\
 Kal destroyed every one; they did not destroy Kal;\
-all the saints and prophets and great pirs[^24] that are yet to be\
+all the saints and prophets and great pirs[^25] that are yet to be\
 shall all come in the end beneath the fangs of Kal. (29)
 
 ਜਿਤੇ ਮਾਨਧਾਤਾਦਿ ਰਾਜਾ ਸੁਹਾਏ ॥\
@@ -326,7 +326,7 @@ shall all come in the end beneath the fangs of Kal. (29)
 ਜਿਨੈ ਨਾਮ ਤਾ ਕੋ ਉਚਾਰੋ ਉਬਾਰੇ ॥\
 ਬਿਨਾ ਸਾਮ ਤਾ ਕੀ ਲਖੇ ਕੋਟ ਮਾਰੇ ॥੩੦॥
 
-All the glorious kings, Mandhata[^25] and the rest,\
+All the glorious kings, Mandhata[^26] and the rest,\
 Kal has bound them every one and marched them off to prison;\
 those who spoke his Name, he saved;\
 without his shelter, I have seen millions slain. (30)
@@ -339,7 +339,7 @@ without his shelter, I have seen millions slain. (30)
 ਘੁਰੰ ਘੁੰਘਰਾਣੰ ॥੩੧॥
 
 His sword flashes,\
-wondrous and terrible;\
+wondrous and terrible;[^27]\
 his anklets ring,\
 his ankle bells jingle. (31)
 
@@ -350,7 +350,7 @@ his ankle bells jingle. (31)
 
 His four arms are beautiful,\
 his hair is bound in a fine knot;\
-the mace and the noose[^26] shine with him\
+the mace and the noose[^28] shine with him\
 and crush the pride of Yama. (32)
 
 ਸੁਭੰ ਜੀਭ ਜੁਆਲੰ ॥\
@@ -380,7 +380,7 @@ he is beyond all, and pure. (34)
 ਬਿਸਾਲਾਲ ਨੈਨੰ ਮਹਾਰਾਜ ਸੋਹੰ ॥\
 ਢਿਗੰ ਅੰਸੁਮਾਲੰ ਹਸੰ ਕੋਟ ਕ੍ਰੋਹੰ ॥੩੫॥
 
-A white canopy, pure and bright, rests above his head;\
+A white canopy, pure and bright, rests above his head;[^29]\
 seeing its lovely shade, brightness itself is put to shame;\
 the Maharaj shines, his eyes wide and red;\
 beside him, millions of suns are laughed to scorn and seethe. (35)
@@ -393,7 +393,7 @@ beside him, millions of suns are laughed to scorn and seethe. (35)
 Here he has taken the form of great kings and shines;\
 there he captivates the hearts of the daughters of the gods;\
 there he has become a hero, arrows in his hand;\
-there he has become a king and sounded his war drums.[^27] (36)
+there he has become a king and sounded his war drums.[^30] (36)
 
 ਰਸਾਵਲ ਛੰਦ ॥ *Rasaval Chhand*
 
@@ -432,7 +432,7 @@ I bow to the One untouched by sickness. (40)
 ਮਧੋ ਮਾਨ ਮੁੰਡੰ ॥ ਸੁਭੰ ਰੁੰਡ ਝੁੰਡੰ ॥\
 ਸਿਰੰ ਸੇਤ ਛੱਤ੍ਰੰ ॥ ਲਸੰ ਹਾਥ ਅੱਤ੍ਰੰ ॥੪੧॥
 
-The heads of proud ones like Madhu[^28]\
+The heads of proud ones like Madhu[^31]\
 hang in clusters, adorning him;\
 a white canopy is over his head,\
 and weapons gleam in his hands. (41)
@@ -441,14 +441,14 @@ and weapons gleam in his hands. (41)
 ਦਿਸਾ ਬਸਤ੍ਰ ਰਾਜੰ ॥ ਸੁਣੇ ਦੋਖ ਭਾਜੰ ॥੪੨॥
 
 Hearing his mighty roar,\
-canopied kings[^29] tremble;\
-he is clothed in the directions of space,[^30]\
+canopied kings[^32] tremble;\
+he is clothed in the directions of space,[^33]\
 and at the sound of him all evils run. (42)
 
 ਸੁਣੇ ਗੱਦ ਸੱਦੰ ॥ ਅਨੰਤੰ ਬਿਹੱਦੰ ॥\
 ਘਟਾ ਜਾਣੁ ਸਿਆਮੰ ॥ ਦੁਤੰ ਅਭਿਰਾਮੰ ॥੪੩॥
 
-The thunder of his voice is heard,[^31]\
+The thunder of his voice is heard,[^34]\
 endless and boundless;\
 dark like a mass of cloud,\
 his radiance is lovely to see. (43)
@@ -456,9 +456,9 @@ his radiance is lovely to see. (43)
 ਚਤੁਰ ਬਾਹੁ ਚਾਰੰ ॥ ਕਰੀਟੰ ਸੁ ਧਾਰੰ ॥\
 ਗਦਾ ਸੰਖ ਚੱਕ੍ਰੰ ॥ ਦਿਪੈ ਕ੍ਰੂਰ ਬਕ੍ਰੰ ॥੪੪॥
 
-His four arms are beautiful,\
+His four arms are beautiful,[^35]\
 and he wears a crown;\
-mace, conch and chakra[^32]\
+mace, conch and chakra[^36]\
 shine, fierce and threatening. (44)
 
 ਨਰਾਜ ਛੰਦ ॥ *Naraj Chhand*
@@ -469,7 +469,7 @@ shine, fierce and threatening. (44)
 ਬਿਲੋਕ ਲੋਕ ਲੋਭਿਅੰ ॥੪੫॥
 
 His matchless form shines so\
-that Kama[^33] sees it and is put to shame;\
+that Kama[^37] sees it and is put to shame;\
 his wondrous glory fills the worlds,\
 and all who see him are drawn to him. (45)
 
@@ -479,7 +479,7 @@ and all who see him are drawn to him. (45)
 ਅਨੇਕ ਦੁਸਟ ਦੂਖਣੰ ॥੪੬॥
 
 The moon gleams on his head,\
-and Shiva[^34] stands ashamed;\
+and Shiva[^38] stands ashamed;\
 serpents adorn him as ornaments,\
 and he brings torment to the wicked by the thousand. (46)
 
@@ -552,7 +552,7 @@ pure, supreme and spotless. (52)
 
 His new anklets sound a clear note;\
 his face blazes like lightning flaming in a cloud;\
-like one drunk on wine, he gives a mighty roar,\
+like one drunk on wine,[^39] he gives a mighty roar,\
 as a tiger's cub roars in the forest. (53)
 
 ਭਵ ਭੂਤ ਭਵਿੱਖ ਭਵਾਨ ਭਵੰ ॥\
@@ -590,7 +590,7 @@ and all that moves and does not move, in the four directions, cries out. (56)
 ਜਗ ਜੀਵ ਜਿਤੇ ਜਲਯੰ ਥਲਯੰ ॥\
 ਅਸ ਕੋ ਜੁ ਤਵਾਇਸੁਅੰ ਮਲਯੰ ॥੫੭॥
 
-Your chakra turns through all the fourteen worlds;[^35]\
+Your chakra turns through all the fourteen worlds;[^40]\
 you raise up and bring low, you take away and you fill;\
 of all the creatures of the world, in the water and on the land,\
 who is there who could set aside your command? (57)
@@ -600,7 +600,7 @@ who is there who could set aside your command? (57)
 ਰਦ ਪੰਗਤ ਦਾਮਨੀਅੰ ਦਮਕੰ ॥\
 ਘਨ ਘੁੰਘਰ ਘੰਟ ਸੁਰੰ ਘਮਕੰ ॥੫੮॥
 
-Lovely as a bank of cloud in the month of Bhadon,[^36]\
+Lovely as a bank of cloud in the month of Bhadon,[^41]\
 your dark body glows with delight, revered one;\
 your rows of teeth flash like lightning,\
 and the deep chime of bells upon bells booms out. (58)
@@ -612,7 +612,7 @@ and the deep chime of bells upon bells booms out. (58)
 ਮਹਾ ਸੁੰਦ੍ਰ ਸਿਆਮੰ ਮਹਾਂ ਅਭਿਰਾਮੰ ॥\
 ਮਹਾਂ ਰੂਪ ਰੂਪੰ ਮਹਾਂ ਕਾਮ ਕਾਮੰ ॥੫੯॥
 
-Dark and lovely as the clouds of Savan,[^37]\
+Dark and lovely as the clouds of Savan,[^42]\
 you are seen by the mountains of sapphire, and they bow their heads;\
 dark and most beautiful, most delightful,\
 fairest of all forms, most desired of all that is desired. (59)
@@ -634,7 +634,7 @@ when Sri Kal dances over every head? (60)
 
 Let a man build millions of forts and hide behind them,\
 he will not escape in any way when Kal strikes his blow;\
-let him write any number of yantras[^38] and recite mantras by the million,\
+let him write any number of yantras[^43] and recite mantras by the million,\
 without his shelter there is no other refuge. (61)
 
 ਲਿਖੰ ਜੰਤ੍ਰ ਥਾਕੇ ਪੜ੍ਹੰ ਮੰਤ੍ਰ ਹਾਰੇ ॥\
@@ -643,7 +643,7 @@ without his shelter there is no other refuge. (61)
 ਭਏ ਫੋਕਟੰ ਕਾਜ ਏਕੈ ਨ ਆਇਓ ॥੬੨॥
 
 They have worn themselves out writing yantras and reciting mantras,\
-and in the end Kal made an end of them, the poor wretches;[^39]\
+and in the end Kal made an end of them, the poor wretches;[^44]\
 how many practised tantras and spent their whole lives on them;\
 it all came to nothing; not one was of any use. (62)
 
@@ -652,10 +652,10 @@ it all came to nothing; not one was of any use. (62)
 ਕਿਤੇ ਚੀਰ ਕਾਨੰ ਜੁਗੀਸੰ ਕਹਾਯੰ ॥\
 ਸਭੈ ਫੋਕਟੰ ਧਰਮ ਕਾਮੰ ਨ ਆਯੰ ॥੬੩॥
 
-Many shut their nostrils and became celibates;[^40]\
+Many shut their nostrils and became celibates;[^45]\
 many wore beads at the throat and matted hair on the head;\
-many split their ears[^41] and called themselves lords of yogis;\
-all of it is empty dharam,[^42] and was of no use. (63)
+many split their ears[^46] and called themselves lords of yogis;\
+all of it is empty dharam,[^47] and was of no use. (63)
 
 ਮਧੁ ਕੀਟਭੰ ਰਾਛਸੇਸੰ ਬਲੀਅੰ ॥\
 ਸਮੈ ਆਪਨੀ ਕਾਲ ਤੇਊ ਦਲੀਅੰ ॥\
@@ -664,7 +664,7 @@ all of it is empty dharam,[^42] and was of no use. (63)
 
 Madhu and Kaitabh, mighty lords of the Rakshasas,\
 were crushed by Kal when their time came;\
-there were Shumbh, Nishumbh and Shronit Bij;[^43]\
+there were Shumbh, Nishumbh and Shronit Bij;[^48]\
 Kal cut even them into shreds upon shreds. (64)
 
 ਬਲੀ ਪ੍ਰਿਥੀਅੰ ਮਾਨਧਾਤਾ ਮਹੀਪੰ ॥\
@@ -673,8 +673,8 @@ Kal cut even them into shreds upon shreds. (64)
 ਤਿਨੈ ਅੰਤ ਕੇ ਅੰਤ ਕੌ ਕਾਲ ਖੰਡ੍ਯੰ ॥੬੫॥
 
 Mighty kings like Prithu and Mandhata,\
-whose chariot wheels made the seven continents,[^44]\
-Bhim and Bharath,[^45] mighty of arm, who conquered the world and laid it under tribute,\
+whose chariot wheels made the seven continents,[^49]\
+Bhim and Bharath,[^50] mighty of arm, who conquered the world and laid it under tribute,\
 at the very last Kal hewed them all down. (65)
 
 ਜਿਨੈ ਦੀਪ ਦੀਪੰ ਦੁਹਾਈ ਫਿਰਾਈ ॥\
@@ -684,7 +684,7 @@ at the very last Kal hewed them all down. (65)
 
 Those who had their rule proclaimed in continent after continent,\
 who by the strength of their arms snatched the royal canopies of the earth,\
-who performed millions of fire sacrifices[^46] and won fame of every kind,\
+who performed millions of fire sacrifices[^51] and won fame of every kind,\
 mighty Kal has conquered those proud and splendid heroes. (66)
 
 ਕਈ ਕੋਟ ਲੀਨੇ ਜਿਨੈ ਦੁਰਗ ਢਾਹੇ ॥\
@@ -732,7 +732,7 @@ shall pass away in the end. (70)
 
 All the gods that shall be\
 shall go in the end;\
-all the Buddhas[^47] that shall be\
+all the Buddhas[^52] that shall be\
 shall perish in the end. (71)
 
 ਜਿਤੇ ਦੇਵ ਰਾਯੰ ॥ ਸਭੈ ਅੰਤ ਜਾਯੰ ॥\
@@ -746,7 +746,7 @@ Kal has taken every one. (72)
 ਨਰਸਿੰਘਾਵਤਾਰੰ ॥ ਵਹੈ ਕਾਲ ਮਾਰੰ ॥\
 ਬਡੋ ਡੰਡ ਧਾਰੀ ॥ ਹਣਿਓ ਕਾਲ ਭਾਰੀ ॥੭੩॥
 
-Narsingh the avatar,[^48]\
+Narsingh the avatar,[^53]\
 Kal slew even him;\
 the great bearer of the club,\
 mighty Kal struck him down. (73)
@@ -798,7 +798,7 @@ though a man write any number of yantras and recite mantras by the million. (77)
 
 All the kings and all the beggars,\
 fearsome Kal has slain them;\
-all the guardians of the worlds,[^49]\
+all the guardians of the worlds,[^54]\
 Kal has crushed them in the end. (78)
 
 ਕ੍ਰਿਪਾਣ ਪਾਣ ਜੇ ਜਪੈ ॥\
@@ -807,7 +807,7 @@ Kal has crushed them in the end. (78)
 ਜਗਤ ਜੀਤ ਜਾਇ ਹੈ ॥੭੯॥
 
 Whoever meditates on the One with the sword in his hand\
-is set up in endless splendour;[^50]\
+is set up in endless splendour;[^55]\
 all who meditate on Kal\
 shall go from the world as victors. (79)
 
@@ -816,7 +816,7 @@ shall go from the world as victors. (79)
 ਅਲੋਕ ਰੂਪ ਰਾਜਿਯੰ ॥\
 ਸੁਣੇ ਸੁ ਪਾਪ ਭਾਜਿਯੰ ॥੮੦॥
 
-Wondrous, beautifully adorned,\
+Wondrous, beautifully adorned,[^56]\
 supreme and pure,\
 his wondrous form shines;\
 at the sound of him, sins run. (80)
@@ -839,7 +839,7 @@ and has carried countless sinners across. (81)
 All the guardians of the worlds\
 lie under the power of Kal;\
 all the suns and moons,\
-and what then of Indra and his kind?[^51] (82)
+and what then of Indra and his kind?[^57] (82)
 
 ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥ *Bhujang Prayat Chhand*
 
@@ -849,7 +849,7 @@ and what then of Indra and his kind?[^51] (82)
 ਸਭੈ ਹਾਥ ਬਾਧੇ ਖਰੇ ਕਾਲ ਹਜੂਰੰ ॥੮੩॥
 
 The chakra of Kal turns through the fourteen worlds;\
-with a twist of his curved brows he has led every master by the nose;[^52]\
+with a twist of his curved brows he has led every master by the nose;[^58]\
 what are Ram and Krishna, what are the moon and sun?\
 All stand in the presence of Kal with their hands joined. (83)
 
@@ -860,10 +860,10 @@ All stand in the presence of Kal with their hands joined. (83)
 ਕਾਲ ਹੀ ਪਾਇ ਸੁਰਾਸੁਰ ਗੰਧ੍ਰਬ ਜੱਛ ਭੁਜੰਗ ਦਿਸਾ ਬਿਦਿਸਾ ਹੈ ॥\
 ਔਰ ਸੁਕਾਲ ਸਭੈ ਬਸ ਕਾਲ ਕੇ ਏਕ ਹੀ ਕਾਲ ਅਕਾਲ ਸਦਾ ਹੈ ॥੮੪॥
 
-By Kal alone the Lord (Vishnu)[^53] came to be, whose power is awake in this world;\
+By Kal alone the Lord (Vishnu)[^59] came to be, whose power is awake in this world;\
 by Kal alone came Brahma and Shiva, by Kal alone came the yogi;\
-by Kal alone are the gods and demons, the Gandharvas,[^54] the Yakshas and the serpents, the directions and the corners between;\
-all else is in the power of Kal; the One Kal alone is Akal[^55] for ever. (84)
+by Kal alone are the gods and demons, the Gandharvas,[^60] the Yakshas and the serpents, the directions and the corners between;\
+all else is in the power of Kal; the One Kal alone is Akal[^61] for ever. (84)
 
 ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥ *Bhujang Prayat Chhand*
 
@@ -894,7 +894,7 @@ who is, and who will be. (86)
 ਨਮੋ ਬਾਣ ਪਾਣੰ ਨਮੋ ਦੰਡ ਧਾਰਿਯੰ ॥\
 ਜਿਨੈ ਚੌਦਹੂੰ ਲੋਕ ਜੋਤੰ ਬਿਥਾਰਿਯੰ ॥੮੭॥
 
-I bow to the sword, the khanda, the kirpan and the dagger;[^56]\
+I bow to the sword, the khanda, the kirpan and the dagger;[^62]\
 ever of one form, ever without flaw;\
 I bow to the One with arrows in his hand, I bow to the bearer of the club,\
 who has spread his light through the fourteen worlds. (87)
@@ -904,9 +904,9 @@ who has spread his light through the fourteen worlds. (87)
 ਗਦਾਯੰ ਗ੍ਰਿਸਟੰ ਨਮੋ ਸੈਹਥੀਯੰ ॥\
 ਜਿਨੈ ਤੁੱਲੀਯੰ ਬੀਰ ਬੀਯੋ ਨ ਬੀਯੰ ॥੮੮॥
 
-My salutation to the arrow and the musket;[^57]\
+My salutation to the arrow and the musket;[^63]\
 I bow to the sword, spotless, that nothing can pierce or break;\
-to the heavy mace; I bow to the spear[^58]\
+to the heavy mace; I bow to the spear[^64]\
 that no other hero can equal. (88)
 
 ਰਸਾਵਲ ਛੰਦ ॥ *Rasaval Chhand*
@@ -924,7 +924,7 @@ vast and unshakeable. (89)
 
 I bow to the arrow and the cannon\
 that have destroyed the enemy;\
-I bow to the straight sword and the gauntlet sword[^59]\
+I bow to the straight sword and the gauntlet sword[^65]\
 that have crushed the wicked. (90)
 
 ਜਿਤੇ ਸਸਤ੍ਰ ਨਾਮੰ ॥ ਨਮਸਕਾਰ ਤਾਮੰ ॥\
@@ -932,7 +932,7 @@ that have crushed the wicked. (90)
 
 Every weapon that has a name,\
 I bow to it;\
-every kind of missile,[^60]\
+every kind of missile,[^66]\
 I bow to them all. (91)
 
 ਸਵੈਯਾ ॥ *Savaiya*
@@ -942,10 +942,10 @@ I bow to them all. (91)
 ਸੇਵ ਕਰੀ ਤੁਮਰੀ ਤਿਨ ਕੇ ਸਭ ਹੀ ਗ੍ਰਿਹ ਦੇਖੀਅਤ ਦ੍ਰਬ ਭਰੋ ਸੋ ॥\
 ਯਾ ਕਲ ਮੈਂ ਸਭ ਕਾਲ ਕ੍ਰਿਪਾਨ ਕੇ ਭਾਰੀ ਭੁਜਾਨ ਕੋ ਭਾਰੀ ਭਰੋਸੋ ॥੯੨॥
 
-From a blade of grass you have made me a Mount Meru;[^61] cherisher of the humble, there is none other like you;\
+From a blade of grass you have made me a Mount Meru;[^67] cherisher of the humble, there is none other like you;\
 Prabhu, forgive my mistakes; where is there anyone as given to error as I am?\
 The houses of all who have served you are seen to be full of wealth;\
-in this Kaliyuga[^62] I put all my trust, my great trust, in the mighty arms of Kal the Sword. (92)
+in this Kaliyuga[^68] I put all my trust, my great trust, in the mighty arms of Kal the Sword. (92)
 
 ਸੁੰਭ ਨਿਸੁੰਭ ਸੇ ਕੋਟ ਨਿਸਾਚਰ ਜਾਹਿ ਛਿਨੇਕ ਬਿਖੈ ਹਨ ਡਾਰੇ ॥\
 ਧੂਮਰਲੋਚਨ ਚੰਡ ਔ ਮੁੰਡ ਸੇ ਮਾਹਖ ਸੇ ਪਲ ਬੀਚ ਨਿਵਾਰੇ ॥\
@@ -953,16 +953,16 @@ in this Kaliyuga[^62] I put all my trust, my great trust, in the mighty arms of 
 ਐਸੋ ਸੁ ਸਾਹਿਬ ਪਾਇ ਕਹਾ ਪਰਵਾਹ ਰਹੀ ਇਹ ਦਾਸ ਤਿਹਾਰੇ ॥੯੩॥
 
 He who in a moment struck down millions of night-prowling demons like Shumbh and Nishumbh,\
-who in an instant did away with such as Dhumar Lochan, Chand and Mund, and Mahikh,[^63]\
+who in an instant did away with such as Dhumar Lochan, Chand and Mund, and Mahikh,[^69]\
 who in a flash swept away such as Chamar, Chichhar in the battle, and Raktichhar:\
-having found such a Master, what care is left to this servant of yours? (93)
+having found such a Master, what care is left to this servant of yours?[^70] (93)
 
 ਮੁੰਡਹੁ ਸੇ ਮਧੁਕੀਟਭ ਸੇ ਮੁਰ ਸੇ ਅਘ ਸੇ ਜਿਨਿ ਕੋਟਿ ਦਲੇ ਹੈਂ ॥\
 ਓਟ ਕਰੀ ਕਬਹੂੰ ਨ ਜਿਨੈ ਰਣ ਚੋਟ ਪਰੀ ਪਗ ਦ੍ਵੈ ਨ ਟਲੇ ਹੈਂ ॥\
 ਸਿੰਧ ਬਿਖੈ ਜੇ ਨ ਬੂਡੇ ਨਿਸਾਚਰ ਪਾਵਕ ਬਾਣ ਬਹੇ ਨ ਜਲੇ ਹੈਂ ॥\
 ਤੇ ਅਸਿ ਤੋਰ ਬਿਲੋਕ ਅਲੋਕ ਸੁ ਲਾਜ ਕੋ ਛਾਡਿ ਕੈ ਭਾਜਿ ਚਲੇ ਹੈਂ ॥੯੪॥
 
-Demons such as Mund, Madhu and Kaitabh, Mur and Agh,[^64] who had crushed millions,\
+Demons such as Mund, Madhu and Kaitabh, Mur and Agh,[^71] who had crushed millions,\
 who never took cover, and when blows fell in battle never gave two steps of ground,\
 demons who did not drown in the ocean, nor burn when fiery arrows flew,\
 even they saw your wondrous sword, cast off their shame, and ran. (94)
@@ -972,7 +972,7 @@ even they saw your wondrous sword, cast off their shame, and ran. (94)
 ਕੁੰਭ ਅਕੁੰਭ ਸੇ ਜੀਤ ਸਭੈ ਜਗ ਸਾਤ ਹੂੰ ਸਿੰਧ ਹਥੀਆਰ ਪਖਾਰੇ ॥\
 ਜੇ ਜੇ ਹੁਤੇ ਅਕਟੇ ਬਿਕਟੇ ਸੁ ਕਟੇ ਕਰਿ ਕਾਲ ਕ੍ਰਿਪਾਨ ਕੇ ਮਾਰੇ ॥੯੫॥
 
-Such as Ravan, Mahiravan and Ghatkan,[^65] thrown down in a moment;\
+Such as Ravan, Mahiravan and Ghatkan,[^72] thrown down in a moment;\
 such as Baridnad and Akampan, who fought the world's wars, and before whom Yama himself was beaten;\
 such as Kumbh and Akumbh, who conquered all the world and washed their weapons in all seven seas;\
 the sword of Kal has cut down and slain them all, the terrible ones whom none could cut. (95)
@@ -985,7 +985,7 @@ the sword of Kal has cut down and slain them all, the terrible ones whom none co
 If one could escape Kal by running, tell me, in which direction should one run?\
 Kal is there ahead of you, sword in hand, thundering and splendid, the very one you would run from;\
 no one has ever found such a trick, my friend, by which to ward off his blow;\
-you fool, there is no escaping him anywhere; why not go gladly to his shelter? (96)
+you fool, there is no escaping him anywhere; why not go gladly to his shelter?[^73] (96)
 
 ਕ੍ਰਿਸਨ ਔ ਬਿਸਨ ਜਪੇ ਤੁਹਿ ਕੋਟਿਕ ਰਾਮ ਰਹੀਮ ਭਲੀ ਬਿਧਿ ਧਿਆਯੋ ॥\
 ਬ੍ਰਹਮ ਜਪਿਓ ਅਰੁ ਸੰਭੁ ਥਪਿਓ ਤਿਹ ਤੇ ਤੁਹਿ ਕੋ ਕਿਨਹੂੰ ਨ ਬਚਾਯੋ ॥\
@@ -993,9 +993,9 @@ you fool, there is no escaping him anywhere; why not go gladly to his shelter? (
 ਕਾਮਕੁ ਮੰਤ੍ਰ ਕਸੀਰੇ ਕੇ ਕਾਮ ਨ ਕਾਲ ਕੋ ਘਾਉ ਕਿਨਹੂੰ ਨ ਬਚਾਯੋ ॥੯੭॥
 
 You have chanted Krishna and Vishnu millions of times, and meditated well on Ram and Rahim;\
-you chanted Brahma and set up Shambhu,[^66] yet none of them saved you from Kal;\
-you did tapasya[^67] of a million kinds for a million days, and not one of them did you a cowrie's worth of good;\
-mantras for your desires were not worth a copper;[^68] not one of them saved you from the blow of Kal. (97)
+you chanted Brahma and set up Shambhu,[^74] yet none of them saved you from Kal;\
+you did tapasya[^75] of a million kinds for a million days, and not one of them did you a cowrie's worth of good;\
+mantras for your desires were not worth a copper;[^76] not one of them saved you from the blow of Kal. (97)
 
 ਕਾਹੇ ਕੋ ਕੂਰ ਕਰੈ ਤਪਸਾ ਇਨ ਕੀ ਕੋਊ ਕੌਡੀ ਕੇ ਕਾਮ ਨ ਐਹੈ ॥\
 ਤੋਹਿ ਬਚਾਇ ਸਕੈ ਕਹੁ ਕੈਸੇ ਕੈ ਆਪਨ ਘਾਵ ਬਚਾਇ ਨ ਐਹੈ ॥\
@@ -1015,7 +1015,7 @@ wake up, wake up even now in your heart, you fool: without the grace of Kal noth
 You great beast, you do not know him whose glory fills the three worlds;\
 you worship as the Supreme Lord those whose very touch drives the next world away from you;\
 you commit, as the highest good, sins that would make the worst sins blush;\
-fall at the feet of the Supreme Lord, fool: the Supreme Lord is not in stones.[^69] (99)
+fall at the feet of the Supreme Lord, fool: the Supreme Lord is not in stones.[^77] (99)
 
 ਮੋਨ ਭਜੇ ਨਹੀ ਮਾਨ ਤਜੇ ਨਹੀ ਭੇਖ ਸਜੇ ਨਹੀ ਮੂੰਡ ਮੁੰਡਾਏ ॥\
 ਕੰਠ ਨ ਕੰਠੀ ਕਠੋਰ ਧਰੇ ਨਹੀ ਸੀਸ ਜਟਾਨ ਕੇ ਜੂਟ ਸੁਹਾਏ ॥\
@@ -1025,7 +1025,7 @@ fall at the feet of the Supreme Lord, fool: the Supreme Lord is not in stones.[^
 Not by keeping silence, not by giving up pride, not by putting on holy dress, not by shaving the head,\
 not by wearing hard wooden beads at the throat, not by a fine knot of matted hair upon the head:\
 I tell you the truth, listen with your whole mind; without the shelter of the One who is kind to the humble, nothing is achieved;\
-Prabhu is found by loving him; the Merciful One is not won over by cutting the foreskin.[^70] (100)
+Prabhu is found by loving him; the Merciful One is not won over by cutting the foreskin.[^78] (100)
 
 ਕਾਗਦ ਦੀਪ ਸਭੈ ਕਰਿ ਕੈ ਅਰੁ ਸਾਤ ਸਮੁੰਦ੍ਰਨ ਕੀ ਮਸੁ ਕੈ ਹੋਂ ॥\
 ਕਾਟ ਬਨਾਸਪਤੀ ਸਗਰੀ ਲਿਖਬੇ ਹੂੰ ਕੇ ਲੇਖਨ ਕਾਜ ਬਨੈ ਹੋਂ ॥\
@@ -1034,8 +1034,8 @@ Prabhu is found by loving him; the Merciful One is not won over by cutting the f
 
 Though I make paper of all the continents, and ink of the seven seas,\
 though I cut down all the plants of the earth and make them into pens for writing,\
-though I make Sarasuti the speaker and have it written for millions of ages by the hand of Ganesh,[^71]\
-yet, Kal who are the Sword, without prayer I could not please you, Prabhu, in the least. (101)
+though I make Sarasuti the speaker and have it written for millions of ages by the hand of Ganesh,[^79]\
+yet, Kal who are the Sword, without prayer I could not please you, Prabhu, in the least.[^80] (101)
 
 ---
 ਇਤਿ ਸ੍ਰੀ ਬਚਿਤ੍ਰ ਨਾਟਕ ਗ੍ਰੰਥੇ ਸ੍ਰੀ ਕਾਲ ਜੀ ਕੀ ਉਸਤਤਿ ਪ੍ਰਿਥਮ ਧਿਆਏ ਸੰਪੂਰਨ ਸੁਭ ਮਸਤੁ ॥੧॥ ਅਫਜੂ ॥
@@ -1052,7 +1052,7 @@ yet, Kal who are the Sword, without prayer I could not please you, Prabhu, in th
 ### Notes
 
 [^1]: Bachittar Natak (ਬਚਿਤ੍ਰ ਨਾਟਕ), the Wondrous Drama; ਤ੍ਵ ਪ੍ਰਸਾਦਿ (tva prasādi), by your grace, in the headings of verses 1, 31 and 53.
-[^2]: The holy Sword (ਸ੍ਰੀ ਖੜਗ, Sri Kharag): the Lord as the sword, to whom the book is offered. Narain Singh turns to Prabhu in the second line: help me, so that this book is completed.
+[^2]: The holy Sword (ਸ੍ਰੀ ਖੜਗ, Sri Kharag): the Lord as the sword, to whom the book is offered. Narain Singh turns to Prabhu in the second line: help me, so that this book is completed. Shiromani Steek: for Guru Gobind Singh Ji, Akal Purakh is his shield, his armour and his sword; the devi and Kali, too, are Akal Purakh.
 [^3]: Kal (ਕਾਲ): Time and Death, the all-conquering Lord; the Bachittar Natak's name for Akal Purakh. Sri and Ji are the poem's own honorifics; Kal Ju at verse 26 is the same.
 [^4]: Sword (ਖਗ, khag; ਅਸਿ, asi, in line 4). Narain Singh takes the whole verse as addressed to Sri Bhagauti, the sword as the divine power.
 [^5]: Tegh (ਤੇਗ), the sword; the Persian word, kept.
@@ -1063,7 +1063,7 @@ yet, Kal who are the Sword, without prayer I could not please you, Prabhu, in th
 [^10]: ਕਾਮੁਕੀ: a woman full of desire; Narain Singh: Rati, wife of Kama, the god of love.
 [^11]: ਨ ਦਾਯਾ ਨ ਦਾਯੰ: Narain Singh: no nurse to dandle him, and no child of his to dandle.
 [^12]: ਦੀਨ (dīn) is both faith and humble; Narain Singh reads the greatest in faith among the faithful. It may also be read the humblest of the humble.
-[^13]: Bow (ਚਾਪ, chāp; ਧਨੁਰ, dhanur, at verse 37; ਕਮਾਣ, kamāṇ, at verse 47); sword (ਕ੍ਰਿਪਾਣ, kripāṇ; ਖੱਗ, khagg, at verse 37).
+[^13]: Bow (ਚਾਪ, chāp; ਧਨੁਰ, dhanur, at verse 37; ਕਮਾਣ, kamāṇ, at verse 47); sword (ਕ੍ਰਿਪਾਣ, kripāṇ; ਖੱਗ, khagg, at verse 37). Shiromani Steek: verses 18 to 23 are the praise of Mahakal himself, and have nothing to do with the deity whom the Vam-margis worship with wine and flesh.
 [^14]: Little drum (ਡਉਰੂ, ḍaurū): the small hourglass drum that Shiva plays.
 [^15]: ਹਾਹਾ ਹੂਹੂ: Narain Singh reads it as laughter. Haha and Huhu are also the names of two Gandharvas, the singers of heaven.
 [^16]: Dissolution (ਪ੍ਰਲੈ, pralaya): the end of a world age, when all things are destroyed.
@@ -1071,54 +1071,63 @@ yet, Kal who are the Sword, without prayer I could not please you, Prabhu, in th
 [^18]: Yama (ਜਮ), the lord of death. Narain Singh: the jamdūt, his messengers who fetch the dying.
 [^19]: Born of sweat, of the womb, from the earth, of the egg (ਸੇਤਜ, ਜੇਰਜ, ਉਤਭੁਜ, ਅੰਡਜ): the four sources of life (chār khāṇī) of Indian thought.
 [^20]: The Puranas (ਪੁਰਾਣ): the old Hindu books of the gods, the kings and the ages of the world.
-[^21]: The writing on the forehead (ਲੇਖ ਮਾਥੰ): each creature's fate. Narain Singh: the iron pen of his hukam.
-[^22]: Mahadin (ਮਹਾਦੀਨ), as printed; Narain Singh: Muhammad.
-[^23]: Saints (ਅਉਲੀਆ, auliyā): the friends of God of the Muslims; prophets (ਅੰਬੀਆ, ambiyā).
-[^24]: Great pirs (ਗੌਸ, ghaus): the highest rank of Muslim saints.
-[^25]: Mandhata: a king of the Puranas, lord of the whole earth.
-[^26]: Mace (ਗਦਾ, gadā); noose (ਪਾਸ, pāsh), the snare of the lord of death; Narain Singh: a spear.
-[^27]: War drums (ਨਿਸਾਨ, nisān).
-[^28]: Madhu: a demon of the Puranas, slain by Vishnu with his brother Kaitabh (verse 64). Narain Singh: a garland of the heads of demons like Madhu hangs at his neck.
-[^29]: Canopied kings (ਛਤ੍ਰਧਾਰੀ): rulers entitled to the royal canopy.
-[^30]: Clothed in the directions (ਦਿਸਾ ਬਸਤ੍ਰ, digambar): wearing nothing but the sky.
-[^31]: ਗੱਦ ਸੱਦੰ: a deep rumbling; Narain Singh: the sound of his mace.
-[^32]: Chakra (ਚੱਕ੍ਰ): the war discus, kept.
-[^33]: Kama (ਕਾਮੁ), the god of love.
-[^34]: Shiva (ਈਸ, Īsh), who wears the crescent moon in his hair and snakes as ornaments.
-[^35]: The fourteen worlds (ਚੌਦਹੂੰ ਲੋਕ): the seven worlds above and seven below of the Puranas. Narain Singh: the chakra of his hukam.
-[^36]: Bhadon (ਭਾਦਵ), the month of the late rains, August to September.
-[^37]: Savan (ਸਾਵਣ), the first month of the rains, July to August.
-[^38]: Yantras (ਜੰਤ੍ਰ), charms drawn or written; mantras (ਮੰਤ੍ਰ), spoken spells; tantras (ਤੰਤ੍ਰ, verse 62), rites of power.
-[^39]: ਬਿਚਾਰੇ: read as the poor wretches. Narain Singh prints ਬਿਦਾਰੇ, tore apart, but glosses: they went on reasoning to the end.
-[^40]: Celibates (ਬ੍ਰਹਮਚਾਰੀ, brahmachārī). Shutting the nostrils is the holding of the breath in yoga.
-[^41]: The Nath yogis split the ear to wear their great earrings.
-[^42]: Dharam (ਧਰਮ), duty and the right way; the word stays dharam wherever it appears.
-[^43]: Shumbh, Nishumbh and Shronit Bij (Raktabij): demons of the Puranas slain by Chandi, whose story Guru Gobind Singh tells in Chandi Charitra and Chandi di Var.
-[^44]: Narain Singh: the ruts of the chariot wheels became the seas that part the seven continents (ਸਾਤ ਦੀਪ) of the Puranas.
-[^45]: Bhim, the strongest of the Pandavas. Bharath (ਭਰਥ), the king Bharat, after whom India is named.
-[^46]: Fire sacrifices (ਜੱਗ, yagya).
-[^47]: Buddhas (ਬੋਧ): Narain Singh: the Buddha avatars.
-[^48]: Narsingh, the man-lion. Bavan, the Brahmin dwarf (Vamana); the great Fish (Matsya): avatars of Vishnu.
-[^49]: Guardians of the worlds (ਲੋਕ ਪਾਲ, lokpāl): the gods who guard the quarters of the world.
-[^50]: ਅਨੰਤ ਥਾਟ ਤੇ ਥਪੈ: uncertain; Narain Singh: he finds countless means for his own good.
-[^51]: ਇੰਦ੍ਰ ਬਿੰਦ੍ਰੰ: read as Indra and the like; Narain Singh: Indra and Barindra.
-[^52]: ਨਾਥ ਨਾਥੇ: he has put the nose rope on the masters, as on oxen (Narain Singh).
-[^53]: Narain Singh: Vishnu, whose power works in this world.
-[^54]: Gandharvas (ਗੰਧ੍ਰਬ), the singers of heaven. Yakshas (ਜੱਛ), the spirits who guard treasure; serpents (ਭੁਜੰਗ), the nagas.
-[^55]: Akal (ਅਕਾਲ), the Timeless, beyond Kal: the same word as in Akal Purakh.
-[^56]: Khanda (ਖੰਡਾ), the double-edged broadsword; kirpan (ਕ੍ਰਿਪਾਣ); dagger (ਕਟਾਰ, kaṭār). Narain Singh lists them as the sword, khanda, kirpan and dagger the Lord holds.
-[^57]: Musket (ਤੁਫੰਗ, tufang).
-[^58]: Spear (ਸੈਹਥੀ, saihathī).
-[^59]: Straight sword (ਧੋਪ, dhop); gauntlet sword (ਪੱਟ, paṭṭā), the blade fixed to an armoured glove. Narain Singh: the straight, narrow sword.
-[^60]: Weapons (ਸਸਤ੍ਰ, shastar), held in the hand; missiles (ਅਸਤ੍ਰ, astar), thrown or shot.
-[^61]: Meru, the golden mountain at the centre of the world in the Puranas.
-[^62]: Kaliyuga (ਕਲ), the dark age, the last of the four ages.
-[^63]: Dhumar Lochan, Chand, Mund, Mahikh (Mahishasur), Chamar, Chichhar and Raktichhar: the demons Chandi slew, as the Chandi stories tell.
-[^64]: Mur and Agh (Aghasur): demons slain by Krishna. Narain Singh takes line 1 as the demons the Lord crushed by the million.
-[^65]: Ravan, Mahiravan, Ghatkan (Kumbhakarna), Baridnad (Meghnad), Akampan, Kumbh and Akumbh: the demon warriors of the Ramayana.
-[^66]: Shambhu, Shiva, set up as the lingam for worship.
-[^67]: Tapasya (ਤਪਸਾ), austerity; cowrie (ਕੌਡੀ, kauḍī), the shell once used as the smallest coin.
-[^68]: A copper (ਕਸੀਰਾ, kasīrā), a tiny copper coin; Narain Singh: a damṛī.
-[^69]: Stones (ਪਾਹਨ): Narain Singh: the stone images of the temples.
-[^70]: ਲਾਂਡ ਕਟਾਏ: circumcision, the Muslim rite (Narain Singh).
-[^71]: Sarasuti (ਸਾਰਸੁਤੀ), Saraswati, goddess of speech and learning. Ganesh, who wrote down the Mahabharata as it was spoken.
+[^21]: The writing on the forehead (ਲੇਖ ਮਾਥੰ): each creature's fate. Narain Singh: the iron pen of his hukam. Shiromani Steek: iron, because it is a pen that never wears out.
+[^22]: Shiromani Steek: we should not take Ram and Krishna to be small. To us they are high; it is in the Lord's sight that they are like insects.
+[^23]: Mahadin (ਮਹਾਦੀਨ), as printed; Narain Singh: Muhammad. Shiromani Steek: Hazrat Muhammad.
+[^24]: Saints (ਅਉਲੀਆ, auliyā): the friends of God of the Muslims; prophets (ਅੰਬੀਆ, ambiyā).
+[^25]: Great pirs (ਗੌਸ, ghaus): the highest rank of Muslim saints. Shiromani Steek: ghaus, one who hears the plea of a petitioner.
+[^26]: Mandhata: a king of the Puranas, lord of the whole earth.
+[^27]: Shiromani Steek: this is the form the Lord takes when demons like Shumbh and Nishumbh rebel and beat the drum of tyranny.
+[^28]: Mace (ਗਦਾ, gadā); noose (ਪਾਸ, pāsh), the snare of the lord of death; Narain Singh: a spear.
+[^29]: In verse 19 the canopy is black and white. Shiromani Steek: the white canopy is the sign of dharam, the black of sin.
+[^30]: War drums (ਨਿਸਾਨ, nisān).
+[^31]: Madhu: a demon of the Puranas, slain by Vishnu with his brother Kaitabh (verse 64). Narain Singh: a garland of the heads of demons like Madhu hangs at his neck.
+[^32]: Canopied kings (ਛਤ੍ਰਧਾਰੀ): rulers entitled to the royal canopy.
+[^33]: Clothed in the directions (ਦਿਸਾ ਬਸਤ੍ਰ, digambar): wearing nothing but the sky. Shiromani Steek: the directions themselves are his clothes.
+[^34]: ਗੱਦ ਸੱਦੰ: a deep rumbling; Narain Singh: the sound of his mace.
+[^35]: Shiromani Steek: the four arms, the mace, the conch and the chakra are told of Vishnu, Ram and Krishna; but Akal Purakh's four arms are all the directions.
+[^36]: Chakra (ਚੱਕ੍ਰ): the war discus, kept.
+[^37]: Kama (ਕਾਮੁ), the god of love.
+[^38]: Shiva (ਈਸ, Īsh), who wears the crescent moon in his hair and snakes as ornaments.
+[^39]: ਮਦ. Shiromani Steek: here and in verse 55 wine is a figure for the fierceness of his sword, and not the drinking of wine.
+[^40]: The fourteen worlds (ਚੌਦਹੂੰ ਲੋਕ): the seven worlds above and seven below of the Puranas. Narain Singh: the chakra of his hukam.
+[^41]: Bhadon (ਭਾਦਵ), the month of the late rains, August to September.
+[^42]: Savan (ਸਾਵਣ), the first month of the rains, July to August.
+[^43]: Yantras (ਜੰਤ੍ਰ), charms drawn or written; mantras (ਮੰਤ੍ਰ), spoken spells; tantras (ਤੰਤ੍ਰ, verse 62), rites of power.
+[^44]: ਬਿਚਾਰੇ: read as the poor wretches. Narain Singh prints ਬਿਦਾਰੇ, tore apart, but glosses: they went on reasoning to the end.
+[^45]: Celibates (ਬ੍ਰਹਮਚਾਰੀ, brahmachārī). Shutting the nostrils is the holding of the breath in yoga.
+[^46]: The Nath yogis split the ear to wear their great earrings.
+[^47]: Dharam (ਧਰਮ), duty and the right way; the word stays dharam wherever it appears.
+[^48]: Shumbh, Nishumbh and Shronit Bij (Raktabij): demons of the Puranas slain by Chandi, whose story Guru Gobind Singh tells in Chandi Charitra and Chandi di Var.
+[^49]: Narain Singh: the ruts of the chariot wheels became the seas that part the seven continents (ਸਾਤ ਦੀਪ) of the Puranas. Shiromani Steek has another account: the king divided the earth among his seven sons, and the seven continents took their names from them.
+[^50]: Bhim, the strongest of the Pandavas. Bharath (ਭਰਥ), the king Bharat, after whom India is named.
+[^51]: Fire sacrifices (ਜੱਗ, yagya).
+[^52]: Buddhas (ਬੋਧ): Narain Singh: the Buddha avatars.
+[^53]: Narsingh, the man-lion. Bavan, the Brahmin dwarf (Vamana); the great Fish (Matsya): avatars of Vishnu.
+[^54]: Guardians of the worlds (ਲੋਕ ਪਾਲ, lokpāl): the gods who guard the quarters of the world. Shiromani Steek: the Puranas count eight of them, and the word is used of any king as well; all of them are under Kal.
+[^55]: ਅਨੰਤ ਥਾਟ ਤੇ ਥਪੈ: uncertain; Narain Singh: he finds countless means for his own good. Shiromani Steek: countless means are made to save the one who meditates on him who holds the sword of hukam.
+[^56]: The Shiromani Steek reads ਚਰਿਤ੍ਰ, deeds, and names four wondrous acts of Akal Purakh: he makes countless worlds; he makes and unmakes this one; he hears the plea of every creature, from the ant to the elephant; he helps his bhagats and punishes tyrants.
+[^57]: ਇੰਦ੍ਰ ਬਿੰਦ੍ਰੰ: read as Indra and the like; Narain Singh: Indra and Barindra. Shiromani Steek: Indra and Upendra, that is, Bavan.
+[^58]: ਨਾਥ ਨਾਥੇ: he has put the nose rope on the masters, as on oxen (Narain Singh).
+[^59]: Narain Singh: Vishnu, whose power works in this world.
+[^60]: Gandharvas (ਗੰਧ੍ਰਬ), the singers of heaven. Yakshas (ਜੱਛ), the spirits who guard treasure; serpents (ਭੁਜੰਗ), the nagas.
+[^61]: Akal (ਅਕਾਲ), the Timeless, beyond Kal: the same word as in Akal Purakh. Shiromani Steek: even those who bring death to others are themselves under Kal; Akal Purakh alone is free of it.
+[^62]: Khanda (ਖੰਡਾ), the double-edged broadsword; kirpan (ਕ੍ਰਿਪਾਣ); dagger (ਕਟਾਰ, kaṭār). Narain Singh lists them as the sword, khanda, kirpan and dagger the Lord holds.
+[^63]: Musket (ਤੁਫੰਗ, tufang).
+[^64]: Spear (ਸੈਹਥੀ, saihathī).
+[^65]: Straight sword (ਧੋਪ, dhop); gauntlet sword (ਪੱਟ, paṭṭā), the blade fixed to an armoured glove. Narain Singh: the straight, narrow sword.
+[^66]: Weapons (ਸਸਤ੍ਰ, shastar), held in the hand; missiles (ਅਸਤ੍ਰ, astar), thrown or shot.
+[^67]: Meru, the golden mountain at the centre of the world in the Puranas.
+[^68]: Kaliyuga (ਕਲ), the dark age, the last of the four ages.
+[^69]: Dhumar Lochan, Chand, Mund, Mahikh (Mahishasur), Chamar, Chichhar and Raktichhar: the demons Chandi slew, as the Chandi stories tell.
+[^70]: Shiromani Steek quotes Sri Guru Granth Sahib: when you are on my side, what need have I of anyone else?
+[^71]: Mur and Agh (Aghasur): demons slain by Krishna. Narain Singh takes line 1 as the demons the Lord crushed by the million.
+[^72]: Ravan, Mahiravan, Ghatkan (Kumbhakarna), Baridnad (Meghnad), Akampan, Kumbh and Akumbh: the demon warriors of the Ramayana. Shiromani Steek: Mahiravan carried Ram and Lakshman off to the underworld; Hanuman went down, fought him, and brought both brothers back on his shoulders. Ghatkan is the one with ears the size of a horse's; Kumbhkaran's are said to have been larger still. Meghnad was the famous son of Ravan.
+[^73]: Shiromani Steek quotes Guru Tegh Bahadur (ang 1352): day and night you hear the Puranas and still do not understand, you fool; Kal has reached you: where will you run now?
+[^74]: Shambhu, Shiva, set up as the lingam for worship.
+[^75]: Tapasya (ਤਪਸਾ), austerity; cowrie (ਕੌਡੀ, kauḍī), the shell once used as the smallest coin.
+[^76]: A copper (ਕਸੀਰਾ, kasīrā), a tiny copper coin; Narain Singh: a damṛī.
+[^77]: Stones (ਪਾਹਨ): Narain Singh: the stone images of the temples.
+[^78]: ਲਾਂਡ ਕਟਾਏ: circumcision, the Muslim rite (Narain Singh).
+[^79]: Sarasuti (ਸਾਰਸੁਤੀ), Saraswati, goddess of speech and learning. Ganesh, who wrote down the Mahabharata as it was spoken.
+[^80]: Narain Singh closes the chapter with its meaning: "In this first chapter the Guru praises Akal Purakh, and with Akal Purakh he praises the weapons. He paints Prabhu as a brave warrior, a sword and a bow in his hands. To cut the roots of tyrant rule he held the power of weapons to be the best means. For this he made the Khalsa, and ordered the Singhs to be saint-soldiers and to bear arms. He bows to every weapon as his ideal: the sword, the kirpan, the khanda, the musket, the battle-axe and the arrow, the saif, the sarohi and the spear: these are our pirs."
