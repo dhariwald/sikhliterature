@@ -1745,5 +1745,6 @@ body.rdr-para:is(.rdr-edge, .rdr-no-foot) .rdr-fab:not(:hover, :focus-within) bu
   .md-typeset .idx-plan .plan-day { color: var(--md-default-fg-color--light); font-size: .82em; line-height: 1.83; }
   .md-typeset .idx-plan .plan-day:empty { display: none; }
   .md-typeset .idx-plan .plan-day::before { content: attr(data-day) ", "; }
+  .md-typeset .idx-plan .plan-when { grid-column: 2 / -1; color: var(--md-default-fg-color--light); font-size: .82em; line-height: 1.83; }
   .md-typeset .idx-plan td:last-child { grid-column: 2 / -1; padding: .2em 0 0; }
 }

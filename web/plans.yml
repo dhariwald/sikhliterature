@@ -11,7 +11,8 @@
 #      (or from questions.yml, if it has a question); `title:` replaces it.
 #   `part:` is for when a class reads only some verses.
 #   `text:` is anything that is not a reading on the site.
-#   `test: true` makes a line bold.
+#   `test: true` makes a line bold. `covers:` says under a test what is on it.
+# `before:` in a grade is what was read before the first class but is on the next test.
 #
 # The build stops if a book or part is misspelled, or a grade has too many or too few classes.
 
@@ -43,7 +44,7 @@ days:
   - {day2: 2027-03-11, text: "Holla Mohalla: kirtan, no class"}
   - {day1: 2027-04-01, day2: 2027-03-31}
   - {day1: 2027-04-05, day2: 2027-04-02, text: "Review"}
-  - {day1: 2027-04-07, day2: 2027-04-06, text: "Quarter 3 test", test: true}
+  - {day1: 2027-04-07, day2: 2027-04-06, text: "Quarter 3 test", test: true, covers: "The December readings at the top of this page, and classes 1 to 22"}
   - {day1: 2027-04-09, day2: 2027-04-08}
   - {day1: 2027-04-13, day2: 2027-04-12}
   - {day2: 2027-04-14, text: "Vaisakhi: kirtan, no class"}
@@ -77,6 +78,20 @@ grades:
   - slug: grade-10
     title: Grade 10
     about: "Guru Arjan Dev Ji and Guru Hargobind Sahib Ji"
+    before:
+      when: "December"
+      readings:
+        - read: suraj-prakash/ras-3/1
+        - read: suraj-prakash/ras-3/2
+        - read: suraj-prakash/ras-3/3
+        - read: suraj-prakash/ras-3/4
+        - read: suraj-prakash/ras-3/5
+        - read: suraj-prakash/ras-3/11
+        - read: suraj-prakash/ras-3/13
+        - read: twarikh-guru-khalsa/patshahi-5/18
+        - read: twarikh-guru-khalsa/patshahi-5/19
+        - read: twarikh-guru-khalsa/patshahi-5/20
+        - read: twarikh-guru-khalsa/patshahi-5/21
     classes:
 
       # Class 1
@@ -268,6 +283,12 @@ grades:
   - slug: grade-11
     title: Grade 11
     about: "Guru Gobind Singh Ji"
+    before:
+      when: "December"
+      readings:
+        - text: "Charitropakhyan, Charitar 2"
+        - read: dasam-granth/charitropakhyan/71
+        - {read: dasam-granth/charitropakhyan/405, part: "with Chaupai Sahib"}
     classes:
 
       # Class 1
@@ -433,6 +454,13 @@ grades:
   - slug: grade-12
     title: Grade 12
     about: "Panth Prakash, then Sikh history from 1799 to 1984"
+    before:
+      when: "December"
+      readings:
+        - read: panth-prakash/volume-2/94
+        - read: panth-prakash/volume-2/95
+        - read: panth-prakash/volume-2/96
+        - read: panth-prakash/volume-2/97
     classes:
 
       # Class 1

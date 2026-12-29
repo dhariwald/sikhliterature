@@ -317,10 +317,14 @@ def _plan_page(plan, days, texts, posted, asked, docs_dir):
            '<div class="idx idx-plan">',
            '<table class="plan"><thead><tr><th scope="col">Class</th><th scope="col">Day 1</th><th scope="col">Day 2</th>'
            '<th scope="col">Reading</th></tr></thead><tbody>']
+    before = plan.get('before')
+    if before:      # read before the first class, and still to be tested
+        out.append('<tr><th scope="row"></th><td class="plan-when" colspan="2">' + esc(before['when']) + '</td><td><ul>' +
+                   ''.join('<li>' + (esc(i['text']) if 'text' in i else reading(i)) + '</li>' for i in before['readings']) + '</ul></td></tr>')
     n = 0
     for d in days:
         if d.get('text'):
-            items, label = [{'text': d['text'], 'test': d.get('test')}], ''
+            items, label = [{'text': d['text'], 'test': d.get('test')}] + ([{'text': d['covers']}] if d.get('covers') else []), ''
         else:
             items, label = classes[n], str(n + 1)
             n += 1
