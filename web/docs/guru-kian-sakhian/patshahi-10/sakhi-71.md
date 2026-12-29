@@ -74,11 +74,14 @@ Then one day, Sunday the nineteenth of the month of Kartak, in the last pahar of
 
 The Singh who kept the war drum struck it, and from the mouths of all the Khalsa came these words:
 
-ਦੀਹਰੇ ਦੀਹਰੇ ਦੀਹ ਦਮਾਮਾਂ।\
-ਕਰਹੋਂ ਰੁੰਡ ਝੁੰਡ ਮੈਂ ਸਗਰੇਂ ਬਰੋਂ ਸੁਰਗ ਕੀ ਬਾਮਾ।
-
-"Strike, O strike, strike the great drum!\
-I will heap the whole field with headless bodies, and wed the women of heaven."
+>ਦੀਹਰੇ ਦੀਹਰੇ ਦੀਹ ਦਮਾਮਾਂ।\
+>ਕਰਹੋਂ ਰੁੰਡ ਝੁੰਡ ਮੈਂ ਸਗਰੇਂ ਬਰੋਂ ਸੁਰਗ ਕੀ ਬਾਮਾ।
+>
+>*dīhare dīhare dīh damāmāṅ*\
+>*karahoṅ ruṇḍ jhuṇḍ maiṅ sagreṅ baroṅ surag kī bāmā*
+>
+>"Strike, O strike, strike the great drum!\
+>I will heap the whole field with headless bodies, and wed the women of heaven."
 
 ਮਾਨ ਸਿੰਘ ਨਿਸ਼ਾਨਚੀ ਨਿਸ਼ਾਨ ਲੈ ਕੇ ਅਰਾਕੀ ਤੇ ਅਸਵਾਰ ਹੋਇ ਸਭ ਕੇ ਆਗੇ ਨਿਕਲ ਸਿੰਘਾਂ ਦੇ ਸੁਰਮਈ ਬਸਤਰਾਂ ਤੇ ਸ਼ਸਤਰਾਂ ਦੀ ਚਮਕ ਨੇ ਸਾਵਨ ਮਾਸ ਦੀਆਂ ਕਾਲੀਆਂ ਘਟਾਂ ਤੇ ਬਿਜਲੀ ਨੂੰ ਮਾਤ ਪਾਇ ਦੀਆ।
 

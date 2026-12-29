@@ -54,9 +54,11 @@ Now Mata Sundar Sarup Kaur and Mata Sahib Kaur were left to serve Mata Gujri Ji.
 
 In that time the town of Anandpur had become a town of anand, of bliss, and from the mouth of every woman and man came this song:
 
-ਆਨੰਦਪੁਰ ਦਾ ਵਾਜਾ, ਨਿਤ ਵਜਦਾ ਅਨੰਦਪੁਰ...
-
-"The music of Anandpur, every day it plays in Anandpur ..."
+>ਆਨੰਦਪੁਰ ਦਾ ਵਾਜਾ, ਨਿਤ ਵਜਦਾ ਅਨੰਦਪੁਰ...
+>
+>*ānandpur dā vājā, nit vajdā anandpur ...*
+>
+>"The music of Anandpur, every day it plays in Anandpur ..."
 
 ਸਾਲ ਸਤਰਾਂ ਸੈ ਸਤਵੰਜਾ ਕੇ ਆਖਰੀ ਚੇਤਰ ਵਦੀ ਦੂਜ ਕੇ ਦਿਹੁੰ ਦੜਪ ਦੇਸ ਕੀ ਸੰਗਤ ਗੁਰੂ ਜੀ ਕਾ ਦਰਸਨ ਪਾਨੇਂ ਆਈ ਰਹੀ ਕੋ ਬਜਰੂੜ ਗਾਉਂ ਕੇ ਰੰਘੜਾਂ ਤੇ ਗੁੱਜਰਾਂ ਮਿਲ ਕੇ ਲੁੱਟ ਲਿਆ।
 
@@ -66,11 +68,14 @@ At the end of the year 1757 (1701 CE), on the second of the dark half of Chet, t
 
 Most of the Sikhs in this saṅgat were sahijdhārīs and Sikhs of charan pāhul.[^6] They all came to Anandpur and cried out for justice in the Guru's darbar. The Satguru saw their pitiful state and spoke this from his own mouth:
 
-ਜਮਧਰ ਜਮਦਾੜ੍ਹਾ ਜਬਰ, ਜੋਧਾ ਤੱਕ ਜਿੱਹ ਨਾਂਹਿ।\
-ਲੂਟ ਕੂਟ ਲੀਜਤ ਤਿਨੈ, ਜੋ ਬਿਨ ਬਾਂਧੇ ਜਾਂਹਿ।
-
-Jamdhar, jamdāṛh, jabar and jodhāntak are its names;[^7]\
-those who go out without tying it on are robbed and beaten.
+>ਜਮਧਰ ਜਮਦਾੜ੍ਹਾ ਜਬਰ, ਜੋਧਾ ਤੱਕ ਜਿੱਹ ਨਾਂਹਿ।\
+>ਲੂਟ ਕੂਟ ਲੀਜਤ ਤਿਨੈ, ਜੋ ਬਿਨ ਬਾਂਧੇ ਜਾਂਹਿ।
+>
+>*jamdhar jamdāṛhā jabar, jodhā takk jihh nāṅhi*\
+>*lūṭ kūṭ lījat tinai, jo bin bāṅdhe jāṅhi*
+>
+>Jamdhar, jamdāṛh, jabar and jodhāntak are its names;[^7]\
+>those who go out without tying it on are robbed and beaten.
 
 ਇਤਨਾ ਬਚਨ ਕਹਿ ਕੇ ਸਾਹਿਬ ਅਜੀਤ ਸਿੰਘ ਵਲ ਦੇਖਾ—ਹੁਕਮ ਹੂਆ, ਤੁਸੀਂ ਜਾਇ ਕੇ ਬਜਰੂੜ ਵਾਸੀਆਂ ਨੂੰ ਆਪਣੀ ਕੀਤੀ ਕਾ ਫਲ ਭੁਗਤਾਈਏ। ਗੁਰੂ ਜੀ ਨੇ ਭਾਈ ਉਦੈ ਸਿੰਘ ਆਦਿ ਸੌ ਸਿੰਘ ਇਨ ਕੇ ਗੈਲ ਦੇ ਕੇ ਇਨ ਕੋ ਰਵਾਨਾ ਕੀਆ।
 
@@ -84,11 +89,14 @@ On the fifth of the dark half of Chet they set out from Anandpur, crossed the ri
 
 The Ranghar and Gujjar women joined in this siāpā,[^8] which is still well known in Bajrur to this day:
 
-ਹਾਏ-ਹਾਏ ਨੀਂ ਕੀਤੋ ਮਾਏ। ਜਿਹਨੇਂ ਚਿੱਤੂ ਮਿੱਤੂ ਭੈੜੇ ਜਾਏ।\
-ਨੀਂ ਤੇਰੇ ਸਿੰਘ ਜਮਾਈ ਆਏ। ਜਿਨ੍ਹਾਂ ਕੋਠੇ ਬਠਲੇ ਢਾਏ।
-
-"Hai, hai, O Kito, O mother, who bore those wretches Chittu and Mittu!\
-O, the Singhs have come as your sons-in-law, who knocked down your houses and your tubs."
+>ਹਾਏ-ਹਾਏ ਨੀਂ ਕੀਤੋ ਮਾਏ। ਜਿਹਨੇਂ ਚਿੱਤੂ ਮਿੱਤੂ ਭੈੜੇ ਜਾਏ।\
+>ਨੀਂ ਤੇਰੇ ਸਿੰਘ ਜਮਾਈ ਆਏ। ਜਿਨ੍ਹਾਂ ਕੋਠੇ ਬਠਲੇ ਢਾਏ।
+>
+>*hāe-hāe nīṅ kīto māe, jihneṅ chittū mittū bhaiṛe jāe*\
+>*nīṅ tere siṅgh jamāī āe, jinhāṅ koṭhe baṭhle ḍhāe*
+>
+>"Hai, hai, O Kito, O mother, who bore those wretches Chittu and Mittu!\
+>O, the Singhs have come as your sons-in-law, who knocked down your houses and your tubs."
 
 ਇਸ ਤਰ੍ਹਾਂ ਸਾਹਿਬ ਅਜੀਤ ਸਿੰਘ ਬਜਰੂੜੀਆਂ ਕੀ ਭੁਗਤ ਸਵਾਰ ਵਾਪਸ ਅਨੰਦਪੁਰ ਆਇ ਗਏ। ਗੁਰ ਦਰਬਾਰ ਮੇਂ ਹਾਜ਼ਰ ਹੋਇ ਪਿਤਾ ਗੁਰੂ ਜੀ ਆਗੇ ਸੀਸ ਨਿਵਾਇਆ।
 
