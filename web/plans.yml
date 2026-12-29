@@ -18,11 +18,12 @@
 days:
   - {day1: 2027-01-05, day2: 2027-01-04}
   - {day1: 2027-01-07, day2: 2027-01-06}
-  - {day1: 2027-01-11, day2: 2027-01-08}
-  - {day1: 2027-01-13, day2: 2027-01-12}
+  - {day2: 2027-01-08, text: "Science Fair: no reading"}
+  - {day1: 2027-01-11, day2: 2027-01-12}
+  - {day1: 2027-01-13, day2: 2027-01-14}
   - {day1: 2027-01-15, text: "Parkash Purab of Sri Guru Gobind Singh Ji: kirtan, no class"}
-  - {day1: 2027-01-19, day2: 2027-01-14}
-  - {day1: 2027-01-21, day2: 2027-01-18}
+  - {day1: 2027-01-19, day2: 2027-01-18}
+  - {day1: 2027-01-21, text: "Catch-up"}
   - {day1: 2027-01-29, day2: 2027-01-20}
   - {day1: 2027-02-02, day2: 2027-01-22}
   - {day1: 2027-02-04, day2: 2027-01-28}
@@ -33,7 +34,7 @@ days:
   - {day2: 2027-02-11, text: "Vadda Ghalughara: kirtan, no class"}
   - {day1: 2027-02-22, day2: 2027-02-17}
   - {day1: 2027-02-24, day2: 2027-02-19}
-  - {day1: 2027-02-26, day2: 2027-02-23}
+  - {day1: 2027-02-26, day2: 2027-02-23, text: "Catch-up"}
   - {day1: 2027-03-02, day2: 2027-02-25}
   - {day1: 2027-03-04, day2: 2027-03-01}
   - {day1: 2027-03-08, day2: 2027-03-03}
@@ -54,19 +55,20 @@ days:
   - {day1: 2027-04-29, day2: 2027-04-28}
   - {day1: 2027-05-03, day2: 2027-04-30}
   - {day1: 2027-05-05, day2: 2027-05-04}
-  - {day1: 2027-05-07, text: "Catch-up"}
-  - {day1: 2027-05-11, day2: 2027-05-06}
-  - {day1: 2027-05-13, day2: 2027-05-10}
-  - {day1: 2027-05-17, day2: 2027-05-12}
-  - {day1: 2027-05-19, day2: 2027-05-14}
-  - {day1: 2027-05-25, day2: 2027-05-18}
+  - {day1: 2027-05-07, day2: 2027-05-06, text: "Catch-up"}
+  - {day1: 2027-05-11, day2: 2027-05-10}
+  - {day1: 2027-05-13, day2: 2027-05-12}
+  - {day1: 2027-05-17, day2: 2027-05-14}
+  - {day1: 2027-05-19, day2: 2027-05-18}
   - {day2: 2027-05-20, text: "Parkash Purab of Sri Guru Amar Das Ji: kirtan, no class"}
-  - {day1: 2027-05-27, day2: 2027-05-26}
+  - {day1: 2027-05-25, day2: 2027-05-26}
   - {day2: 2027-05-28, text: "Sports Day: no class"}
-  - {day1: 2027-05-31, day2: 2027-06-01}
-  - {day1: 2027-06-02, day2: 2027-06-03}
-  - {day1: 2027-06-04, day2: 2027-06-07}
-  - {day1: 2027-06-08, day2: 2027-06-09}
+  - {day2: 2027-06-01, text: "Catch-up"}
+  - {day1: 2027-05-27, day2: 2027-06-03}
+  - {day1: 2027-05-31, text: "Science Fair: no reading"}
+  - {day1: 2027-06-02, day2: 2027-06-07}
+  - {day1: 2027-06-04, day2: 2027-06-09}
+  - {day1: 2027-06-08, text: "Catch-up"}
   - {day1: 2027-06-10, day2: 2027-06-11, text: "Review"}
   - {day1: 2027-06-14, day2: 2027-06-15, text: "Quarter 4 test", test: true}
   - {day1: 2027-06-16, text: "Shaheedi Gurpurab of Sri Guru Arjan Dev Ji: kirtan, no class"}
@@ -80,38 +82,34 @@ grades:
     classes:
 
       # Class 1
-      - - read: suraj-prakash/ras-3/28
-        - read: suraj-prakash/ras-3/29
-
-      # Class 2
       - - read: suraj-prakash/ras-3/32
         - read: suraj-prakash/ras-3/33
 
-      # Class 3
+      # Class 2
       - - read: suraj-prakash/ras-3/34
         - read: suraj-prakash/ras-3/35
 
-      # Class 4
+      # Class 3
       - - read: suraj-prakash/ras-3/39
         - read: suraj-prakash/ras-3/40
 
-      # Class 5
+      # Class 4
       - - read: suraj-prakash/ras-3/41
         - read: suraj-prakash/ras-3/42
 
-      # Class 6
+      # Class 5
       - - read: suraj-prakash/ras-3/43
         - read: suraj-prakash/ras-3/44
 
-      # Class 7
+      # Class 6
       - - read: suraj-prakash/ras-3/45
         - read: suraj-prakash/ras-3/49
 
-      # Class 8
+      # Class 7
       - - read: suraj-prakash/ras-3/50
         - read: suraj-prakash/ras-3/68
 
-      # Class 9
+      # Class 8
       - - read: bhagat-mala/chapter-6/1
         - read: bhagat-mala/chapter-6/3
         - read: bhagat-mala/chapter-6/4
@@ -121,14 +119,14 @@ grades:
         - read: bhagat-mala/chapter-6/9
         - read: bhagat-mala/chapter-6/10
 
-      # Class 10
+      # Class 9
       - - read: bhagat-mala/chapter-6/13
         - read: bhagat-mala/chapter-6/17
         - read: bhagat-mala/chapter-6/19
         - read: bhagat-mala/chapter-6/20
         - read: bhagat-mala/chapter-6/21
 
-      # Class 11
+      # Class 10
       - - read: bhagat-mala/chapter-6/26
         - read: bhagat-mala/chapter-6/34
         - read: bhagat-mala/chapter-6/36
@@ -140,7 +138,7 @@ grades:
         - read: bhagat-mala/chapter-6/48
         - read: bhagat-mala/chapter-6/49
 
-      # Class 12
+      # Class 11
       - - read: bhagat-mala/chapter-6/50
         - read: bhagat-mala/chapter-6/51
         - read: bhagat-mala/chapter-6/54
@@ -149,120 +147,108 @@ grades:
         - read: bhagat-mala/chapter-6/60
         - read: bhagat-mala/chapter-6/63
 
-      # Class 13
+      # Class 12
       - - read: twarikh-guru-khalsa/patshahi-5/30
         - read: twarikh-guru-khalsa/patshahi-5/31
 
-      # Class 14
+      # Class 13
       - - read: twarikh-guru-khalsa/patshahi-5/32
         - read: twarikh-guru-khalsa/patshahi-5/33
 
-      # Class 15
+      # Class 14
       - - read: suraj-prakash/ras-4/27
         - read: suraj-prakash/ras-4/29
 
-      # Class 16
+      # Class 15
       - - read: suraj-prakash/ras-4/30
         - read: suraj-prakash/ras-4/31
 
-      # Class 17
+      # Class 16
       - - read: suraj-prakash/ras-4/32
         - read: suraj-prakash/ras-4/33
 
-      # Class 18
+      # Class 17
       - - read: suraj-prakash/ras-4/34
         - read: suraj-prakash/ras-4/35
 
-      # Class 19
+      # Class 18
       - - read: suraj-prakash/ras-4/36
         - read: suraj-prakash/ras-4/37
 
-      # Class 20
+      # Class 19
       - - read: suraj-prakash/ras-4/38
         - read: suraj-prakash/ras-4/39
 
-      # Class 21
+      # Class 20
       - - read: suraj-prakash/ras-4/40
         - read: suraj-prakash/ras-4/41
 
-      # Class 22
+      # Class 21
       - - read: suraj-prakash/ras-4/42
         - read: suraj-prakash/ras-4/44
 
-      # Class 23
-      - - read: suraj-prakash/ras-4/48
-        - read: suraj-prakash/ras-4/49
-
-      # Class 24
+      # Class 22
       - - read: suraj-prakash/ras-4/54
         - read: suraj-prakash/ras-4/57
 
-      # Class 25
+      # Class 23
       - - read: suraj-prakash/ras-4/59
-        - read: suraj-prakash/ras-4/63
-
-      # Class 26
-      - - read: suraj-prakash/ras-4/64
         - read: suraj-prakash/ras-4/66
 
-      # Class 27
+      # Class 24
       - - read: suraj-prakash/ras-5/3
         - read: suraj-prakash/ras-5/11
 
-      # Class 28
+      # Class 25
       - - read: suraj-prakash/ras-5/32
         - read: suraj-prakash/ras-5/63
 
-      # Class 29
+      # Class 26
       - - read: suraj-prakash/ras-6/4
         - read: suraj-prakash/ras-6/5
 
-      # Class 30
+      # Class 27
       - - read: suraj-prakash/ras-6/6
         - read: suraj-prakash/ras-6/16
 
-      # Class 31
+      # Class 28
       - - read: suraj-prakash/ras-6/17
-        - read: suraj-prakash/ras-6/30
-
-      # Class 32
-      - - read: suraj-prakash/ras-6/31
         - read: suraj-prakash/ras-6/43
 
-      # Class 33
+      # Class 29
       - - read: suraj-prakash/ras-6/53
         - read: suraj-prakash/ras-6/58
 
-      # Class 34
+      # Class 30
       - - read: suraj-prakash/ras-7/25
         - read: suraj-prakash/ras-7/31
 
-      # Class 35
+      # Class 31
       - - {read: suraj-prakash/ras-7/32, title: "The Horse Grieves for the Guru"}
         - {read: suraj-prakash/ras-7/33, title: "The Second Horse, and Jodh Rai"}
 
-      # Class 36
+      # Class 32
       - - {read: suraj-prakash/ras-7/34, title: "Bhai Bidhi Chand Dressed as a Fortune Teller"}
         - {read: suraj-prakash/ras-7/35, title: "Bhai Bidhi Chand Reaches the Darbar"}
 
-      # Class 37
+      # Class 33
       - - read: suraj-prakash/ras-7/36
         - read: suraj-prakash/ras-7/53
 
-      # Class 38
+      # Class 34
       - - read: suraj-prakash/ras-7/54
         - read: suraj-prakash/ras-8/9
         - read: suraj-prakash/ras-8/10
 
-      # Class 39
+      # Class 35
       - - read: suraj-prakash/ras-8/11
         - read: suraj-prakash/ras-8/27
 
-      # Class 40
+      # Class 36
       - - read: suraj-prakash/ras-8/32
         - read: suraj-prakash/ras-8/53
 
-      # Class 41
+      # Class 37
       - - read: suraj-prakash/ras-8/57
         - read: suraj-prakash/ras-8/58
 
@@ -291,144 +277,132 @@ grades:
       - - text: "Slides: Bhagauti, and Manifesting Shakti"
 
       # Class 6
-      - - text: "Mahima Prakash, the devi prasang, 17 to 43"
-        - {read: suraj-prakash/rut-3/12, part: "from verse 19"}
-
-      # Class 7
-      - - text: "Slides: The Masands"
+      - - {read: suraj-prakash/rut-3/12, part: "from verse 19"}
         - {read: dasam-granth/33-savaiye/28, title: "Yogis, Sannyasis and Masands"}
 
-      # Class 8
+      # Class 7
       - - read: suraj-prakash/rut-3/15
         - read: suraj-prakash/rut-3/16
 
-      # Class 9
+      # Class 8
       - - read: suraj-prakash/rut-3/17
         - read: suraj-prakash/rut-3/18
 
-      # Class 10
+      # Class 9
       - - read: suraj-prakash/rut-3/19
         - read: suraj-prakash/rut-3/20
         - read: dasam-granth/33-savaiye/1
 
-      # Class 11
+      # Class 10
       - - read: suraj-prakash/rut-3/21
         - text: "Koer Singh, Meeting with the Kings"
 
-      # Class 12
+      # Class 11
       - - read: suraj-prakash/rut-3/22
         - read: suraj-prakash/rut-3/23
 
-      # Class 13
-      - - text: "Slides: Growth of the Panth"
-
-      # Class 14
+      # Class 12
       - - read: suraj-prakash/rut-4/1
         - read: suraj-prakash/rut-4/4
 
-      # Class 15
+      # Class 13
       - - read: suraj-prakash/rut-4/8
         - read: suraj-prakash/rut-4/9
 
-      # Class 16
+      # Class 14
       - - text: "Slides: The First Anandpur War"
 
-      # Class 17
+      # Class 15
       - - read: suraj-prakash/rut-4/22
         - read: suraj-prakash/rut-4/23
 
-      # Class 18
+      # Class 16
       - - read: suraj-prakash/rut-4/24
         - read: suraj-prakash/rut-4/25
 
-      # Class 19
+      # Class 17
       - - read: suraj-prakash/rut-4/26
         - read: suraj-prakash/rut-4/27
 
-      # Class 20
+      # Class 18
       - - read: suraj-prakash/rut-3/2
         - read: suraj-prakash/rut-3/27
 
-      # Class 21
+      # Class 19
       - - text: "Guru Kian Sakhian, Sakhi 37 (the end)"
         - read: guru-kian-sakhian/patshahi-10/73
         - read: suraj-prakash/rut-3/33
 
-      # Class 22
+      # Class 20
       - - text: "Slides: The end of the war, Rut 4, Ansu 28 to 30"
         - read: suraj-prakash/rut-4/32
 
-      # Class 23
-      - - text: "Slides: Before the Storm"
-
-      # Class 24
+      # Class 21
       - - read: suraj-prakash/rut-5/22
         - read: suraj-prakash/rut-6/3
 
-      # Class 25
+      # Class 22
       - - text: "Slides: Leaving Anandpur"
 
-      # Class 26
+      # Class 23
       - - read: suraj-prakash/rut-6/18
         - read: suraj-prakash/rut-6/25
 
-      # Class 27
+      # Class 24
       - - read: suraj-prakash/rut-6/28
         - read: suraj-prakash/rut-6/29
 
-      # Class 28
+      # Class 25
       - - read: suraj-prakash/rut-6/30
         - read: suraj-prakash/rut-6/31
 
-      # Class 29
+      # Class 26
       - - read: suraj-prakash/rut-6/34
         - read: suraj-prakash/rut-6/35
 
-      # Class 30
+      # Class 27
       - - read: suraj-prakash/rut-6/37
         - read: suraj-prakash/rut-6/39
 
-      # Class 31
+      # Class 28
       - - read: suraj-prakash/rut-6/41
         - read: suraj-prakash/rut-6/50
 
-      # Class 32
+      # Class 29
       - - read: suraj-prakash/rut-6/51
         - read: suraj-prakash/rut-6/52
 
-      # Class 33
+      # Class 30
       - - read: dasam-granth/zafarnama/1
 
-      # Class 34
+      # Class 31
       - - read: suraj-prakash/ayan-1/4
         - read: suraj-prakash/ayan-1/8
 
-      # Class 35
+      # Class 32
       - - read: suraj-prakash/ayan-1/9
         - read: suraj-prakash/ayan-1/10
 
-      # Class 36
+      # Class 33
       - - read: suraj-prakash/ayan-1/11
         - read: suraj-prakash/ayan-1/12
 
-      # Class 37
+      # Class 34
       - - text: "Guru Kian Sakhian, Sakhi 91 and 92: Mai Bhago"
         - {read: suraj-prakash/ayan-1/16, part: "from verse 27"}
 
-      # Class 38
+      # Class 35
       - - read: suraj-prakash/ayan-1/17
         - {read: suraj-prakash/ayan-1/19, part: "from verse 17"}
 
-      # Class 39
+      # Class 36
       - - read: suraj-prakash/ayan-1/36
         - {read: suraj-prakash/ayan-1/51, part: "from verse 25"}
+        - read: suraj-prakash/ayan-2/18
 
-      # Class 40
-      - - read: suraj-prakash/ayan-2/18
-        - read: suraj-prakash/ayan-2/21
-
-      # Class 41
-      - - read: suraj-prakash/ayan-2/24
+      # Class 37
+      - - read: suraj-prakash/ayan-2/21
+        - read: suraj-prakash/ayan-2/24
 
   - slug: grade-12
     title: Grade 12
@@ -453,132 +427,117 @@ grades:
 
       # Class 5
       - - {read: panth-prakash/volume-2/106, title: "Bhai Taru Singh’s arrest"}
-        - {read: panth-prakash/volume-2/107, title: "Babur"}
+        - {read: panth-prakash/volume-2/109, title: "Taru Singh is taken to Lahore"}
+        - {read: panth-prakash/volume-2/110, title: "Mehtab Singh"}
 
       # Class 6
-      - - {read: panth-prakash/volume-2/108, part: "verses 1 to 62", title: "Guru Nanak and Babur"}
+      - - {read: panth-prakash/volume-2/111, title: "Taru Singh before the Nawab"}
 
       # Class 7
-      - - {read: panth-prakash/volume-2/108, part: "from verse 63", title: "Guru Nanak and Babur"}
-        - {read: panth-prakash/volume-2/109, title: "Taru Singh is taken to Lahore"}
-
-      # Class 8
-      - - {read: panth-prakash/volume-2/110, title: "Mehtab Singh"}
-        - {read: panth-prakash/volume-2/111, title: "Taru Singh before the Nawab"}
-
-      # Class 9
       - - {read: panth-prakash/volume-2/112, title: "The Nawab’s suffering"}
 
-      # Class 10
+      # Class 8
       - - {read: panth-prakash/volume-2/113, title: "The Nawab’s death"}
         - {read: panth-prakash/volume-2/114, title: "Taru Singh’s shaheedi"}
         - {read: panth-prakash/volume-2/115, title: "Jaspat Rai is killed"}
 
-      # Class 11
+      # Class 9
       - - {read: panth-prakash/volume-2/116, part: "verses 1 to 79", title: "The Chhota Ghallughara"}
 
-      # Class 12
+      # Class 10
       - - {read: panth-prakash/volume-2/116, part: "from verse 80", title: "The Chhota Ghallughara"}
         - {read: panth-prakash/volume-2/117, title: "The survivors"}
         - {read: panth-prakash/volume-2/118, title: "The count of the dead"}
 
-      # Class 13
+      # Class 11
       - - {read: panth-prakash/volume-2/119, title: "The end of Lakhpat Rai and Shah Nawaz"}
         - {read: panth-prakash/volume-2/120, title: "Ram Rauni"}
 
-      # Class 14
+      # Class 12
       - - {read: panth-prakash/volume-2/121, title: "Kaura Mal"}
         - {read: panth-prakash/volume-2/122, title: "Sri Amritsar"}
         - {read: panth-prakash/volume-2/123, title: "Ahmad Shah and Sukha Singh"}
 
-      # Class 15
-      - - {read: panth-prakash/volume-2/124, title: "Adina Beg and Sodhi Vadbhag Singh"}
-
-      # Class 16
-      - - {read: panth-prakash/volume-2/126, title: "Sadiq Beg’s betrayal"}
-        - {read: panth-prakash/volume-2/133, title: "Mit Singh"}
-        - {read: panth-prakash/volume-2/134, title: "Mir Mannu"}
-
-      # Class 17
+      # Class 13
       - - {read: panth-prakash/volume-2/136, part: "verses 1 to 78", title: "The Vadda Ghallughara"}
 
-      # Class 18
+      # Class 14
       - - {read: panth-prakash/volume-2/136, part: "from verse 79", title: "The Vadda Ghallughara"}
 
-      # Class 19
+      # Class 15
       - - {read: panth-prakash/volume-2/140, title: "Morinda"}
         - {read: panth-prakash/volume-2/141, title: "Lachhmi Narain is looted"}
 
-      # Class 20
+      # Class 16
       - - {read: panth-prakash/volume-2/142, title: "Kasur"}
         - {read: panth-prakash/volume-2/147, title: "The Taruna Dal"}
 
-      # Class 21
+      # Class 17
       - - {read: panth-prakash/volume-2/148, title: "The two Dals"}
         - {read: panth-prakash/volume-2/149, title: "Sar Buland is captured"}
         - {read: panth-prakash/volume-2/150, title: "Sirhind is taken and Zain Khan is killed"}
         - {read: panth-prakash/volume-2/151, title: "Sirhind is ploughed"}
 
-      # Class 22
+      # Class 18
       - - {read: panth-prakash/volume-2/152, title: "The shrine at Sirhind"}
         - {read: panth-prakash/volume-2/153, title: "Sirhind is handed over"}
         - {read: panth-prakash/volume-2/154, title: "Land and towns are given back"}
         - {read: panth-prakash/volume-2/155, title: "The Khalsa in two places"}
 
-      # Class 23
+      # Class 19
       - - {read: panth-prakash/volume-2/156, part: "verses 1 to 48", title: "The last stand of Gurbakhsh Singh"}
 
-      # Class 24
+      # Class 20
       - - {read: panth-prakash/volume-2/156, part: "from verse 49", title: "The last stand of Gurbakhsh Singh"}
 
-      # Class 25
+      # Class 21
       - - {read: panth-prakash/volume-2/161, title: "Baghel Singh in Delhi and the gurdwaras"}
 
-      # Class 26
+      # Class 22
       - - {read: panth-prakash/volume-2/162, title: "Baghel Singh meets the Patshah"}
         - {read: panth-prakash/volume-2/169, title: "The Bunga, the end of the book"}
 
-      # Class 27
+      # Class 23
       - - text: "From twelve misls to one state, 1799"
 
-      # Class 28
+      # Class 24
       - - text: "Ranjit Singh’s government, religious policy and Sikh institutions"
 
-      # Class 29
+      # Class 25
       - - text: "The army, the frontier and Hari Singh Nalwa"
 
-      # Class 30
+      # Class 26
       - - text: "1839: the succession and the Dogras"
 
-      # Class 31
+      # Class 27
       - - text: "The first war with the British, 1845 and 1846"
 
-      # Class 32
+      # Class 28
       - - text: "The treaties of Lahore and Bhyrowal, and the second war"
 
-      # Class 33
+      # Class 29
       - - text: "Annexation, Duleep Singh and the Koh-i-Noor"
 
-      # Class 34
+      # Class 30
       - - text: "After 1849: missions, Nirankaris and Namdharis"
 
-      # Class 35
+      # Class 31
       - - text: "The Singh Sabhas of Amritsar and Lahore"
 
-      # Class 36
+      # Class 32
       - - text: "Kahn Singh Nabha, Ham Hindu Nahin"
 
-      # Class 37
+      # Class 33
       - - text: "Schools, print, the Anand Marriage Act, and what the Singh Sabha changed"
 
-      # Class 38
+      # Class 34
       - - text: "Ghadar, the Komagata Maru and Jallianwala Bagh"
 
-      # Class 39
+      # Class 35
       - - text: "Nankana Sahib, Jaito and the Gurdwaras Act, 1925"
 
-      # Class 40
+      # Class 36
       - - text: "1947, and Punjabi Suba, 1966"
 
-      # Class 41
+      # Class 37
       - - text: "1978 to 1984"
