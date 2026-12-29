@@ -50,6 +50,23 @@
 
   paint();
 
+  /* A class plan: once the term has begun, a link straight to the class it has come to. */
+  var plan = document.querySelector('.idx-plan');
+  if (plan) {
+    var now = new Date(), two = function (n) { return (n < 10 ? '0' : '') + n; };
+    var today = now.getFullYear() + '-' + two(now.getMonth() + 1) + '-' + two(now.getDate());
+    var rows = [].slice.call(plan.querySelectorAll('tr[data-last]'));
+    var next = rows.filter(function (r) { return r.dataset.last >= today; })[0];
+    if (next && next !== rows[0]) {
+      var go = document.createElement('p');
+      go.className = 'plan-go';
+      go.innerHTML = '<a></a>';
+      go.firstChild.href = '#' + next.id;
+      go.firstChild.textContent = 'Go to the next class, number ' + next.id.slice(6);
+      plan.insertBefore(go, plan.firstChild);
+    }
+  }
+
   /* The main page always opens with its sidebars closed (reading.css). There the
      sidebar button opens them for this visit only, and leaves alone what the
      reader has chosen for the readings. */

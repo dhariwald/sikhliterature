@@ -26,6 +26,15 @@ To correct a reading already posted, open its file, click the pencil, edit, comm
 question above the reading's title. To change one, edit its line and commit. Leave a reading
 out when nobody in it asks anything, and only its title shows. So far it covers Bhagat Mala.
 
+## The class plans
+
+`web/plans.yml` makes a page for each grade with the plan for every class: its Day 1 and Day 2
+dates, and its readings with links. The main page links each one at the top of its grade.
+To move a reading to another class, cut its line and paste it under that class. A reading that
+is not posted yet shows without a link, and gets one by itself once it is. The notes at the top
+of the file say what each kind of line does. If something is misspelled the build stops, and the
+site stays as it was.
+
 ## Adding an audio reading
 
 Put the recording under `web/docs/audio/`, at the same path as the reading, with the same

@@ -1717,3 +1717,32 @@ body.rdr-para:is(.rdr-edge, .rdr-no-foot) .rdr-fab:not(:hover, :focus-within) bu
 .rdr-more > summary:hover { color: var(--md-accent-fg-color); }
 .rdr-more[open] > summary { margin-bottom: .8rem; }
 .rdr-more .rdr-row { margin-bottom: .6rem; }
+
+/* ---------------------------------------------------------------------------
+   Class plans (plans.yml): one row for each class. On a phone the two dates sit
+   on a line of their own, over the readings.
+   --------------------------------------------------------------------------- */
+.md-typeset .plan-about { color: var(--md-default-fg-color--light); }
+.md-typeset .idx-plan table.plan { display: table; width: 100%; border: 0; border-collapse: collapse; font-size: inherit; background: none; box-shadow: none; }
+.md-typeset .idx-plan :is(th, td) { min-width: 0; padding: .7em 1.2em .7em 0; border: 0; border-bottom: 1px solid var(--md-default-fg-color--lightest); vertical-align: top; text-align: left; font-weight: 400; background: none; }
+.md-typeset .idx-plan thead th { font-weight: 600; }
+.md-typeset .idx-plan tbody tr:hover { background: none; box-shadow: none; }
+.md-typeset .idx-plan tbody th { font-variant-numeric: tabular-nums; }
+.md-typeset .idx-plan .plan-day { white-space: nowrap; }
+.md-typeset .idx-plan ul { margin: 0; padding: 0; list-style: none; }
+[dir] .md-typeset .idx-plan li { margin: 0 0 .35em; }
+[dir] .md-typeset .idx-plan li:last-child { margin-bottom: 0; }
+.md-typeset .plan-ref { margin-right: .5em; }
+.md-typeset .plan-part { color: var(--md-default-fg-color--light); }
+.md-typeset .plan-part::before { content: "("; }
+.md-typeset .plan-part::after { content: ")"; }
+.md-typeset .plan-go { margin: 0 0 .6em; }
+.md-typeset .idx-plan tr { scroll-margin-top: 4rem; }
+@media (max-width: 44.9em) {
+  .md-typeset .idx-plan thead { display: none; }
+  .md-typeset .idx-plan tr { display: grid; grid-template-columns: 2.2em auto minmax(0, 1fr); padding: .7em 0; border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+  .md-typeset .idx-plan :is(tbody th, td) { padding: 0 1em 0 0; border: 0; }
+  .md-typeset .idx-plan .plan-day { color: var(--md-default-fg-color--light); font-size: .82em; line-height: 1.83; }
+  .md-typeset .idx-plan .plan-day::before { content: attr(data-day) ", "; }
+  .md-typeset .idx-plan td:last-child { grid-column: 2 / -1; padding: .2em 0 0; }
+}

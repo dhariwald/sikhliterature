@@ -32,6 +32,15 @@ def _questions():
         return yaml.safe_load(f) or {}
 
 
+def _plans():
+    '''plans.yml: the class plan of each grade.'''
+    path = os.path.join(_ROOT, 'plans.yml')
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding='utf-8') as f:
+        return yaml.safe_load(f) or {}
+
+
 def _load():
     return _contents()['texts']
 
@@ -249,6 +258,82 @@ def _total(text):
     return sum(d['to'] - d['from'] + 1 for d in text['divisions'])
 
 
+_H1 = re.compile(r'^#\s+(.+)$', re.M)
+
+
+def _reading_name(path):
+    '''(where it is, what it is called), from a reading's own first lines:
+    "Ras 3, Ansu 28" and "A Talk with a Hypocrite Brahmin".'''
+    with open(path, encoding='utf8') as fh:
+        m = _H1.search(fh.read())
+    top = _GM_LAST.sub(r'\1', m.group(1).strip()) if m else ''
+    place, _, rest = top.partition(': ')
+    head = _header(path)
+    m = _GM_LAST.match(head)
+    head = m.group(1) if m else head
+    return place, (rest or '' if re.search('[\u0a00-\u0a7f]', head) else head)
+
+
+def _plan_page(plan, days, texts, posted, asked, docs_dir):
+    '''One grade's page: a row for each class, with its two dates and its readings.'''
+    where = 'plans.yml, ' + plan['title']
+    classes = plan['classes']
+    if len(classes) != len(days):
+        raise ValueError(where + ': ' + str(len(classes)) + ' classes for ' + str(len(days)) + ' dates')
+    by_slug = {t['slug']: t for t in texts}
+    esc = _html.escape
+
+    def reading(item):
+        ref = item['read']
+        try:
+            book, part, n = ref.split('/')
+            text = by_slug[book]
+            div = {d['slug']: d for d in text['divisions']}[part]
+            n = int(n)
+        except (KeyError, ValueError):
+            raise ValueError(where + ': no reading at ' + str(ref)) from None
+        uri = _uri(text, div, n)
+        live = posted(uri)
+        place, name = _reading_name(os.path.join(docs_dir, uri)) if live else ('', '')
+        if book == 'bhagat-mala' or not place:       # these open with the sakhi's own name
+            place = text.get('short', text['title']) + ' ' + part.split('-')[-1] + '.' + str(n) if book == 'bhagat-mala' \
+                else div['title'] + ', ' + _unit(text, div) + ' ' + str(n)
+        elif book == 'guru-kian-sakhian':
+            place = text['title'] + ', ' + place
+        name = item.get('title') or (asked.get(book + '/' + part) or {}).get(n) or name
+        if live:
+            place = '<a href="../' + uri[:-3] + '/">' + esc(place) + '</a>'
+        else:
+            place = esc(place)
+        return ('<span class="plan-ref">' + place + '</span>' +
+                (' <span class="plan-name">' + esc(name) + '</span>' if name else '') +
+                (' <span class="plan-part">' + esc(item['part']) + '</span>' if item.get('part') else ''))
+
+    def day(d):
+        return d.strftime('%a ') + str(d.day) + d.strftime(' %b')
+
+    out = ['# ' + esc(plan['title']), '', '<p class="plan-about">' + esc(plan['about']) + '. The plan for each class, January to June 2027.</p>', '',
+           '<div class="idx idx-plan">',
+           '<table class="plan"><thead><tr><th scope="col">Class</th><th scope="col">Day 1</th><th scope="col">Day 2</th>'
+           '<th scope="col">Reading</th></tr></thead><tbody>']
+    for n, ((two, one), items) in enumerate(zip(days, classes), 1):
+        lines = []
+        for item in items:
+            for key, label in (('text', ''), ('day1', 'Day 1: '), ('day2', 'Day 2: ')):
+                if key in item:
+                    body = esc(label + item[key])
+                    break
+            else:
+                body = reading(item)
+            lines.append('<li>' + ('<strong>' + body + '</strong>' if item.get('test') else body) + '</li>')
+        out.append('<tr id="class-' + str(n) + '" data-last="' + max(one, two).isoformat() + '"><th scope="row">' + str(n) + '</th>'
+                   '<td class="plan-day" data-day="Day 1"><time datetime="' + one.isoformat() + '">' + day(one) + '</time></td>'
+                   '<td class="plan-day" data-day="Day 2"><time datetime="' + two.isoformat() + '">' + day(two) + '</time></td>'
+                   '<td><ul>' + ''.join(lines) + '</ul></td></tr>')
+    out += ['</tbody></table>', '</div>', '']
+    return out
+
+
 def on_files(files, config):
     docs_dir = config['docs_dir']
     existing = set(f.src_uri for f in files)
@@ -312,6 +397,14 @@ def on_files(files, config):
         if books:
             grades.append((title, 'grade-' + re.sub(r'[^a-z0-9]+', '-', title.lower().replace('grade', '')).strip('-'), books, pages))
 
+    # ---- the class plan of each grade, linked from its section below ------
+    plans = _plans()
+    planned = {}
+    for plan in plans.get('grades') or []:
+        planned[plan['title']] = plan
+        generate(plan['slug'] + '/index.md',
+                 _plan_page(plan, plans['days'], texts, posted, _questions(), docs_dir))
+
     top = _contents().get('home') or {}
     esc = lambda key: _html.escape(str(top.get(key, '')), quote=True)
     home = [
@@ -345,6 +438,10 @@ def on_files(files, config):
 
     for title, at, books, pages in grades:
         home += ['## ' + title + ' {#' + at + ' .idx-band}', '']
+        if title in planned:
+            home += ['<div class="idx-item" markdown="1">', '',
+                     '### [' + _titled({'title': 'Class plan'}) + '](' + planned[title]['slug'] + '/index.md)', '',
+                     'What each class reads, January to June 2027', '', '</div>', '']
         for page in pages:
             # A page of its own, such as the timeline: a folder in docs/ with an index.html.
             if not os.path.exists(os.path.join(docs_dir, page['folder'], 'index.html')):
