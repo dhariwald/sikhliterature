@@ -33,33 +33,47 @@ Outside Fort Anandgarh, near Fort Holgarh, there was such splendour and gladness
 
 The syringe held in the Guru's blessed hands was beautiful to see, and all at once it turned the earth and the sky to crimson. It was a lovely time, a sight worth seeing, with rosewater, ambergris and musk raining down from all four sides.
 
-ਅਗਲੇ ਦਿਵਸ ਚੇਤਰ ਵਦੀ ਏਕਮ ਕੇ ਦਿਹੁੰ ਤੀਜੇ ਪਹਿਰ ਗੁਰੂ ਜੀ ਕਾ ਬਚਨ ਪਾਇ ਸਾਰੇ ਸਿਖ ਕਿਲਾ ਅਨੰਦ ਗਢ ਕੇ ਸਾਮ੍ਹੇ ਆਏ। ਅਰਦਾਸੀਏ ਸਿਖ ਨੇ ਖਲੇ ਹੋਇ 'ਪ੍ਰਿਥਮ ਭਗੌਤੀ ਸਿਮਰ ਕੇ...ਸਭ ਥਾਂਈ ਹੋਇ ਸਹਾਇ' ਕਹਿ ਕੇ ਅਰਦਾਸ ਕੀ।
+ਅਗਲੇ ਦਿਵਸ ਚੇਤਰ ਵਦੀ ਏਕਮ ਕੇ ਦਿਹੁੰ ਤੀਜੇ ਪਹਿਰ ਗੁਰੂ ਜੀ ਕਾ ਬਚਨ ਪਾਇ ਸਾਰੇ ਸਿਖ ਕਿਲਾ ਅਨੰਦ ਗਢ ਕੇ ਸਾਮ੍ਹੇ ਆਏ। ਅਰਦਾਸੀਏ ਸਿਖ ਨੇ ਖਲੇ ਹੋਇ
 
-The next day, the first of the dark half of Chet, in the third pahar,[^3] all the Sikhs came at the Guru's word and gathered before Fort Anandgarh. The Sikh who led the ardās stood up and made the ardās, saying, "First remember Bhagauti ... may he be our help in every place."[^4]
+The next day, the first of the dark half of Chet, in the third pahar,[^3] all the Sikhs came at the Guru's word and gathered before Fort Anandgarh. The Sikh who led the ardās stood up and said:
 
-ਉਪਰੰਤ ਸਾਰਿਆਂ ਸਿਖਾਂ ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖਾਲਸਾ ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤੇ ਬੁਲਾਇ, ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਕੇ ਜੈਕਾਰੇ ਗੈਲ ਅਸਮਾਨ ਗੁੰਜਾਇ ਦੀਆ। ਸਤਿਗੁਰਾਂ ਕਾ ਹੁਕਮ ਪਾਇ ਸਰਬੱਤ ਖਾਲਸਾ ਆਪੋ ਆਪਨੇ ਅਰਾਕਿਆਂ ਤੇ ਸਵਾਰ ਹੋਇਆ। ਪ੍ਰਿਥਮੇ ਏਕ ਸਿਖ ਨੇ ਮੁਖ ਥੀਂ ਇੰਜ ਸ਼ਬਦ ਬੋਲਾ :
+>'ਪ੍ਰਿਥਮ ਭਗੌਤੀ ਸਿਮਰ ਕੇ...ਸਭ ਥਾਂਈ ਹੋਇ ਸਹਾਇ'
+>
+>*pritham bhagautī simar ke ... sabh thāṅī hoi sahāi*
+>
+>"First remember Bhagauti ... may he be our help in every place."[^4]
 
-Then all the Sikhs called out, "Sri Vahiguru Ji ka Khalsa, Sri Vahiguru Ji ki Fateh," and with the jaikārā of "Sat Sri Akal" they made the sky ring. At the Satguru's command the whole Khalsa mounted, each on his own Iraqi horse.[^5] First of all, one Sikh sang this shabad:
+ਕਹਿ ਕੇ ਅਰਦਾਸ ਕੀ। ਉਪਰੰਤ ਸਾਰਿਆਂ ਸਿਖਾਂ ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖਾਲਸਾ ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤੇ ਬੁਲਾਇ, ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਕੇ ਜੈਕਾਰੇ ਗੈਲ ਅਸਮਾਨ ਗੁੰਜਾਇ ਦੀਆ। ਸਤਿਗੁਰਾਂ ਕਾ ਹੁਕਮ ਪਾਇ ਸਰਬੱਤ ਖਾਲਸਾ ਆਪੋ ਆਪਨੇ ਅਰਾਕਿਆਂ ਤੇ ਸਵਾਰ ਹੋਇਆ। ਪ੍ਰਿਥਮੇ ਏਕ ਸਿਖ ਨੇ ਮੁਖ ਥੀਂ ਇੰਜ ਸ਼ਬਦ ਬੋਲਾ :
 
-ਚੜ੍ਹਦਾ ਹੋਇਆ ਬੋਲਿਆ ਮਹਾਰਾਜ ਜੀ ਚੜ੍ਹਦਾ ਹੋਇਆ\
-ਪੈਜ ਰਾਖੀਂ ਆਪਣੇ ਨਾਮ ਕੀ ਜੀ।
+With these words he made the ardās. Then all the Sikhs called out, "Sri Vahiguru Ji ka Khalsa, Sri Vahiguru Ji ki Fateh," and with the jaikārā of "Sat Sri Akal" they made the sky ring. At the Satguru's command the whole Khalsa mounted, each on his own Iraqi horse.[^5] First of all, one Sikh sang this shabad:
 
-As he mounted he spoke, Maharaj Ji, as he mounted:\
-"Guard the honour of your own Name, Ji."
+>ਚੜ੍ਹਦਾ ਹੋਇਆ ਬੋਲਿਆ ਮਹਾਰਾਜ ਜੀ ਚੜ੍ਹਦਾ ਹੋਇਆ\
+>ਪੈਜ ਰਾਖੀਂ ਆਪਣੇ ਨਾਮ ਕੀ ਜੀ।
+>
+>*chaṛhdā hoiā boliā mahārāj jī chaṛhdā hoiā*\
+>*paij rākhīṅ āpaṇe nām kī jī*
+>
+>As he mounted he spoke, Maharaj Ji, as he mounted:\
+>"Guard the honour of your own Name, Ji."
 
 ਪਹਿਲ ਪ੍ਰਿਥਮੇ ਭਾਈ ਦਯਾ ਸਿੰਘ ਨੇ ਭੇਟ ਵਜੋਂ ਪਾਂਚ ਮੁੱਠਾਂ ਭਰ ਕੇ ਗੁਲਾਲ ਕੀਆਂ ਗੁਰੂ ਜੀ ਤੇ ਚਲਾਈਆਂ। ਆਗੇ ਸੇ ਸਤਿਗੁਰਾਂ ਏਕ ਮੁੱਠ ਚਲਾਈ, ਉਪਰੰਤ ਭਾਈ ਦਯਾ ਸਿੰਘ ਨੇ ਉਚੀ ਸੁਰ ਮੇਂ ਏਸ ਸਵੈਯੇ ਕਾ ਉਚਾਰਨ ਕੀਆ :
 
 To begin, Bhai Daya Singh filled his fist five times with gulāl and threw it over the Guru as an offering. In answer the Satguru threw one fistful. Then Bhai Daya Singh raised his voice and recited this savaiya:[^6]
 
-ਮਾਘ ਬਿਤੀਤ ਭਈ ਰੁਤ ਫਾਗਨ ਆਇ ਗਈ ਸਭ ਖੇਲਤਿ ਹੋਰੀ।\
-ਗਾਵਤ ਗੀਤ ਬਜਾਵਤ ਤਾਲ, ਕਹੈ ਮੁਖ ਥੀਂ ਭਰੂਆ ਮਿਲ ਜੋਰੀ।\
-ਡਾਰਤ ਹੈ ਅਲਤਾ ਬਨਿਤਾ, ਛਟਕਾ ਸੰਗ ਮਾਰਤ ਬੇਸਨ ਬੋਰੀ।\
-ਖੇਲਤ ਸਯਾਮ ਧਮਾਰ ਅਨੂਪਮ, ਹਾਂ ਮਿਲ ਸੁੰਦਰਿ ਸਾਂਵਲ ਗੋਰੀ। 224।
-
-Magh has gone, the season of Phagan has come, and everyone is playing Holi;\
-they sing songs and beat out the time, and joined in pairs they shout "Pimp!" at one another;[^7]\
-the women throw altā, and strike with sticks, drenched in gram flour;\
-Shyam plays a dhamār beyond compare, together with the lovely women, the dark and the fair.
+>ਮਾਘ ਬਿਤੀਤ ਭਈ ਰੁਤ ਫਾਗਨ ਆਇ ਗਈ ਸਭ ਖੇਲਤਿ ਹੋਰੀ।\
+>ਗਾਵਤ ਗੀਤ ਬਜਾਵਤ ਤਾਲ, ਕਹੈ ਮੁਖ ਥੀਂ ਭਰੂਆ ਮਿਲ ਜੋਰੀ।\
+>ਡਾਰਤ ਹੈ ਅਲਤਾ ਬਨਿਤਾ, ਛਟਕਾ ਸੰਗ ਮਾਰਤ ਬੇਸਨ ਬੋਰੀ।\
+>ਖੇਲਤ ਸਯਾਮ ਧਮਾਰ ਅਨੂਪਮ, ਹਾਂ ਮਿਲ ਸੁੰਦਰਿ ਸਾਂਵਲ ਗੋਰੀ। 224।
+>
+>*māgh bitīt bhaī rut phāgan āi gaī sabh khelati horī*\
+>*gāvat gīt bajāvat tāl, kahai mukh thīṅ bharūā mil jorī*\
+>*ḍārat hai altā banitā, chhaṭkā saṅg mārat besan borī*\
+>*khelat sayām dhamār anūpam, hāṅ mil sundari sāṅval gorī*
+>
+>Magh has gone, the season of Phagan has come, and everyone is playing Holi;\
+>they sing songs and beat out the time, and joined in pairs they shout "Pimp!" at one another;[^7]\
+>the women throw altā, and strike with sticks, drenched in gram flour;\
+>Shyam plays a dhamār beyond compare, together with the lovely women, the dark and the fair.
 
 ਸਵੈਯੇ ਕੀ ਸਮਾਪਤੀ ਤੇ ਖਾਲਸੇ ਨੇ ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਕੇ ਜੈਕਾਰਿਆਂ ਸੇ ਅਸਮਾਨ ਕੋ ਗੁੰਜਾਇ ਦੀਆ। ਪ੍ਰਿਥਮੇਂ ਮਾਨ ਸਿੰਘ ਨਿਸ਼ਾਨਚੀ ਸਤਿਗੁਰਾਂ ਸੇ ਆਗਿਆ ਪਾਇ, ਨਮਸ਼ਕਾਰ ਕਰ ਮੁਖ ਥੀਂ ਫਤੇ ਗਜਾਇ ਕੇ ਅਰਾਕੀ ਤੇ ਅਸਵਾਰ ਹੂਆ।
 
@@ -69,25 +83,33 @@ When the savaiya ended, the Khalsa made the sky ring with jaikārās of "Sat Sri
 
 After him Bhai Daya Singh and the rest of the Five Beloved mounted their horses and called out the jaikārā. They swept their swords[^8] from the sheaths and in a loud voice recited this verse in tribhaṅgī metre:[^9]
 
-ਖਗ ਖੰਡ ਬਿਹੰਡੰ ਖਲ ਦਲ ਖੰਡੰ, ਅਤਿ ਰਨ ਮੰਡੰ ਬਰ ਬੰਡੰ।\
-ਭੁਜ ਦੰਡ ਅਖੰਡੰ ਤੇਜ ਪ੍ਰਚੰਡੰ ਜੋਤ ਅਮੰਡੰ ਭਾਨ ਪ੍ਰਭੰ।\
-ਸੁਖ ਸੰਤਾ ਕਰਨੰ ਦੁਰਮਤਿ ਦਰਣੰ ਕਿਲ ਬਿਖ ਹਰਣੰ ਅਸਿ ਸਰਣੰ।\
-ਜੈ ਜੈ ਜਗਿ ਕਾਰਣ ਸ੍ਰਿਸਟਿ ਉਬਾਰਣ ਮਮ ਪ੍ਰਤਪਾਰਣ ਜੈ ਤੇਗੰ।
-
-Sword that hacks and shatters, that cuts the armies of the wicked to pieces, that sets the battle blazing, mighty in strength;\
-your arm can never be broken, your fire is fierce, your light is beyond measure, you shine like the sun;\
-you bring peace to the saints, you crush the evil-minded, you take away sins; Sword, I take shelter with you;\
-victory, victory to you, cause of the world, saviour of creation, my protector; victory to the tegh.
+>ਖਗ ਖੰਡ ਬਿਹੰਡੰ ਖਲ ਦਲ ਖੰਡੰ, ਅਤਿ ਰਨ ਮੰਡੰ ਬਰ ਬੰਡੰ।\
+>ਭੁਜ ਦੰਡ ਅਖੰਡੰ ਤੇਜ ਪ੍ਰਚੰਡੰ ਜੋਤ ਅਮੰਡੰ ਭਾਨ ਪ੍ਰਭੰ।\
+>ਸੁਖ ਸੰਤਾ ਕਰਨੰ ਦੁਰਮਤਿ ਦਰਣੰ ਕਿਲ ਬਿਖ ਹਰਣੰ ਅਸਿ ਸਰਣੰ।\
+>ਜੈ ਜੈ ਜਗਿ ਕਾਰਣ ਸ੍ਰਿਸਟਿ ਉਬਾਰਣ ਮਮ ਪ੍ਰਤਪਾਰਣ ਜੈ ਤੇਗੰ।
+>
+>*khag khaṇḍ bihaṇḍaṁ khal dal khaṇḍaṁ, ati ran maṇḍaṁ bar baṇḍaṁ*\
+>*bhuj daṇḍ akhaṇḍaṁ tej prachaṇḍaṁ jot amaṇḍaṁ bhān prabhaṁ*\
+>*sukh santā karnaṁ durmati daraṇaṁ kil bikh haraṇaṁ asi saraṇaṁ*\
+>*jai jai jagi kāraṇ srisaṭi ubāraṇ mam pratapāraṇ jai tegaṁ*
+>
+>Sword that hacks and shatters, that cuts the armies of the wicked to pieces, that sets the battle blazing, mighty in strength;\
+>your arm can never be broken, your fire is fierce, your light is beyond measure, you shine like the sun;\
+>you bring peace to the saints, you crush the evil-minded, you take away sins; Sword, I take shelter with you;\
+>victory, victory to you, cause of the world, saviour of creation, my protector; victory to the tegh.
 
 ਇਸ ਕੇ ਉਪਰੰਤ ਨਗਾਰਚੀ ਸਿੰਘ ਨੇ ਨਗਾਰੇ ਤੇ ਦੂਹਰੀ ਚੋਟ ਚਲਾਈ। ਖਾਲਸੇ ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਕੇ ਜੈਕਾਰਿਆਂ ਸੇ ਅਸਮਾਨ ਗੂੰਜਾਇ ਦੀਆ। ਇਕੈ ਵਾਰ ਇਨ੍ਹਾਂ ਤੁਕਾਂ ਦਾ ਉਚਾਰਣ ਹੋਆ :
 
 After this the Singh who kept the war drum struck it a double blow. The Khalsa made the sky ring with jaikārās of "Sat Sri Akal," and with one voice these lines were spoken:
 
-ਦੀਹਰੇ ਦੀਹਰੇ ਦੇਹ ਦਮਾਮਾ\
-ਕਰਿਹੋਂ ਰੁੰਡ ਝੁੰਡ ਮੈਂ ਸਗਰੋ ਬਰੋਂ ਸੁਰਗ ਕੀ ਬਾਮਾ।
-
-"Strike, O strike, strike the great drum!\
-I will heap the whole field with headless bodies, and wed the women of heaven."
+>ਦੀਹਰੇ ਦੀਹਰੇ ਦੇਹ ਦਮਾਮਾ\
+>ਕਰਿਹੋਂ ਰੁੰਡ ਝੁੰਡ ਮੈਂ ਸਗਰੋ ਬਰੋਂ ਸੁਰਗ ਕੀ ਬਾਮਾ।
+>
+>*dīhare dīhare deh damāmā*\
+>*karihoṅ ruṇḍ jhuṇḍ maiṅ sagro baroṅ surag kī bāmā*
+>
+>"Strike, O strike, strike the great drum!\
+>I will heap the whole field with headless bodies, and wed the women of heaven."
 
 ਇਸ ਉਪਰੰਤ ਖਾਲਸਾ ਹੋਲ ਗਢ ਕੀ ਤਰਫ ਆਇਆ। ਪ੍ਰਿਥਮੈ ਪਾਂਚ ਨਿਸ਼ਾਨਚੀ, ਇਨ ਕੇ ਪੀਛੇ ਪਾਂਚ ਪਿਆਰੇ, ਜਿਨ ਕੇ ਹਾਥੋਂ ਮੇਂ ਲੰਮੀਆਂ ਕ੍ਰਿਪਾਨਾਂ ਪਕੜੀਆਂ ਹੋਈਆਂ ਸਨ। ਇਨ ਕੇ ਪੀਛੇ ਨਗਾਰਚੀ ਸਿੰਘ ਅਰਾਕੀ ਤੇ ਸਵਾਰ ਹੋਇ ਨਗਾਰੇ ਨੂੰ ਦੂਹਰੀ ਚੋਟ ਸੇ ਅਸਮਾਨ ਗੁੰਜਾ ਰਿਹਾ ਸੀ।
 
