@@ -208,6 +208,12 @@ the page. That is `web/docs/assets/footnotes.js` — no external library, works 
 Typography and colours are in `web/docs/assets/reading.css` and the `palette` block of
 `web/mkdocs.yml`.
 
+### Timeline and map
+
+`web/docs/timeline/` is a page of its own, made outside this repository. It is linked from
+Grade 11 by the `pages:` line in `web/contents.yml`. Its events are in `events.js`, its
+pictures in `pictures/` and `pictures.js`. The links to readings go to this site.
+
 ### Highlights and notes
 
 Selecting words in a reading offers four colours and a note (`web/docs/assets/notes.js`).

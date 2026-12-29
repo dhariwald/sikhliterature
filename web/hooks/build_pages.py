@@ -28,7 +28,7 @@ def _load():
 
 
 def _grades(texts):
-    '''[(title, [(text, its divisions for this grade, whole text?)])] from `grades:`.
+    '''[(title, [(text, its divisions for this grade, whole text?)], other pages)] from `grades:`.
     A name that matches nothing stops the build, so a typo can't quietly drop
     a book from a class.'''
     by_slug = {t['slug']: t for t in texts}
@@ -46,7 +46,7 @@ def _grades(texts):
                                  ' has no ' + ', '.join(sorted(unknown)))
             divs = [d for d in text['divisions'] if not parts or d['slug'] in parts]
             books.append((text, divs, not parts))
-        out.append((grade['title'], books))
+        out.append((grade['title'], books, grade.get('pages') or []))
     return out
 
 
@@ -297,11 +297,11 @@ def on_files(files, config):
     # index.js puts the zoom above these, and keeps
     # the sidebars closed until the button at the bottom right is pressed.
     grades = []
-    for title, books in _grades(texts):
+    for title, books, pages in _grades(texts):
         books = [(t, [d for d in divs if numbers(t, d)], whole) for t, divs, whole in books]
         books = [b for b in books if b[1]]
         if books:
-            grades.append((title, 'grade-' + re.sub(r'[^a-z0-9]+', '-', title.lower().replace('grade', '')).strip('-'), books))
+            grades.append((title, 'grade-' + re.sub(r'[^a-z0-9]+', '-', title.lower().replace('grade', '')).strip('-'), books, pages))
 
     top = _contents().get('home') or {}
     esc = lambda key: _html.escape(str(top.get(key, '')), quote=True)
@@ -315,7 +315,7 @@ def on_files(files, config):
                  '<span class="home-en">' + esc('english') + '</span></p>', '']
     if grades:
         home += ['<nav class="idx-jump" aria-label="Readings by grade"><span>For class</span>' +
-                 ''.join('<a href="#' + at + '">' + _html.escape(title) + '</a>' for title, at, _ in grades) + '</nav>', '']
+                 ''.join('<a href="#' + at + '">' + _html.escape(title) + '</a>' for title, at, _, _ in grades) + '</nav>', '']
     home += ['</div>', '']
     if top.get('picture'):
         home += ['<figure class="home-pic"><img src="' + esc('picture') + '" alt="' + esc('picture_alt') + '">' +
@@ -334,8 +334,14 @@ def on_files(files, config):
             home += [text['subtitle'], '']
         home += ['<span class="idx-done">' + _posted(live, _total(text)) + '</span>', '', '</div>', '']
 
-    for title, at, books in grades:
+    for title, at, books, pages in grades:
         home += ['## ' + title + ' {#' + at + ' .idx-band}', '']
+        for page in pages:
+            # A page of its own, such as the timeline: a folder in docs/ with an index.html.
+            if not os.path.exists(os.path.join(docs_dir, page['folder'], 'index.html')):
+                raise ValueError('contents.yml, ' + title + ': no page at docs/' + page['folder'] + '/index.html')
+            home += ['<div class="idx-item" markdown="1">', '',
+                     '### [' + _titled(page) + '](' + page['folder'] + '/index.html)', '', page['about'], '', '</div>', '']
         for text, divs, whole in books:
             # A grade that reads only part of a text goes straight to that part.
             to = text['slug'] + '/index.md' + ('' if whole else '#' + divs[0]['slug'])

@@ -18,7 +18,8 @@
 # `grades` makes the class sections on the main page, under the list of all
 # the books. A text can be in more than one grade. `parts:` keeps a grade to some
 # divisions of a text; leave it out for the whole text. Nothing shows until a
-# reading in it is posted.
+# reading in it is posted. `pages:` lists pages that are not readings, such as the
+# timeline: `folder` is their folder under docs/, which holds an index.html.
 
 home:
   gm: ਨਾਨਕਸ਼ਾਹੀ ਮਹਾਂ ਗੋਸਟਿ
@@ -40,6 +41,8 @@ grades:
       - {text: life-and-work-of-guru-arjan}
 
   - title: Grade 11
+    pages:
+      - {folder: timeline, title: "The life of Guru Gobind Singh", about: "Timeline and map, 1666 to 1708"}
     books:
       - {text: dasam-granth}
       - {text: suraj-prakash, parts: [rut-1, rut-2, rut-3, rut-4, rut-5, rut-6, ayan-1, ayan-2]}

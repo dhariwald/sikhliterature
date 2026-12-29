@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Guru Gobind Singh’s Life</title>
+<meta name="description" content="A timeline and map of the life of Guru Gobind Singh, from Patna in 1666 to Nanded in 1708, with links to the readings.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Gurmukhi:wght@400;600&display=swap">
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#ffffff, #000000);
+  --ink: light-dark(#212121, #e0e0e0);
+  --soft: light-dark(#5f5f5f, #a3a3a3);
+  --rule: light-dark(#d9d6d0, #333333);
+  --tint: light-dark(#f6f1e8, #171411);
+  --madder: light-dark(#9c2a2a, #e88a7d);
+  --land: light-dark(#f0e8d1, #25221d);
+  --serif: Lora, "Noto Serif Gurmukhi", Georgia, serif;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.55 var(--serif); }
+a { color: inherit; text-decoration-color: var(--madder); text-underline-offset: .18em; }
+a:hover { color: var(--madder); }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--madder); outline-offset: 2px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 1.35rem; line-height: 1.25; font-weight: 600; color: var(--madder); }
+.soft { color: var(--soft); }
+
+/* The map, the event beside it, and the line of years below. */
+header { padding: .8rem 1.25rem; display: flex; flex-wrap: wrap; gap: .15rem 1rem; align-items: baseline; }
+.stage { background: var(--paper); display: grid; align-content: start; grid-template: "map" auto "bar" auto "years" auto "event" auto / minmax(0, 1fr); }
+.map { grid-area: map; position: relative; overflow: hidden; background: var(--land); height: 46vh; min-height: 300px; }
+.map img { position: absolute; max-width: none; }
+.map .dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .map .light { display: none; }
+  :root:not([data-theme="light"]) .map .dark { display: block; }
+}
+:root[data-theme="dark"] .map .light { display: none; }
+:root[data-theme="dark"] .map .dark { display: block; }
+.map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.map text { font-family: var(--serif); fill: var(--ink); stroke: var(--land); stroke-width: 4px; paint-order: stroke; stroke-linejoin: round; }
+.map .now text { fill: var(--madder); font-weight: 600; }
+.map .minor text, .map .word { fill: var(--soft); }
+.map .word { font-style: italic; }
+.road { fill: none; stroke: var(--madder); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.road.ahead { stroke: var(--soft); stroke-width: 1.25; opacity: .7; }
+.road.family { stroke-dasharray: 2 6; }
+.spot { fill: var(--madder); stroke: var(--land); stroke-width: 1.5; }
+.about .spot { fill: var(--land); stroke: var(--madder); stroke-width: 2.25; }
+.ahead .spot { fill: var(--soft); }
+.ahead.about .spot { fill: var(--land); stroke: var(--soft); }
+.ring { fill: none; stroke: var(--madder); stroke-width: 2; }
+/* The plan of the town */
+:root { --street: #f6eedb; --block: #dcc9a4; --edge: #a68d63; --house: #b99a6b; --water: #3d6b7c; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --street: #4b4338; --block: #2f2a23; --edge: #8a7555; --house: #7a6647; --water: #9cc4d2; } }
+:root[data-theme="dark"] { --street: #4b4338; --block: #2f2a23; --edge: #8a7555; --house: #7a6647; --water: #9cc4d2; }
+.town polyline { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.town .ground { fill: var(--street); stroke: none; }
+.town .street { stroke: var(--street); }
+.town .case, .town .wall, .town .bank { stroke: var(--edge); }
+.town .bank { stroke: var(--edge); opacity: .6; }
+.town .track { stroke: var(--edge); stroke-linecap: butt; opacity: .85; }
+.town .block { fill: var(--block); stroke: var(--edge); stroke-width: 1; }
+.town .house { fill: var(--house); stroke: var(--edge); stroke-width: 1; }
+.town .step { fill: var(--street); stroke: var(--edge); stroke-width: 1; }
+.town .well { fill: var(--water); stroke: var(--edge); stroke-width: 1; }
+.town .site { fill: var(--madder); fill-opacity: .22; stroke: var(--madder); stroke-width: 1.5; }
+.town .site.here { fill-opacity: .5; }
+.map .town .water { fill: var(--water); font-style: italic; }
+.map .town .river { fill: var(--ink); }
+.town .north path { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.word .dot { fill: var(--ink); }
+.map .small text { fill: var(--ink); font-style: normal; }
+.place { cursor: pointer; }
+.place.minor { cursor: default; }
+
+/* The arrows come first, and nothing in this bar may change its size, so that they never move from under the mouse. */
+.bar { grid-area: bar; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0 1.5rem; padding: .25rem 1.25rem; border-bottom: 1px solid var(--rule); }
+.bar > div { display: flex; align-items: center; }
+.bar button { min-height: 44px; padding: 0 .55rem; }
+#maps { grid-column: 1 / -1; min-height: 44px; min-width: 0; white-space: nowrap; overflow-x: auto; scrollbar-width: none; }
+#maps button { flex: none; }
+@media (min-width: 1750px) { .bar { grid-template-columns: auto auto minmax(0, 1fr); } #maps { grid-column: auto; justify-content: flex-end; } }
+.maps span { color: var(--soft); padding-right: .35rem; }
+.maps button { color: var(--soft); }
+.maps button[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--madder); text-decoration-thickness: 2px; text-underline-offset: .35em; }
+.round { width: 44px; height: 44px; min-width: 44px; border-radius: 50%; display: grid; place-items: center; }
+.round:hover { background: var(--tint); }
+.round svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+#script { font-size: 1.25rem; line-height: 1; }
+#script[aria-pressed="false"] { color: var(--soft); opacity: .55; }
+.count { width: 5.2rem; white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; color: var(--soft); }
+
+.event { grid-area: event; padding: 1.1rem 1.25rem 1.4rem; display: flex; flex-direction: column; gap: .75rem; }
+.event h2 { font-size: 1.6em; line-height: 1.2; font-weight: 600; text-wrap: balance; }
+.event .when { color: var(--soft); }
+.event blockquote { margin: 0; padding: .7em .9em; background: var(--tint); }
+.event blockquote p + p { margin-top: .25em; }
+.event .gu { font-size: 1.08em; line-height: 1.5; }
+.event blockquote .gu { margin-bottom: .35em; }
+.no-gu .gu { display: none; }
+.event cite { font-style: normal; font-size: .88em; }
+.event .small { font-size: max(.9em, 14px); }
+.reads { list-style: none; margin: 0; padding: 0; }
+.reads li { padding: .12em 0; }
+
+.years { grid-area: years; border-bottom: 1px solid var(--rule); min-width: 0; }
+/* One line for the whole life. It slides under the event we are at; every event keeps its place on it. */
+.line { position: relative; display: flex; overflow-x: auto; scrollbar-width: none; cursor: grab; }
+.line::-webkit-scrollbar { display: none; }
+.line.drag { cursor: grabbing; user-select: none; }
+.part { flex: none; border-left: 1px solid var(--rule); }
+.part:nth-child(even) { background: var(--tint); }
+.part h3 { position: sticky; left: 0; width: max-content; padding: .25rem .75rem 0; font-size: 1rem; line-height: 1.4; font-weight: 600; color: var(--soft); }
+.part.here h3 { color: var(--ink); }
+.steps { display: flex; padding: 0 .5rem .1rem; }
+.steps button { flex: none; width: 104px; min-height: 76px; padding: 0 .25rem; text-align: center; font-size: .875rem; line-height: 1.25; color: var(--soft); display: flex; flex-direction: column; align-items: center; cursor: inherit; }
+.steps button:hover, .steps button[aria-current] { color: var(--madder); }
+.steps button[aria-current] { font-weight: 600; }
+.steps .year { height: 1.4em; color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* the line itself, with a mark for each event, like the marks on the map */
+.steps .mark { align-self: stretch; height: 18px; margin: 0 -.25rem .15rem; background: linear-gradient(var(--rule), var(--rule)) center / 100% 2px no-repeat; display: grid; place-items: center; }
+.steps .mark::after { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--soft); }
+.steps .done .mark::after { background: var(--madder); }
+.steps button[aria-current] .mark::after { width: 11px; height: 11px; outline: 2px solid var(--madder); outline-offset: 3px; }
+/* a year in which the page has no event */
+.steps .gap { flex: none; width: 13px; margin-top: calc(.875rem * 1.4); height: 18px; background: linear-gradient(var(--rule), var(--rule)) center / 100% 2px no-repeat, linear-gradient(var(--soft), var(--soft)) center / 1px 9px no-repeat; }
+.jump { font: inherit; color: inherit; background: var(--paper); border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; min-height: 44px; padding: 0 .2rem; max-width: 11.5rem; cursor: pointer; }
+
+/* Pictures: in a clear corner of the map, and large over everything on a click. On a phone they stand below the text. */
+.photo { position: absolute; margin: 0; padding: 6px; background: var(--paper); cursor: zoom-in; }
+.photo[hidden] { display: none !important; }
+.photo button { display: block; width: 100%; cursor: inherit; }
+.photo .zoom { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; display: grid; place-items: center; background: var(--paper); color: var(--ink); }
+.photo .zoom svg { position: static; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.photo.big .zoom { position: fixed; width: 44px; height: 44px; }
+.photo img { position: static; display: block; width: 100%; height: auto; margin: 0 auto; }
+.photo figcaption { padding: .3rem .1rem 0; font-size: 14px; line-height: 1.3; color: var(--soft); }
+.show .photo figcaption { font-size: clamp(14px, .62em, 22px); }
+.photo.full { inset: 0 !important; width: auto !important; padding: 0; display: flex; flex-direction: column; }
+.photo.full button { flex: 1; min-height: 0; }
+.photo.full img { width: 100% !important; height: 100%; object-fit: contain; }
+.photo.photo.full figcaption { padding: .5rem 1.25rem; font-size: 1rem; }
+.photo.big { position: fixed; inset: 0 !important; z-index: 3; width: auto !important; padding: 1.25rem; display: flex; flex-direction: column; cursor: zoom-out; }
+.photo.big button { flex: 1; min-height: 0; }
+.photo.big img { width: 100% !important; height: 100%; object-fit: contain; }
+.photo.photo.big figcaption { text-align: center; font-size: 1.25rem; padding-top: .75rem; }
+#maps .hide { margin-left: 1rem; }
+.thumbs { display: flex; gap: .5rem; }
+.thumbs button { flex: 0 1 auto; min-width: 0; }
+.thumbs img { display: block; height: 4.8em; max-width: 100%; object-fit: cover; border-radius: 2px; }
+@media (max-width: 899px) { .thumbs { flex-wrap: wrap; } .thumbs img { height: auto; max-height: 15rem; } .photo:not(.big), #maps .hide, #maps .only { display: none; } }
+@media (min-width: 900px) { .thumbs.one { display: none; } }
+
+@media (min-width: 900px) {
+  .stage { align-content: stretch; height: calc(100vh - 3.4rem); min-height: 560px; grid-template: "map event" minmax(0, 1fr) "bar event" auto "years years" auto / minmax(0, 1fr) minmax(330px, 34%); }
+  .map { height: auto; min-height: 0; }
+  .event { overflow-y: auto; padding: 1.4rem 1.6rem; }
+  .bar { border-bottom: 0; }
+  .years { border: 0; border-top: 1px solid var(--rule); }
+}
+@media (min-width: 900px) and (max-height: 780px) {
+  .event { font-size: 1rem; padding: .6rem 1.4rem; gap: .42rem; line-height: 1.42; }
+  .event blockquote { padding: .45em .8em; }
+  .event .gu { line-height: 1.42; }
+  .event blockquote .gu { margin-bottom: .15em; }
+  .reads li { padding: 0; }
+  .event .small { font-size: 14px; }
+}
+/* Slideshow: the same thing over the whole screen, with larger words. */
+.stage.show { position: fixed; inset: 0; z-index: 2; height: auto; overflow: auto; }
+@media (min-width: 900px) {
+  .stage.show { font-size: clamp(1.0625rem, min(1.5vw, 2.55vh), 2.2rem); grid-template-columns: minmax(0, 1fr) minmax(330px, 37%); }
+  .stage.show .bar, .stage.show .years { font-size: 1rem; }
+  .stage.show .src { display: none; }
+}
+
+/* The timeline, as a page to read. */
+main { max-width: 62rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+main h2 { font-size: 1.5rem; line-height: 1.25; }
+main > p { max-width: 65ch; margin-top: .5rem; }
+.list { margin-top: 1.5rem; }
+.list section { display: grid; grid-template-columns: 9rem minmax(0, 1fr); border-top: 1px solid var(--rule); padding: 1rem 0 .4rem; }
+.list h3 { font-size: 1.15rem; line-height: 1.4; color: var(--madder); font-variant-numeric: tabular-nums; }
+.item { padding-bottom: 1.2rem; max-width: 65ch; }
+.item h4 { margin: 0; font-size: 1.15rem; line-height: 1.4; }
+.item h4 button { text-align: left; text-decoration: underline; text-decoration-color: var(--madder); text-underline-offset: .2em; }
+.item p { margin-top: .2rem; }
+.notes { margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
+.notes p { max-width: 65ch; margin-top: .5rem; }
+@media (max-width: 560px) {
+  .list section { grid-template-columns: minmax(0, 1fr); gap: .4rem; }
+  .maps button { padding: 0 .45rem; }
+  .bar { padding: .1rem .5rem; gap: 0 .5rem; } .bar .soft, .maps span { display: none; } .count { width: 4.4rem; }
+  .bar label { flex: 1; min-width: 0; } .jump { width: 100%; max-width: 8rem; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>The life of Guru Gobind Singh</h1>
+  <p class="soft">1666 to 1708. Grade 11. <a href="https://dhariwald.github.io/sikhliterature/">All readings</a></p>
+</header>
+
+<div class="stage" id="stage">
+  <div class="map" id="map"></div>
+  <div class="bar">
+    <div>
+      <button type="button" class="round" id="back" aria-label="Previous event"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <span class="count" id="count"></span>
+      <button type="button" class="round" id="next" aria-label="Next event"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button type="button" class="round" id="script" lang="pa" aria-label="Show the Gurmukhi" title="Gurmukhi (G)" aria-pressed="true">ੳ</button>
+      <button type="button" class="round" id="show" aria-label="Slideshow" title="Slideshow"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+    <div>
+      <label><span class="soft">Go to:</span> <select class="jump" id="jump"></select></label>
+    </div>
+    <div class="maps" id="maps" role="group" aria-label="Which map"></div>
+  </div>
+  <nav class="years" id="years" aria-label="Timeline"></nav>
+  <article class="event" id="event" aria-live="polite"></article>
+</div>
+
+<main>
+  <h2>The whole timeline</h2>
+  <p class="soft">Choose a title to see it on the map.</p>
+  <div class="list" id="list"></div>
+  <div class="notes">
+    <h2>The books</h2>
+    <p>The chapters linked here are our own translations of Suraj Prakash, Guru Kian Sakhian and the Dasam Granth. Every quotation comes from them. The other books are named under each event.</p>
+    <p>Sikh accounts written before British rule:</p>
+    <p>Sarup Singh Kaushish, <i>Guru Kian Sakhian</i>, edited by Piara Singh Padam. Where the number has no link, the sakhi is not translated yet.</p>
+    <p>Sukha Singh, <i>Gurbilas Patshahi 10</i>. Koer Singh, <i>Gurbilas Patshahi 10</i>. Sarup Das Bhalla, <i>Mahima Prakash</i>, part 2. The story numbers are those of our own lists of contents.</p>
+  </div>
+  <div class="notes">
+    <h2>About this map</h2>
+    <p>The events follow the order of Suraj Prakash. Where it has no year, the year comes from Guru Kian Sakhian or from modern histories. Where the Sikh accounts give another year, the event says so. On the timeline the events stand the same distance apart, because many of them fall in the same few weeks. A small mark on the line is a year with no event here.</p>
+    <p>The two close-ups of Anandpur follow the map in the Mahan Kosh of Bhai Kahn Singh Nabha (1930). It is a sketch, so it shows what stands beside what, not true distances. Lohgarh is really about 1 km from Kesgarh, Holgarh about 1.3 km, and Anandgarh and Fatehgarh about 700 m. The town had grown by 1930, and the Charan Ganga runs further west today, so neither may be as it was in the Guru's time. The Charan Ganga is a small stream in a wide bed of sand, and most of its water comes with the rains. The Satluj is not on that map. It is drawn here where it probably ran in the Guru's time, before there were dams: wide, with banks of sand, and close to Lohgarh. The Mahan Kosh says that it wore away the ground under that fort, and the low land still reaches the foot of the town. Its exact line is not known. Today it runs about 2 km from Kesgarh. The hills are only a sketch. An event has a marked place only when the books name one. For the others the map shows the whole town.</p>
+    <p>The lines join the places in order. They are not the exact roads. A hollow dot means that the spot is only roughly known. A dotted line is the road of someone other than the Guru.</p>
+    <p>The rivers are drawn where they run today. In the Guru's time some of them ran elsewhere. Hills and rivers on the larger maps come from Natural Earth and public terrain data.</p>
+  </div>
+</main>
+
+<script src="events.js"></script>
+<script src="pictures.js"></script>
+<script src="town.js"></script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const SITE = "https://dhariwald.github.io/sikhliterature/";
+  // west, south, east, north of each picture, and the part that must stay in sight
+  const MAPS = {
+    town:   { flat: true, w: -260, s: 610, e: 765, n: -70, keep: [-35, 492, 470, 40] }, // measured in dots of the map that it is drawn from
+    core:   { flat: true, ground: "town", w: -260, s: 610, e: 765, n: -70, keep: [148, 452, 428, 158] }, // the same drawing, closer
+    near:   { w: 75.5, s: 30.35, e: 77.3, n: 31.45, keep: [76.06, 30.60, 76.78, 31.33] },
+    hills:  { w: 75.0, s: 29.7, e: 79.4, n: 32.4, keep: [75.85, 30.05, 78.45, 32.12] },
+    punjab: { w: 73.2, s: 29.3, e: 77.9, n: 31.9, keep: [74.30, 29.88, 76.90, 31.70] },
+    east:   { w: 73.0, s: 22.5, e: 88.5, n: 32.8, keep: [74.4, 24.7, 86.4, 32.0] },
+    india:  { w: 64.5, s: 17.5, e: 90, n: 32.6, keep: [72.9, 18.6, 78.9, 31.7] },
+  };
+  const LABEL = { town: "Anandpur", core: "Inside the town", near: "Near Anandpur", hills: "The hills", punjab: "Punjab", east: "North India", india: "India" };
+  const TRIPMAPS = { 1: "town core near punjab east", 2: "town core near punjab", 3: "town core near hills", 4: "town core near hills", 5: "town core near", 6: "town core near punjab", 7: "town core near punjab india" };
+  const WORDS = [["To Una", 82, 62], ["To Naina Devi", 505, 50], ["To Guru ka Lahore", 360, 34], ["To Garhshankar", -118, 208], ["Satluj ferry", -92, 304], ["To Kiratpur and Ropar", 240, 505], ["Hills", 455, 330]];
+  let at = 0, map = EVENTS[0].map, shown = false, picture = 0, inset = true, big = false, full = false; // which picture; whether it shows on the map; whether it is large; whether it stands in place of the map
+  const trip = Object.fromEntries(PARTS.map(p => [p.id, p.trip]));
+  const part = Object.fromEntries(PARTS.map(p => [p.id, EVENTS.filter(e => e.part === p.id)]));
+
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  const svg = (tag, attrs = {}, ...kids) => { const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const k in attrs) e.setAttribute(k, attrs[k]); e.append(...kids); return e; };
+
+  /* Names and links of readings */
+  function source(id) {
+    if (id === "zafarnama") return ["Zafarnama", "dasam-granth/zafarnama/chapter-01/"];
+    if (id === "shabad-hazare") return ["Shabad Hazare", "dasam-granth/shabad-hazare/chapter-01/"];
+    const [, book, part, ch] = id.match(/^(rut|ayan|gks|bn)(\d*)-(\d+)$/), nn = ch.padStart(2, "0");
+    if (book === "gks") return ["Guru Kian Sakhian " + ch, `guru-kian-sakhian/patshahi-10/sakhi-${nn}/`];
+    if (book === "bn") return ["Bachittar Natak " + ch, `dasam-granth/bachittar-natak/chapter-${nn}/`];
+    return [(book === "rut" ? "Rut " : "Ayan ") + part + "." + ch, `suraj-prakash/${book}-${part}/ansu-${nn}/`];
+  }
+  const curly = t => t.replace(/(^|[\s"])'(?=\w)/g, "$1‘").replace(/'/g, "’").replace(/(^|[\s‘])"(?=[\w‘])/g, "$1“").replace(/"/g, "”");
+  const link = (id, text) => el("a", { href: SITE + source(id)[1], target: "_blank", rel: "noopener", textContent: text });
+
+  // name of the book, and what its numbers count
+  const BOOKS = { gks: ["Guru Kian Sakhian", ""], sukha: ["Sukha Singh", "stor"], koer: ["Koer Singh", "stor"], mahima: ["Mahima Prakash", "stor"], bal: ["Grewal and Bal", "page"], fauja: ["Fauja Singh and Talib", "page"], grewal: ["Grewal", "chapter"] };
+  const books = e => e.src.map(s => {
+    const [id, ...n] = s.split(" "), v = n.join(" "), [name, unit] = BOOKS[id], many = /to|,/.test(v);
+    return name + (unit ? ", " + (unit === "stor" ? (many ? "stories" : "story") : unit + (many ? "s" : "")) : "") + " " + v;
+  }).join("; ");
+  const photos = e => PICTURES[e.id] || [];
+  // where the map would only repeat one already seen (same view, same place), the picture stands in its place, unless the file is too small for that
+  const repeats = i => { const e = EVENTS[i], p = photos(e)[0]; return !!p && Math.max(p.w, p.h) >= 500 && EVENTS.slice(0, i).some(x => x.map === e.map && x.at === e.at); };
+  const photo = p => el("img", { src: "pictures/" + p.file, alt: p.caption || "" });
+
+  /* The map */
+  // too close together to name on the map of the whole road south
+  const HIDE = new Set("nirmohgarh basali sarsa kotla chamkaur kheri morinda sirhind machhiwara jattpura dina kotkapura chhatiana".split(" "));
+  const TINY = new Set("nirmohgarh basali sarsa kotla kheri morinda".split(" ")); // and on the Punjab map
+  const yOf = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+  const pics = {};
+  for (const m in MAPS) pics[m] = ["light", "dark"].map(t => el("img", { className: t, alt: "", loading: "lazy", src: `maps/${MAPS[m].ground || m}-${t}.webp` }));
+  const over = svg("svg", { role: "img" });
+  const frame = el("figure", { className: "photo", hidden: true });
+  frame.addEventListener("click", () => { big = !big; drawPhoto(); });
+  $("map").append(...Object.values(pics).flat(), over, frame);
+  // the name a place goes by on a map: Kesgarh on the close-up is simply Anandpur on the others
+  const on = (id, m) => MAPS[m].flat ? (PLACES[id].town ? id : null) : PLACES[id].of || id;
+  function fits(id, m) {
+    if (MAPS[m].flat && id === "anandpur") return EVENTS[at].map === "town"; // in the town, but the books name no spot
+    if (MAPS[m].flat) { const t = PLACES[id].town, [w, s, e, n] = MAPS[m].keep; return !!t && (m === "town" || t[0] > w && t[0] < e && t[1] > n && t[1] < s); }
+    const [lo, la] = PLACES[on(id, m)].ll, M = MAPS[m], x = (M.e - M.w) * .02, y = (M.n - M.s) * .02;
+    return lo > M.w + x && lo < M.e - x && la > M.s + y && la < M.n - y;
+  }
+
+  function drawMap() {
+    const M = MAPS[map], W = $("map").clientWidth, H = $("map").clientHeight;
+    if (!W || !H) return;
+    const uw = M.e - M.w, top = yOf(M.flat ? 0 : M.n), uh = M.flat ? M.s - M.n : (top - yOf(M.s)) * 180 / Math.PI;
+    const X = lon => lon - M.w, Y = lat => M.flat ? lat - M.n : (top - yOf(lat)) * 180 / Math.PI;
+    const [kw, ks, ke, kn] = M.keep, kx = [X(kw), X(ke)], ky = [Y(kn), Y(ks)];
+    const fit = Math.min(W / (kx[1] - kx[0]), H / (ky[1] - ky[0]));
+    const scale = Math.max(Math.min(fit, Math.max(fit * .82, W / uw, H / uh)), Math.min(fit, Math.max(W / uw, H / uh)));
+    const place = (size, full, mid) => full <= size ? (size - full) / 2 : Math.min(0, Math.max(size - full, size / 2 - mid));
+    const ox = place(W, uw * scale, (kx[0] + kx[1]) / 2 * scale), oy = place(H, uh * scale, (ky[0] + ky[1]) / 2 * scale);
+    const P = id => { const [lo, la] = M.flat ? PLACES[id].town : PLACES[id].ll; return [ox + X(lo) * scale, oy + Y(la) * scale]; };
+    for (const m in pics) for (const i of pics[m]) { i.hidden = m !== map; i.style.cssText = m === map ? `left:${ox}px;top:${oy}px;width:${uw * scale}px;height:${uh * scale}px` : "display:none"; }
+    over.replaceChildren(); over.setAttribute("aria-label", "Map: " + LABEL[map] + ". Now at " + PLACES[on(EVENTS[at].at, map) || EVENTS[at].at].name + ".");
+
+    if (M.flat) drawTown(over, scale, (x, y) => [ox + X(x * TOWN.k) * scale, oy + Y(y * TOWN.k) * scale], on(EVENTS[at].at, map));
+    const line = (ids, cls) => over.append(svg("polyline", { class: "road " + cls, points: ids.map(i => P(i).map(n => n.toFixed(1)).join()).join(" ") }));
+    // only the journey we are on: its road, and the places along it
+    const t = trip[EVENTS[at].part], mine = EVENTS.filter(e => trip[e.part] === t), legs = [], first = {}, flat = !!M.flat;
+    if (flat) { for (const e of EVENTS) if (PLACES[e.at].town && !(e.at in first)) first[e.at] = 0; }
+    else {
+      let last = t === 1 ? mine[0].at : "anandpur"; first[last] = EVENTS.indexOf(mine[0]);
+      for (const e of mine) {
+        const i = EVENTS.indexOf(e), to = on(e.at, map);
+        for (const p of [...(e.via || []), ...(e.branch ? e.branch.via : []), to]) if (!(p in first)) first[p] = i;
+        if (e.branch) legs.push([i, [e.branch.from, ...e.branch.via, to], "family"]);
+        else { if (e.via || to !== last) legs.push([i, [last, ...(e.via || []), to], ""]); last = to; }
+      }
+      // short round trips by Anandpur are only clear on the close map
+      if (map !== "near") for (let k = legs.length; k--;) if (EVENTS[legs[k][0]].local || (map === "india" && legs[k][2])) legs.splice(k, 1);
+    }
+    for (const [i, ids, c] of legs) if (i > at) line(ids, c + " ahead");
+    for (const [i, ids, c] of legs) if (i <= at) line(ids, c);
+
+    const size = Math.round(Math.max(14, Math.min(26, Math.min(W / 50, H / 28))));
+    if (flat) for (const [w, x, y] of WORDS) { const e = svg("text", { class: "word", x: ox + X(x) * scale, y: oy + Y(y) * scale, "font-size": Math.max(13, size * .85) }); e.textContent = w; over.append(e); }
+    const now = on(EVENTS[at].at, map), wide = map === "east" || map === "india";
+    const names = Object.keys(PLACES).filter(id => (id === now || !PLACES[id].own) && (id in first || (PLACES[id].ctx || []).includes(map)) && (!flat ? fits(id, map) : (([x, y], w) => y > 24 && y < H - 12 && x > (w ? 115 : 12) && x < W - 12)(PLACES[id].town ? P(id) : [-1, -1], PLACES[id].side === "w")) && !(id !== now && (wide && t === 7 && HIDE.has(id) || map === "punjab" && TINY.has(id))));
+    names.sort((a, b) => (a === now) - (b === now));
+    for (const id of names) {
+      const p = PLACES[id], [x, y] = P(id), here = id === now, r = size * (here ? .42 : p.minor ? .22 : .32);
+      const side = typeof p.side === "string" ? p.side : p.side[map] || "e", gap = r + size * (here ? .75 : .4);
+      const pos = { e: [gap, size * .35, "start"], w: [-gap, size * .35, "end"], ne: [gap * .3, -gap * 1.05, "start"], nw: [-gap * .3, -gap * .75, "end"], n: [0, -gap, "middle"], s: [0, gap + size * .7, "middle"], sw: [-gap * .5, gap + size * .7, "end"], se: [gap * .5, gap + size * .6, "start"] }[side];
+      const g = svg("g", { class: ["place", here && "now", p.minor && "minor", p.about && "about", (first[id] ?? (flat ? 0 : Infinity)) > at && "ahead"].filter(Boolean).join(" ") });
+      const stop = Math.max(EVENTS.findIndex(e => trip[e.part] === t && on(e.at, map) === id), flat ? EVENTS.findIndex(e => e.at === id) : -1);
+      if (stop >= 0) { g.append(svg("circle", { cx: x, cy: y, r: Math.max(18, r), fill: "transparent" })); g.addEventListener("click", () => go(stop)); }
+      if (here) g.append(svg("circle", { class: "ring", cx: x, cy: y, r: r * 1.75 }));
+      g.append(svg("circle", { class: "spot", cx: x, cy: y, r }));
+      const label = svg("text", { x: x + pos[0], y: y + pos[1], "text-anchor": pos[2], "font-size": here ? size * 1.15 : p.minor ? Math.max(13, size * .85) : size });
+      label.textContent = p.name; if (!(p.tight && W < 500)) g.append(label); over.append(g);
+    }
+    // no words cut off by the edge of the map, or under the name of a place
+    if (flat) for (const t of over.querySelectorAll("text.word, text.water")) { const b = t.getBBox(); const met = t.matches(".word") && [...over.querySelectorAll(".place text")].some(q => { const c = q.getBBox(); return b.x < c.x + c.width && b.x + b.width > c.x && b.y < c.y + c.height && b.y + b.height > c.y; });
+      if (met || b.x < 2 || b.y < 0 || b.x + b.width > W - 2 || b.y + b.height > H) t.remove(); }
+    if (flat) moreNames(size, scale, ox, oy, X, Y, W, H);
+    drawPhoto();
+  }
+
+  /* The plan of the town, from town.js: ground, streets, blocks, buildings and steps */
+  function drawTown(over, scale, at, now) {
+    const pts = s => s.split(" ").map(q => at(...q.split(",").map(Number))), str = s => pts(s).map(q => q.map(n => n.toFixed(1)).join()).join(" ");
+    const g = svg("g", { class: "town" }), u = scale * TOWN.k; // u = one dot of the diagram, on the screen
+    const poly = (s, c) => g.append(svg("polygon", { class: c, points: str(s) })), path = (s, c, w) => g.append(svg("polyline", { class: c, points: str(s), "stroke-width": w }));
+    for (const s of TOWN.banks) path(s, "bank", 1.25);
+    for (const s of TOWN.roads) path(s, "case", 15 * u + 2);
+    poly(TOWN.ground, "ground");
+    for (const s of TOWN.roads) path(s, "street", 15 * u);
+    for (const s of TOWN.tracks) { g.append(svg("polyline", { class: "track", points: str(s), "stroke-width": Math.max(1.75, 4 * u), "stroke-dasharray": `${9 * u + 3} ${6 * u + 3}` })); }
+    for (const s of TOWN.blocks) poly(s, "block");
+    for (const s of TOWN.walls) path(s, "wall", 1);
+    for (const s of TOWN.buildings) poly(s, "house");
+    for (const s of TOWN.towers) { const [x, y] = pts(s)[0]; g.append(svg("circle", { class: "house", cx: x, cy: y, r: 7 * u })); }
+    for (const id in TOWN.sites) poly(TOWN.sites[id], "site" + (id === now ? " here" : ""));
+    for (const s of TOWN.steps) {
+      poly(s, "step");
+      const [a, b, c, d] = pts(s), long = Math.hypot(b[0] - a[0], b[1] - a[1]) > Math.hypot(d[0] - a[0], d[1] - a[1]), [p, q, v, w] = long ? [a, b, d, c] : [a, d, b, c];
+      for (let i = 1, n = Math.max(4, Math.round(Math.hypot(q[0] - p[0], q[1] - p[1]) / 4)); i < n; i++) { const f = i / n, m = (h, k) => [h[0] + (k[0] - h[0]) * f, h[1] + (k[1] - h[1]) * f], [x1, y1] = m(p, q), [x2, y2] = m(v, w); g.append(svg("line", { class: "wall", x1, y1, x2, y2, "stroke-width": .75 })); }
+    }
+    for (const w of TOWN.wells) { const [x, y] = pts(w)[0]; g.append(svg("circle", { class: "well", cx: x, cy: y, r: Math.max(2, 6 * u) })); }
+    const [wx, wy] = pts(TOWN.well)[0]; g.append(svg("circle", { class: "well", cx: wx, cy: wy, r: 14 * u }));
+    TOWN.stream.forEach((s, i) => {
+      g.append(svg("path", { id: "stream" + i, d: "M" + str(s).replaceAll(" ", " L"), fill: "none" }));
+      const t = svg("text", { class: "water", "font-size": Math.max(13, Math.min(24, 22 * u)) }), tp = svg("textPath", { href: "#stream" + i, startOffset: "50%", "text-anchor": "middle" });
+      tp.textContent = "Charan Ganga"; t.append(tp); g.append(t);
+    });
+    // the name of the river, small enough for the stretch of it that is in view
+    for (const way of TOWN.river) {
+      const all = pts(way), seen = all.filter(q => q[0] > 8 && q[1] < $("map").clientHeight - 8), len = seen.length < 2 ? 0 : seen.slice(1).reduce((n, q, i) => n + Math.hypot(q[0] - seen[i][0], q[1] - seen[i][1]), 0);
+      const fs = Math.max(14, Math.min(32, 40 * u)); if (len < fs * 4) continue;
+      g.append(svg("path", { id: "satluj", d: "M" + seen.map(q => q.map(n => n.toFixed(1)).join()).join(" L"), fill: "none" }));
+      const t = svg("text", { class: "water river", "font-size": fs, dy: fs * .3 }), tp = svg("textPath", { href: "#satluj", startOffset: "50%", "text-anchor": "middle" });
+      tp.textContent = len > fs * 10.5 ? "Satluj (likely course)" : "Satluj"; t.append(tp); g.append(t); break;
+    }
+    // north, as the diagram has it
+    const [nx, ny] = [$("map").clientWidth - 34, $("map").clientHeight - 40];
+    const n = svg("g", { class: "north", transform: `translate(${nx} ${ny}) rotate(9)` }, svg("path", { d: "M0 18V-14M-5 -7L0 -15L5 -7" })); const nt = svg("text", { x: 0, y: -21, "text-anchor": "middle", "font-size": 14 }); nt.textContent = "N"; n.append(nt); g.append(n);
+    over.append(g);
+  }
+  // the other places the diagram names, wherever there is room for the words
+  function moreNames(size, scale, ox, oy, X, Y, W, H) {
+    const hit = (a, b) => a.x < b.x + b.width + 3 && a.x + a.width + 3 > b.x && a.y < b.y + b.height && a.y + a.height > b.y;
+    const taken = [...over.querySelectorAll(".place text, .place .spot, .place .ring, .word")].map(x => x.getBBox());
+    for (const [name, px, py, first, close] of TOWN.names) {
+      if (close && map !== "core") continue;
+      const x = ox + X(px * TOWN.k) * scale, y = oy + Y(py * TOWN.k) * scale; if (x < 0 || y < 0 || x > W || y > H) continue;
+      const g = svg("g", { class: "word small" }), fs = Math.max(13, size * .8), t = svg("text", { "font-size": fs }); t.textContent = name;
+      if (name !== "Stepwell") g.append(svg("circle", { class: "dot", cx: x, cy: y, r: Math.max(2.5, size * .2) }));
+      g.append(t); over.append(g);
+      const far = size * .2 + 5 + (name === "Stepwell" ? 12 * scale * TOWN.k : 0), can = { e: [far, fs * .35, "start"], w: [-far, fs * .35, "end"], s: [0, far + fs * .8, "middle"], n: [0, -far, "middle"], es: [far, fs * 1.05, "start"], ws: [-far, fs * 1.05, "end"] };
+      const ok = (first.includes(" ") ? first.split(" ") : [first, "e", "w", "es", "ws", "s", "n"]).some(k => { const [dx, dy, a] = can[k]; t.setAttribute("x", x + dx); t.setAttribute("y", y + dy); t.setAttribute("text-anchor", a); const b = t.getBBox(); return b.x > 2 && b.x + b.width < W - 2 && !taken.some(q => hit(b, q)); });
+      if (ok) taken.push(t.getBBox()); else g.remove();
+    }
+    for (const [name, px, py, close] of TOWN.quarters) {
+      if (close && map !== "core") continue;
+      const t = svg("text", { class: "word", x: ox + X(px * TOWN.k) * scale, y: oy + Y(py * TOWN.k) * scale + 5, "text-anchor": "middle", "font-size": Math.max(13, size * .68) }); t.textContent = name; over.append(t);
+      const b = t.getBBox(); if (b.x < 2 || b.x + b.width > W - 2 || b.y < 0 || b.y + b.height > H || taken.some(q => hit(b, q))) t.remove(); else taken.push(b);
+    }
+  }
+
+  /* The picture: in the corner of the map where it hides the least, and never the place we are at */
+  function drawPhoto() {
+    const p = photos(EVENTS[at])[picture], W = $("map").clientWidth, H = $("map").clientHeight;
+    frame.classList.toggle("big", !!p && big); frame.classList.toggle("full", !!p && full && !big);
+    frame.hidden = !p || !inset && !big && !full; if (frame.hidden) return;
+    if (frame.dataset.file !== p.file) {
+      frame.dataset.file = p.file;
+      frame.replaceChildren(el("button", { type: "button" }, photo(p), el("span", { className: "zoom" })), el("figcaption", { textContent: [p.caption, p.credit].filter(Boolean).join(". ") }));
+    }
+    frame.firstChild.setAttribute("aria-label", (big ? "Close the picture: " : "Show the picture large: ") + p.caption);
+    const z = svg("svg", { viewBox: "0 0 24 24" }); z.append(svg("path", { d: big ? "M6 6l12 12M18 6L6 18" : "M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" })); frame.querySelector(".zoom").replaceChildren(z);
+    frame.title = big ? "Close" : "Click to make it bigger";
+    if (big || full) return;
+    const M = $("map").getBoundingClientRect(), marks = [];
+    for (const g of over.querySelectorAll(".place, .word")) {
+      const now = g.classList.contains("now");
+      for (const x of g.matches("text") ? [g] : g.querySelectorAll("text, .spot, .ring")) { const b = x.getBoundingClientRect(); marks.push([b.left - M.left, b.top - M.top, b.right - M.left, b.bottom - M.top, now ? 1000 : g.classList.contains("ahead") ? 6 : 9]); }
+    }
+    for (const x of over.querySelectorAll(".town .river")) { const b = x.getBBox(); marks.push([b.x, b.y, b.x + b.width, b.y + b.height, 30]); }
+    for (const x of over.querySelectorAll(".town .house, .town .block")) { const b = x.getBBox(); marks.push([b.x, b.y, b.x + b.width, b.y + b.height, 4]); }
+    for (const l of over.querySelectorAll(".road:not(.ahead)")) for (let k = 0, n = l.getTotalLength(); k < n; k += 25) { const q = l.getPointAtLength(k); marks.push([q.x, q.y, q.x, q.y, .5]); }
+    let best;
+    for (const f of [1, .85, .7, .55]) {
+      const w = p.w * Math.min(W * .38 / p.w, H * .52 / p.h) * f, wide = Math.max(w, 150) + 12;
+      frame.style.width = wide + "px"; frame.querySelector("img").style.width = w + "px";
+      // the height is worked out, because the file may not have arrived yet
+      const h = w * p.h / p.w + 12 + frame.lastChild.offsetHeight, m = 12;
+      for (const x of [W - wide - m, m]) for (const y of [m, H - h - m]) {
+        const cost = marks.reduce((n, b) => n + (b[0] < x + wide + 4 && b[2] > x - 4 && b[1] < y + h + 4 && b[3] > y - 4 ? b[4] : 0), (1 - f) * 12);
+        if (!best || cost < best.cost - .01) best = { cost, x, y, wide, w };
+      }
+    }
+    frame.style.width = best.wide + "px"; frame.querySelector("img").style.width = best.w + "px";
+    frame.style.left = best.x + "px"; frame.style.top = best.y + "px";
+  }
+
+  /* The event beside the map */
+  function drawEvent() {
+    const e = EVENTS[at], p = PLACES[e.at], quote = el("blockquote");
+    if (e.quote) {
+      const [text, from, verse] = e.quote;
+      quote.append(el("div", { className: "gu", lang: "pa" }, ...e.gu.split(" / ").map(l => el("div", { textContent: l }))));
+      for (const l of curly(text.replaceAll("*", "")).split(" / ")) quote.append(el("div", { textContent: l }));
+      const cite = el("cite", { className: "soft" }); cite.append(link(from, source(from)[0] + (verse ? ", verse " + verse : ""))); quote.append(cite);
+    }
+    const reads = el("ul", { className: "reads small" });
+    for (const r of e.read) {
+      const name = source(r)[0], li = el("li");
+      li.append(link(r, name === READINGS[r] ? name : curly(name + ", " + READINGS[r]))); reads.append(li);
+    }
+    const box = $("event");
+    box.replaceChildren(
+      el("div", {}, el("p", { className: "when", textContent: e.date }), el("h2", { textContent: curly(e.title) }),
+        el("p", { className: "soft" }, (p.of ? "Anandpur, " : "") + p.name, p.gu ? el("span", { className: "gu", lang: "pa", textContent: "  " + p.gu }) : "", p.about ? " (rough position)" : "")),
+      el("p", { textContent: curly(e.text) }));
+    if (photos(e).length) {
+      const row = el("div", { className: photos(e).length > 1 ? "thumbs" : "thumbs one" });
+      photos(e).forEach((p, i) => { const b = el("button", { type: "button", ariaLabel: "Show the picture large" }, photo(p)); b.addEventListener("click", () => { picture = i; big = true; draw(); }); row.append(b); });
+      row.querySelectorAll("img").forEach(m => m.addEventListener("load", fitEvent, { once: true }));
+      box.append(row);
+    }
+    if (e.quote) box.append(quote);
+    if (e.differ) box.append(el("p", { className: "small", textContent: curly(e.differ) }));
+    if (e.read.length) box.append(reads);
+    if (e.src.length) box.append(el("p", { className: "small soft src", textContent: "Also in: " + books(e) + "." }));
+    fitEvent();
+  }
+
+  // in the slideshow a long event is set a little smaller, so that nobody has to scroll in class
+  function fitEvent() {
+    const box = $("event"); box.style.fontSize = ""; box.scrollTop = 0;
+    if (!shown || innerWidth < 900) return;
+    const full = parseFloat(getComputedStyle(box).fontSize);
+    for (let f = .97; f > .8 && full * f >= 16 && box.scrollHeight > box.clientHeight + 1; f -= .03) box.style.fontSize = full * f + "px";
+  }
+
+  /* The timeline: one line, with the parts of his life as stretches of it */
+  const strip = el("div", { className: "line" }), steps = []; $("years").append(strip);
+  const yearOf = e => +e.year.match(/\d{4}/)[0], plain = e => e.year.replace("About ", ""); // the event itself says "about"
+  const span = es => { const y = es.flatMap(e => e.year.match(/\d{4}/g)), a = Math.min(...y), z = Math.max(...y); return a === z ? "" + a : a + " to " + z; };
+  for (const p of PARTS) {
+    const row = el("div", { className: "steps" });
+    for (const e of part[p.id]) {
+      const i = EVENTS.indexOf(e), last = EVENTS[i - 1];
+      // events stand the same distance apart; each year without one adds a small mark
+      if (last) for (let y = yearOf(last) + 1; y < yearOf(e); y++) row.append(el("i", { className: "gap", title: y }));
+      const b = el("button", { type: "button", title: e.date }, el("span", { className: "year", textContent: last && last.part === e.part && plain(last) === plain(e) ? "" : plain(e) }), el("span", { className: "mark" }), el("span", { textContent: curly(e.short) }));
+      b.setAttribute("aria-label", e.title + ", " + e.date); b.addEventListener("click", () => go(i)); steps.push(b); row.append(b);
+    }
+    strip.append(el("section", { className: "part" }, el("h3", { textContent: p.name }), row));
+    $("jump").append(el("option", { value: p.id, textContent: p.name }));
+
+    const items = el("div");
+    for (const e of part[p.id]) {
+      const t = el("button", { type: "button", textContent: curly(e.title) });
+      t.addEventListener("click", () => { go(EVENTS.indexOf(e)); $("stage").scrollIntoView(); });
+      const item = el("div", { className: "item" }, el("h4", {}, t), el("p", { className: "soft", textContent: e.date + ", " + (PLACES[e.at].of ? "Anandpur, " : "") + PLACES[e.at].name }), el("p", { textContent: curly(e.text) }));
+      if (e.differ) item.append(el("p", { textContent: curly(e.differ) }));
+      const r = el("p", { className: "soft" }, e.read.length ? "Read: " : "No chapter translated yet.");
+      e.read.forEach((id, k) => r.append(k ? ", " : "", link(id, source(id)[0])));
+      item.append(r);
+      if (e.src.length) item.append(el("p", { className: "soft", textContent: "Also in: " + books(e) + "." }));
+      items.append(item);
+    }
+    $("list").append(el("section", {}, el("div", {}, el("h3", { textContent: p.name }), el("p", { className: "soft", textContent: span(part[p.id]) })), items));
+  }
+  $("jump").addEventListener("change", () => { go(EVENTS.indexOf(part[$("jump").value][0])); $("jump").blur(); });
+  function drawYears() {
+    const here = EVENTS[at].part; $("jump").value = here;
+    steps.forEach((b, i) => { b.classList.toggle("done", i <= at); i === at ? b.setAttribute("aria-current", "step") : b.removeAttribute("aria-current"); });
+    [...strip.children].forEach((x, i) => x.classList.toggle("here", PARTS[i].id === here));
+    centre();
+  }
+  function centre() { const b = steps[at].getBoundingClientRect(), s = strip.getBoundingClientRect(); strip.scrollLeft += b.left + b.width / 2 - s.left - s.width / 2; }
+  // drag the line with the mouse; a finger scrolls it already
+  let from = null, moved = false;
+  strip.addEventListener("pointerdown", ev => { moved = false; if (ev.pointerType === "mouse" && ev.button === 0 && ev.offsetY < strip.clientHeight) from = [ev.clientX, strip.scrollLeft]; });
+  addEventListener("pointermove", ev => { if (!from) return; const d = ev.clientX - from[0]; if (Math.abs(d) > 5) { moved = true; strip.classList.add("drag"); } if (moved) strip.scrollLeft = from[1] - d; });
+  addEventListener("pointerup", () => { from = null; strip.classList.remove("drag"); });
+  strip.addEventListener("click", ev => { if (moved) { ev.stopPropagation(); ev.preventDefault(); moved = false; } }, true);
+
+  function drawMaps() {
+    const e = EVENTS[at], t = trip[e.part], list = TRIPMAPS[t].split(" ").filter(m => fits(e.at, m) || m === e.map);
+    const make = (name, pressed, act) => { const b = el("button", { type: "button", textContent: name }); b.setAttribute("aria-pressed", pressed); b.addEventListener("click", act); return b; };
+    $("maps").replaceChildren(el("span", { textContent: "Map view:" }), ...(repeats(at) ? [make("Picture", full, () => { full = true; draw(); })] : []),
+      ...list.map(m => { const b = make(LABEL[m], !full && map === m, () => { map = m; full = false; draw(); }); b.dataset.map = m; return b; }));
+    if (repeats(at)) $("maps").children[1].className = "only";
+    if (photos(e).length && !full) { const b = el("button", { type: "button", className: "hide", textContent: inset ? "Hide picture" : "Show picture" }); b.addEventListener("click", () => { inset = !inset; draw(); }); $("maps").append(b); }
+  }
+
+  function draw() {
+    drawMap(); drawEvent();
+    drawMaps(); drawYears();
+    $("count").textContent = at + 1 + " of " + EVENTS.length;
+    $("back").disabled = !at; $("next").disabled = at === EVENTS.length - 1;
+    for (const id of ["back", "next"]) $(id).style.opacity = $(id).disabled ? .3 : 1;
+  }
+  function go(i) {
+    if (i < 0 || i >= EVENTS.length) return;
+    at = i; map = EVENTS[i].map; picture = 0; big = false; full = repeats(i) && innerWidth >= 900; draw();
+    try { history.replaceState(null, "", "#" + EVENTS[i].id); } catch {}
+  }
+  function fromHash() { const i = EVENTS.findIndex(e => "#" + e.id === location.hash); if (i >= 0 && i !== at) go(i); }
+
+  /* Slideshow: real full screen where the browser allows it, otherwise the whole window */
+  function setShow(on) { shown = on; $("stage").classList.toggle("show", on); $("show").setAttribute("aria-label", on ? "Close slideshow" : "Slideshow"); $("show").title = on ? "Close slideshow" : "Slideshow"; drawMap(); fitEvent(); }
+  $("show").addEventListener("click", async () => {
+    if (shown) { if (document.fullscreenElement) await document.exitFullscreen(); setShow(false); return; }
+    setShow(true);
+    try { await $("stage").requestFullscreen(); } catch {}
+  });
+  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) setShow(false); });
+
+  /* Gurmukhi on or off, as on the reading pages: the button or G. Remembered in this browser. */
+  function setScript(on) {
+    document.documentElement.classList.toggle("no-gu", !on); $("script").setAttribute("aria-pressed", on); fitEvent();
+    try { localStorage.setItem("timeline-gurmukhi", on ? "on" : "off"); } catch {}
+  }
+  const scriptOn = () => !document.documentElement.classList.contains("no-gu");
+  try { if (localStorage.getItem("timeline-gurmukhi") === "off") setScript(false); } catch {}
+  $("script").addEventListener("click", () => setScript(!scriptOn()));
+
+  $("back").addEventListener("click", () => go(at - 1));
+  $("next").addEventListener("click", () => go(at + 1));
+  addEventListener("keydown", ev => {
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (ev.key === "ArrowRight" || ev.key === "PageDown" && shown) { ev.preventDefault(); go(at + 1); }
+    else if (ev.key === "ArrowLeft" || ev.key === "PageUp" && shown) { ev.preventDefault(); go(at - 1); }
+    else if (ev.key.toLowerCase() === "g") setScript(!scriptOn());
+    else if (ev.key === "Escape" && big) { big = false; drawPhoto(); }
+    else if (ev.key === "Escape" && shown && !document.fullscreenElement) setShow(false);
+  });
+  addEventListener("hashchange", fromHash);
+  new ResizeObserver(() => { if (full && innerWidth < 900) { full = false; drawMaps(); } drawMap(); fitEvent(); centre(); }).observe($("map"));
+  fromHash(); draw();
+}
+</script>
+</body>
+</html>
