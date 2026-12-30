@@ -253,12 +253,12 @@ grades:
         - read: suraj-prakash/ras-7/31
 
       # Class 35
-      - - {read: suraj-prakash/ras-7/32, title: "The Horse Grieves for the Guru"}
-        - {read: suraj-prakash/ras-7/33, title: "The Second Horse, and Jodh Rai"}
+      - - {read: suraj-prakash/ras-7/32, title: "The Horse That Wept"}
+        - {read: suraj-prakash/ras-7/33, title: "Bidhi Chand Is Sent Again"}
 
       # Class 36
-      - - {read: suraj-prakash/ras-7/34, title: "Bhai Bidhi Chand Dressed as a Fortune Teller"}
-        - {read: suraj-prakash/ras-7/35, title: "Bhai Bidhi Chand Reaches the Darbar"}
+      - - {read: suraj-prakash/ras-7/34, title: "Bidhi Chand’s Disguise"}
+        - {read: suraj-prakash/ras-7/35, title: "The Tracker at the Shah’s Court"}
 
       # Class 37
       - - read: suraj-prakash/ras-7/36
