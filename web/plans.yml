@@ -312,7 +312,7 @@ grades:
       - - text: "Slides: Bhagauti, and Manifesting Shakti"
 
       # Class 6
-      - - text: "Mahima Prakash, the devi prasang, 17 to 43"
+      - - {read: mahima-prakash/patshahi-10/17, part: "the devi prasang, verses 17 to 43"}
         - {read: suraj-prakash/rut-3/12, part: "from verse 19"}
 
       # Class 7
@@ -334,7 +334,7 @@ grades:
 
       # Class 11
       - - read: suraj-prakash/rut-3/21
-        - text: "Koer Singh, Meeting with the Kings"
+        - read: gurbilas-patshahi-10/chapters/9
 
       # Class 12
       - - read: suraj-prakash/rut-3/22
@@ -371,7 +371,7 @@ grades:
         - read: suraj-prakash/rut-3/27
 
       # Class 21
-      - - text: "Guru Kian Sakhian, Sakhi 37 (the end)"
+      - - {read: guru-kian-sakhian/patshahi-10/37, part: "the end"}
         - read: guru-kian-sakhian/patshahi-10/73
         - read: suraj-prakash/rut-3/33
 
@@ -436,7 +436,8 @@ grades:
         - read: suraj-prakash/ayan-1/12
 
       # Class 38
-      - - text: "Guru Kian Sakhian, Sakhi 91 and 92: Mai Bhago"
+      - - read: guru-kian-sakhian/patshahi-10/91
+        - read: guru-kian-sakhian/patshahi-10/92
         - {read: suraj-prakash/ayan-1/16, part: "from verse 27"}
 
       # Class 39
