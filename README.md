@@ -82,6 +82,9 @@ settings are in six tabs, each divided under headings:
 | **Navigate** | go to verse, progress bar, sidebars, auto-scroll |
 | **Notes** | highlights, notes and bookmarks |
 
+On a phone the settings fill the lower half of the screen and scroll inside it, so the text
+stays in view above them while it changes.
+
 A new setting goes in the tab and under the heading that say what it changes. There is no tab
 for leftovers, on purpose. The tabs are listed near the end of `build()` in
 `web/docs/assets/reader.js`.

@@ -1694,13 +1694,42 @@
     function showPanel(on) {
       panel.hidden = !on;
       setBtn.setAttribute('aria-expanded', String(on));
+      /* On a phone the slide moves into the room above the panel (reading.css). */
+      document.body.classList.toggle('rdr-set-open', on);
+      if (para) refit();
       if (on) syncMargins();
     }
+
+    /* On a phone the page shows above the panel. A setting that makes it longer
+       or shorter must not carry off the verse being read. */
+    var phone = window.matchMedia('(max-width: 44.9375em)');
+    function holdPlace() {
+      if (!phone.matches || para || window.scrollY < 200 || !hasBlocks()) return;
+      var line = window.innerHeight * 0.22, e = window.SIKHLIT_READER.here();
+      if (!e) return;
+      var b = e.getBoundingClientRect();
+      var part = Math.max(0, line - b.top) / Math.max(1, b.height), gap = Math.max(0, b.top - line);
+      requestAnimationFrame(function () {
+        if (para || !e.isConnected) return;
+        var n = e.getBoundingClientRect();
+        if (n.height) window.scrollBy(0, n.top + part * n.height - gap - line);
+      });
+    }
+    ['input', 'change', 'click'].forEach(function (type) {
+      panel.addEventListener(type, function (e) {
+        if (e.target.closest('.rdr-group') && !e.target.closest('.rdr-goto')) holdPlace();
+      }, true);
+    });
 
     /* Tabs. One with nothing in it for this page is left out. */
     var TAB = 'sikhlit.reader.tab', tabs = [];
     var tabRow = el('<div class="rdr-tabs" role="tablist"></div>');
-    panel.appendChild(tabRow);
+    var head = el('<div class="rdr-head"></div>');
+    var closeBtn = el('<button type="button" class="rdr-close-set" aria-label="Close settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>');
+    closeBtn.addEventListener('click', function () { showPanel(false); setBtn.focus(); });
+    head.appendChild(tabRow);
+    head.appendChild(closeBtn);
+    panel.appendChild(head);
     /* Settings that go together, under a heading. */
     function group(title, items, kind) {
       items = items.filter(Boolean);
@@ -1728,6 +1757,8 @@
         t.b.setAttribute('aria-selected', String(t === on));
         t.b.tabIndex = t === on ? 0 : -1;
       });
+      /* the row of tabs slides sideways where the letters are large */
+      tabRow.scrollLeft = on.b.offsetLeft - (tabRow.clientWidth - on.b.offsetWidth) / 2;
       panel.scrollTop = 0;
       try { localStorage.setItem(TAB, on.title); } catch (e) {}
     }
@@ -2190,13 +2221,14 @@
       if (dy > 0) forward(); else back();
     }, { passive: false });
 
-    var tx = 0, ty = 0;
+    var tx = 0, ty = 0, swipe = false;
     document.addEventListener('touchstart', function (e) {
-      if (!para || e.touches.length !== 1) return;
+      swipe = para && e.touches.length === 1 && !e.target.closest('.rdr-panel');   /* a slider is not a swipe */
+      if (!swipe) return;
       tx = e.touches[0].clientX; ty = e.touches[0].clientY;
     }, { passive: true });
     document.addEventListener('touchend', function (e) {
-      if (!para || !e.changedTouches.length) return;
+      if (!para || !swipe || !e.changedTouches.length) return;
       var dx = e.changedTouches[0].clientX - tx;
       var dy = e.changedTouches[0].clientY - ty;
       if (!getSelection().isCollapsed) return;       /* choosing words, not turning the slide */
@@ -2205,7 +2237,8 @@
 
     /* The opening slide is measured, so measure again when the window changes,
        or when its words change size because a typeface has just arrived. */
-    window.addEventListener('resize', function () { if (para) { fitOpening(); paintNotes(); paintBefore(); paintReveal(); } });
+    function refit() { fitOpening(); paintNotes(); paintBefore(); paintReveal(); }
+    window.addEventListener('resize', function () { if (para) refit(); });
     if (window.ResizeObserver) {
       var ro = new ResizeObserver(function () {
         if (document.body.classList.contains('rdr-opening')) fitOpening();

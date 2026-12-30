@@ -478,16 +478,17 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
 }
 .rdr-reset:hover { color: var(--md-accent-fg-color); }
 
-.rdr-tabs {
+.rdr-head {
   position: sticky;
   top: 0;
   z-index: 1;
   display: flex;
   margin: 0 -1.1rem 1rem;
-  padding: 0 .5rem;
   background: var(--md-default-bg-color);
   border-bottom: 1px solid var(--md-default-fg-color--lightest);
 }
+.rdr-tabs { position: relative; display: flex; flex: 1 1 auto; min-width: 0; padding: 0 .5rem; }
+.rdr-close-set { display: none; }
 .rdr-tabs button {
   flex: 1 1 auto;
   padding: .75rem .2rem .6rem;
@@ -539,12 +540,49 @@ body[data-reader-tint="sepia"]   .md-typeset blockquote { color: #241d13; }
 }
 
 @media screen and (max-width: 44.9375em) {
-  .rdr-panel {
-    right: .6rem;
-    left: .6rem;
+  /* On a phone the settings take the lower half of the screen and scroll inside
+     it, with the page above them, so a change shows as it is made. */
+  .rdr-panel.rdr-panel {
+    z-index: 23;
+    right: 0;
+    bottom: 0;
+    left: 0;
     width: auto;
     max-width: none;
-    bottom: calc(max(.6rem, env(safe-area-inset-bottom)) + 3.2rem);
+    height: 50vh;
+    height: 50dvh;
+    max-height: none;
+    box-sizing: border-box;
+    padding-bottom: max(1.15rem, env(safe-area-inset-bottom));
+    border-width: 1px 0 0;
+    border-radius: 0;
+    overscroll-behavior: contain;
+  }
+  .rdr-accents { flex-wrap: wrap; justify-content: flex-start; gap: .5rem .2rem; }
+  .rdr-tabs { overflow-x: auto; scrollbar-width: none; }
+  .rdr-tabs::-webkit-scrollbar { display: none; }
+  .rdr-tabs button { flex-shrink: 0; padding-right: .35rem; padding-left: .35rem; }
+  .rdr-close-set {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem;
+    padding: 0;
+    border: 0;
+    border-left: 1px solid var(--md-default-fg-color--lightest);
+    background: none;
+    color: var(--md-default-fg-color--light);
+    cursor: pointer;
+  }
+  .rdr-close-set svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }
+  body.rdr-set-open .rdr-fab { visibility: hidden; }
+  /* room to bring the last lines, or a whole slide, above the panel */
+  body.rdr-set-open:not(.rdr-para) { padding-bottom: 50vh; padding-bottom: 50dvh; }
+  body.rdr-set-open.rdr-para.rdr-para.rdr-para .md-typeset.md-content__inner.md-content__inner {
+    padding-top: 1.2rem;
+    padding-bottom: calc(50vh + .8rem);
+    padding-bottom: calc(50dvh + .8rem);
   }
 }
 
