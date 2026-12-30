@@ -304,7 +304,7 @@ def _plan_page(plan, days, texts, posted, asked, docs_dir):
             place = text['title'] + ', ' + place
         name = item.get('title') or (asked.get(book + '/' + part) or {}).get(n) or name
         if live:
-            place = '<a href="../' + uri[:-3] + '/">' + esc(place) + '</a>'
+            place = '<a href="../' + uri[:-3] + '/' + ('#' + esc(item['at']) if item.get('at') else '') + '">' + esc(place) + '</a>'
         else:
             place = esc(place)
         return ('<span class="plan-ref">' + place + '</span>' +

@@ -10,6 +10,7 @@
 #      address. The page links it once it is posted. Its name is taken from the reading
 #      (or from questions.yml, if it has a question); `title:` replaces it.
 #   `part:` is for when a class reads only some verses.
+#   `at:` opens the reading at one of its headings: the part after # in that heading's address.
 #   `text:` is anything that is not a reading on the site.
 #   `test: true` makes a line bold. `covers:` says under a test what is on it.
 # `before:` in a grade is what was read before the first class but is on the next test.
@@ -297,7 +298,7 @@ grades:
 
       # Class 2
       - - {read: dasam-granth/chaubis-avatar/24, part: "verses 157 to 181", title: "The Coming of Kalki"}
-        - text: "Kalki 583 to 588, and Mehdi Mir 1 to 11"
+        - {read: dasam-granth/chaubis-avatar/24, at: the-pride-of-kalki-583-to-588-and-mehdi-mir-1-to-11, title: "The Pride of Kalki, and Mehdi Mir", part: "verses 583 to 588, then 1 to 11"}
 
       # Class 3
       - - read: dasam-granth/shabad-hazare/1
