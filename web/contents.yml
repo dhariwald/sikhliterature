@@ -47,6 +47,8 @@ grades:
       - {text: dasam-granth}
       - {text: suraj-prakash, parts: [rut-1, rut-2, rut-3, rut-4, rut-5, rut-6, ayan-1, ayan-2]}
       - {text: guru-kian-sakhian}
+      - {text: mahima-prakash}
+      - {text: gurbilas-patshahi-10}
       - {text: the-sikh-religion}
 
   - title: Grade 12
@@ -123,6 +125,22 @@ texts:
     unit: Sakhi
     divisions:
       - {slug: patshahi-10, gm: ਪਾਤਸ਼ਾਹੀ ੧੦, title: "Patshahi 10", from: 34, to: 112, guru: "Sri Guru Gobind Singh Ji"}
+
+  - slug: mahima-prakash
+    gm: ਮਹਿਮਾ ਪ੍ਰਕਾਸ਼
+    title: "Mahima Prakash"
+    subtitle: Sarup Das Bhalla, 1776
+    unit: Sakhi
+    divisions:
+      - {slug: patshahi-10, gm: ਪਾਤਸ਼ਾਹੀ ੧੦, title: "Patshahi 10", from: 1, to: 28, guru: "Sri Guru Gobind Singh Ji"}
+
+  - slug: gurbilas-patshahi-10
+    gm: ਗੁਰਬਿਲਾਸ ਪਾਤਸ਼ਾਹੀ ੧੦
+    title: "Gurbilas Patshahi 10"
+    subtitle: Koer Singh, 1751
+    unit: Chapter
+    divisions:
+      - {slug: chapters, title: "Chapters", from: 1, to: 21, guru: "Sri Guru Gobind Singh Ji"}
 
   - slug: bhagat-mala
     gm: ਸਿੱਖਾਂ ਦੀ ਭਗਤ ਮਾਲਾ
